@@ -117,7 +117,7 @@ def rank(values, budget):
 
 
 def run(abstracts, model, output, graph_output):
-    import numpy as np
+    import numpy as np  # noqa: F401  fail early when the optional dependency is absent
 
     if digest(CORPUS) != CORPUS_SHA256 or {digest(p) for p in abstracts} != ABSTRACT_SHA256:
         raise ValueError("Use the frozen 200-paper benchmark snapshot")

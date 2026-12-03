@@ -1,6 +1,6 @@
 # Biomed project log
 
-**Through 1 December 2026, Singapore time.** This log records the decisions, questions, iterations, measurements and remaining work from the Biomed conversation. For each run, the linked report or JSON is the detailed record. [Phase 2 plan](PHASE_2_PLAN.md)
+**Through 4 December 2026, Singapore time.** This log records the decisions, questions, iterations, measurements and remaining work from the Biomed conversation. For each run, the linked report or JSON is the detailed record. [Phase 2 plan](PHASE_2_PLAN.md)
 
 ## Conversation and implementation record
 
@@ -315,3 +315,10 @@ The follow-up discussion confirmed public DRAGEN 4.2 HG003/HG005 GRCh38 callsets
 - Added a separate full LitSearch benchmark snapshot with 64,183 scientific papers, 597 queries and 639 judged query–paper pairs. Used only title and abstract text. Scored six preregistered methods and the graph-shortlist dense ranking diagnostic at equal budgets, and audited all results from saved paper IDs.
 - Graph smoothing reached 78.22% Recall@100 against 76.88% for dense search (+1.34 points, paired interval −0.17 to +2.85). Feedback reduced nDCG@20 on the same dense candidates. The existing hybrid reached 69.92% Recall@20 and 81.23% Recall@100, ahead of the combined graph and feedback arm's 63.38% and 78.22%.
 - Retained the existing default. Kept LitSearch separate from the 155,000-record demo catalog. [Full transfer test and reproducibility](BIOMED_LITSEARCH_CONFIRMATION.md)
+
+## 4 December 2026 · Repository hygiene
+
+- The tests now skip, with setup instructions, when the pinned upstream projects are absent. A plain clone passes, and the full setup passes all tests. Repeated discovery calls no longer keep extending `sys.path`.
+- Added `MANIFEST.sha256` for the 108 committed receipts and data files. `verify.py` rejects changed, missing or unlisted files before recomputing the published counts.
+- Added tests for the receipt verifier on the committed HG002 autosomal receipt (recomputed −0.692 pp indel gap), review binding, demo graph reachability (all 36 score nodes), the command line and `verify.py`. Line coverage of `biomed` and `verify.py` rose from 69% to 83%.
+- The full demonstrator build now lists the missing working-archive inputs. The reviewer-app build also runs as a script. Added packaging, lint settings and a CI workflow. A license is still needed before wider reuse.

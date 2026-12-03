@@ -5,13 +5,13 @@ import hashlib
 import json
 import math
 import random
-import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from biomed import upstream
 from biomed.automatic import _read_pubmed, _terms
 from biomed.benchmark import digest
-from biomed.engine import CORPUS, ROOT, _tokens, load_papers
+from biomed.engine import CORPUS, _tokens, load_papers
 from biomed.traversal import BEAM_WIDTH, BRANCH_LIMIT, HOP_DISCOUNT, MAX_HOPS, explore_paths
 
 
@@ -43,7 +43,7 @@ def bm25(question, terms, frequencies, mean_length):
 
 
 def graph_index(papers, documents, minimum_edge_papers=2):
-    sys.path[:0] = [str(ROOT / "upstream" / name / "src") for name in ("cross-engine", "graph")]
+    upstream.add_to_path()
     from discovery.graph import ConceptGraph
     from gffs.graph import build_graph
 

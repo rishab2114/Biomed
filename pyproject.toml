@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biomed"
+version = "0.1.0"
+description = "Evidence and benchmark-design research prototype for human germline small-variant benchmarks"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+# Needed only for the automatic discovery experiments that import the pinned GRAPH project.
+discovery = ["networkx>=3,<4", "pandas>=2,<3", "scikit-learn>=1.4,<2"]
+dev = ["coverage>=7", "ruff>=0.5"]
+
+[project.scripts]
+biomed = "biomed.__main__:main"
+
+[tool.setuptools]
+packages = ["biomed"]
+
+[tool.ruff]
+line-length = 130
+extend-exclude = ["upstream"]
+
+[tool.ruff.lint]
+select = ["E9", "F", "B"]
+# zip() without strict= is intentional across the research scripts; closures flagged by B023 are called within the same loop.
+ignore = ["B905", "B023"]
+
+[tool.coverage.run]
+source = ["biomed", "verify"]

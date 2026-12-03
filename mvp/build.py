@@ -208,10 +208,28 @@ def load_expanded_context():
     return None
 
 
+# Working-archive inputs that the public checkout does not redistribute (see ARCHIVE.md).
+REQUIRED_INPUTS = (
+    "mvp_open_catalog.json", "graph_supplement_packets.json", "graph_supplement_tasks.json",
+    "graph_supplement_key.json", "contextual_graph.json", "contextual_edge_review_examples.json",
+)
+
+
+def missing_inputs():
+    return [name for name in REQUIRED_INPUTS if not (RESEARCH / name).is_file()]
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--output", type=Path, default=MVP / "biomed-mvp.html")
     args = cli.parse_args()
+    missing = missing_inputs()
+    if missing:
+        sys.exit(
+            "The full demonstrator needs working-archive files that this public checkout does not include:\n  "
+            + "\n  ".join(f"research/{name}" for name in missing)
+            + "\nSee 'Access to working materials' in ARCHIVE.md. The public review page is docs/index.html."
+        )
     cases, papers = load_cases(), load_papers()
     data = json.dumps({"cases": cases, "papers": papers + load_catalog(), "curatedCount": len(papers),
                        "related": load_related(),

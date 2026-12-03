@@ -5,7 +5,6 @@ import hashlib
 import math
 import re
 from collections import defaultdict
-from pathlib import Path
 
 
 AUTOSOMES = tuple(f"chr{i}" for i in range(1, 23))

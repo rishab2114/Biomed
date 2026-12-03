@@ -14,7 +14,7 @@ from research.evaluate_hybrid_retrieval import normalize, positions, rank, recip
 from research.evaluate_nfcorpus_holdout import index_dense, load, measured
 from research.evaluate_open_verifier import make_index, norm
 from research.evaluate_scifact_open_pool import digest
-from research.run_contextual_graph import Encoder, MODEL_HASHES, QUERY_PREFIX
+from research.run_contextual_graph import Encoder, MODEL_HASHES
 
 
 CONTRASTS = {
