@@ -1,0 +1,9 @@
+# Agent work log
+
+Record substantive work, decisions, and validation with UTC timestamps.
+
+## 2026-12-03 20:47:03 UTC · Codex · GRAPH and Cross-Engine upstream review
+
+- **GRAPH.** Compared BioMed's `090e599` pin with `57a4945` (10 commits ahead). The changes were concentrated in scheduling, study evaluation, research proposals and run logs. Adopted its reproducibility practice for BioMed's next independent retrieval run: record code revisions, input hashes, versions and settings together and check the tracked working tree. [Comparison](https://github.com/rishab2114/GRAPH/compare/090e599c74d83b9a6f0370890db5ae9bbbf8e34c...57a49454f049f84235ace6a07dafce7bb113598c)
+- **Cross-Engine.** Compared BioMed's `576e1b5` pin with `e9f5903` (27 commits ahead). The compare endpoint returned its first 300 changed files, so also read both versions of `src/discovery/graph.py` directly. The newer file sorts path sets and final ties. BioMed's existing patch already does both and additionally specifies the tie-break at the top-neighbor boundary. Kept both pins to preserve the existing setup and adopted the one-factor-at-a-time ablation design, including baseline replay and per-query shortlist overlap. [Comparison](https://github.com/rishab2114/cross-engine/compare/576e1b5bb44ec7552d6a97f80632052b3f54a3ae...e9f59038a926ea9c0f87fc19a6fe1834156cd4b5) · [BioMed patch](patches/cross-engine-deterministic-paths.patch)
+- **BioMed changes and validation.** Updated [DISCUSSION.md](DISCUSSION.md) with both practices and replayed 122 public receipt rows. All published per-group source inclusion and top-10 counts matched for the three shortlist arms. Recorded pairwise gains and losses so aggregate ties do not hide changed answers. The shell's GitHub connection failed, so full upstream integration tests were unavailable. No dependency bump or retrieval rerun was made. [Discussion commit](https://github.com/rishab2114/Biomed/commit/a573b86eab0104259909fd019de58fa39559098f)
