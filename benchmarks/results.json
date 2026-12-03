@@ -1,0 +1,3678 @@
+{
+  "model": "Xenova/bge-small-en-v1.5, quantized ONNX",
+  "encoder_sha256": {
+    "model.onnx": "6c9c6101a956d62dfb5e7190c538226c0c5bb9cb27b651234b6df063ee7dbfe4",
+    "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+  },
+  "paper_budget": 12,
+  "returned_passage_budget": 20,
+  "pool_papers": 179,
+  "pool_passages": 20022,
+  "real_edges": 149,
+  "rewiring": {
+    "swaps": 1483,
+    "edges_preserved": 20
+  },
+  "summary": {
+    "paraphrase": {
+      "questions": 15,
+      "papers": 15,
+      "real_slots": 55,
+      "rewired_slots": 56,
+      "arms": {
+        "hybrid": {
+          "hit_at_10": 6,
+          "hit_at_20": 8,
+          "paper_hits_at_12": 13,
+          "shortlist_misses": 2,
+          "passage_misses_with_gold_paper": 7,
+          "mrr_at_20": 0.2740079365079365
+        },
+        "nested": {
+          "hit_at_10": 7,
+          "hit_at_20": 9,
+          "paper_hits_at_12": 14,
+          "shortlist_misses": 1,
+          "passage_misses_with_gold_paper": 7,
+          "mrr_at_20": 0.33888888888888885
+        },
+        "rewired": {
+          "hit_at_10": 6,
+          "hit_at_20": 8,
+          "paper_hits_at_12": 13,
+          "shortlist_misses": 2,
+          "passage_misses_with_gold_paper": 7,
+          "mrr_at_20": 0.27496947496947494
+        },
+        "all_passage_search": {
+          "hit_at_10": 7,
+          "hit_at_20": 8,
+          "paper_hits_at_12": null,
+          "shortlist_misses": null,
+          "passage_misses_with_gold_paper": null,
+          "mrr_at_20": 0.3061437908496732
+        }
+      },
+      "paired_hit10": {
+        "nested_minus_hybrid": {
+          "difference": 0.06666666666666667,
+          "wins": 1,
+          "losses": 0,
+          "paper_cluster_interval_95": [
+            0.0,
+            0.2
+          ]
+        },
+        "nested_minus_rewired": {
+          "difference": 0.06666666666666667,
+          "wins": 1,
+          "losses": 0,
+          "paper_cluster_interval_95": [
+            0.0,
+            0.2
+          ]
+        }
+      }
+    },
+    "masked_result": {
+      "questions": 107,
+      "papers": 15,
+      "real_slots": 383,
+      "rewired_slots": 394,
+      "arms": {
+        "hybrid": {
+          "hit_at_10": 78,
+          "hit_at_20": 78,
+          "paper_hits_at_12": 78,
+          "shortlist_misses": 29,
+          "passage_misses_with_gold_paper": 0,
+          "mrr_at_20": 0.7289719626168224
+        },
+        "nested": {
+          "hit_at_10": 76,
+          "hit_at_20": 76,
+          "paper_hits_at_12": 76,
+          "shortlist_misses": 31,
+          "passage_misses_with_gold_paper": 0,
+          "mrr_at_20": 0.7102803738317757
+        },
+        "rewired": {
+          "hit_at_10": 76,
+          "hit_at_20": 76,
+          "paper_hits_at_12": 76,
+          "shortlist_misses": 31,
+          "passage_misses_with_gold_paper": 0,
+          "mrr_at_20": 0.7102803738317757
+        },
+        "all_passage_search": {
+          "hit_at_10": 107,
+          "hit_at_20": 107,
+          "paper_hits_at_12": null,
+          "shortlist_misses": null,
+          "passage_misses_with_gold_paper": null,
+          "mrr_at_20": 1.0
+        }
+      },
+      "paired_hit10": {
+        "nested_minus_hybrid": {
+          "difference": -0.018691588785046728,
+          "wins": 3,
+          "losses": 5,
+          "paper_cluster_interval_95": [
+            -0.08081490581490582,
+            0.045454545454545456
+          ]
+        },
+        "nested_minus_rewired": {
+          "difference": 0.0,
+          "wins": 3,
+          "losses": 3,
+          "paper_cluster_interval_95": [
+            -0.035406131479140325,
+            0.0392156862745098
+          ]
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "E001",
+      "type": "paraphrase",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC10694985",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E002",
+      "type": "paraphrase",
+      "graph_slots": 2,
+      "rewired_slots": 3,
+      "gold_paper": "PMC10710436",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E003",
+      "type": "paraphrase",
+      "graph_slots": 3,
+      "rewired_slots": 2,
+      "gold_paper": "PMC10783491",
+      "arms": {
+        "hybrid": {
+          "rank": 16,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 16,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 14,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E004",
+      "type": "paraphrase",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC11446017",
+      "arms": {
+        "hybrid": {
+          "rank": 2,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 2,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 2,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 5,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E005",
+      "type": "paraphrase",
+      "graph_slots": 2,
+      "rewired_slots": 3,
+      "gold_paper": "PMC11711550",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E006",
+      "type": "paraphrase",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC12012014",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E007",
+      "type": "paraphrase",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC12271604",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 2,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E008",
+      "type": "paraphrase",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC13623092",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 2,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E009",
+      "type": "paraphrase",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC6500473",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E010",
+      "type": "paraphrase",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7300012",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E011",
+      "type": "paraphrase",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7508831",
+      "arms": {
+        "hybrid": {
+          "rank": 3,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 3,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 3,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 3,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E012",
+      "type": "paraphrase",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7953489",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E013",
+      "type": "paraphrase",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC8862519",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E014",
+      "type": "paraphrase",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC9205427",
+      "arms": {
+        "hybrid": {
+          "rank": 14,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 16,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 13,
+          "hit10": false,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E015",
+      "type": "paraphrase",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC9706577",
+      "arms": {
+        "hybrid": {
+          "rank": 7,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 8,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 7,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 17,
+          "hit10": false,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E016",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC10694985",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E017",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC10694985",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E018",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC10694985",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E019",
+      "type": "masked_result",
+      "graph_slots": 3,
+      "rewired_slots": 4,
+      "gold_paper": "PMC10694985",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E020",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC10694985",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E021",
+      "type": "masked_result",
+      "graph_slots": 1,
+      "rewired_slots": 0,
+      "gold_paper": "PMC10694985",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E022",
+      "type": "masked_result",
+      "graph_slots": 3,
+      "rewired_slots": 4,
+      "gold_paper": "PMC10694985",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E023",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC10694985",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E024",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC10710436",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E025",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC10710436",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E026",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC10783491",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E027",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC10783491",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E028",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC10783491",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E029",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC10783491",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E030",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC10783491",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E031",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC10783491",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E032",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC10783491",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E033",
+      "type": "masked_result",
+      "graph_slots": 0,
+      "rewired_slots": 0,
+      "gold_paper": "PMC10783491",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E034",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC11446017",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E035",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC11446017",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E036",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC11446017",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E037",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC11446017",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E038",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC11446017",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E039",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC11446017",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E040",
+      "type": "masked_result",
+      "graph_slots": 2,
+      "rewired_slots": 4,
+      "gold_paper": "PMC11446017",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E041",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC11446017",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E042",
+      "type": "masked_result",
+      "graph_slots": 2,
+      "rewired_slots": 3,
+      "gold_paper": "PMC11711550",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E043",
+      "type": "masked_result",
+      "graph_slots": 1,
+      "rewired_slots": 1,
+      "gold_paper": "PMC11711550",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E044",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC11711550",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E045",
+      "type": "masked_result",
+      "graph_slots": 3,
+      "rewired_slots": 4,
+      "gold_paper": "PMC11711550",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E046",
+      "type": "masked_result",
+      "graph_slots": 1,
+      "rewired_slots": 1,
+      "gold_paper": "PMC11711550",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E047",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC11711550",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E048",
+      "type": "masked_result",
+      "graph_slots": 0,
+      "rewired_slots": 0,
+      "gold_paper": "PMC11711550",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E049",
+      "type": "masked_result",
+      "graph_slots": 2,
+      "rewired_slots": 3,
+      "gold_paper": "PMC11711550",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E050",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC12012014",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E051",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC12012014",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E052",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC12012014",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E053",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC12012014",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E054",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC12012014",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E055",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC12012014",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E056",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC12271604",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E057",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC12271604",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E058",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC12271604",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E059",
+      "type": "masked_result",
+      "graph_slots": 3,
+      "rewired_slots": 4,
+      "gold_paper": "PMC12271604",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E060",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC12271604",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E061",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC12271604",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E062",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC12271604",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E063",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC12271604",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E064",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC13623092",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E065",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC13623092",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E066",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC13623092",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E067",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC13623092",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E068",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC13623092",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E069",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC13623092",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E070",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC13623092",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E071",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC13623092",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E072",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC6500473",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E073",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC6500473",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E074",
+      "type": "masked_result",
+      "graph_slots": 3,
+      "rewired_slots": 4,
+      "gold_paper": "PMC6500473",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E075",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC6500473",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E076",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC6500473",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E077",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC6500473",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E078",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC6500473",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E079",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7300012",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E080",
+      "type": "masked_result",
+      "graph_slots": 1,
+      "rewired_slots": 3,
+      "gold_paper": "PMC7300012",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E081",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7300012",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E082",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7300012",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E083",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7300012",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E084",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7300012",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E085",
+      "type": "masked_result",
+      "graph_slots": 3,
+      "rewired_slots": 3,
+      "gold_paper": "PMC7300012",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E086",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7300012",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E087",
+      "type": "masked_result",
+      "graph_slots": 1,
+      "rewired_slots": 2,
+      "gold_paper": "PMC7508831",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E088",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 3,
+      "gold_paper": "PMC7508831",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E089",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7508831",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E090",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7508831",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E091",
+      "type": "masked_result",
+      "graph_slots": 2,
+      "rewired_slots": 2,
+      "gold_paper": "PMC7508831",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E092",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7508831",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E093",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7508831",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E094",
+      "type": "masked_result",
+      "graph_slots": 2,
+      "rewired_slots": 2,
+      "gold_paper": "PMC7508831",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E095",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7953489",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E096",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7953489",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E097",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7953489",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E098",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7953489",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E099",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7953489",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E100",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7953489",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E101",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7953489",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E102",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC7953489",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E103",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC8862519",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E104",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC8862519",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E105",
+      "type": "masked_result",
+      "graph_slots": 3,
+      "rewired_slots": 4,
+      "gold_paper": "PMC8862519",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E106",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC8862519",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E107",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC8862519",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E108",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC8862519",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E109",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC8862519",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E110",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC8862519",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E111",
+      "type": "masked_result",
+      "graph_slots": 3,
+      "rewired_slots": 4,
+      "gold_paper": "PMC9205427",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E112",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC9205427",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E113",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC9205427",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E114",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC9205427",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E115",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC9706577",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E116",
+      "type": "masked_result",
+      "graph_slots": 0,
+      "rewired_slots": 0,
+      "gold_paper": "PMC9706577",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E117",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 3,
+      "gold_paper": "PMC9706577",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E118",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC9706577",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E119",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC9706577",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E120",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC9706577",
+      "arms": {
+        "hybrid": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "nested": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "rewired": {
+          "rank": null,
+          "hit10": false,
+          "paper_recalled": false
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E121",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC9706577",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    },
+    {
+      "id": "E122",
+      "type": "masked_result",
+      "graph_slots": 4,
+      "rewired_slots": 4,
+      "gold_paper": "PMC9706577",
+      "arms": {
+        "hybrid": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "nested": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "rewired": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": true
+        },
+        "all_passage_search": {
+          "rank": 1,
+          "hit10": true,
+          "paper_recalled": null
+        }
+      }
+    }
+  ]
+}

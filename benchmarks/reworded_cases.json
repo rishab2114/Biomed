@@ -1,0 +1,107 @@
+[
+  {
+    "id": "E001",
+    "question": "In the Chinese Quartet benchmark, which pre-existing small variants entered the first phasing step, and what information helped assign them to parental haplotypes?",
+    "paper": "PMC10694985",
+    "locator": "body/sec[2]/sec[3]/p[2] sentence 4",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10694985/#Par8"
+  },
+  {
+    "id": "E002",
+    "question": "What did the direct switch-error analysis report for the precisionFDA entry K4GT3 when scored against the NIST human benchmark?",
+    "paper": "PMC10710436",
+    "locator": "body/sec[2]/sec[10]/p[3] sentence 1",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10710436/#Par33"
+  },
+  {
+    "id": "E003",
+    "question": "How did the exome difficult-region study divide variant-bearing sites into passing-only, filtered, and repeatedly filtered categories?",
+    "paper": "PMC10783491",
+    "locator": "body/sec[3]/sec[2]/p[3] sentence 6",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10783491/#SEC3-1"
+  },
+  {
+    "id": "E004",
+    "question": "How much did evaluating structural and small calls together lower each kind of error for the hifiasm-GIAB-TR call set?",
+    "paper": "PMC11446017",
+    "locator": "body/sec[2]/sec[2]/p[3] sentence 3",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11446017/#Par10"
+  },
+  {
+    "id": "E005",
+    "question": "What classes of large or interrupted repetitive sequence did the HG002 sex-chromosome small-variant benchmark leave out?",
+    "paper": "PMC11711550",
+    "locator": "body/sec[2]/sec[2]/p[2] sentence 4",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11711550/#Par4"
+  },
+  {
+    "id": "E006",
+    "question": "Which package placed highest for short insertions and deletions in the gold-standard exome comparison, and what were its mean detection and positive predictive performance?",
+    "paper": "PMC12012014",
+    "locator": "body/sec[3]/sec[4]/p[4] sentence 4",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12012014/#Par21"
+  },
+  {
+    "id": "E007",
+    "question": "Under the relaxed structural-variant matching policy, did pbsv gain true positives, and what pattern in its insertion and duplication labels might explain the gain?",
+    "paper": "PMC12271604",
+    "locator": "body/sec[3]/sec[3]/p[6] sentence 7",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12271604/#p0210"
+  },
+  {
+    "id": "E008",
+    "question": "After harmonizing the truth files, how large were the two structural-variant reference sets for HG002 and NA12878 and how did deletions and insertions contribute?",
+    "paper": "PMC13623092",
+    "locator": "body/sec[8]/sec[3]/p[2] sentence 1",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13623092/#sec025"
+  },
+  {
+    "id": "E009",
+    "question": "What happened to the number of variants and the disagreements with NIST when the PG comparison intervals were trimmed by 50 bases?",
+    "paper": "PMC6500473",
+    "locator": "body/sec[2]/sec[4]/p[2] sentence 5",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6500473/#P19"
+  },
+  {
+    "id": "E010",
+    "question": "For conventional short-insert massively parallel sequencing in the integrated Asian benchmark, what fraction of reads aligned to hs37d5 and how much of the reference did they cover?",
+    "paper": "PMC7300012",
+    "locator": "body/sec[2]/sec[2]/p[2] sentence 8",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7300012/#Par3"
+  },
+  {
+    "id": "E011",
+    "question": "How closely did the son's read-only MHC phasing agree with the independent parent-informed phasing in the assembly-based benchmark?",
+    "paper": "PMC7508831",
+    "locator": "body/sec[2]/sec[2]/p[2] sentence 3",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7508831/#Par7"
+  },
+  {
+    "id": "E012",
+    "question": "What rule determined whether a read was classed as poor quality in the seven-platform Korean reference genome comparison?",
+    "paper": "PMC7953489",
+    "locator": "body/sec[2]/sec[3]/p[2] sentence 7",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7953489/#sec2-2"
+  },
+  {
+    "id": "E013",
+    "question": "How much of ClinVar's known pathogenic variation lay inside the coding-sequence study's high-confidence genomic intervals for the two Genome in a Bottle releases?",
+    "paper": "PMC8862519",
+    "locator": "body/sec[2]/sec[2]/p[4] sentence 4",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8862519/#Par18"
+  },
+  {
+    "id": "E014",
+    "question": "Why could nanopore-based calls score a little better in the hard-to-map subset than across all benchmarked regions in the second precisionFDA challenge?",
+    "paper": "PMC9205427",
+    "locator": "body/sec[2]/p[4] sentence 4",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9205427/#p0080"
+  },
+  {
+    "id": "E015",
+    "question": "How much of the duplicated and low-alignability autosomal GRCh38 sequence was covered before and after the linked-and-long-read HG002 benchmark revision?",
+    "paper": "PMC9706577",
+    "locator": "body/sec[2]/sec[2]/p[3] sentence 2",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9706577/#p0070"
+  }
+]
