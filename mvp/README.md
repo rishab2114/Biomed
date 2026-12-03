@@ -1,5 +1,19 @@
 # Biomed demonstrator
 
+## Build from the public checkout
+
+Follow the [handoff index](../ARCHIVE.md) to install the pinned Cross Engine dependency. From the repository root run:
+
+```sh
+python3 mvp/build.py --public
+```
+
+Open `mvp/biomed-mvp.html` in a browser. This edition includes the four benchmark audits, searchable metadata from the 10,000-paper human-genomics corpus and curated set, the benchmark graph expander, and the contextual graph's 200- and 500-abstract snapshots. It uses the publication identifiers and passage hashes in GitHub. Search by title, PMID, PMCID, or DOI. To smoke-test the result, check the three HG002 indel recall comparisons below and open a paper from either graph view.
+
+## Full working build
+
+With the full working catalog snapshots and supplement experiment materials installed, `python3 mvp/build.py` builds the 155,000-record version. The descriptions of catalog scale and saved graph supplements below apply to that build.
+
 Open `biomed-mvp.html` in a desktop or mobile browser. The demonstration loads the recorded results for HG002, HG003, HG005 and HG007 from the project receipts. Start at HG002, compare each release's regions to the shared and shared hard-to-map regions, and inspect a chart row or graph node. The audit export contains input sources, checksums, counts and scores for the selected region comparison.
 
 Switch to Evidence library to search 155,000 publication records by keyword, PMID, or DOI. The catalog includes 77,500 new PubMed-indexed records retrieved through Europe PMC. Explore related evidence opens saved results from the supplement experiment. [Catalog expansion and methods](../research/BIOMED_CATALOG_AND_CONTEXTUAL_GRAPH_DOUBLING.md)

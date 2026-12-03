@@ -1,5 +1,7 @@
 # BioMed research preview
 
+Start with the [handoff index](ARCHIVE.md) and the [living project discussion](DISCUSSION.md) for current decisions and next work.
+
 BioMed explores whether a literature graph can recover exact evidence for questions about published human-genomics benchmarks. The completed matched-budget experiment is shown below. The [project archive](ARCHIVE.md) links to the source, manuscript, benchmark receipts, research plans, audit and project log.
 
 ## Results

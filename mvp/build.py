@@ -1,6 +1,7 @@
 """Build a self-contained Biomed demo from the committed benchmark receipts."""
 
 import argparse
+import gzip
 import hashlib
 import json
 import sys
@@ -176,6 +177,28 @@ def load_catalog():
     ]
 
 
+def load_public_catalog(curated):
+    seen = tuple(set(keys) for keys in zip(*(identifiers(paper) for paper in curated)))
+    curated_by_pmid = {paper["id"]: paper for paper in curated}
+    catalog = []
+    with gzip.open(RESEARCH / "fulltext_corpus_10000.jsonl.gz", "rt", encoding="utf-8") as rows:
+        for line in rows:
+            row = json.loads(line)
+            paper = {"id": row["pmid"] or row["pmcid"], "doi": row["doi"], "title": row["title"],
+                     "pmcid": row["pmcid"], "field": "Human genomics", "journal": "PubMed Central",
+                     "url": f"https://pmc.ncbi.nlm.nih.gov/articles/{row['pmcid']}/"}
+            if row["pmid"] in curated_by_pmid:
+                curated_by_pmid[row["pmid"]]["pmcid"] = row["pmcid"]
+            keys = identifiers(paper)
+            if any(key and key in values for values, key in zip(seen, keys)):
+                continue
+            for values, key in zip(seen, keys):
+                if key:
+                    values.add(key)
+            catalog.append(paper)
+    return catalog
+
+
 def load_related():
     packets = {p["packet_id"]: p for p in read("graph_supplement_packets")}
     rows = {p["id"]: p for p in read("graph_supplement_tasks")}
@@ -210,11 +233,13 @@ def load_expanded_context():
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--public", action="store_true", help="Build from the public repository artifacts")
     cli.add_argument("--output", type=Path, default=MVP / "biomed-mvp.html")
     args = cli.parse_args()
     cases, papers = load_cases(), load_papers()
-    data = json.dumps({"cases": cases, "papers": papers + load_catalog(), "curatedCount": len(papers),
-                       "related": load_related(),
+    catalog = load_public_catalog(papers) if args.public else load_catalog()
+    data = json.dumps({"cases": cases, "papers": papers + catalog, "curatedCount": len(papers),
+                       "related": [] if args.public else load_related(),
                        "context": bind_reviews(read("contextual_graph"), read("contextual_edge_review_examples")["checks"]),
                        "expandedContext": load_expanded_context(),
                        "expander": build_graph(cases, papers)},
