@@ -13,6 +13,9 @@ dependencies = []
 [project.optional-dependencies]
 # Needed only for the automatic discovery experiments that import the pinned GRAPH project.
 discovery = ["networkx>=3,<4", "pandas>=2,<3", "scikit-learn>=1.4,<2"]
+# Full-text, encoder and verifier experiments under research/. The original runs did not record
+# library versions; model and input checksums are in each experiment's receipt.
+research = ["numpy", "onnxruntime", "tokenizers", "pyarrow", "scipy", "torch"]
 dev = ["coverage>=7", "ruff>=0.5"]
 
 [project.scripts]

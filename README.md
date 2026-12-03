@@ -33,6 +33,7 @@ The three paper-shortlist methods use the same paper and passage output budgets.
 python3 verify.py                              # data checksums + published counts (standard library only)
 python3 -m unittest discover -s tests -v       # tests that need the upstream projects skip cleanly
 python3 -m pip install -e ".[discovery,dev]"   # optional: `biomed` command, discovery dependencies, lint and coverage
+python3 -m pip install -e ".[research]"        # optional: numpy, ONNX Runtime, tokenizers, pyarrow, SciPy, torch for full-text experiments
 ```
 
 `verify.py` first checks every committed receipt and data file in `benchmarks/` and `research/` against [MANIFEST.sha256](MANIFEST.sha256). The file also works with `sha256sum -c MANIFEST.sha256`. After an intentional data change, run `python3 verify.py --write-manifest` and commit the updated manifest with the change.
