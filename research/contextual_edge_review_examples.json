@@ -1,0 +1,75 @@
+{
+  "status": "Selective internal inspection of prototype links. These examples are calibration material, not a sample for estimating precision.",
+  "checks": [
+    {
+      "source": "passage:29348165:1",
+      "target_relation": "compares_measurement_conditions",
+      "paper": "29348165",
+      "passage_index": 1,
+      "source_sha256": "69b5ab497d8ca1a9f4d64537af04d91e8e76b13095c10ee469716b4f391b4e37",
+      "similarity": 0.80624,
+      "assessment": "supported",
+      "rationale": "Compares bias across two analytical measurement procedures."
+    },
+    {
+      "source": "passage:10501650:6",
+      "target_relation": "quantifies_uncertainty",
+      "paper": "10501650",
+      "passage_index": 6,
+      "source_sha256": "921e7fc0065bbad6ea5653b36ef4ec3ed5b629634a31d2d24662f339d134dadd",
+      "similarity": 0.834814,
+      "assessment": "supported",
+      "rationale": "Describes agreement estimation for paired and repeated measurements."
+    },
+    {
+      "source": "passage:31045344:10",
+      "target_relation": "quantifies_uncertainty",
+      "paper": "31045344",
+      "passage_index": 10,
+      "source_sha256": "dbc64c0f461de871bb03a33f6dfe7556a2fd27d9613955b9fbd888f3e2ac4dbe",
+      "similarity": 0.720489,
+      "assessment": "supported",
+      "rationale": "Reports interlaboratory reproducibility as an observed variation."
+    },
+    {
+      "source": "passage:41000953:2",
+      "target_relation": "shares_assessment_scope",
+      "paper": "41000953",
+      "passage_index": 2,
+      "source_sha256": "62efbc00c0c6bde3638f9103c4b1b5ce2e42856d24d4a3cba3673c23aed1ca71",
+      "similarity": 0.691753,
+      "assessment": "insufficient",
+      "rationale": "Describes unassessed regions without a comparison on identical coordinates."
+    },
+    {
+      "source": "passage:38071244:2",
+      "target_relation": "uses_a_benchmark",
+      "paper": "38071244",
+      "passage_index": 2,
+      "source_sha256": "b15ee37aac0ae45d327d8c79d33e97ff0603ff86be507d694b31d488956b1efb",
+      "similarity": 0.810292,
+      "assessment": "insufficient",
+      "rationale": "Explains evaluation bias from variant representation. This passage alone does not describe evaluating a fixed callset against a truth set."
+    },
+    {
+      "source": "passage:31416434:7",
+      "target_relation": "reports_a_metric",
+      "paper": "31416434",
+      "passage_index": 7,
+      "source_sha256": "3b83f2be8ef114493c13c929f7f380202f163c4ad60166bafdaad44b13ea6393",
+      "similarity": 0.733378,
+      "assessment": "out_of_scope",
+      "rationale": "Precision and recall concern ranked literature term pairs and do not evaluate variant calling."
+    },
+    {
+      "source": "passage:35936510:8",
+      "target_relation": "documents_an_exclusion",
+      "paper": "35936510",
+      "passage_index": 8,
+      "source_sha256": "b3407d2cfca85392def6d0da29ecc164db54d910580dd70cff53da93ab158d93",
+      "similarity": 0.522546,
+      "assessment": "unsupported",
+      "rationale": "Discusses generalizability of rank aggregation without identifying an excluded assessment region or record."
+    }
+  ]
+}

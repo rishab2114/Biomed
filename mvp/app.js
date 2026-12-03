@@ -204,8 +204,9 @@ function terms(value) {
   return [...new Set(value.toLowerCase().match(/[\p{L}\d]+/gu) || [])];
 }
 
-const paperById = new Map(data.papers.map((paper) => [paper.id, paper]));
+const paperById = new Map(data.papers.map((paper) => [paper.id.toLowerCase(), paper]));
 const paperByDoi = new Map(data.papers.filter((paper) => paper.doi).map((paper) => [paper.doi.toLowerCase(), paper]));
+const paperByPmcid = new Map(data.papers.filter((paper) => paper.pmcid).map((paper) => [paper.pmcid.toLowerCase(), paper]));
 let paperSearchIndex;
 $("catalog-coverage").textContent = `${count(data.papers.length)} publication records · ${count(data.curatedCount)} curated in the evidence graph`;
 
@@ -226,7 +227,7 @@ function catalogIndex() {
 function searchPapers(query) {
   if (!query) return data.papers;
   const cleaned = query.toLowerCase().replace(/^(doi:\s*|https?:\/\/(dx\.)?doi\.org\/|pmid\s*:?\s*)/i, "");
-  const exact = paperById.get(cleaned) || paperByDoi.get(cleaned);
+  const exact = paperById.get(cleaned) || paperByDoi.get(cleaned) || paperByPmcid.get(cleaned);
   if (exact) return [exact];
   const tokens = terms(query);
   if (!tokens.length) return data.papers;
@@ -243,7 +244,7 @@ function searchPapers(query) {
 
 function catalogLink(paper) {
   const doiOnly = paper.id.startsWith("doi:");
-  const label = doiOnly ? `DOI ${paper.doi}` : `PMID ${paper.id}`;
+  const label = doiOnly ? `DOI ${paper.doi}` : paper.id.startsWith("PMC") ? paper.id : `PMID ${paper.id}`;
   const url = paper.url || (doiOnly ? `https://doi.org/${paper.doi}` : `https://pubmed.ncbi.nlm.nih.gov/${paper.id}/`);
   return sourceLink({url}, label);
 }
@@ -258,7 +259,7 @@ function renderPapers() {
     : state.explore ? `${papers.length} graph-selected papers`
     : `Showing ${Math.min(state.shown, papers.length)} of ${count(papers.length)} papers`;
   $("papers").innerHTML = papers.slice(0, state.shown).map((paper) => `<article class="card paper">
-    <small>${escapeHtml(paper.field)} · ${escapeHtml(paper.year)}</small>
+    <small>${escapeHtml([paper.field, paper.year].filter(Boolean).join(" · "))}</small>
     <h2>${escapeHtml(paper.title)}</h2><p>${escapeHtml(paper.summary || `Catalog metadata · ${paper.journal}`)}</p>
     ${catalogLink(paper)}
     ${Object.hasOwn(data.expander.nodes, `paper:${paper.id}`) ? `<button type="button" class="button paper-expand" data-paper-node="paper:${paper.id}">Expand connections</button>` : ""}</article>`).join("");
@@ -319,6 +320,7 @@ function setExplore(active) {
   $("explore").textContent = active ? "Back to keyword results" : "Explore related evidence ↗";
   renderPapers();
 }
+$("explore").hidden = data.related.length === 0;
 $("explore").addEventListener("click", () => setExplore(!state.explore));
 $("example").innerHTML = data.related.map(({ id, question }) => `<option value="${escapeHtml(id)}">${escapeHtml(question)}</option>`).join("");
 $("example").addEventListener("change", renderPapers);

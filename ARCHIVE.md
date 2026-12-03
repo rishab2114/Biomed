@@ -6,7 +6,7 @@ The working snapshot for these records is `a8a2da8b0ff4a2a0ff92fb7d01798efb096f4
 | --- | --- |
 | Research manuscript and underlying benchmark methods | [Methods and software paper](research/Biomed_Research_Paper.docx), [HG002 release comparison](research/HG002_RELEASE_COMPARISON.md), [three-sample replication](research/THREE_SAMPLE_REPLICATION.md), [scorer sensitivity](research/HG002_SCORER_SENSITIVITY.md) |
 | BioMed source, offline demo, research scripts and tests | [Package](biomed), [MVP source and instructions](mvp), [research directory](research), [test suite](tests) |
-| Project history and decisions | [Project log](research/PROJECT_LOG.md), [research program](research/BIOMED_RESEARCH_PROGRAM.md), [Phase 2 plan](research/PHASE_2_PLAN.md), [release audit](research/BIOMED_RELEASE_AUDIT.md) |
+| Project discussion, history and decisions | [Current discussion and next work](DISCUSSION.md), [project log](research/PROJECT_LOG.md), [research program](research/BIOMED_RESEARCH_PROGRAM.md), [Phase 2 plan](research/PHASE_2_PLAN.md), [release audit](research/BIOMED_RELEASE_AUDIT.md) |
 | Nested graph and citation benchmarks | [10,000-paper audit](research/FULLTEXT_GRAPH_10000_AUDIT.md), [graph counts](research/fulltext_graph_inventory.json), [137-query citation receipt](research/section_citation_results.json) |
 | Evidence retrieval, reviewed baselines and ablations | [Exact-passage comparison](research/BIOMED_MATCHED_EVIDENCE_RETRIEVAL.md), [122-query receipt](benchmarks/results.json), [aggregate benchmark exports](benchmarks/aggregate), [protocol](PROTOCOL.md) |
 | Discovery and reviewer feedback | [Discovery benchmark](research/BIOMED_DISCOVERY_BENCHMARK.md), [historical replay](research/discovery_historical_results.json), [prospective execution](research/BIOMED_PROSPECTIVE_EXECUTION.md), [feedback report](research/BIOMED_EVIDENCE_FEEDBACK.md) |
@@ -26,9 +26,13 @@ git clone https://github.com/rishab2114/GRAPH.git upstream/graph
 git -C upstream/graph checkout --detach 090e599c74d83b9a6f0370890db5ae9bbbf8e34c
 python3 -m pip install -r requirements-discovery.txt
 python3 -m unittest discover -s tests -v
+python3 -m biomed explore 'graph mapping' --as-of 2022 --top 1
+python3 mvp/build.py --public
 ```
 
-Full-text experiments also use NumPy, ONNX Runtime, tokenizers and a pinned BGE-small model, plus source XML. Variant-caller replications use RTG Tools and the checksummed inputs listed in their manifests. The complete offline demonstrator needs the working catalog caches. The research documents describe inputs, scoring rules and output for each experiment.
+Open `mvp/biomed-mvp.html` for four benchmark cases, the public literature catalog, and graph browsing. The [demo instructions](mvp/README.md) describe the public build and the full working build. Record substantive new work in [the discussion](DISCUSSION.md) alongside the code or results.
+
+Full-text experiments also use NumPy, ONNX Runtime, tokenizers, and source XML. The [encoder setup](research/CONTEXTUAL_GRAPH_AND_EXPERIMENT_DESIGN.md) identifies the pinned BGE-small model and tokenizer. [Matched retrieval](research/BIOMED_MATCHED_EVIDENCE_RETRIEVAL.md) links the frozen source manifest. Variant-caller replications use RTG Tools and the checksummed inputs listed in their manifests.
 
 ## Benchmark files
 
