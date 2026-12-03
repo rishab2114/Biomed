@@ -29,6 +29,12 @@ Use this file for technical decisions, open questions, and the next work. The [a
 
 ## Updates
 
+### 2026-12-03 20:46:39 UTC · Transfer evaluation controls from GRAPH and Cross-Engine
+
+- For the independent passage study, bind each run to its BioMed and upstream revisions, deduplicated corpus and graph snapshot hashes, model and tokenizer hashes, question and answer key hashes, software versions, seeds, and retrieval settings. Check the tracked working tree before producing a result for comparison. Follow GRAPH's run-manifest approach and keep private keys out of the public artifact. [GRAPH manifest change](https://github.com/rishab2114/GRAPH/commit/2c8eb41a6e903538c03dc87309ec8ada0d05a323)
+- For traversal ablations, reproduce the frozen baseline first. Vary traversal depth or width on a fixed corpus, then vary corpus membership with routing settings fixed. Keep the queries, scoring, and shortlist budget fixed across each comparison. When shortlist IDs are available, report per-query Jaccard overlap alongside papers gained or lost and accepted evidence recovered. Cross-Engine's development diagnostic found much more shortlist turnover under corpus reduction than under path changes. [Cross-Engine ablation](https://github.com/rishab2114/cross-engine/blob/ffc294f58b16163ba87ac7e78df0a7014f4d6404/experiments/phase2/ablation/REPORT.md)
+- Applied the paired gain/loss comparison to all 122 rows of BioMed's public receipt. On paraphrases, nested routing gained one eligible source paper and lost zero against either comparator. On masked questions, it gained three and lost five against hybrid, and gained three and lost three against rewiring. Recomputed paper and top-10 passage counts matched the published totals for all three shortlist methods in both groups. The public receipt records target-paper inclusion, which supports this comparison. A shortlist-overlap replay needs full shortlist IDs. Next action is to emit those IDs and bind the next independent run to its manifest. [Public receipt](benchmarks/results.json) · [Agent log](AGENTS_LOG.md)
+
 ### 2026-12-03 UTC · Methodology overview
 
 - Consolidated the dataset, encoder, graph, feedback and evaluation workflow above. The next action remains freezing the independent passage evaluation and collecting independent evidence judgments. [Research program](research/BIOMED_RESEARCH_PROGRAM.md) · [Evidence feedback](research/BIOMED_EVIDENCE_FEEDBACK.md)
