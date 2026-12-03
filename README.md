@@ -1,0 +1,26 @@
+# BioMed research preview
+
+BioMed explores whether a literature graph can recover exact evidence for questions about published human-genomics benchmarks. This repository is a review snapshot of the completed matched-budget experiment.
+
+## Results
+
+| Search method | Exact evidence in top 10, reworded questions | Exact evidence in top 10, masked-result checks |
+| --- | ---: | ---: |
+| Hybrid paper search | 6/15 | 78/107 |
+| Hybrid with BioMed graph | 7/15 | 76/107 |
+| Hybrid with rewired graph | 6/15 | 76/107 |
+| Direct passage search across the panel | 7/15 | 107/107 |
+
+The graph recovered one additional exact answer relative to ordinary hybrid search. The direct passage method also recovered it. The pilot leaves a general graph advantage and novel research discovery unproven.
+
+- [Review the study and inspect the 15 reworded cases](docs/index.html)
+- [Study protocol and evaluation setup](PROTOCOL.md)
+- [Recorded per-question ranks and summary](benchmarks/results.json)
+- [Reworded questions and source locators](benchmarks/reworded_cases.json)
+- [Verify summary counts from the recorded ranks](verify.py)
+
+Run `python3 verify.py` with Python 3.11 or later. Open `docs/index.html` to browse the study offline. For a hosted review page, GitHub Pages can serve the `docs` folder on the default branch.
+
+The review includes source locators, computed ranks, aggregate metrics, and an offline replay of the summary. The retrieval experiment was run against 20,022 sentences from 179 PubMed Central articles. The replay checks the exported ranking receipt. Reproducing retrieval requires the full XML snapshot, model files, and research pipeline.
+
+The three paper-shortlist methods use the same paper and passage output budgets. The rewired graph preserves incoming and outgoing degree. The direct passage comparison has access to the full panel. The two question groups are reported separately because masking values in source sentences preserves more of the answer's wording.
