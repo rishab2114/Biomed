@@ -1,0 +1,856 @@
+{
+  "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+  "round": 2,
+  "growth": [
+    2,
+    1
+  ],
+  "fetched_utc": "2026-12-02T13:30:20.722875+00:00",
+  "previous_total": 77500,
+  "new": 77500,
+  "total": 155000,
+  "previous_catalog_sha256": "b67b01e852d9bc816aacfa3612b82759f82e1c10920991b5e37a0fc0cfb3602f",
+  "catalog_sha256": "bfde4ed55dc1311eb798e4443e84b7ad728dbf0bbdaaf9f3b7cefd4fbf85abf9",
+  "frames": {
+    "Human genome sequencing": {
+      "query": "((TITLE_ABS:(\"genome sequencing\" OR \"variant calling\" OR \"genome assembly\" OR pangenome OR \"sequencing coverage\" OR \"whole exome sequencing\")) AND (TITLE_ABS:human OR MESH:Humans)) AND SRC:MED AND HAS_ABSTRACT:Y AND PUB_TYPE:\"journal article\" AND FIRST_PDATE:[2000-01-01 TO 2026-11-30]",
+      "pages": [
+        {
+          "cursor": "*",
+          "returned": 1000,
+          "sha256": "fb1fbdf4beed931652ae79d036a7a0b4c994bf0ea48c894295b06cc1e1186087"
+        },
+        {
+          "cursor": "AoIIQB6I7yg1NDk3MTU2NA==",
+          "returned": 1000,
+          "sha256": "874bfd1cdee2059d135bf0ef20f6ac989ce09d1ff9da8a2002e4c66b1ef9a435"
+        },
+        {
+          "cursor": "AoIIP/2+jyg1NDQzOTM1Mg==",
+          "returned": 1000,
+          "sha256": "1b34d004fe87db9c3fe92a94029283f6578794d6ab96f932d2f4963685035228"
+        },
+        {
+          "cursor": "AoIIP9OGASg0OTY0NTM3Nw==",
+          "returned": 1000,
+          "sha256": "e990535bc4d183fbd91f5f290bdc16f73bdc4bf0ec5bad8a48ce4cb609010545"
+        },
+        {
+          "cursor": "AoIIP7I+eyg0MzU4Mzc0Ng==",
+          "returned": 1000,
+          "sha256": "d6807302ca6cf2952e3d053037afc89d576467f6f81877efd18fa77980f3366a"
+        },
+        {
+          "cursor": "AoIIP5hgRig1MTc4NDg0OQ==",
+          "returned": 1000,
+          "sha256": "a45c1572fc67e18a1708532260f9098e870d01f7346ab99e3267f5b12851e68d"
+        },
+        {
+          "cursor": "AoIIP4SdcSg0Nzg1MTc0NQ==",
+          "returned": 1000,
+          "sha256": "207f0b7b42d648a1b1aba15954ab583d3997716f3ad2364991da3dd0c1f5ed85"
+        },
+        {
+          "cursor": "AoIIP2moPCgzODgxOTk1OA==",
+          "returned": 1000,
+          "sha256": "1717b9bdd728f149b85a2c6ae9ee7f0451262321d35abc469896fd2e059e24d6"
+        },
+        {
+          "cursor": "AoIIP094wSg0NTc2OTk1MA==",
+          "returned": 1000,
+          "sha256": "147b47180af5a87889e0cf78b5a70d373bd1ea50fbe3e79210b9e541a155bb6f"
+        },
+        {
+          "cursor": "AoIIPzjHlCg0MDk5MzkxNg==",
+          "returned": 1000,
+          "sha256": "985c866487dbd28289185c4d67e68f74b2a0029981c70b7a012e9512c2841624"
+        },
+        {
+          "cursor": "AoIIPyN65Sg0MTUzMjA5Nw==",
+          "returned": 1000,
+          "sha256": "6c47ec108fff2af974d7f8111e1954a602a309b5f7b5f8f402deb1fe02ddc2af"
+        },
+        {
+          "cursor": "AoIIPxCZyygzOTgwNDM3Ng==",
+          "returned": 1000,
+          "sha256": "dae827bb04f874c8cefe15c7be58f8313fa5e9e12b132224c215a425dfc4d011"
+        },
+        {
+          "cursor": "AoIIPvhD4igzNDk1NzAwNQ==",
+          "returned": 1000,
+          "sha256": "21d514ab89f24a444046414b245963a6f225cdae6292df4757d0a57d3c0f5708"
+        },
+        {
+          "cursor": "AoIIPsptJigzODIxMDMxMA==",
+          "returned": 1000,
+          "sha256": "f5ae35eff0b7e0d78dced0d13a4ace953bb79f2c84a7bb99aa573326af677ce5"
+        },
+        {
+          "cursor": "AoIIPo0DwigxMzUwMjI5Mw==",
+          "returned": 319,
+          "sha256": "d7e0280d90c6d5c800cf6d0d9b93b7c96538350fc1a02dfac53a07bf0e27eeb2"
+        },
+        {
+          "cursor": "AoIIPgzrrCgxMzcwMDM0MA==",
+          "returned": 0,
+          "sha256": "a17df788f26e48c4a305c1e854446d7055525af2b1337f690e337d12c7ddc0a6"
+        }
+      ],
+      "hit_count": 14318,
+      "accepted": 7750
+    },
+    "Clinical genetics and rare disease": {
+      "query": "(TITLE_ABS:(\"clinical genetics\" OR \"genetic diagnosis\" OR \"Mendelian disease\" OR \"rare disease\")) AND SRC:MED AND HAS_ABSTRACT:Y AND PUB_TYPE:\"journal article\" AND FIRST_PDATE:[2000-01-01 TO 2026-11-30]",
+      "pages": [
+        {
+          "cursor": "*",
+          "returned": 1000,
+          "sha256": "87548f36694f36bfe4aab6599f4c574d7c2a3ad0dd05e3eec7ec65c22b3d1b41"
+        },
+        {
+          "cursor": "AoIIP9O8jig1NjE0MTg0OQ==",
+          "returned": 1000,
+          "sha256": "1e1c81937d0a7e5b3dbe569f09cb2d0f1ac635e6e9efc33ca901f529d77ae101"
+        },
+        {
+          "cursor": "AoIIP7R+Rig1NTk0NDM4Nw==",
+          "returned": 1000,
+          "sha256": "a3c2b620ff1ae90cf54674136260068c558f1ab0d30e4d37a84efa723de0f262"
+        },
+        {
+          "cursor": "AoIIP51m+yg1MTU2MTk4NQ==",
+          "returned": 1000,
+          "sha256": "f3bed8a1db3c24b858082f52ae5d79467e113b396657037620c730c94fd28f00"
+        },
+        {
+          "cursor": "AoIIP4ub+Cg1MTcxMDM3Nw==",
+          "returned": 1000,
+          "sha256": "fd455c106ea748b853d030b1fd01ebf5305b9df299f5589950da5119c3ceea26"
+        },
+        {
+          "cursor": "AoIIP30RMCg1MzA1NjI2NQ==",
+          "returned": 1000,
+          "sha256": "2b8b81c6577ed83798f054dd68c2979ade5fd5ad03aefb5accfe648d9b21333b"
+        },
+        {
+          "cursor": "AoIIP2diTCg1MDQ0MDYzNw==",
+          "returned": 1000,
+          "sha256": "829245dc95cc1e4c8bd049792ecf085d79f055efcc7f77cf095d2d47ed12d0ed"
+        },
+        {
+          "cursor": "AoIIP1UlHyg0OTIzNzI2MA==",
+          "returned": 1000,
+          "sha256": "01128c229282dcd96607717dd6193c951b29dc3a94a0720731fb265e00505b86"
+        },
+        {
+          "cursor": "AoIIP0YgSig0ODQ5MDA1NQ==",
+          "returned": 1000,
+          "sha256": "bb67d14d4d3532fdcd247022ecb9ef889ff95ce2d10c81213d5df532ac704f88"
+        },
+        {
+          "cursor": "AoIIPzknvCg0OTg0NDE3MA==",
+          "returned": 1000,
+          "sha256": "ebf45ff8b5ddbc0dacd0c5a2ba97fd7818c83c1a0dc01a5a7da65f640c869d5c"
+        },
+        {
+          "cursor": "AoIIPy5eLSg0MjUyOTUwNA==",
+          "returned": 1000,
+          "sha256": "1c1dae109369b114f4d3bb8e9f653c03f479bbdd101c1a8ac5f4eda542c377db"
+        },
+        {
+          "cursor": "AoIIPySYhyg0OTY3NTQyMA==",
+          "returned": 1000,
+          "sha256": "8ad47b37cdacbdeacde8f75677934ee35f374f90df776c518e0650a56fb92e28"
+        },
+        {
+          "cursor": "AoIIPxtV0ig0OTIzMzY5Mg==",
+          "returned": 1000,
+          "sha256": "39a6b7575eb013f0427afa80fcc50137c5c0317bbac3e0420456b3b706abe862"
+        },
+        {
+          "cursor": "AoIIPxML3CgzOTM2OTUxOQ==",
+          "returned": 1000,
+          "sha256": "b1abf5bb2a34f255d16be6d00350e1c31688aa90635954c3c26da2453d17dd71"
+        },
+        {
+          "cursor": "AoIIPwukLyg0NDYyODI3Mw==",
+          "returned": 1000,
+          "sha256": "6f55f0c3aad1c0ab2cff46ceb0d6744eb353c9d6f13f3e701b0c7809f4c0fa25"
+        },
+        {
+          "cursor": "AoIIPwSNeyg0Mzk5NjgxNw==",
+          "returned": 1000,
+          "sha256": "8715390dc57c56179c7dc8df7a01e70fb7ca2a4f3f17480e3e1e6241a39a91dd"
+        }
+      ],
+      "hit_count": 38603,
+      "accepted": 7750
+    },
+    "Analytical chemistry": {
+      "query": "(TITLE_ABS:(\"analytical chemistry\" OR \"mass spectrometry\" OR chromatography OR \"molecular spectroscopy\")) AND SRC:MED AND HAS_ABSTRACT:Y AND PUB_TYPE:\"journal article\" AND FIRST_PDATE:[2000-01-01 TO 2026-11-30]",
+      "pages": [
+        {
+          "cursor": "*",
+          "returned": 1000,
+          "sha256": "818f43ded224b24e8e9495ba5de79a83d51d671b711a0b0a0c3dd98972283fb3"
+        },
+        {
+          "cursor": "AoIIQFaxcyg1NjkzODQ3OA==",
+          "returned": 1000,
+          "sha256": "5aac860535c9360b2f0d8f2ffb8ffecbef807c2b5642b89e7eb3156dc3f31f88"
+        },
+        {
+          "cursor": "AoIIQEJngCg1NjUwMzA1Ng==",
+          "returned": 1000,
+          "sha256": "f0e7cde806b6e1f1e5226cfbf00270ef877771fcc8692b96b134e4112c68a8bc"
+        },
+        {
+          "cursor": "AoIIQDce7yg1NjA2MzA0NA==",
+          "returned": 1000,
+          "sha256": "36773ea3fd871159a042cbd275eefc6f74403986c3d8653c1081ceb719972b79"
+        },
+        {
+          "cursor": "AoIIQC65nSg1Njk3OTM3OQ==",
+          "returned": 1000,
+          "sha256": "0c4c3dad04bbfe536dbf4974d1715867ab2d1d4053a38f7c67c98aaed364258f"
+        },
+        {
+          "cursor": "AoIIQCjTISg1NzAxMTAxOA==",
+          "returned": 1000,
+          "sha256": "c19990109f631b8fe4dd4bb01a68a9f398227e059f12832ceaf331c219195052"
+        },
+        {
+          "cursor": "AoIIQCOHkCg1NDMwMDAyMA==",
+          "returned": 1000,
+          "sha256": "01122c79b1670133d804856259992eacc3719c8802442723317007c23605d95e"
+        },
+        {
+          "cursor": "AoIIQB5rZSg1NDU0MTI1Nw==",
+          "returned": 1000,
+          "sha256": "54e5963ce5ee84fabcf454fe9f5770161d8068f9bf448aee343a8e91e23bb1e9"
+        },
+        {
+          "cursor": "AoIIQBpCjig1NTA0NzQzOA==",
+          "returned": 1000,
+          "sha256": "fd1780ca9d2be7b366cdb6cefea2a024b6bc8c67f6ddaeaf934df9e97b234027"
+        },
+        {
+          "cursor": "AoIIQBbJIig1NTk4MjgzOQ==",
+          "returned": 1000,
+          "sha256": "aca91e2b2392e4d005c5228c1aafe03c9557ebaa879f765d3dd1e4b39f00b611"
+        },
+        {
+          "cursor": "AoIIQBNZ8yg1MjUyMTc0MA==",
+          "returned": 1000,
+          "sha256": "65847b38b604ba94c9e2048dae47b15624fa7ad58030c3990856210bf18f742d"
+        },
+        {
+          "cursor": "AoIIQBAFXyg1NTI4NDEyMQ==",
+          "returned": 1000,
+          "sha256": "45abf87c1eed954674553b87fa958d3689ac1752a02ae4d8370df3abe78b635c"
+        },
+        {
+          "cursor": "AoIIQA02MSg1NTIzMjc2OQ==",
+          "returned": 1000,
+          "sha256": "9dc758897472176810a05003b9881bdae090efac5f5bfea248b1eb98ed4834fe"
+        },
+        {
+          "cursor": "AoIIQApyqyg1MzExMjYxMg==",
+          "returned": 1000,
+          "sha256": "d0931d226b3872cb5f6e35313b5d11b4007749cadbceb016bdc50752d175d4e7"
+        },
+        {
+          "cursor": "AoIIQAfjjCg1NjkxMzY1Mw==",
+          "returned": 1000,
+          "sha256": "93c140ca25fe1cce6b773a6dcbda6c8ae91e13c3f55bed8bc25a10b101b5ded5"
+        },
+        {
+          "cursor": "AoIIQAWOIig1NzAwMTI2Ng==",
+          "returned": 1000,
+          "sha256": "6941d37dbf6a7f2c6b37c464d46ea1d87412aa4d366371403d62c071c010ef22"
+        }
+      ],
+      "hit_count": 501249,
+      "accepted": 7750
+    },
+    "Measurement and assay validation": {
+      "query": "(TITLE_ABS:(\"method validation\" OR \"limits of agreement\" OR \"reference material\" OR \"measurement uncertainty\" OR \"assay validation\" OR interlaboratory)) AND SRC:MED AND HAS_ABSTRACT:Y AND PUB_TYPE:\"journal article\" AND FIRST_PDATE:[2000-01-01 TO 2026-11-30]",
+      "pages": [
+        {
+          "cursor": "*",
+          "returned": 1000,
+          "sha256": "1644ef4d4c1ca3600915eccd8148bb595df281f85b34bd03c590b0f89dcc4377"
+        },
+        {
+          "cursor": "AoIIQAXdhig1NjM2NDM3Ng==",
+          "returned": 1000,
+          "sha256": "29266ae613bb7e110a559d6ae30794e25fd9a83f1c101094e4d2eb6501264116"
+        },
+        {
+          "cursor": "AoIIP+RBACg1MjY3MzU1Ng==",
+          "returned": 1000,
+          "sha256": "1f04721e18408d75c0ab4bc92c756d5ec258c92cf62407e1c9053688865ce008"
+        },
+        {
+          "cursor": "AoIIP8ecayg1NDY0NTAxOA==",
+          "returned": 1000,
+          "sha256": "eb9c9ee4bfcada9f5e64212dd6eb203522dd5e80d64854e56e4adbb01b3e49f2"
+        },
+        {
+          "cursor": "AoIIP632kSg0OTMwNjk0Mw==",
+          "returned": 1000,
+          "sha256": "730384f1bce7fa553e0488820b1cbdb43d5fcfde69342d91bf35e58358b73a54"
+        },
+        {
+          "cursor": "AoIIP5dHJSg1MzM5MDE1OQ==",
+          "returned": 1000,
+          "sha256": "07b62d35f8a57fb69fa0e587ae252aaa28fd95de2e75090ecdffd1fbf1cc8252"
+        },
+        {
+          "cursor": "AoIIP4VNlSg0OTcwMzk4Mw==",
+          "returned": 1000,
+          "sha256": "98af363c743a0d66a9f88f741afc530f19716c20d071dd83bfae8e46eaffb586"
+        },
+        {
+          "cursor": "AoIIP2q6Eig1MTA1ODY5OA==",
+          "returned": 1000,
+          "sha256": "8216d039e7a628dfad1db02c0e7df0f09175105746d937a1fc3d225246310cc4"
+        },
+        {
+          "cursor": "AoIIP1MTYyg0ODY1OTAzNg==",
+          "returned": 1000,
+          "sha256": "0192c8d7cd968211f91efe7e281f548a666877c5c3aef59b2bd97ab32aae9ed6"
+        },
+        {
+          "cursor": "AoIIPz+Tgyg0NzQ5Mjc1NA==",
+          "returned": 1000,
+          "sha256": "bd99507fc1a50c0f2b4c87494617cf6806a9ea20c679c0de4b6ef8d04a055d2e"
+        },
+        {
+          "cursor": "AoIIPy91vSg0MDI4MTA2OQ==",
+          "returned": 1000,
+          "sha256": "ebb502509949592bb17d11956530367b3f29777661441a11c4599f73d660775c"
+        },
+        {
+          "cursor": "AoIIPyHBPSg0MTU4OTU4MQ==",
+          "returned": 1000,
+          "sha256": "ac3db7eeb6c2c7bbba98e82ce9609f57ce6aaf244354072602c236089975fe0b"
+        },
+        {
+          "cursor": "AoIIPxZAhig0MzM0Mjc1Ng==",
+          "returned": 1000,
+          "sha256": "cf167ad536acd84d02f51c888a843889f3a74403b3701218b3d1642831b2383c"
+        }
+      ],
+      "hit_count": 31275,
+      "accepted": 7750
+    },
+    "Evidence retrieval and synthesis": {
+      "query": "(TITLE_ABS:(\"information retrieval\" OR \"literature search\" OR \"evidence synthesis\" OR \"meta-analysis\" OR \"knowledge graph\")) AND SRC:MED AND HAS_ABSTRACT:Y AND PUB_TYPE:\"journal article\" AND FIRST_PDATE:[2000-01-01 TO 2026-11-30]",
+      "pages": [
+        {
+          "cursor": "*",
+          "returned": 1000,
+          "sha256": "167ea9da2934a1c6d230580d849bfb2e0c154af8c1ef019bac8fea29d8905550"
+        },
+        {
+          "cursor": "AoIIQEZkACg1NTg3MjEwMw==",
+          "returned": 1000,
+          "sha256": "186141ab38d4148472b464b882612960ec334edc5bf69a95b550c0f3da3f577b"
+        },
+        {
+          "cursor": "AoIIQDPsZCg1Njc0NTk3Ng==",
+          "returned": 1000,
+          "sha256": "378531cacd5f2699f01aa7859674127851a918e81d0fe27fdf1dc2e4cd8ca5ca"
+        },
+        {
+          "cursor": "AoIIQConzSg1NTA2MTk3NA==",
+          "returned": 1000,
+          "sha256": "6fd77458d26c8102fecacd1cf9d7b4315b045ca5b5ffe3347ca4e33937f6114a"
+        },
+        {
+          "cursor": "AoIIQCMKISg1Njc5OTkxNQ==",
+          "returned": 1000,
+          "sha256": "273accdadee9972d3619be5348b86275d511629f8d8aa375dccd0367f459b7ee"
+        },
+        {
+          "cursor": "AoIIQB33QCg1NTY3ODQ2OQ==",
+          "returned": 1000,
+          "sha256": "8a415459b3689a1f9c2e55fe69395ed96a0ffc42cd1b1b61a7742f7ccfd3fcac"
+        },
+        {
+          "cursor": "AoIIQBnNKSg1NjkwODQyMw==",
+          "returned": 1000,
+          "sha256": "a86fb605a66080dd22bf7a0004e50c479e8e4f5e8da7edf5fd54675758221981"
+        },
+        {
+          "cursor": "AoIIQBZBQSg1NjA2MzA0Mg==",
+          "returned": 1000,
+          "sha256": "3a64079c076d17ce0029c32491dd965e85454ac29db172c6517c8c437d094765"
+        },
+        {
+          "cursor": "AoIIQBNlJSg1Njg4ODIzNQ==",
+          "returned": 1000,
+          "sha256": "9b7c63d25da23cbe92c48c0b0c5b5a8b4a935f7d26172a34472484f299f3a47e"
+        },
+        {
+          "cursor": "AoIIQBCzEig1NDE3MDg0NA==",
+          "returned": 1000,
+          "sha256": "4153031d159fb0a7a42024cdd745486a3a3d66280a2a908111af9c15755895d6"
+        },
+        {
+          "cursor": "AoIIQA5fJSg1MjU1MjAzNw==",
+          "returned": 1000,
+          "sha256": "d34b875f7b40698a7739aec4f79633dd589669030c17186bc10c29cbf7f3ae3c"
+        },
+        {
+          "cursor": "AoIIQAw2KSg1NjM5MDUzNw==",
+          "returned": 1000,
+          "sha256": "4dba78981bf3ba6c91d4a5ed5a8e9ce88c6c1ecc84e35aa99a14cd75cf2696c8"
+        },
+        {
+          "cursor": "AoIIQAopBig1MjU5NTA5MQ==",
+          "returned": 1000,
+          "sha256": "85ab76ba932d4e7503281409791909f8d544a4671dad233383826e923aa9ca81"
+        },
+        {
+          "cursor": "AoIIQAhHlCg1NDAxNjgxOA==",
+          "returned": 1000,
+          "sha256": "e7fba5d95b3f1beaa25344ebf28f1d718830a52d500c5a3d2ecd7285ca062847"
+        },
+        {
+          "cursor": "AoIIQAaajig1NjcyMTE3Mg==",
+          "returned": 1000,
+          "sha256": "1e819af067a072a9aaab48c90d76dee2b173db29a5fbea280637ff134f8cb88b"
+        },
+        {
+          "cursor": "AoIIQAT4Eig1NTk2NjIwMQ==",
+          "returned": 1000,
+          "sha256": "5d1c119216998256122710658735d3587723b5aa3a70bd01203f69897a6e9f3b"
+        }
+      ],
+      "hit_count": 413026,
+      "accepted": 7750
+    },
+    "Biomedical machine learning": {
+      "query": "(TITLE_ABS:(\"machine learning\" OR \"deep learning\" OR \"graph neural network\" OR \"natural language processing\")) AND SRC:MED AND HAS_ABSTRACT:Y AND PUB_TYPE:\"journal article\" AND FIRST_PDATE:[2000-01-01 TO 2026-11-30]",
+      "pages": [
+        {
+          "cursor": "*",
+          "returned": 1000,
+          "sha256": "9597494a03d8fbefc852a40f309d243db00ba14c5a6f4324737abef913986e43"
+        },
+        {
+          "cursor": "AoIIQIr/UCg1NTk4OTIxNQ==",
+          "returned": 1000,
+          "sha256": "61e3f5be3d31098c594dc3632f9f5f2a7709b7a4f3b2302462b064dcef1ce8f6"
+        },
+        {
+          "cursor": "AoIIQHiGzig1MDg4Njc2OQ==",
+          "returned": 1000,
+          "sha256": "44ad8d27a5013872bc5e0401f0a0de0b8f3a863da63b9384d04d1f7f7954ff41"
+        },
+        {
+          "cursor": "AoIIQGfZCig1Njg2ODE1OQ==",
+          "returned": 1000,
+          "sha256": "691330fb190b06021439296c6655b6de7729be75c332de0e390def1b25a6896d"
+        },
+        {
+          "cursor": "AoIIQF1NgSg1NTA3NTIyNg==",
+          "returned": 1000,
+          "sha256": "764391044757b3cf4772b72fc56b7b8b7ad25b797426f66d29727d1e8340dcb5"
+        },
+        {
+          "cursor": "AoIIQFUexSg1Njc0MjA0NA==",
+          "returned": 1000,
+          "sha256": "5fcc748d2992ed12c072dbb6c03d47b9e2b8ae577febb99838af7357dcf69d9e"
+        },
+        {
+          "cursor": "AoIIQE6rYSg1NTY2NjUzMQ==",
+          "returned": 1000,
+          "sha256": "ade19dc6c83f40c9db3958f1461dcdc87faf4dc42672361fcb1652e99c805655"
+        },
+        {
+          "cursor": "AoIIQEmMsig1NjQ3Mjk5OA==",
+          "returned": 1000,
+          "sha256": "2e23ed192f7ca183e0f21054079aab6c7c313cdaf1a51d3d7a344b31e052cceb"
+        },
+        {
+          "cursor": "AoIIQEU49yg1NjcxNzkzOQ==",
+          "returned": 1000,
+          "sha256": "07c380281bf3bf6a6bd1ce57184e5e837471db30e3089364d46090ee91bfcc96"
+        },
+        {
+          "cursor": "AoIIQEE2Byg1MjgxODE1Ng==",
+          "returned": 1000,
+          "sha256": "dc345109d921c317105a936591ff4084bf6f768acf85aac91e93625f953ab534"
+        },
+        {
+          "cursor": "AoIIQD3xISg1NjQzNzQ4Mg==",
+          "returned": 1000,
+          "sha256": "068025c428c0133636332aac315dee473e98492b6dc2e2a915025f784fc5fe45"
+        },
+        {
+          "cursor": "AoIIQDrL1yg1NDA0MTAyMg==",
+          "returned": 1000,
+          "sha256": "34c9d3c82607de5cde49bd75aca9a5448f68abc13dc1f85f87b967ea4f1fed5d"
+        },
+        {
+          "cursor": "AoIIQDfa0Cg1NTM5MDEzOQ==",
+          "returned": 1000,
+          "sha256": "47f1084086bbf96569f3bfe03b5bdba7d8ee809a2d777ceedd75636359e860bb"
+        },
+        {
+          "cursor": "AoIIQDU2WSg1NzAwMjczOA==",
+          "returned": 1000,
+          "sha256": "aee0e4d75957935ce5cde6c862dc26b4f6009d20256ab284414a20fbc1afec33"
+        },
+        {
+          "cursor": "AoIIQDKtZyg1NTc5MDc4NQ==",
+          "returned": 1000,
+          "sha256": "b30f65caddc9511d068101389e5310cd00697d7f92166475791e14e024940ad0"
+        }
+      ],
+      "hit_count": 280702,
+      "accepted": 7750
+    },
+    "Biostatistics and reproducibility": {
+      "query": "(TITLE_ABS:(reproducibility OR \"sensitivity analysis\" OR \"missing data\" OR \"study design\" OR \"statistical power\")) AND SRC:MED AND HAS_ABSTRACT:Y AND PUB_TYPE:\"journal article\" AND FIRST_PDATE:[2000-01-01 TO 2026-11-30]",
+      "pages": [
+        {
+          "cursor": "*",
+          "returned": 1000,
+          "sha256": "64c9447c53fa991c81bf7c176621cac40696a04517779d096280b7dc84d2a9b9"
+        },
+        {
+          "cursor": "AoIIQA+dCSg1Mjg5MjA1MA==",
+          "returned": 1000,
+          "sha256": "d8f4486b0b6696f97ddf0ab7d67a19655687c434ab52ee3a94c453f2ced3595c"
+        },
+        {
+          "cursor": "AoIIQAHIhSg1Njc4NTczMg==",
+          "returned": 1000,
+          "sha256": "c9872bab89f62da5e4eaf712637f4a8a366a37b82ce25d51db71332745319f5d"
+        },
+        {
+          "cursor": "AoIIP/SLbSg1Njg3MjExMw==",
+          "returned": 1000,
+          "sha256": "4a66a4073cc601472f14c96cb2e8a8a09cc3ca2cb24fb2cd7a3a3c3b1c4e0fee"
+        },
+        {
+          "cursor": "AoIIP+sPjSg1NjQ0NjcxMw==",
+          "returned": 1000,
+          "sha256": "9bad3e99e17df5255791ef83f13469decbb39a4ccdf34e82cd29184495aae661"
+        },
+        {
+          "cursor": "AoIIP+N1Yig1NjUwOTQ1Nw==",
+          "returned": 1000,
+          "sha256": "f2244a7cf174f7f31fdee75ac39f44734037adbb77e864904d75495c5ad74382"
+        },
+        {
+          "cursor": "AoIIP90sfSg1Njc0MTUzNA==",
+          "returned": 1000,
+          "sha256": "b0d99e194577d7be0b40f021b4ef31fae249120fd56f1aacb117ee2d2919c5db"
+        },
+        {
+          "cursor": "AoIIP9f49ig1NjkyODYwOQ==",
+          "returned": 1000,
+          "sha256": "66df73464c7616829830a775c902ca9db2cd62c603dd7ccd42513791d5d13236"
+        },
+        {
+          "cursor": "AoIIP9Ne9yg1Njg4NzgwNg==",
+          "returned": 1000,
+          "sha256": "c0e8a9853ecaf2f6c098c1a35ee5017dcd6222009ab070c2c6d3ddbe3a8db590"
+        },
+        {
+          "cursor": "AoIIP88p1Cg1MjY0NjIwNA==",
+          "returned": 1000,
+          "sha256": "b4f885f8a8bef9a087a44b5eb59e81e4d4f2fbc6b4dd9542f0d613d433de2d9b"
+        },
+        {
+          "cursor": "AoIIP8tMeCg1NjUyODM1Ng==",
+          "returned": 1000,
+          "sha256": "ab90504bcef8bff5e08f10f07d5b5b095f510f46564927ee53e8858bb5708c13"
+        },
+        {
+          "cursor": "AoIIP8f7/Sg1NTM2NDEyMA==",
+          "returned": 1000,
+          "sha256": "3cd1b2067e11ae3c6be4572625dac0646f2e2152aa128d2fc38fbe19668e185b"
+        },
+        {
+          "cursor": "AoIIP8Tsiig1NTY4MjY0MQ==",
+          "returned": 1000,
+          "sha256": "cd3418573d7481fd7dd4b0a991abd305254e11acb00088287fb00ab23b59ddb4"
+        },
+        {
+          "cursor": "AoIIP8HtHig1NjEyNzczMg==",
+          "returned": 1000,
+          "sha256": "e44894e76e0f1bff6e72864cbabc62ec716a56bf107cdf48e272ec37c2b2ad19"
+        },
+        {
+          "cursor": "AoIIP789+ig1NTUzMjA4NA==",
+          "returned": 1000,
+          "sha256": "44513b0ac0678650d1837a2110c71c1f5f3eb4de37b5944ecccafbf10d3e37e0"
+        },
+        {
+          "cursor": "AoIIP7zIDSg1NzAyNDE3MA==",
+          "returned": 1000,
+          "sha256": "a7ca706f404e30ff8cd9c7eeb796aa1cb066351e02cce357a4e9162ba3da7761"
+        },
+        {
+          "cursor": "AoIIP7ptyig1MjAyMzY0MA==",
+          "returned": 1000,
+          "sha256": "edb117e9c2b6aa0865633340a7a8a2a935bb1fc52305b6d6a0c7578624a4a4ad"
+        },
+        {
+          "cursor": "AoIIP7gyKSg1NjAzOTU1Nw==",
+          "returned": 1000,
+          "sha256": "ac416d2e0194d7d0499095382696121266c23e835e47e78f78a87c3dacb42044"
+        },
+        {
+          "cursor": "AoIIP7YRqig1NTYxMjkzNg==",
+          "returned": 1000,
+          "sha256": "d3a6f3cd7007ef0d6575bb320254518c260a8c359c4f469acc189b8ffc7cea7d"
+        },
+        {
+          "cursor": "AoIIP7P3BCg1Njk3MDUxMA==",
+          "returned": 1000,
+          "sha256": "17afb3650362826a784c35cf2b8b0a2678ba234ce9c5938d1fa481fd5b3310ee"
+        }
+      ],
+      "hit_count": 462435,
+      "accepted": 7750
+    },
+    "Clinical diagnostic evaluation": {
+      "query": "(TITLE_ABS:(\"diagnostic accuracy\" OR \"screening test\" OR \"diagnostic performance\" OR \"external validation\")) AND SRC:MED AND HAS_ABSTRACT:Y AND PUB_TYPE:\"journal article\" AND FIRST_PDATE:[2000-01-01 TO 2026-11-30]",
+      "pages": [
+        {
+          "cursor": "*",
+          "returned": 1000,
+          "sha256": "60283b94dd8d1f360ab90b9af307a7e0a28052189ce08e9402041a949ef74ca9"
+        },
+        {
+          "cursor": "AoIIQF/rsCg1NzAzODkzNg==",
+          "returned": 1000,
+          "sha256": "4e68f99a3f7dc7fed05ae61103e22fef31aa379fd25e52fbe6f75e0f951e2ee7"
+        },
+        {
+          "cursor": "AoIIQEehwSg1NjkwNTkzNw==",
+          "returned": 1000,
+          "sha256": "ae97227f7a84e4443ffe04dac8a783c5dacb6d8f50f717b225af912e767ccbd7"
+        },
+        {
+          "cursor": "AoIIQDoSKCg1NTc0MDM4Nw==",
+          "returned": 1000,
+          "sha256": "c0efb12da68d2c06ab57c5040ba8e6bcd050e200dc53b77012623d3dc5858149"
+        },
+        {
+          "cursor": "AoIIQDBMeCg1NDA2NDgwNQ==",
+          "returned": 1000,
+          "sha256": "9fbe2787398b550e3e602497d4b9576f6443ccc44d0f9d550106add81d5d346b"
+        },
+        {
+          "cursor": "AoIIQCgasCg1Njc2MjkzNA==",
+          "returned": 1000,
+          "sha256": "32bf02e9037f0bb9a367b3efdb392eb5434658c39b33d2f1bb3620fb7608814c"
+        },
+        {
+          "cursor": "AoIIQCEetyg1NTQzMzI2MQ==",
+          "returned": 1000,
+          "sha256": "7d91ac3c4f7a9c28117f16284a3195d3fecf1bf3a621d0948c5fdd502b7f5b3d"
+        },
+        {
+          "cursor": "AoIIQBrnUCg1NTQxNTE4Nw==",
+          "returned": 1000,
+          "sha256": "7e8e61f17aea6008c02be438fc0a891662a19c33c9326d2cb5235cd8126ceac1"
+        },
+        {
+          "cursor": "AoIIQBXWhCg1NTc0NzQzMQ==",
+          "returned": 1000,
+          "sha256": "8867a3e01db6af22200c7b9ec14d6793dd5120b9808b6693cb136426dbb94893"
+        },
+        {
+          "cursor": "AoIIQBF8DCg1NDM3MDYwMA==",
+          "returned": 1000,
+          "sha256": "282e888d5d58dd16f6198921dc6aee36c31fa1dc6446667ba010431f415a3ee6"
+        },
+        {
+          "cursor": "AoIIQA2hySg1NTAzNzYzNw==",
+          "returned": 1000,
+          "sha256": "7c446c80db48a0c3d5f3e5d3bd4e16ffba34106e6e6dfffe0819790576e1cff5"
+        },
+        {
+          "cursor": "AoIIQAoGpCg1MjkxOTkyMw==",
+          "returned": 1000,
+          "sha256": "34fccb803bab0b1165502509072f16ed383b0060ac0948ee92014a38e1100ca5"
+        },
+        {
+          "cursor": "AoIIQAb8DSg1NzAwODQ0NA==",
+          "returned": 1000,
+          "sha256": "26a66dd95e8936e83503e9c53d6f119ea2ebbb41a7acf69646013a0722ac901b"
+        },
+        {
+          "cursor": "AoIIQAQ10Sg1MjI4MTY1Mw==",
+          "returned": 1000,
+          "sha256": "d29bec30d40f6422feff74d14c0dba89dea730df1ee98086c06cce62ac67c342"
+        },
+        {
+          "cursor": "AoIIQAHABSg1NjcwNzM0Ng==",
+          "returned": 1000,
+          "sha256": "e2d179fdc5ac60ab41c76637a2143ae7ff0257fa674568417ad0a91130a664e5"
+        },
+        {
+          "cursor": "AoIIP/7O9Cg1NDA5Mzc5MA==",
+          "returned": 1000,
+          "sha256": "81590c949060623b4b925555fc546869a3032d25b536c6c21d1d469be07b6087"
+        },
+        {
+          "cursor": "AoIIP/qVJig1MjI5Njg0Ng==",
+          "returned": 1000,
+          "sha256": "1051c1628ec17a7136804ac3876b4e872a3b28947337f6648ae264e8be817bf7"
+        },
+        {
+          "cursor": "AoIIP/Zt7yg1NjkzNDQwNA==",
+          "returned": 1000,
+          "sha256": "b08ee1d1ca39b77d826b4fbd12aedfd64888b78af4807120743c6596f2c3f8f8"
+        }
+      ],
+      "hit_count": 174440,
+      "accepted": 7750
+    },
+    "Imaging and signal measurement": {
+      "query": "(TITLE_ABS:(\"medical imaging\" OR \"image segmentation\" OR \"signal processing\" OR \"image reconstruction\")) AND SRC:MED AND HAS_ABSTRACT:Y AND PUB_TYPE:\"journal article\" AND FIRST_PDATE:[2000-01-01 TO 2026-11-30]",
+      "pages": [
+        {
+          "cursor": "*",
+          "returned": 1000,
+          "sha256": "a049abcb776b853479f9f0f3d4322e66416f4d82faa8d12e19340a8210ff621f"
+        },
+        {
+          "cursor": "AoIIQCLdAyg1MDk0NDg0Mw==",
+          "returned": 1000,
+          "sha256": "36d1b74d990cc44ec963e44c15447f870d1283d479e86cf754217bdfdd4b635a"
+        },
+        {
+          "cursor": "AoIIQAtmDCg1NDA1Njg4OA==",
+          "returned": 1000,
+          "sha256": "9ff85a598e1c8adb853c26673ee3ab05239e7a3cef8eca541aeb4b3dfee5f76d"
+        },
+        {
+          "cursor": "AoIIP/u3kSg1NDMxNDA3OA==",
+          "returned": 1000,
+          "sha256": "b6481be9e64f0821202657973d4709b570ee3636b35d00dad2fc4420f0ea9d34"
+        },
+        {
+          "cursor": "AoIIP+efJCg1MDg4MjI1MQ==",
+          "returned": 1000,
+          "sha256": "d95fbaa1c4c3f4d21d86e680393fe949a4520dce88976233dd31c090ee8035d8"
+        },
+        {
+          "cursor": "AoIIP9gm5Cg1NDIyMzAwMQ==",
+          "returned": 1000,
+          "sha256": "0c9c1d5c05c1d3b43e1b8dd21961eb65e688f66dbf7128c56f3a767364d451ef"
+        },
+        {
+          "cursor": "AoIIP8r6ayg1NDA0ODA3OA==",
+          "returned": 1000,
+          "sha256": "bc86723c7c5a25a4f5eab3ca11ac8899d67f2791dcc8f2fe5c66cff94a9cc538"
+        },
+        {
+          "cursor": "AoIIP7+jGCg1NjMzODc3MQ==",
+          "returned": 1000,
+          "sha256": "a2a5881c14c2836d6f5f094a91a9ace1a519fa6197c79aa8f54a625aa3d87ef8"
+        },
+        {
+          "cursor": "AoIIP7VJfyg1MDk0MzU5NQ==",
+          "returned": 1000,
+          "sha256": "88f2f5ae22d084b5dbd16c9265f7918157da8e603f0442490d50c4c4c2fd25a1"
+        },
+        {
+          "cursor": "AoIIP6wTDyg1MDc4MjkwNA==",
+          "returned": 1000,
+          "sha256": "d2541c0820a4c01a7152d0fc88603d587db607ec3697943abd1013ea227530c6"
+        },
+        {
+          "cursor": "AoIIP6Mitig1MTAzNjA4NA==",
+          "returned": 1000,
+          "sha256": "f06676709772b48a42d8e6c9c9b7a844d2183f26d95f53bb19bcfea7772a7e30"
+        },
+        {
+          "cursor": "AoIIP5srdCg1MzI4Njg0OQ==",
+          "returned": 1000,
+          "sha256": "28fd50cd341d7b792754b22afad68231f26208932c635b25875e6a4a7decb1a1"
+        }
+      ],
+      "hit_count": 49927,
+      "accepted": 7750
+    },
+    "Cell biology and microscopy": {
+      "query": "(TITLE_ABS:(\"cell atlas\" OR \"single-cell analysis\" OR \"fluorescence microscopy\" OR \"cell imaging\" OR \"spatial transcriptomics\")) AND SRC:MED AND HAS_ABSTRACT:Y AND PUB_TYPE:\"journal article\" AND FIRST_PDATE:[2000-01-01 TO 2026-11-30]",
+      "pages": [
+        {
+          "cursor": "*",
+          "returned": 1000,
+          "sha256": "6c64aa384e7823bea9de2562000b9039494464ff06d5297dc737fccb65dd884e"
+        },
+        {
+          "cursor": "AoIIQDvP2ig1NTkzMzE2Mw==",
+          "returned": 1000,
+          "sha256": "5165779062e624d8c75606d67b74b0b1472654e7d4b890cd78b64d3f862554c5"
+        },
+        {
+          "cursor": "AoIIQCIGUSg1NTEzMDE2Nw==",
+          "returned": 1000,
+          "sha256": "405c8002d8c17999f0c5e54b5296170b73fdf21782233be937329c1558e88f47"
+        },
+        {
+          "cursor": "AoIIQBLTUig1NTg3NTY3MQ==",
+          "returned": 1000,
+          "sha256": "a21db8c607e1c9ba45b68478f78487aa317ab354f6328c53a3be11cd015c26da"
+        },
+        {
+          "cursor": "AoIIQAcqAig1NTg5MDYxNQ==",
+          "returned": 1000,
+          "sha256": "0cebe362bb3c4db989aca015852186d2110be230f250f5991a22288d6aa10652"
+        },
+        {
+          "cursor": "AoIIP/sQPig1NDk2NDY3Mw==",
+          "returned": 1000,
+          "sha256": "6dab3d23410cad7ee5519984b447a0ebcfe60c1c01f9cb288223b0526494342a"
+        },
+        {
+          "cursor": "AoIIP+ts/Sg1NDM1NzY0MA==",
+          "returned": 1000,
+          "sha256": "d0e55561b250d9159d051424734b2a32fe386d6eacee07be8679fac4cd09710b"
+        },
+        {
+          "cursor": "AoIIP92dISg1NDgzODA5MA==",
+          "returned": 1000,
+          "sha256": "532f8157fda852b1f728f52f287d5cafa099cc2cde9efaea21e34c4aa9dc3b49"
+        },
+        {
+          "cursor": "AoIIP9F+eCg1Mzc2MDMxNA==",
+          "returned": 1000,
+          "sha256": "d915496f067443e1e5221f7a19e800355b8e02af1fc3a065583119874a26d029"
+        },
+        {
+          "cursor": "AoIIP8Z6Zig1NTU0ODk0NA==",
+          "returned": 1000,
+          "sha256": "64b8330f68783153e130606aaa208e6ebc56fad570bd7b022d3da06ab30838c2"
+        },
+        {
+          "cursor": "AoIIP7vYRyg1NTI0NjU4Ng==",
+          "returned": 1000,
+          "sha256": "367b383714e7d34865c9939cebe8a3f8508fc537251467a3f788b2a6a198f551"
+        },
+        {
+          "cursor": "AoIIP7Idrig1MzQwMzk0Mw==",
+          "returned": 1000,
+          "sha256": "f1ea0576e3dd5292bc6b8570f38958704fcef6768189a6d8740fddaa7d693f06"
+        }
+      ],
+      "hit_count": 63417,
+      "accepted": 7750
+    }
+  }
+}

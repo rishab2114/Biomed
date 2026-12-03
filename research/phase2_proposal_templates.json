@@ -1,0 +1,66 @@
+{
+  "Q01": {
+    "sample": "HG003; fixed DRAGEN 4.2.4 Illumina callset, GIAB v4.2.1 GRCh38",
+    "comparison": "Score the same query VCF in the intersection of a low-mappability-only mask with the confident BED and in its disjoint confident complement. Report SNVs separately as context.",
+    "metric": "Within-callset difference in short-indel recall with class-specific truth denominators.",
+    "falsifier": "The indel recall gap is absent or reversed relative to the complement.",
+    "input_to_verify": "Pin the low-mappability-only BED and a strict short-indel length definition. The earlier run used the low-mappability-plus-duplication union.",
+    "roles": {"region mechanism": ["low.mappability|difficult.to.map|mapping ambiguity","indel|variant"],"scoring method":["recall|sensitivity|benchmark","stratif|variant call"]}
+  },
+  "Q02": {
+    "sample": "HG005; fixed public DRAGEN 4.2.4 query, GIAB v4.2.1 GRCh38",
+    "comparison": "Partition known duplication intervals into predeclared disjoint identity bins, restrict to confidently assessed bases, and compare false-negative fractions within the same variant class.",
+    "metric": "Truth-side false-negative fraction per identity bin with denominators, coverage and interval lengths.",
+    "falsifier": "The highest-identity bin has no higher error fraction after using the prespecified controls.",
+    "input_to_verify": "Pin a duplication identity table, specify handling of overlapping paralogs and identify insufficiently covered bins.",
+    "roles": {"duplication mechanism":["segmental duplicat|paralog","identit|misalign|mapping"],"scoring method":["false negative|recall|sensitivity","variant|benchmark"]}
+  },
+  "Q03": {
+    "sample": "HG005; fixed public DRAGEN callset against matching GIAB v4.2.1 GRCh38 truth",
+    "comparison": "Match insertion and deletion length bins inside assessed long tandem-repeat intervals. Count indels by truth-side type and use the same representation-aware comparator in each bin.",
+    "metric": "Insertion-minus-deletion recall by matched size bin with truth denominators.",
+    "falsifier": "The direction is absent or reverses across prespecified matched bins.",
+    "input_to_verify": "Pin the length-defined tandem-repeat BED and define how complex alleles and partial boundary matches enter the bins.",
+    "roles": {"repeat mechanism":["tandem repeat|short tandem repeat|repeat region","insertion|deletion|indel"],"scoring method":["recall|sensitivity|benchmark","variant|representation"]}
+  },
+  "Q04": {
+    "sample": "Public GIAB human Illumina reads from one selected sample; same read and downstream caller configuration",
+    "comparison": "Compare a linear mapping workflow with a compatible graph mapping workflow only after both query VCFs are on GRCh38. Score matched confident and projected intervals and tabulate projection failures separately.",
+    "metric": "Within-sample recall difference at reported precision and identical denominators.",
+    "falsifier": "The apparent graph advantage vanishes on identical assessed intervals.",
+    "input_to_verify": "Pin two suitable workflows, one read accession, exact reference builds, output projection, training overlap, and a matched assay.",
+    "roles": {"mapping comparison":["pangenome|graph.based reference|graph reference","linear|mapping|alignment"],"scoring method":["benchmark|recall|accuracy","variant call|small variant"]}
+  },
+  "Q05": {
+    "sample": "Public precisionFDA V2 human submissions and a fixed sample-specific truth release",
+    "comparison": "Score identical query VCFs with pinned representation-aware comparators under a common mask. Compare rank reversals in predeclared clustered versus isolated short indels.",
+    "metric": "Paired F1 rank reversals after a frozen minimum gap, by stratum.",
+    "falsifier": "Clustered variants show no higher rank-reversal rate than isolated variants.",
+    "input_to_verify": "Pin the two comparators and published query sets, document class mapping and tie handling, and separate exact prior comparisons from the clustered extension.",
+    "roles": {"representation mechanism":["representation|phasing|haplotype","variant compar|vcfdist|vcfeval"],"scoring method":["precisionfda|benchmark","f1|f.measur|precision|recall"]}
+  },
+  "Q06": {
+    "sample": "One public human Illumina WGS dataset with separate predeclared sampling replicates",
+    "comparison": "Score the same caller and reference across predetermined read-depth conditions with one fixed truth and confidence BED. Report low-depth loci inside and outside the fixed assessment mask separately.",
+    "metric": "Recall change by read-depth condition and variant class using the fixed denominator.",
+    "falsifier": "The prespecified reduction in depth has no change in short-indel recall within the common mask.",
+    "input_to_verify": "Pin reads, depth conditions, resampling replicates, caller resources and source manifests. A deposited output VCF alone cannot supply read-depth interventions.",
+    "roles": {"depth contrast":["read depth|sequencing depth|coverage|downsampl","variant call|indel"],"scoring method":["recall|sensitivity|benchmark","confiden|truth set|variant"]}
+  },
+  "Q07": {
+    "sample": "One fixed HG002 query set on GRCh38, scored against two sample-matched GIAB releases",
+    "comparison": "Compare the same calls against v4.2.1 and an independently verified newer GRCh38 truth release on their shared confident intervals. Summarize newly assessed intervals separately.",
+    "metric": "Change in recall and TP/FN counts on shared intervals, with separate denominators for newly assessable regions.",
+    "falsifier": "The apparent release effect vanishes on the shared confident mask.",
+    "input_to_verify": "Verify the newer truth VCF, exact build, release status, and overlap on the same sample. Report truth-content changes separately from mask changes.",
+    "roles": {"truth design":["genome in a bottle|giab|truth set","confiden|benchmark|reference"],"scoring method":["benchmark|compar","version|release|assessed|coverage"]}
+  },
+  "Q08": {
+    "sample": "One consented public human reference material used by two centres",
+    "comparison": "Use a crossed centre-by-caller comparison with identical reference and confident intervals. Separate the main centre and caller effects and report the interaction.",
+    "metric": "Paired recall and precision differences across the crossed conditions.",
+    "falsifier": "The centre difference disappears when the caller and evaluation mask are held fixed.",
+    "input_to_verify": "Find public reads and provenance for the same biological material processed at two centres. If centre and caller are perfectly confounded, the comparison cannot separate their effects.",
+    "roles": {"cross-centre design":["commutability|interlaboratory|cross.centre|inter.laboratory|method comparison","reference material|measurement|agreement"],"genomic evidence":["genome in a bottle|reference sample|reference material","sequencing|variant call"]}
+  }
+}

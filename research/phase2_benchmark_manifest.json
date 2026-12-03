@@ -1,0 +1,89 @@
+{
+  "experiment_id": "dragen-4.2.4-hg003-hg005",
+  "status_at_registration": "Definitions and raw inputs locked before scoring.",
+  "reference_build": "GRCh38",
+  "scoring_reference": "NCBI GCA_000001405.15 no-ALT assembly, UCSC contig IDs",
+  "calling_reference": "hg38-alt_masked.graph.cnv.hla.rna_v3; according to deposited VCF headers",
+  "truth_release": "GIAB v4.2.1",
+  "stratum_release": "GIAB v3.6 GRCh38 all low-mappability and segmental-duplication regions",
+  "caller": "DRAGEN 4.2.4",
+  "files": {
+    "reference": {
+      "path": "grch38.fa.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/001/405/GCA_000001405.15_GRCh38/seqs_for_alignment_pipelines.ucsc_ids/GCA_000001405.15_GRCh38_no_alt_analysis_set.fna.gz",
+      "sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02"
+    },
+    "difficult": {
+      "path": "difficult.bed.gz",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/genome-stratifications/v3.6/GRCh38@all/Union/GRCh38_alllowmapandsegdupregions.bed.gz",
+      "sha256": "dfcfbbe52e10daa94522087f0e7c4d183da5595379c47845e2c38e594bcb9252"
+    },
+    "comparator": {
+      "path": "rtg-tools.tar.bz2",
+      "url": "https://anaconda.org/bioconda/rtg-tools/3.12.1/download/noarch/rtg-tools-3.12.1-hdfd78af_0.tar.bz2",
+      "sha256": "5742960e4a41ab50d468fbd154ba6a6561b97a019631289ed92e4e21b38f7ad1"
+    },
+    "HG003_truth": {
+      "path": "HG003.benchmark.vcf.gz",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG003_NA24149_father/NISTv4.2.1/GRCh38/HG003_GRCh38_1_22_v4.2.1_benchmark.vcf.gz",
+      "sha256": "a4f8fefa826f8d2c9457eacf6f4b2f6bfa29daef429d570ce04254c5e7b1121e"
+    },
+    "HG003_truth_index": {
+      "path": "HG003.benchmark.vcf.gz.tbi",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG003_NA24149_father/NISTv4.2.1/GRCh38/HG003_GRCh38_1_22_v4.2.1_benchmark.vcf.gz.tbi",
+      "sha256": "989305947e5af2e81ca8ad1087262a12cc87499b36163c49a7878dc9e18fcaa5"
+    },
+    "HG003_confidence": {
+      "path": "HG003.benchmark_noinconsistent.bed",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG003_NA24149_father/NISTv4.2.1/GRCh38/HG003_GRCh38_1_22_v4.2.1_benchmark_noinconsistent.bed",
+      "sha256": "652afd3046705af3200f9c87c255fef11bb212dd76c75a19999c9b2df8a3180c"
+    },
+    "HG003_query": {
+      "path": "HG003.vcf.gz",
+      "url": "https://zenodo.org/records/8350256/files/HG003_35x.hard-filtered.vcf.gz?download=1",
+      "sha256": "6d7d5cf2421b179ca66df5616a510aca686b3704f9e0579c18af0a5c23abb45d"
+    },
+    "HG005_truth": {
+      "path": "HG005.benchmark.vcf.gz",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/ChineseTrio/HG005_NA24631_son/NISTv4.2.1/GRCh38/HG005_GRCh38_1_22_v4.2.1_benchmark.vcf.gz",
+      "sha256": "42a86ee9bf1ea1b8e4ee6a352fc24d7a52b9030c62ee56baeb978e3dff475cf4"
+    },
+    "HG005_truth_index": {
+      "path": "HG005.benchmark.vcf.gz.tbi",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/ChineseTrio/HG005_NA24631_son/NISTv4.2.1/GRCh38/HG005_GRCh38_1_22_v4.2.1_benchmark.vcf.gz.tbi",
+      "sha256": "5d8e65ab012a0e8f6a44cf0f5c98df6848c7c8f48a062de1491804d7d0380733"
+    },
+    "HG005_confidence": {
+      "path": "HG005.benchmark.bed",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/ChineseTrio/HG005_NA24631_son/NISTv4.2.1/GRCh38/HG005_GRCh38_1_22_v4.2.1_benchmark.bed",
+      "sha256": "24141b618d3b33c1595e73c25e7958673a190482534bd28d0122af1f61758195"
+    },
+    "HG005_query": {
+      "path": "HG005.vcf.gz",
+      "url": "https://zenodo.org/records/8350256/files/HG005_35x.hard-filtered.vcf.gz?download=1",
+      "sha256": "cf6148650f04a4e8c945a8ba846c8c4005ba75bf9311eee0568a0c3a4d485c7a"
+    }
+  },
+  "samples": {
+    "HG003": {
+      "query_sample": "PrecisionFDA_v2_HG003_hg38",
+      "published_md5": "30d37f8ff80430d521d367cddf4bb97c",
+      "truth_sample": "HG003"
+    },
+    "HG005": {
+      "query_sample": "AWS_HG005_40x_hg38",
+      "published_md5": "b9aba6ba32ff18e17f616c0b8c6efd68",
+      "truth_sample": "HG005"
+    }
+  },
+  "comparator": "RTG Tools vcfeval 3.12.1",
+  "scope": "diploid PASS autosomal small-variant comparison using sample-matched confident regions",
+  "primary": "Short-indel difficult minus all recall within each sample, in percentage points",
+  "secondary": "SNV recall gap, between-sample differences, precision and F1",
+  "directional_prediction": "HG005 short-indel gap is negative.",
+  "equivalence_claim": "None. Differences are continuous descriptive results.",
+  "sensitivity": [
+    "Shared confident intervals",
+    "Disjoint complement of difficult regions"
+  ]
+}

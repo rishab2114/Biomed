@@ -1,0 +1,167 @@
+{
+  "same": {
+    "expected": 1.0,
+    "rtg": {
+      "snp": {
+        "TPBaseline": 1.0,
+        "TPCall": 1.0,
+        "FP": 0.0,
+        "FN": 0.0,
+        "truth_total": 1.0,
+        "query_total": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "output_sha256": "bc36af548ab53a8ba3db062a3e14c81dcd1475fbb6a6b123b66f7ae68d6e04a3"
+      },
+      "indel": {
+        "TPBaseline": 1.0,
+        "TPCall": 1.0,
+        "FP": 0.0,
+        "FN": 0.0,
+        "truth_total": 1.0,
+        "query_total": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "output_sha256": "e5abc569982ad87a75302455ae777bd8cd22fc923dbd9daaa80d8a61bea9170e"
+      }
+    },
+    "xcmp": {
+      "snp": {
+        "truth_total": 1,
+        "true_positives_baseline": 1,
+        "false_negatives": 0,
+        "query_total": 1,
+        "true_positives_call": 1,
+        "false_positives": 0,
+        "query_unknown": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "output_sha256": "dd3e4fe1e9658535dcd3f00ec87b316865009016c45b5583a567d035b14617ad"
+      },
+      "indel": {
+        "truth_total": 1,
+        "true_positives_baseline": 1,
+        "false_negatives": 0,
+        "query_total": 1,
+        "true_positives_call": 1,
+        "false_positives": 0,
+        "query_unknown": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "output_sha256": "dd3e4fe1e9658535dcd3f00ec87b316865009016c45b5583a567d035b14617ad"
+      }
+    }
+  },
+  "shifted": {
+    "expected": 1.0,
+    "rtg": {
+      "snp": {
+        "TPBaseline": 1.0,
+        "TPCall": 1.0,
+        "FP": 0.0,
+        "FN": 0.0,
+        "truth_total": 1.0,
+        "query_total": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "output_sha256": "ae981bb50f0a5156c343018405ac1bd1e52d359ff7bc9cf320bd2cd13df28d08"
+      },
+      "indel": {
+        "TPBaseline": 1.0,
+        "TPCall": 1.0,
+        "FP": 0.0,
+        "FN": 0.0,
+        "truth_total": 1.0,
+        "query_total": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "output_sha256": "b3e1e0e9926a778ab8ce8923cb054b152b3aba04831d8e5a8ffdb9c4185bf74c"
+      }
+    },
+    "xcmp": {
+      "snp": {
+        "truth_total": 1,
+        "true_positives_baseline": 1,
+        "false_negatives": 0,
+        "query_total": 1,
+        "true_positives_call": 1,
+        "false_positives": 0,
+        "query_unknown": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "output_sha256": "dd3e4fe1e9658535dcd3f00ec87b316865009016c45b5583a567d035b14617ad"
+      },
+      "indel": {
+        "truth_total": 1,
+        "true_positives_baseline": 1,
+        "false_negatives": 0,
+        "query_total": 1,
+        "true_positives_call": 1,
+        "false_positives": 0,
+        "query_unknown": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "output_sha256": "dd3e4fe1e9658535dcd3f00ec87b316865009016c45b5583a567d035b14617ad"
+      }
+    }
+  },
+  "mismatch": {
+    "expected": 0.0,
+    "rtg": {
+      "snp": {
+        "TPBaseline": 1.0,
+        "TPCall": 1.0,
+        "FP": 0.0,
+        "FN": 0.0,
+        "truth_total": 1.0,
+        "query_total": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "output_sha256": "58a9f35e23c46d37782d0680619cea448c86d11995c28b10aab8ada163d680b6"
+      },
+      "indel": {
+        "TPBaseline": 0.0,
+        "TPCall": 0.0,
+        "FP": 1.0,
+        "FN": 1.0,
+        "truth_total": 1.0,
+        "query_total": 1.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "output_sha256": "fd55e00a2bb0b42b38859005356efbc9b8f80ff7d50f1b76883362668d5857a2"
+      }
+    },
+    "xcmp": {
+      "snp": {
+        "truth_total": 1,
+        "true_positives_baseline": 1,
+        "false_negatives": 0,
+        "query_total": 1,
+        "true_positives_call": 1,
+        "false_positives": 0,
+        "query_unknown": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "output_sha256": "f2cda4b3708869dc31c0a225452f70e304e2328a61c4883151d7d73a875b9420"
+      },
+      "indel": {
+        "truth_total": 1,
+        "true_positives_baseline": 0,
+        "false_negatives": 1,
+        "query_total": 1,
+        "true_positives_call": 0,
+        "false_positives": 1,
+        "query_unknown": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "output_sha256": "f2cda4b3708869dc31c0a225452f70e304e2328a61c4883151d7d73a875b9420"
+      }
+    }
+  }
+}

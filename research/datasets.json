@@ -1,0 +1,108 @@
+[
+  {
+    "id": "precisionfda-truth-v2-results",
+    "role": "First pilot input: published human small-variant performance summaries and callsets",
+    "reference": "GRCh38, challenge reference bundle",
+    "samples": ["HG002 (development)", "HG003 (evaluation)", "HG004 (evaluation)"],
+    "source": "https://precision.fda.gov/challenges/10/results",
+    "data": "https://doi.org/10.18434/mds2-2336",
+    "analysis_archive": "https://doi.org/10.5281/zenodo.6384789",
+    "published_results_tsv": "https://raw.githubusercontent.com/usnistgov/giab-pFDA-2nd-challenge/db9ba067d374176252c06628795d7e368aade6e0/data/anonymized_results_by_genome.tsv",
+    "published_results_tsv_sha256": "01642729bd3671d6ab4d9452e14c320c5b9d67fcac25093c3c482c851664c3ae",
+    "paper": "https://pubmed.ncbi.nlm.nih.gov/35720974/",
+    "requirements": ["submission ID", "software and version when reported", "platform", "sample", "variant type", "stratum", "benchmark release", "precision and recall or their underlying counts"]
+  },
+  {
+    "id": "giab-germline-small-variants",
+    "role": "Reference labels and benchmark intervals for a later independent scoring run",
+    "reference": "GRCh38, exact FASTA from the matched GIAB release",
+    "samples": ["HG003", "HG004", "potential confirmation: HG005 or HG006/HG007"],
+    "release": "v4.2.1 for the follow-up HG003/HG004 scoring run; preserve the original release for published comparisons",
+    "source": "https://www.nist.gov/programs-projects/genome-bottle",
+    "data": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/",
+    "paper": "https://pubmed.ncbi.nlm.nih.gov/36452119/",
+    "requirements": ["truth VCF and index", "confident-regions BED", "same-sample query VCF and index", "exact reference FASTA and index", "per-file SHA-256", "comparator and version"]
+  },
+  {
+    "id": "giab-genome-stratifications",
+    "role": "Genomic contexts for performance breakdowns",
+    "reference": "GRCh38 intervals from the same build; record whether the exact reference configuration matches",
+    "release": "Use the historical challenge intervals for reproduction; pin v3.6 for a separately reported modern comparison",
+    "source": "https://www.nist.gov/programs-projects/genome-bottle",
+    "data": "https://github.com/genome-in-a-bottle/genome-stratifications",
+    "historical_archive": "https://doi.org/10.18434/M32190",
+    "paper": "https://pubmed.ncbi.nlm.nih.gov/39424793/",
+    "requirements": ["release and interval ID", "exact BED and SHA-256", "chromosome naming", "confident-region intersection", "assessed count by stratum"]
+  },
+  {
+    "id": "ncbi-grch38-p14",
+    "role": "Reference assembly metadata and identifier normalization",
+    "reference": "GRCh38.p14, RefSeq GCF_000001405.40, GenBank GCA_000001405.29",
+    "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/",
+    "requirements": ["assembly accession", "patch release", "distinguish catalog assembly metadata from the challenge caller FASTA"]
+  },
+  {
+    "id": "hprc-v1",
+    "role": "Optional graph-reference comparator for a later paired experiment",
+    "reference": "Pin the exact graph build and common output coordinate system for scoring",
+    "source": "https://github.com/human-pangenomics/hpp_pangenome_resources/blob/main/README-v1.md",
+    "paper": "https://pubmed.ncbi.nlm.nih.gov/37165242/",
+    "requirements": ["graph release", "graph construction method", "sample exclusion list", "documented coordinate projection", "same input reads and scope of comparisons"]
+  },
+  {
+    "id": "giab-hg002-v5-0q",
+    "role": "Assembly-derived comparison against the earlier same-sample truth set",
+    "reference": "Pin GRCh38 for a matched v4.2.1 comparison; the release also supports GRCh37 and T2T-CHM13v2.0",
+    "samples": ["HG002"],
+    "release": "v5.0q; the methodology paper was a preprint at review",
+    "source": "https://www.nist.gov/programs-projects/genome-bottle",
+    "data": "https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/",
+    "paper": "https://www.biorxiv.org/content/10.64898/2026.09.23.752440v1",
+    "requirements": ["paired v4.2.1 and v5.0q FASTA configurations", "matched variant class", "both truth VCFs and assessed-region BEDs", "shared assessed intervals", "newly assessable intervals analyzed separately"]
+  },
+  {
+    "id": "platinum-pedigree",
+    "role": "Independent human family cohort for checks outside GIAB; inspect model-training overlap first",
+    "source": "https://github.com/Platinum-Pedigree-Consortium/Platinum-Pedigree-Datasets",
+    "data": "https://registry.opendata.aws/platinum-pedigree/",
+    "paper": "https://www.nature.com/articles/s41592-025-02750-y",
+    "requirements": ["consented public samples only", "release and reference", "known relatedness and training overlap", "independent assessment or family-level grouping"]
+  },
+  {
+    "id": "chinese-quartet",
+    "role": "Complementary human reference materials and cross-centre germline benchmarks",
+    "source": "https://docs.chinese-quartet.org/data_pipelines/genomics/intro/",
+    "data": "https://chinese-quartet.org/",
+    "paper": "https://pubmed.ncbi.nlm.nih.gov/38012772/",
+    "requirements": ["record access terms and version", "match technology and reference", "account for family and twin dependence", "keep the cohort separate from GIAB"]
+  },
+  {
+    "id": "ncbench-public-comparisons",
+    "role": "Published continuous germline small-variant evaluation framework and results",
+    "source": "https://github.com/ncbench/ncbench-workflow",
+    "data": "https://ncbench.github.io/",
+    "paper": "https://pubmed.ncbi.nlm.nih.gov/39345270/",
+    "requirements": ["workflow commit or release", "compatible sequencing and capture design", "callset metadata", "benchmark and comparator parameters"]
+  },
+  {
+    "id": "ga4gh-small-variant-comparison",
+    "role": "Representation-aware germline scoring and correct precision/recall denominator conventions",
+    "source": "https://github.com/ga4gh/benchmarking-tools",
+    "paper": "https://pubmed.ncbi.nlm.nih.gov/30858580/",
+    "requirements": ["same biological sample", "reference and contigs compatible", "truth and query variant match method", "assessed-region mask", "comparator and version"]
+  },
+  {
+    "id": "stratomod",
+    "role": "Context-specific error-prediction prior-work control and model input documentation",
+    "source": "https://github.com/usnistgov/giab-stratomod",
+    "paper": "https://pubmed.ncbi.nlm.nih.gov/39397114/",
+    "requirements": ["context definitions", "trained caller and platform", "truth set release", "separate expected errors from measured errors", "identify model-training overlap"]
+  },
+  {
+    "id": "pubtator3",
+    "role": "Biomedical literature retrieval and normalized entity-relation baseline",
+    "source": "https://www.ncbi.nlm.nih.gov/research/pubtator3/",
+    "paper": "https://pubmed.ncbi.nlm.nih.gov/38572754/",
+    "requirements": ["save query and retrieval date", "keep PMID and relevant source passages", "use a frozen result set for replay", "audit relation and entity mapping errors"]
+  }
+]

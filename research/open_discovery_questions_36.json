@@ -1,0 +1,554 @@
+[
+  {
+    "id": "Q01-01",
+    "family": "challenge_transfer",
+    "question": "Does a difficult-region recall adjustment learned on HG003 improve predictions for HG004?",
+    "data": "Public precisionFDA Truth Challenge V2 scored submissions for HG003 and HG004",
+    "comparator": "Existing pooled challenge metric",
+    "fixed": "Submission identities, both sample-specific truth sets, and one metric definition per comparison",
+    "metric": "Held-out mean absolute recall error",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "matched_units",
+      "heldout"
+    ]
+  },
+  {
+    "id": "Q01-02",
+    "family": "challenge_transfer",
+    "question": "Does the best pooled SNP submission also lead in difficult regions in both samples?",
+    "data": "Public precisionFDA Truth Challenge V2 scored submissions for HG003 and HG004",
+    "comparator": "Existing pooled challenge metric",
+    "fixed": "Submission identities, both sample-specific truth sets, and one metric definition per comparison",
+    "metric": "Rank of the pooled SNP leader under difficult-region scoring",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "matched_units",
+      "heldout"
+    ]
+  },
+  {
+    "id": "Q01-03",
+    "family": "challenge_transfer",
+    "question": "Do platform-level medians give the same ordering as pooled submission-level recall?",
+    "data": "Public precisionFDA Truth Challenge V2 scored submissions for HG003 and HG004",
+    "comparator": "Existing pooled challenge metric",
+    "fixed": "Submission identities, both sample-specific truth sets, and one metric definition per comparison",
+    "metric": "Disagreement between platform ranks under the two aggregation rules",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "matched_units",
+      "heldout"
+    ]
+  },
+  {
+    "id": "Q01-04",
+    "family": "challenge_transfer",
+    "question": "Does stratifying by variant size class change which submissions trade recall for precision?",
+    "data": "Public precisionFDA Truth Challenge V2 scored submissions for HG003 and HG004",
+    "comparator": "Existing pooled challenge metric",
+    "fixed": "Submission identities, both sample-specific truth sets, and one metric definition per comparison",
+    "metric": "Number of paired changes in the recall–precision trade-off across reported variant types",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "matched_units",
+      "heldout"
+    ]
+  },
+  {
+    "id": "Q01-05",
+    "family": "challenge_transfer",
+    "question": "Are results in the MHC stratum a good predictor of rankings across all difficult regions?",
+    "data": "Public precisionFDA Truth Challenge V2 scored submissions for HG003 and HG004",
+    "comparator": "Existing pooled challenge metric",
+    "fixed": "Submission identities, both sample-specific truth sets, and one metric definition per comparison",
+    "metric": "Held-out rank agreement between MHC and difficult-region scores",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "matched_units",
+      "heldout"
+    ]
+  },
+  {
+    "id": "Q01-06",
+    "family": "challenge_transfer",
+    "question": "Does reporting median rather than mean difficult-minus-overall recall change the estimated penalty?",
+    "data": "Public precisionFDA Truth Challenge V2 scored submissions for HG003 and HG004",
+    "comparator": "Existing pooled challenge metric",
+    "fixed": "Submission identities, both sample-specific truth sets, and one metric definition per comparison",
+    "metric": "Difference between median and mean paired recall loss with submission-grouped uncertainty",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "matched_units",
+      "heldout"
+    ]
+  },
+  {
+    "id": "Q02-01",
+    "family": "release_masks",
+    "question": "Does a measured recall increase survive when both public benchmark releases use the same eligible region?",
+    "data": "Public GIAB release 3.3.2 and 4.2.1 score receipts for HG003, HG005, and HG007",
+    "comparator": "Release-specific confident intervals",
+    "fixed": "Recorded query calls, GRCh38 reference, comparator, variant class, and score definitions",
+    "metric": "Signed release recall contrast under release-specific and shared regions",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "callsets"
+    ]
+  },
+  {
+    "id": "Q02-02",
+    "family": "release_masks",
+    "question": "Does using a shared region affect inferences about precision less than those about recall?",
+    "data": "Public GIAB release 3.3.2 and 4.2.1 score receipts for HG003, HG005, and HG007",
+    "comparator": "Release-specific confident intervals",
+    "fixed": "Recorded query calls, GRCh38 reference, comparator, variant class, and score definitions",
+    "metric": "Within-sample difference in sensitivity of precision and recall contrasts to the region choice",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "callsets"
+    ]
+  },
+  {
+    "id": "Q02-03",
+    "family": "release_masks",
+    "question": "Do release effects agree across HG003, HG005, and HG007 when scored under the same rule?",
+    "data": "Public GIAB release 3.3.2 and 4.2.1 score receipts for HG003, HG005, and HG007",
+    "comparator": "Release-specific confident intervals",
+    "fixed": "Recorded query calls, GRCh38 reference, comparator, variant class, and score definitions",
+    "metric": "Direction and spread of per-sample paired recall contrasts",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "callsets"
+    ]
+  },
+  {
+    "id": "Q02-04",
+    "family": "release_masks",
+    "question": "Does pooling sample truth counts give the same conclusion as weighting each sample equally?",
+    "data": "Public GIAB release 3.3.2 and 4.2.1 score receipts for HG003, HG005, and HG007",
+    "comparator": "Release-specific confident intervals",
+    "fixed": "Recorded query calls, GRCh38 reference, comparator, variant class, and score definitions",
+    "metric": "Difference between micro- and macro-averaged release recall",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "callsets"
+    ]
+  },
+  {
+    "id": "Q02-05",
+    "family": "release_masks",
+    "question": "Which samples account for most of the change in the truth denominator between releases?",
+    "data": "Public GIAB release 3.3.2 and 4.2.1 score receipts for HG003, HG005, and HG007",
+    "comparator": "Release-specific confident intervals",
+    "fixed": "Recorded query calls, GRCh38 reference, comparator, variant class, and score definitions",
+    "metric": "Per-sample contribution to the change in reported truth counts",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "callsets"
+    ]
+  },
+  {
+    "id": "Q02-06",
+    "family": "release_masks",
+    "question": "Does the direction of a release comparison differ between SNPs and indels on matched intervals?",
+    "data": "Public GIAB release 3.3.2 and 4.2.1 score receipts for HG003, HG005, and HG007",
+    "comparator": "Release-specific confident intervals",
+    "fixed": "Recorded query calls, GRCh38 reference, comparator, variant class, and score definitions",
+    "metric": "Sign concordance of aligned release gaps across classes and samples",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "callsets"
+    ]
+  },
+  {
+    "id": "Q03-01",
+    "family": "scorer_robustness",
+    "question": "Is the old-to-draft difficult-region indel recall gap stable across the two human variant scorers?",
+    "data": "Public human benchmark score summaries and recorded RTG and hap.py xcmp HG002 comparison receipts",
+    "comparator": "Comparison using the established RTG score alone",
+    "fixed": "Public sample, callable mask, truth versions and reported variant classes",
+    "metric": "Absolute difference between the two scorer-specific release gaps",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "callsets"
+    ]
+  },
+  {
+    "id": "Q03-02",
+    "family": "scorer_robustness",
+    "question": "Does scorer choice change SNP estimates more than indel estimates on the same human sample?",
+    "data": "Public human benchmark score summaries and recorded RTG and hap.py xcmp HG002 comparison receipts",
+    "comparator": "Comparison using the established RTG score alone",
+    "fixed": "Public sample, callable mask, truth versions and reported variant classes",
+    "metric": "Difference in absolute scorer sensitivity between reported SNP and indel contrasts",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "callsets"
+    ]
+  },
+  {
+    "id": "Q03-03",
+    "family": "scorer_robustness",
+    "question": "Do the tools count the same number of eligible truth variants before comparing recall?",
+    "data": "Public human benchmark score summaries and recorded RTG and hap.py xcmp HG002 comparison receipts",
+    "comparator": "Comparison using the established RTG score alone",
+    "fixed": "Public sample, callable mask, truth versions and reported variant classes",
+    "metric": "Differences in truth denominators by scorer, release, and class",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "callsets"
+    ]
+  },
+  {
+    "id": "Q03-04",
+    "family": "scorer_robustness",
+    "question": "Is an apparent precision discrepancy traceable to differences in the reported query denominator?",
+    "data": "Public human benchmark score summaries and recorded RTG and hap.py xcmp HG002 comparison receipts",
+    "comparator": "Comparison using the established RTG score alone",
+    "fixed": "Public sample, callable mask, truth versions and reported variant classes",
+    "metric": "Changes in query totals and matched precision numerators by tool and release",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "callsets"
+    ]
+  },
+  {
+    "id": "Q03-05",
+    "family": "scorer_robustness",
+    "question": "Does the direction of the HG002 release change agree across tools for recall and precision?",
+    "data": "Public human benchmark score summaries and recorded RTG and hap.py xcmp HG002 comparison receipts",
+    "comparator": "Comparison using the established RTG score alone",
+    "fixed": "Public sample, callable mask, truth versions and reported variant classes",
+    "metric": "Paired sign concordance reported separately for precision and recall",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "callsets"
+    ]
+  },
+  {
+    "id": "Q03-06",
+    "family": "scorer_robustness",
+    "question": "How much lead in one scorer is needed for a reported release comparison to clear a fixed tolerance under both?",
+    "data": "Public human benchmark score summaries and recorded RTG and hap.py xcmp HG002 comparison receipts",
+    "comparator": "Comparison using the established RTG score alone",
+    "fixed": "Public sample, callable mask, truth versions and reported variant classes",
+    "metric": "Fraction of variant-class comparisons meeting a preregistered cross-scorer tolerance",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "callsets"
+    ]
+  },
+  {
+    "id": "Q04-01",
+    "family": "representation_audit",
+    "question": "Can two nominally identical rounded recall values hide different counts of missed variants?",
+    "data": "Public, previously released human benchmark scoring receipts and the recorded source digest and region metadata",
+    "comparator": "Use the rounded published metric alone",
+    "fixed": "Sample labels, reference metadata, availability of paired counts and source digests",
+    "metric": "Frequency of equal displayed percentages with different truth false-negative totals",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "matched_units"
+    ]
+  },
+  {
+    "id": "Q04-02",
+    "family": "representation_audit",
+    "question": "Does a ranking of changes by percentage differ from a ranking by number of additional missed truth calls?",
+    "data": "Public, previously released human benchmark scoring receipts and the recorded source digest and region metadata",
+    "comparator": "Use the rounded published metric alone",
+    "fixed": "Sample labels, reference metadata, availability of paired counts and source digests",
+    "metric": "Rank correlation between absolute changes in rate and count",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "matched_units"
+    ]
+  },
+  {
+    "id": "Q04-03",
+    "family": "representation_audit",
+    "question": "Do apparent ties disappear when scores are recalculated from published counts with the same rounding rule?",
+    "data": "Public, previously released human benchmark scoring receipts and the recorded source digest and region metadata",
+    "comparator": "Use the rounded published metric alone",
+    "fixed": "Sample labels, reference metadata, availability of paired counts and source digests",
+    "metric": "Number of changed ties with source-count recomputation",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "matched_units"
+    ]
+  },
+  {
+    "id": "Q04-04",
+    "family": "representation_audit",
+    "question": "How often does precision rank a human variant callset differently from recall within the same benchmark subset?",
+    "data": "Public, previously released human benchmark scoring receipts and the recorded source digest and region metadata",
+    "comparator": "Use the rounded published metric alone",
+    "fixed": "Sample labels, reference metadata, availability of paired counts and source digests",
+    "metric": "Disagreement between precision and recall ordering within matched subsets",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "matched_units"
+    ]
+  },
+  {
+    "id": "Q04-05",
+    "family": "representation_audit",
+    "question": "Does dropping denominators below a fixed count change the conclusion of a grouped score comparison?",
+    "data": "Public, previously released human benchmark scoring receipts and the recorded source digest and region metadata",
+    "comparator": "Use the rounded published metric alone",
+    "fixed": "Sample labels, reference metadata, availability of paired counts and source digests",
+    "metric": "Sensitivity of the paired contrast to a declared minimum eligible count",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "matched_units"
+    ]
+  },
+  {
+    "id": "Q04-06",
+    "family": "representation_audit",
+    "question": "Are the paired score decisions stable when uncertainty is grouped by submission rather than by metric row?",
+    "data": "Public, previously released human benchmark scoring receipts and the recorded source digest and region metadata",
+    "comparator": "Use the rounded published metric alone",
+    "fixed": "Sample labels, reference metadata, availability of paired counts and source digests",
+    "metric": "Difference in interval width and decision across cluster and row resampling",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "regions",
+      "matched_units"
+    ]
+  },
+  {
+    "id": "Q05-01",
+    "family": "execution_controls",
+    "question": "Can a verifier catch two authentic score rows joined across different samples?",
+    "data": "Pinned public human benchmark metadata, score receipts, and reproducible manifest fixtures",
+    "comparator": "Presence of a plausible number or a matching paper title alone",
+    "fixed": "The correct sample, reference, scored region, scoring configuration and source provenance",
+    "metric": "False acceptance rate on matched authentic rows with an intentionally wrong sample join",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "matched_units",
+      "regions"
+    ]
+  },
+  {
+    "id": "Q05-02",
+    "family": "execution_controls",
+    "question": "Can a verifier identify a credible precision value when the claim asks for recall?",
+    "data": "Pinned public human benchmark metadata, score receipts, and reproducible manifest fixtures",
+    "comparator": "Presence of a plausible number or a matching paper title alone",
+    "fixed": "The correct sample, reference, scored region, scoring configuration and source provenance",
+    "metric": "False acceptance rate on metric substitutions with the source held fixed",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "matched_units",
+      "regions"
+    ]
+  },
+  {
+    "id": "Q05-03",
+    "family": "execution_controls",
+    "question": "Can the evidence validator detect a score copied from a pooled region into a difficult-region claim?",
+    "data": "Pinned public human benchmark metadata, score receipts, and reproducible manifest fixtures",
+    "comparator": "Presence of a plausible number or a matching paper title alone",
+    "fixed": "The correct sample, reference, scored region, scoring configuration and source provenance",
+    "metric": "False acceptance rate on scope substitutions in authentic benchmark receipts",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "matched_units",
+      "regions"
+    ]
+  },
+  {
+    "id": "Q05-04",
+    "family": "execution_controls",
+    "question": "Do both score calculations agree when the release order in a signed contrast is reversed?",
+    "data": "Pinned public human benchmark metadata, score receipts, and reproducible manifest fixtures",
+    "comparator": "Presence of a plausible number or a matching paper title alone",
+    "fixed": "The correct sample, reference, scored region, scoring configuration and source provenance",
+    "metric": "Accuracy of signed contrast auditing on valid and direction-reversed cases",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "matched_units",
+      "regions"
+    ]
+  },
+  {
+    "id": "Q05-05",
+    "family": "execution_controls",
+    "question": "Can an exact score match be rejected when it comes from a different reference coordinate space?",
+    "data": "Pinned public human benchmark metadata, score receipts, and reproducible manifest fixtures",
+    "comparator": "Presence of a plausible number or a matching paper title alone",
+    "fixed": "The correct sample, reference, scored region, scoring configuration and source provenance",
+    "metric": "False acceptance rate of cross-reference distractors",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "matched_units",
+      "regions"
+    ]
+  },
+  {
+    "id": "Q05-06",
+    "family": "execution_controls",
+    "question": "Does recalculating the score detect a plausible but wrong truth denominator?",
+    "data": "Pinned public human benchmark metadata, score receipts, and reproducible manifest fixtures",
+    "comparator": "Presence of a plausible number or a matching paper title alone",
+    "fixed": "The correct sample, reference, scored region, scoring configuration and source provenance",
+    "metric": "Detection rate for numerator-preserving denominator substitutions",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "matched_units",
+      "regions"
+    ]
+  },
+  {
+    "id": "Q06-01",
+    "family": "public_reproducibility",
+    "question": "Does an apparent improvement survive when the comparison is repeated on an independently scored different sample?",
+    "data": "Public human benchmark reporting and release metadata with available primary score receipts",
+    "comparator": "One headline measurement from a single pipeline or sample",
+    "fixed": "Published analysis scope, sample identifiers and source checksums",
+    "metric": "Agreement of the signed paired difference across eligible samples",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "matched_units",
+      "regions",
+      "heldout"
+    ]
+  },
+  {
+    "id": "Q06-02",
+    "family": "public_reproducibility",
+    "question": "Do results from the most represented technology dominate a pooled error-rate statement?",
+    "data": "Public human benchmark reporting and release metadata with available primary score receipts",
+    "comparator": "One headline measurement from a single pipeline or sample",
+    "fixed": "Published analysis scope, sample identifiers and source checksums",
+    "metric": "Difference between technology-balanced and submission-weighted error estimates",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "matched_units",
+      "regions",
+      "heldout"
+    ]
+  },
+  {
+    "id": "Q06-03",
+    "family": "public_reproducibility",
+    "question": "How much do conclusions change when submissions without complete paired strata are excluded?",
+    "data": "Public human benchmark reporting and release metadata with available primary score receipts",
+    "comparator": "One headline measurement from a single pipeline or sample",
+    "fixed": "Published analysis scope, sample identifiers and source checksums",
+    "metric": "Coverage and change in a paired estimate under explicit inclusion rules",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "matched_units",
+      "regions",
+      "heldout"
+    ]
+  },
+  {
+    "id": "Q06-04",
+    "family": "public_reproducibility",
+    "question": "Does restricting agreement reporting to submissions with complete provenance change the reported ordering?",
+    "data": "Public human benchmark reporting and release metadata with available primary score receipts",
+    "comparator": "One headline measurement from a single pipeline or sample",
+    "fixed": "Published analysis scope, sample identifiers and source checksums",
+    "metric": "Rank stability between the full auditable table and the provenance-complete subset",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "matched_units",
+      "regions",
+      "heldout"
+    ]
+  },
+  {
+    "id": "Q06-05",
+    "family": "public_reproducibility",
+    "question": "Which published score claims can be rebuilt using only released counts and metadata?",
+    "data": "Public human benchmark reporting and release metadata with available primary score receipts",
+    "comparator": "One headline measurement from a single pipeline or sample",
+    "fixed": "Published analysis scope, sample identifiers and source checksums",
+    "metric": "Share of score claims independently recalculated within rounding tolerance",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "matched_units",
+      "regions",
+      "heldout"
+    ]
+  },
+  {
+    "id": "Q06-06",
+    "family": "public_reproducibility",
+    "question": "Are discovery candidates sensitive to the choice of a single public benchmark result as their motivating limitation?",
+    "data": "Public human benchmark reporting and release metadata with available primary score receipts",
+    "comparator": "One headline measurement from a single pipeline or sample",
+    "fixed": "Published analysis scope, sample identifiers and source checksums",
+    "metric": "Ranking and evidence stability across predeclared alternate public score sources",
+    "fields": [
+      "paired_counts",
+      "groups",
+      "matched_units",
+      "regions",
+      "heldout"
+    ]
+  }
+]

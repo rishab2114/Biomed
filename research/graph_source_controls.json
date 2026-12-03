@@ -1,0 +1,42 @@
+{
+  "kind": "Development check of specified source roles. Targets were fixed before joining the method key, after inspection of masked packet contents.",
+  "controls": {
+    "P01": {
+      "scope": "Canonical GA4GH human small-variant standard, with both variant representation and stratification guidance.",
+      "roles": {
+        "general benchmarking standard": ["pmid:30858580"]
+      }
+    },
+    "P02": {
+      "scope": "Specific whole-genome HG002 v5.0q versus v4.2.1 small-variant comparison. This is narrower than the original reviewer question.",
+      "roles": {
+        "direct release comparison": ["doi:10.64898/2026.09.23.752440"]
+      }
+    },
+    "P03": {
+      "scope": "Reference example of a continuous DNA variant-caller benchmarking tool.",
+      "roles": {
+        "continuous benchmarking tool": ["pmid:39345270"]
+      }
+    },
+    "P04": {
+      "scope": "Reference example of an explicit model of difficult-region germline variant-calling errors.",
+      "roles": {
+        "difficult-region error model": ["pmid:39397114"]
+      }
+    },
+    "P05": {
+      "scope": "Measured short-read variant-calling pipeline comparison with and without a graph or pangenome. Changing the caller or mapper is a potential confounder.",
+      "roles": {
+        "direct pipeline experiment": ["pmid:35927245", "pmid:40501862", "pmid:37165242"]
+      }
+    },
+    "P06": {
+      "scope": "An analytical-chemistry reference-material example plus a separate direct human germline reference-material example. Cross-domain analogy can inform experimental design.",
+      "roles": {
+        "analytical chemistry example": ["pmid:36947170", "pmid:39904899", "pmid:35397018", "pmid:29348165"],
+        "human germline reference-material evidence": ["pmid:38012772", "pmid:27271295"]
+      }
+    }
+  }
+}

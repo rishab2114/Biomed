@@ -1,0 +1,71 @@
+{
+  "result_draft_minus_old_pp": -0.6919841334085186,
+  "metric": "Truth-side indel recall from the genotype-only all-autosome sensitivity rerun.",
+  "endpoint_provenance": [
+    {
+      "run": "Run:rtg/difficult/old",
+      "recall": 0.9819324430479183,
+      "truth_matched": 13750.0,
+      "truth_total": 14003.0,
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "RTG vcfeval 3.12.1",
+        "truth_release": "v4.2.1",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "indel",
+        "metric": "truth_side_recall"
+      },
+      "inputs": {
+        "uses_callset": "Callset:80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "uses_reference": "Reference:d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "evaluates_on": "RegionSet:1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "compares_against": "BenchmarkTruth:f26059451812e0d377a6f0dca3b7646d3024d0a7b911b3837d6b797f6421b0c7",
+        "runs_scorer": "Scorer:rtg",
+        "documented_by": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      }
+    },
+    {
+      "run": "Run:rtg/difficult/draft",
+      "recall": 0.9750126017138331,
+      "truth_matched": 13540.0,
+      "truth_total": 13887.0,
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "RTG vcfeval 3.12.1",
+        "truth_release": "v5.0q draft",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "indel",
+        "metric": "truth_side_recall"
+      },
+      "inputs": {
+        "uses_callset": "Callset:80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "uses_reference": "Reference:d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "evaluates_on": "RegionSet:1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "compares_against": "BenchmarkTruth:23aec3a09dcb57a11d65c7e4a9ee79e0f137cd4e5f4eedbe193f19c9b9bf591d",
+        "runs_scorer": "Scorer:rtg",
+        "documented_by": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      }
+    }
+  ],
+  "controlled_factors": [
+    "sample",
+    "callset_sha256",
+    "reference_sha256",
+    "scorer",
+    "region_sha256",
+    "variant_class",
+    "metric"
+  ],
+  "changed_factor": "truth_release",
+  "negative_control_new_claim_old_evidence": {
+    "decision": "wrong_context",
+    "fields": [
+      "truth_release"
+    ]
+  },
+  "reconstructed_question": "For the fixed HG002 callset evaluated by the same scorer and on the exact same difficult-region mask, how does substituting the truth release change truth-side indel recall?"
+}

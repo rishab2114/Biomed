@@ -1,0 +1,128 @@
+{
+  "cases": 7,
+  "metrics": {
+    "bm25": {
+      "hit_at_1": 4,
+      "hit_at_3": 6,
+      "mrr": 0.719047619047619
+    },
+    "dense": {
+      "hit_at_1": 2,
+      "hit_at_3": 6,
+      "mrr": 0.5442176870748299
+    },
+    "hybrid": {
+      "hit_at_1": 2,
+      "hit_at_3": 6,
+      "mrr": 0.5714285714285714
+    },
+    "nested": {
+      "hit_at_1": 1,
+      "hit_at_3": 5,
+      "mrr": 0.4880952380952381
+    },
+    "shuffled_nested": {
+      "hit_at_1": 4,
+      "hit_at_3": 7,
+      "mrr": 0.7619047619047619
+    }
+  },
+  "uniform_random_expected_hits": {
+    "hit_at_1": 0.7837662337662338,
+    "hit_at_3": 2.351298701298701
+  },
+  "rows": [
+    {
+      "id": "R01",
+      "family": "representation",
+      "eligible": 8,
+      "outcome_url": "https://doi.org/10.1038/s41467-023-43876-x",
+      "ranks": {
+        "bm25": 2,
+        "dense": 2,
+        "hybrid": 2,
+        "nested": 2,
+        "shuffled_nested": 2
+      }
+    },
+    {
+      "id": "R02",
+      "family": "representation",
+      "eligible": 10,
+      "outcome_url": "https://doi.org/10.1186/s13059-024-03394-5",
+      "ranks": {
+        "bm25": 1,
+        "dense": 3,
+        "hybrid": 2,
+        "nested": 2,
+        "shuffled_nested": 1
+      }
+    },
+    {
+      "id": "R03",
+      "family": "error_model",
+      "eligible": 10,
+      "outcome_url": "https://pubmed.ncbi.nlm.nih.gov/39397114/",
+      "ranks": {
+        "bm25": 3,
+        "dense": 7,
+        "hybrid": 6,
+        "nested": 6,
+        "shuffled_nested": 3
+      }
+    },
+    {
+      "id": "R04",
+      "family": "stratification",
+      "eligible": 10,
+      "outcome_url": "https://doi.org/10.1038/s41467-024-53260-y",
+      "ranks": {
+        "bm25": 1,
+        "dense": 1,
+        "hybrid": 1,
+        "nested": 2,
+        "shuffled_nested": 1
+      }
+    },
+    {
+      "id": "R05",
+      "family": "benchmark_coverage",
+      "eligible": 11,
+      "outcome_url": "https://doi.org/10.1038/s41467-024-55710-z",
+      "ranks": {
+        "bm25": 5,
+        "dense": 2,
+        "hybrid": 3,
+        "nested": 4,
+        "shuffled_nested": 2
+      }
+    },
+    {
+      "id": "R06",
+      "family": "stratification",
+      "eligible": 7,
+      "outcome_url": "https://precision.fda.gov/challenges/10/view",
+      "ranks": {
+        "bm25": 1,
+        "dense": 1,
+        "hybrid": 1,
+        "nested": 1,
+        "shuffled_nested": 1
+      }
+    },
+    {
+      "id": "R07",
+      "family": "matching",
+      "eligible": 8,
+      "outcome_url": "https://doi.org/10.1186/s13059-022-02840-6",
+      "ranks": {
+        "bm25": 1,
+        "dense": 3,
+        "hybrid": 2,
+        "nested": 2,
+        "shuffled_nested": 1
+      }
+    }
+  ],
+  "predictions_sha256": "8ae0a97563eb6f619bb45bb96611ef9e5b785d36c50c6f40c2c056892615ccc4"
+}

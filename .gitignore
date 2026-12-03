@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.pytest_cache/
+/local-data/
+
+/mvp/biomed-mvp.html
+/mvp/validation/biomed-graph-review.html
+/mvp/validation/coordinator_key.json
+
+/upstream/

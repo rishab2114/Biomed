@@ -1,0 +1,668 @@
+{
+  "archives": [
+    "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be",
+    "8f4dc238b2eff422bab5c7918fcbddb6996b29d37cb887942ef6ee1a16fb3415"
+  ],
+  "embedding_sha256": "4946ffaee54b1400d614a4afcdf9bd77a3635595aa5c2ec678c45a51e19d0d98",
+  "model": "Xenova/bge-small-en-v1.5, quantized ONNX",
+  "development_claims": 129,
+  "development_docs": 4987,
+  "test_claims": 206,
+  "test_docs": 11234,
+  "claims_with_hyde_development": 116,
+  "claims_with_hyde_test": 185,
+  "hyde_generation": {
+    "model": {
+      "name": "Qwen2.5-0.5B-Instruct Q4_K_M",
+      "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+    },
+    "passages_sha256": "dc806df18d65a37658581df54a00aa656d726d0331f19013b01bcdebc5c051cd",
+    "prompt": {
+      "system": "You write hypothetical abstract snippets to match published biomedical literature by topic. Write two short sentences describing the evidence question in abstract style. Keep the original key names and comparisons and include common alternative terminology when useful. Describe what research examines without asserting new findings, citations, numbers, procedures or instructions. Return only the hypothetical abstract snippet.",
+      "user_prefix": "Evidence topic: ",
+      "max_tokens": 66,
+      "temperature": 0,
+      "seed": 17
+    }
+  },
+  "calibration": {
+    "hybrid": [
+      "rrf60",
+      0.35
+    ],
+    "hybrid_trials": [
+      [
+        "rrf20",
+        0.05,
+        {
+          "recall@20": 0.9767441860465116,
+          "ndcg@20": 0.8435841674719895,
+          "recall@100": 1.0,
+          "ndcg@100": 0.8481313669705892
+        }
+      ],
+      [
+        "rrf20",
+        0.1,
+        {
+          "recall@20": 0.9767441860465116,
+          "ndcg@20": 0.8493283201840501,
+          "recall@100": 1.0,
+          "ndcg@100": 0.8539691648233554
+        }
+      ],
+      [
+        "rrf20",
+        0.2,
+        {
+          "recall@20": 0.9767441860465116,
+          "ndcg@20": 0.8406834137537448,
+          "recall@100": 1.0,
+          "ndcg@100": 0.8454636023058878
+        }
+      ],
+      [
+        "rrf20",
+        0.35,
+        {
+          "recall@20": 0.9689922480620154,
+          "ndcg@20": 0.8432543702939342,
+          "recall@100": 1.0,
+          "ndcg@100": 0.8497974913998207
+        }
+      ],
+      [
+        "rrf20",
+        0.5,
+        {
+          "recall@20": 0.9767441860465116,
+          "ndcg@20": 0.8432318516371717,
+          "recall@100": 1.0,
+          "ndcg@100": 0.8478660032066833
+        }
+      ],
+      [
+        "rrf20",
+        0.7,
+        {
+          "recall@20": 0.9612403100775194,
+          "ndcg@20": 0.8271185942041691,
+          "recall@100": 1.0,
+          "ndcg@100": 0.8345423416124275
+        }
+      ],
+      [
+        "rrf20",
+        0.85,
+        {
+          "recall@20": 0.936046511627907,
+          "ndcg@20": 0.8055656001123447,
+          "recall@100": 0.9922480620155039,
+          "ndcg@100": 0.8165754888960937
+        }
+      ],
+      [
+        "rrf60",
+        0.05,
+        {
+          "recall@20": 0.9767441860465116,
+          "ndcg@20": 0.8455268882679796,
+          "recall@100": 1.0,
+          "ndcg@100": 0.8500740877665793
+        }
+      ],
+      [
+        "rrf60",
+        0.1,
+        {
+          "recall@20": 0.9767441860465116,
+          "ndcg@20": 0.8509991167269003,
+          "recall@100": 1.0,
+          "ndcg@100": 0.8556941007447435
+        }
+      ],
+      [
+        "rrf60",
+        0.2,
+        {
+          "recall@20": 0.9844961240310077,
+          "ndcg@20": 0.8435303475227774,
+          "recall@100": 1.0,
+          "ndcg@100": 0.8466907810037272
+        }
+      ],
+      [
+        "rrf60",
+        0.35,
+        {
+          "recall@20": 0.9844961240310077,
+          "ndcg@20": 0.847983618493396,
+          "recall@100": 1.0,
+          "ndcg@100": 0.8513650803846446
+        }
+      ],
+      [
+        "rrf60",
+        0.5,
+        {
+          "recall@20": 0.9844961240310077,
+          "ndcg@20": 0.8450751508779499,
+          "recall@100": 1.0,
+          "ndcg@100": 0.8483001411985024
+        }
+      ],
+      [
+        "rrf60",
+        0.7,
+        {
+          "recall@20": 0.9593023255813954,
+          "ndcg@20": 0.8273316104975695,
+          "recall@100": 1.0,
+          "ndcg@100": 0.8352221139128168
+        }
+      ],
+      [
+        "rrf60",
+        0.85,
+        {
+          "recall@20": 0.936046511627907,
+          "ndcg@20": 0.8132998290526673,
+          "recall@100": 0.9922480620155039,
+          "ndcg@100": 0.8242305964299957
+        }
+      ],
+      [
+        "relative",
+        0.05,
+        {
+          "recall@20": 0.9767441860465116,
+          "ndcg@20": 0.8434968438743642,
+          "recall@100": 1.0,
+          "ndcg@100": 0.8479924857351554
+        }
+      ],
+      [
+        "relative",
+        0.1,
+        {
+          "recall@20": 0.9767441860465116,
+          "ndcg@20": 0.853640463905018,
+          "recall@100": 1.0,
+          "ndcg@100": 0.8582342214757839
+        }
+      ],
+      [
+        "relative",
+        0.2,
+        {
+          "recall@20": 0.9689922480620154,
+          "ndcg@20": 0.858286929069504,
+          "recall@100": 1.0,
+          "ndcg@100": 0.8646922689169898
+        }
+      ],
+      [
+        "relative",
+        0.35,
+        {
+          "recall@20": 0.9689922480620154,
+          "ndcg@20": 0.8718540966631496,
+          "recall@100": 1.0,
+          "ndcg@100": 0.8779756850096495
+        }
+      ],
+      [
+        "relative",
+        0.5,
+        {
+          "recall@20": 0.9689922480620154,
+          "ndcg@20": 0.8791937983747005,
+          "recall@100": 1.0,
+          "ndcg@100": 0.8851231769376131
+        }
+      ],
+      [
+        "relative",
+        0.7,
+        {
+          "recall@20": 0.9612403100775194,
+          "ndcg@20": 0.8484224757430153,
+          "recall@100": 0.9922480620155039,
+          "ndcg@100": 0.8544673054631162
+        }
+      ],
+      [
+        "relative",
+        0.85,
+        {
+          "recall@20": 0.9457364341085271,
+          "ndcg@20": 0.8090200874254644,
+          "recall@100": 0.9922480620155039,
+          "ndcg@100": 0.8176646623568845
+        }
+      ]
+    ],
+    "bm25": {
+      "recall@20": 0.9341085271317829,
+      "ndcg@20": 0.774276615760495,
+      "recall@100": 0.9767441860465116,
+      "ndcg@100": 0.7826592792362791
+    },
+    "dense": {
+      "recall@20": 0.9767441860465116,
+      "ndcg@20": 0.8409846999313774,
+      "recall@100": 1.0,
+      "ndcg@100": 0.845420116609495
+    },
+    "hyde": {
+      "recall@20": 0.9844961240310077,
+      "ndcg@20": 0.8678772209189256,
+      "recall@100": 1.0,
+      "ndcg@100": 0.870696027035817
+    },
+    "dense_plus_hyde": {
+      "weight": 0.5,
+      "trials": [
+        [
+          0.1,
+          {
+            "recall@20": 0.9767441860465116,
+            "ndcg@20": 0.8421517777122894,
+            "recall@100": 1.0,
+            "ndcg@100": 0.8466324460375874
+          }
+        ],
+        [
+          0.25,
+          {
+            "recall@20": 0.9767441860465116,
+            "ndcg@20": 0.8464760697927025,
+            "recall@100": 1.0,
+            "ndcg@100": 0.8510259737789286
+          }
+        ],
+        [
+          0.5,
+          {
+            "recall@20": 0.9767441860465116,
+            "ndcg@20": 0.8556122015685688,
+            "recall@100": 1.0,
+            "ndcg@100": 0.8602320781370906
+          }
+        ]
+      ]
+    },
+    "hybrid_plus_hyde": {
+      "weight": 0.1,
+      "trials": [
+        [
+          0.1,
+          {
+            "recall@20": 1.0,
+            "ndcg@20": 0.8525441330939914,
+            "recall@100": 1.0,
+            "ndcg@100": 0.8525441330939914
+          }
+        ],
+        [
+          0.25,
+          {
+            "recall@20": 0.9922480620155039,
+            "ndcg@20": 0.8507149751586164,
+            "recall@100": 1.0,
+            "ndcg@100": 0.852384264143397
+          }
+        ],
+        [
+          0.5,
+          {
+            "recall@20": 0.9922480620155039,
+            "ndcg@20": 0.8610250510639342,
+            "recall@100": 1.0,
+            "ndcg@100": 0.8625021937959249
+          }
+        ]
+      ]
+    }
+  },
+  "metrics": {
+    "bm25": {
+      "recall@20": 0.7474293909973521,
+      "ndcg@20": 0.5749846367685602,
+      "recall@100": 0.9426948051948052,
+      "ndcg@100": 0.6245396488188477
+    },
+    "dense": {
+      "recall@20": 0.8736431583518962,
+      "ndcg@20": 0.6664321621368343,
+      "recall@100": 0.9791298911444541,
+      "ndcg@100": 0.695867925975535
+    },
+    "hybrid": {
+      "recall@20": 0.8841177902464309,
+      "ndcg@20": 0.6725662588988502,
+      "recall@100": 0.9924150485436893,
+      "ndcg@100": 0.704086567876568
+    },
+    "hyde": {
+      "recall@20": 0.8585841949312822,
+      "ndcg@20": 0.6741851210348265,
+      "recall@100": 0.9739684466019417,
+      "ndcg@100": 0.7046061813333995
+    },
+    "dense_plus_hyde": {
+      "recall@20": 0.8758545930876027,
+      "ndcg@20": 0.6863549224216233,
+      "recall@100": 0.9788264930862017,
+      "ndcg@100": 0.7148891379915331
+    },
+    "hybrid_plus_hyde": {
+      "recall@20": 0.8899160642485885,
+      "ndcg@20": 0.6767735678231797,
+      "recall@100": 0.9924150485436893,
+      "ndcg@100": 0.7065466051953074
+    }
+  },
+  "upper_envelope_top20_union_recall": 0.9344741625688228,
+  "paired": {
+    "bm25": {
+      "recall@20": {
+        "average": -0.12621376735454407,
+        "ci95": [
+          -0.1830415721010381,
+          -0.07779233037728184
+        ],
+        "wins": 15,
+        "losses": 55,
+        "ties": 136
+      },
+      "ndcg@20": {
+        "average": -0.09144752536827411,
+        "ci95": [
+          -0.13694905442725147,
+          -0.04368779313728568
+        ],
+        "wins": 50,
+        "losses": 102,
+        "ties": 54
+      },
+      "recall@100": {
+        "average": -0.03643508594964906,
+        "ci95": [
+          -0.06957156516622535,
+          -0.009051375404530746
+        ],
+        "wins": 6,
+        "losses": 15,
+        "ties": 185
+      }
+    },
+    "hybrid": {
+      "recall@20": {
+        "average": 0.010474631894534807,
+        "ci95": [
+          -0.009625577025455667,
+          0.03383252602306
+        ],
+        "wins": 13,
+        "losses": 12,
+        "ties": 181
+      },
+      "ndcg@20": {
+        "average": 0.006134096762016052,
+        "ci95": [
+          -0.023887257039518425,
+          0.033970899116569364
+        ],
+        "wins": 71,
+        "losses": 58,
+        "ties": 77
+      },
+      "recall@100": {
+        "average": 0.013285157399235067,
+        "ci95": [
+          0.0031320792880258903,
+          0.025263036922624296
+        ],
+        "wins": 9,
+        "losses": 0,
+        "ties": 197
+      }
+    },
+    "hyde": {
+      "recall@20": {
+        "average": -0.015058963420613906,
+        "ci95": [
+          -0.04158242007453172,
+          0.00918186721584779
+        ],
+        "wins": 13,
+        "losses": 13,
+        "ties": 180
+      },
+      "ndcg@20": {
+        "average": 0.0077529588979922395,
+        "ci95": [
+          -0.015552363902218523,
+          0.030268112107691807
+        ],
+        "wins": 61,
+        "losses": 47,
+        "ties": 98
+      },
+      "recall@100": {
+        "average": -0.005161444542512502,
+        "ci95": [
+          -0.015478817299205647,
+          0.0006803471609296857
+        ],
+        "wins": 1,
+        "losses": 4,
+        "ties": 201
+      }
+    },
+    "dense_plus_hyde": {
+      "recall@20": {
+        "average": 0.0022114347357065803,
+        "ci95": [
+          -0.017238403451995683,
+          0.021467098166127293
+        ],
+        "wins": 8,
+        "losses": 5,
+        "ties": 193
+      },
+      "ndcg@20": {
+        "average": 0.01992276028478887,
+        "ci95": [
+          0.004531110008662485,
+          0.036654455954301335
+        ],
+        "wins": 61,
+        "losses": 37,
+        "ties": 108
+      },
+      "recall@100": {
+        "average": -0.00030339805825242716,
+        "ci95": [
+          -0.0009101941747572816,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 1,
+        "ties": 205
+      }
+    },
+    "hybrid_plus_hyde": {
+      "recall@20": {
+        "average": 0.016272905896692304,
+        "ci95": [
+          -0.0037253341318875307,
+          0.03917932795359979
+        ],
+        "wins": 16,
+        "losses": 12,
+        "ties": 178
+      },
+      "ndcg@20": {
+        "average": 0.010341405686345312,
+        "ci95": [
+          -0.01945001607106191,
+          0.03827854798105903
+        ],
+        "wins": 71,
+        "losses": 57,
+        "ties": 78
+      },
+      "recall@100": {
+        "average": 0.013285157399235067,
+        "ci95": [
+          0.0031320792880258903,
+          0.025263036922624296
+        ],
+        "wins": 9,
+        "losses": 0,
+        "ties": 197
+      }
+    }
+  },
+  "miss_summary": {
+    "20": {
+      "both": {
+        "pairs": 251,
+        "mean_query_term_coverage": 0.6647946011491828,
+        "truncated_abstracts": 75,
+        "terms_only_after_cutoff": 17,
+        "provenance": {
+          "citation": 147,
+          "pooling": 104
+        }
+      },
+      "keyword_only": {
+        "pairs": 41,
+        "mean_query_term_coverage": 0.679045683313976,
+        "truncated_abstracts": 16,
+        "terms_only_after_cutoff": 2,
+        "provenance": {
+          "pooling": 34,
+          "citation": 7
+        }
+      },
+      "semantic_only": {
+        "pairs": 104,
+        "mean_query_term_coverage": 0.44137286324786323,
+        "truncated_abstracts": 29,
+        "terms_only_after_cutoff": 7,
+        "provenance": {
+          "citation": 42,
+          "pooling": 62
+        }
+      },
+      "neither": {
+        "pairs": 64,
+        "mean_query_term_coverage": 0.5108196924603174,
+        "truncated_abstracts": 28,
+        "terms_only_after_cutoff": 9,
+        "provenance": {
+          "pooling": 51,
+          "citation": 13
+        }
+      }
+    },
+    "100": {
+      "both": {
+        "pairs": 416,
+        "mean_query_term_coverage": 0.6207330596753672,
+        "truncated_abstracts": 128,
+        "terms_only_after_cutoff": 31,
+        "provenance": {
+          "citation": 186,
+          "pooling": 230
+        }
+      },
+      "keyword_only": {
+        "pairs": 13,
+        "mean_query_term_coverage": 0.610103785103785,
+        "truncated_abstracts": 9,
+        "terms_only_after_cutoff": 3,
+        "provenance": {
+          "pooling": 10,
+          "citation": 3
+        }
+      },
+      "semantic_only": {
+        "pairs": 30,
+        "mean_query_term_coverage": 0.22144179894179894,
+        "truncated_abstracts": 10,
+        "terms_only_after_cutoff": 0,
+        "provenance": {
+          "pooling": 11,
+          "citation": 19
+        }
+      },
+      "neither": {
+        "pairs": 1,
+        "mean_query_term_coverage": 0.5,
+        "truncated_abstracts": 1,
+        "terms_only_after_cutoff": 1,
+        "provenance": {
+          "citation": 1
+        }
+      }
+    }
+  },
+  "top20_substitutions_vs_dense": {
+    "hybrid": {
+      "recovered_from_bm25_top20": 18,
+      "recovered_from_neither_top20": 2,
+      "displaced_dense_top20": 21
+    },
+    "hyde": {
+      "recovered_from_bm25_top20": 8,
+      "recovered_from_neither_top20": 10,
+      "displaced_dense_top20": 19
+    },
+    "dense_plus_hyde": {
+      "recovered_from_bm25_top20": 6,
+      "recovered_from_neither_top20": 5,
+      "displaced_dense_top20": 9
+    },
+    "hybrid_plus_hyde": {
+      "recovered_from_bm25_top20": 18,
+      "recovered_from_neither_top20": 3,
+      "displaced_dense_top20": 18
+    }
+  },
+  "hyde_increment_over_hybrid": {
+    "recall@20": {
+      "average": 0.005798274002157497,
+      "ci95": [
+        0.000539374325782093,
+        0.012944983818770225
+      ],
+      "wins": 4,
+      "losses": 0,
+      "ties": 202
+    },
+    "ndcg@20": {
+      "average": 0.004207308924329257,
+      "ci95": [
+        0.0019813286919060764,
+        0.006757047868047547
+      ],
+      "wins": 37,
+      "losses": 8,
+      "ties": 161
+    },
+    "recall@100": {
+      "average": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 206
+    }
+  }
+}

@@ -1,0 +1,592 @@
+{
+  "manifest_sha256": "0ce7c1b9485eee5710f5331d855c225f1b6f45e8f43aecef0e595f1fb75ca0d4",
+  "reference_audit": {
+    "autosomal_records_checked": {
+      "HG003/HG003.vcf.gz": 4771125,
+      "HG003/3.3.2/HG003_GRCh38_GIAB_highconf_CG-Illfb-IllsentieonHC-Ion-10XsentieonHC_CHROM1-22_v.3.3.2_highconf.vcf.gz": 3437117,
+      "HG003/4.2.1/HG003_GRCh38_1_22_v4.2.1_benchmark.vcf.gz": 4000097,
+      "HG005/HG005.vcf.gz": 4739441,
+      "HG005/3.3.2/HG005_GRCh38_GIAB_highconf_CG-Illfb-IllsentieonHC-Ion-10XsentieonHC-SOLIDgatkHC_CHROM1-22_v.3.3.2_highconf.vcf.gz": 3378413,
+      "HG005/4.2.1/HG005_GRCh38_1_22_v4.2.1_benchmark.vcf.gz": 3856856,
+      "HG007/HG007.vcf.gz": 4730164,
+      "HG007/3.3.2/HG007_GIAB_GRCh38_highconf_CG-IllFB-IllSNT-10X_CHROM1-22_v.3.3.2_highconf.vcf.gz": 3486270,
+      "HG007/4.2.1/HG007_GRCh38_1_22_v4.2.1_benchmark.vcf.gz": 3859704
+    },
+    "ref_mismatches_by_chromosome": {
+      "HG003/HG003.vcf.gz": {},
+      "HG003/3.3.2/HG003_GRCh38_GIAB_highconf_CG-Illfb-IllsentieonHC-Ion-10XsentieonHC_CHROM1-22_v.3.3.2_highconf.vcf.gz": {},
+      "HG003/4.2.1/HG003_GRCh38_1_22_v4.2.1_benchmark.vcf.gz": {},
+      "HG005/HG005.vcf.gz": {},
+      "HG005/3.3.2/HG005_GRCh38_GIAB_highconf_CG-Illfb-IllsentieonHC-Ion-10XsentieonHC-SOLIDgatkHC_CHROM1-22_v.3.3.2_highconf.vcf.gz": {},
+      "HG005/4.2.1/HG005_GRCh38_1_22_v4.2.1_benchmark.vcf.gz": {},
+      "HG007/HG007.vcf.gz": {},
+      "HG007/3.3.2/HG007_GIAB_GRCh38_highconf_CG-IllFB-IllSNT-10X_CHROM1-22_v.3.3.2_highconf.vcf.gz": {},
+      "HG007/4.2.1/HG007_GRCh38_1_22_v4.2.1_benchmark.vcf.gz": {}
+    },
+    "mismatches_outside_assessment": {
+      "HG003/HG003.vcf.gz": 0,
+      "HG003/3.3.2/HG003_GRCh38_GIAB_highconf_CG-Illfb-IllsentieonHC-Ion-10XsentieonHC_CHROM1-22_v.3.3.2_highconf.vcf.gz": 0,
+      "HG003/4.2.1/HG003_GRCh38_1_22_v4.2.1_benchmark.vcf.gz": 0,
+      "HG005/HG005.vcf.gz": 0,
+      "HG005/3.3.2/HG005_GRCh38_GIAB_highconf_CG-Illfb-IllsentieonHC-Ion-10XsentieonHC-SOLIDgatkHC_CHROM1-22_v.3.3.2_highconf.vcf.gz": 0,
+      "HG005/4.2.1/HG005_GRCh38_1_22_v4.2.1_benchmark.vcf.gz": 0,
+      "HG007/HG007.vcf.gz": 0,
+      "HG007/3.3.2/HG007_GIAB_GRCh38_highconf_CG-IllFB-IllSNT-10X_CHROM1-22_v.3.3.2_highconf.vcf.gz": 0,
+      "HG007/4.2.1/HG007_GRCh38_1_22_v4.2.1_benchmark.vcf.gz": 0
+    }
+  },
+  "samples": {
+    "HG003": {
+      "3.3.2": {
+        "preparation": {
+          "manifest_sha256": "0ce7c1b9485eee5710f5331d855c225f1b6f45e8f43aecef0e595f1fb75ca0d4",
+          "mask_sizes_bp": {
+            "all": 2261821224,
+            "all-difficult": 61028792,
+            "all-complement": 2200792432,
+            "shared": 2216207125,
+            "shared-difficult": 54968473,
+            "shared-complement": 2161238652
+          },
+          "sample_labels": {
+            "query": "PrecisionFDA_v2_HG003_hg38",
+            "3.3.2": "HG003",
+            "4.2.1": "HG003"
+          },
+          "prepared_sha256": {
+            "work/HG003/3.3.2/shared-difficult.bed": "99f1e663e8e57bb5cbe5ac1f90d3a664fd4bbcebeef8cfbf0a7f013710d33524",
+            "work/HG003/3.3.2/shared.bed": "2f888cdddc034bc57bc3d2e0da9389f2fd670d9a198d9b93682ac1e7dbcf0911",
+            "work/HG003/3.3.2/all-difficult.bed": "4464b7e54b890252732208ea2934745015e178e725a1ebc8fcca368c8cbe0cb0",
+            "work/HG003/3.3.2/all-complement.bed": "aea9ee35bc16fd6daf5cb86d512a4ef23dcbe76d412b4affc3c6452f3f760cd9",
+            "work/HG003/3.3.2/shared-complement.bed": "db9be4b6a06fc1eff1c4fec9f1296dffdeec498257ebe2c63b6afae6e02723cc",
+            "work/HG003/3.3.2/all.bed": "2a5bdac32280f86af00287876c59907ae5c17986119f3781e0d2f5baf923a84a",
+            "HG003/HG003.vcf.gz.tbi": "447d7c5d01ea7a0372bedd4459cd99bffd5f9757b14b1310466d1aae2d44706d"
+          }
+        },
+        "all": {
+          "metrics": {
+            "snp": {
+              "TPBaseline": 2881422.0,
+              "TPCall": 2881367.0,
+              "FP": 4840.0,
+              "FN": 1255.0,
+              "truth_total": 2882677.0,
+              "query_total": 2886207.0,
+              "precision": 0.9983230586025188,
+              "recall": 0.9995646407835495,
+              "f1": 0.9989434639040049
+            },
+            "indel": {
+              "TPBaseline": 470065.0,
+              "TPCall": 470327.0,
+              "FP": 1429.0,
+              "FN": 1191.0,
+              "truth_total": 471256.0,
+              "query_total": 471756.0,
+              "precision": 0.9969708917321666,
+              "recall": 0.9974727112227749,
+              "f1": 0.9972217383463797
+            }
+          },
+          "preparation_sha256": "1cb8e3f16391a44d1131bf5d2b01e8f35d823b8d827a0b3ddaf7067f665fec28",
+          "outputs_sha256": {
+            "snp_roc.tsv.gz": "0a435e2f090082a5fffe61e3634ffa87f495057dbc18d567659548bdc94da523",
+            "indel_roc.tsv.gz": "17d7aef5ceff9c865f1498ac4f3a4f3eef453a2ddf00cf1283529c57d592f870"
+          },
+          "complexity_exclusions": 0
+        },
+        "shared": {
+          "metrics": {
+            "snp": {
+              "TPBaseline": 2807143.0,
+              "TPCall": 2807149.0,
+              "FP": 2940.0,
+              "FN": 417.0,
+              "truth_total": 2807560.0,
+              "query_total": 2810089.0,
+              "precision": 0.998953769791633,
+              "recall": 0.9998514724529485,
+              "f1": 0.9994024195343494
+            },
+            "indel": {
+              "TPBaseline": 416811.0,
+              "TPCall": 416832.0,
+              "FP": 537.0,
+              "FN": 514.0,
+              "truth_total": 417325.0,
+              "query_total": 417369.0,
+              "precision": 0.9987133687456423,
+              "recall": 0.998768346013299,
+              "f1": 0.9987408566228929
+            }
+          },
+          "preparation_sha256": "1cb8e3f16391a44d1131bf5d2b01e8f35d823b8d827a0b3ddaf7067f665fec28",
+          "outputs_sha256": {
+            "snp_roc.tsv.gz": "78c66728dd4151f36ada1c867b650964e1f27210a0159ffe6db8948cf3f9e484",
+            "indel_roc.tsv.gz": "d9bf1b0ee4c58a7f63baed0d7e9fe42f2b60cff0249b6c699df77ebf7094e71d"
+          },
+          "complexity_exclusions": 0
+        }
+      },
+      "4.2.1": {
+        "preparation": {
+          "manifest_sha256": "0ce7c1b9485eee5710f5331d855c225f1b6f45e8f43aecef0e595f1fb75ca0d4",
+          "mask_sizes_bp": {
+            "all": 2528531102,
+            "all-difficult": 143831524,
+            "all-complement": 2384699578,
+            "shared": 2216207125,
+            "shared-difficult": 54968473,
+            "shared-complement": 2161238652
+          },
+          "sample_labels": {
+            "query": "PrecisionFDA_v2_HG003_hg38",
+            "3.3.2": "HG003",
+            "4.2.1": "HG003"
+          },
+          "prepared_sha256": {
+            "work/HG003/4.2.1/shared-difficult.bed": "99f1e663e8e57bb5cbe5ac1f90d3a664fd4bbcebeef8cfbf0a7f013710d33524",
+            "work/HG003/4.2.1/shared.bed": "2f888cdddc034bc57bc3d2e0da9389f2fd670d9a198d9b93682ac1e7dbcf0911",
+            "work/HG003/4.2.1/all-difficult.bed": "5a52f38505ea53c0683378818e5d412dac77488f6e48412e7bc763d8107a35b1",
+            "work/HG003/4.2.1/all-complement.bed": "1834f77212ad0369fe8adfc145a0be6c1be3535739fc670d3f72aa67e68aed98",
+            "work/HG003/4.2.1/shared-complement.bed": "db9be4b6a06fc1eff1c4fec9f1296dffdeec498257ebe2c63b6afae6e02723cc",
+            "work/HG003/4.2.1/all.bed": "652afd3046705af3200f9c87c255fef11bb212dd76c75a19999c9b2df8a3180c",
+            "HG003/HG003.vcf.gz.tbi": "447d7c5d01ea7a0372bedd4459cd99bffd5f9757b14b1310466d1aae2d44706d"
+          }
+        },
+        "all": {
+          "metrics": {
+            "snp": {
+              "TPBaseline": 3320719.0,
+              "TPCall": 3320485.0,
+              "FP": 2120.0,
+              "FN": 6761.0,
+              "truth_total": 3327480.0,
+              "query_total": 3322605.0,
+              "precision": 0.9993619464245674,
+              "recall": 0.997968132039862,
+              "f1": 0.99866455290335
+            },
+            "indel": {
+              "TPBaseline": 503231.0,
+              "TPCall": 503435.0,
+              "FP": 755.0,
+              "FN": 1187.0,
+              "truth_total": 504418.0,
+              "query_total": 504190.0,
+              "precision": 0.9985025486423769,
+              "recall": 0.9976467929376034,
+              "f1": 0.9980744873573654
+            }
+          },
+          "preparation_sha256": "fc4496765bed613eb7d4dc5584f2ac63ef3912d55811fed7d87a18f1d8affd7e",
+          "outputs_sha256": {
+            "snp_roc.tsv.gz": "ddf99adff7bd41a1b4839cdcc98b96a0e2d933d1092d0a3c8f42f7bfb0f1321b",
+            "indel_roc.tsv.gz": "44baa6db13989d7fa775ac4dc30d1c027598e3fb90cfa89ea7722824d81648c5"
+          },
+          "complexity_exclusions": 0
+        },
+        "shared": {
+          "metrics": {
+            "snp": {
+              "TPBaseline": 2809657.0,
+              "TPCall": 2809641.0,
+              "FP": 448.0,
+              "FN": 735.0,
+              "truth_total": 2810392.0,
+              "query_total": 2810089.0,
+              "precision": 0.9998405744444393,
+              "recall": 0.9997384706475111,
+              "f1": 0.9997895199391302
+            },
+            "indel": {
+              "TPBaseline": 416944.0,
+              "TPCall": 416957.0,
+              "FP": 412.0,
+              "FN": 538.0,
+              "truth_total": 417482.0,
+              "query_total": 417369.0,
+              "precision": 0.9990128639165822,
+              "recall": 0.9987113216857254,
+              "f1": 0.9988620700433283
+            }
+          },
+          "preparation_sha256": "fc4496765bed613eb7d4dc5584f2ac63ef3912d55811fed7d87a18f1d8affd7e",
+          "outputs_sha256": {
+            "snp_roc.tsv.gz": "8a3f3934ee678039f0918d782180c86a451271ad42db633e14a9866198dca130",
+            "indel_roc.tsv.gz": "526d0b0e7dae2d16503ef152d887540c6e31217b600c06552a20cfed5612f463"
+          },
+          "complexity_exclusions": 0
+        }
+      }
+    },
+    "HG005": {
+      "3.3.2": {
+        "preparation": {
+          "manifest_sha256": "0ce7c1b9485eee5710f5331d855c225f1b6f45e8f43aecef0e595f1fb75ca0d4",
+          "mask_sizes_bp": {
+            "all": 2289962500,
+            "all-difficult": 61846327,
+            "all-complement": 2228116173,
+            "shared": 2232199907,
+            "shared-difficult": 54797937,
+            "shared-complement": 2177401970
+          },
+          "sample_labels": {
+            "query": "AWS_HG005_40x_hg38",
+            "3.3.2": "HG005",
+            "4.2.1": "HG005"
+          },
+          "prepared_sha256": {
+            "work/HG005/3.3.2/shared-difficult.bed": "0be1dba53de6084c18a04ac790ece7b1c8151064ea3fe648e75f0693a8e54d21",
+            "work/HG005/3.3.2/shared.bed": "542339ab4aca64490601a1a5a0ea5461a5800f0a247800e8127bd1e7a882b986",
+            "work/HG005/3.3.2/all-difficult.bed": "0829bfcc66b8152d82f102c774d6ffe81d686591a5a7db64a374be384c90a4e7",
+            "work/HG005/3.3.2/all-complement.bed": "27bd767c13730bba9071117b3cdcb0406d351ea3bce37e204a457ddee07bfb92",
+            "work/HG005/3.3.2/shared-complement.bed": "7eb231b28be6d509443c7331072b85e84c5893cd3cd9a919e10c7dbd5128cfb9",
+            "work/HG005/3.3.2/all.bed": "f3f3ef1bd7ea554b4471d3eec1e7a4b3be6f10dff96dd007a5d520004a37f1e4",
+            "HG005/HG005.vcf.gz.tbi": "cc3f9dfc7f3db8c5fa5bcea6318668751467dc244270fe40f20b2d6c572452cb"
+          }
+        },
+        "all": {
+          "metrics": {
+            "snp": {
+              "TPBaseline": 2903404.0,
+              "TPCall": 2903293.0,
+              "FP": 4023.0,
+              "FN": 999.0,
+              "truth_total": 2904403.0,
+              "query_total": 2907316.0,
+              "precision": 0.9986162494892196,
+              "recall": 0.999656039468352,
+              "f1": 0.9991358739542915
+            },
+            "indel": {
+              "TPBaseline": 402769.0,
+              "TPCall": 403092.0,
+              "FP": 1198.0,
+              "FN": 812.0,
+              "truth_total": 403581.0,
+              "query_total": 404290.0,
+              "precision": 0.9970367805288283,
+              "recall": 0.9979880123197078,
+              "f1": 0.9975121696496627
+            }
+          },
+          "preparation_sha256": "f7dbac21f77edeedd39d401888cdad1805d2d206d15c0c77d9770d7fbc7e7468",
+          "outputs_sha256": {
+            "snp_roc.tsv.gz": "4d02427e9cc6d644465f8b16ea9ba590a846ee923c971a7e505f93ce812da822",
+            "indel_roc.tsv.gz": "59d97772c8206b55bdd94bd951b1e8235478c1d91e83cd1d0f21fe8d9d4ee548"
+          },
+          "complexity_exclusions": 0
+        },
+        "shared": {
+          "metrics": {
+            "snp": {
+              "TPBaseline": 2811491.0,
+              "TPCall": 2811508.0,
+              "FP": 1708.0,
+              "FN": 472.0,
+              "truth_total": 2811963.0,
+              "query_total": 2813216.0,
+              "precision": 0.9993928656740186,
+              "recall": 0.9998321457288023,
+              "f1": 0.9996124574409682
+            },
+            "indel": {
+              "TPBaseline": 350480.0,
+              "TPCall": 350498.0,
+              "FP": 228.0,
+              "FN": 171.0,
+              "truth_total": 350651.0,
+              "query_total": 350726.0,
+              "precision": 0.9993499198804765,
+              "recall": 0.999512335627162,
+              "f1": 0.9994311211553468
+            }
+          },
+          "preparation_sha256": "f7dbac21f77edeedd39d401888cdad1805d2d206d15c0c77d9770d7fbc7e7468",
+          "outputs_sha256": {
+            "snp_roc.tsv.gz": "d0c081e1bd9da7982d9dc3b5da08c6f064ff215db2c03df353199dab97590b07",
+            "indel_roc.tsv.gz": "0fa5d15a009ca05a8543c7184e1f7db58cbc449da4ce152aa6d2e3b01044fcf0"
+          },
+          "complexity_exclusions": 0
+        }
+      },
+      "4.2.1": {
+        "preparation": {
+          "manifest_sha256": "0ce7c1b9485eee5710f5331d855c225f1b6f45e8f43aecef0e595f1fb75ca0d4",
+          "mask_sizes_bp": {
+            "all": 2503728811,
+            "all-difficult": 141622268,
+            "all-complement": 2362106543,
+            "shared": 2232199907,
+            "shared-difficult": 54797937,
+            "shared-complement": 2177401970
+          },
+          "sample_labels": {
+            "query": "AWS_HG005_40x_hg38",
+            "3.3.2": "HG005",
+            "4.2.1": "HG005"
+          },
+          "prepared_sha256": {
+            "work/HG005/4.2.1/shared-difficult.bed": "0be1dba53de6084c18a04ac790ece7b1c8151064ea3fe648e75f0693a8e54d21",
+            "work/HG005/4.2.1/shared.bed": "542339ab4aca64490601a1a5a0ea5461a5800f0a247800e8127bd1e7a882b986",
+            "work/HG005/4.2.1/all-difficult.bed": "1edec9e63b3a9546225f1fcc82e113590208bf24e0964d7957f596bd0b5f6b86",
+            "work/HG005/4.2.1/all-complement.bed": "8eace892a5aa471d9b45a32e2875c1cb32808a25a54e08a0ca99e1832ee95fd3",
+            "work/HG005/4.2.1/shared-complement.bed": "7eb231b28be6d509443c7331072b85e84c5893cd3cd9a919e10c7dbd5128cfb9",
+            "work/HG005/4.2.1/all.bed": "24141b618d3b33c1595e73c25e7958673a190482534bd28d0122af1f61758195",
+            "HG005/HG005.vcf.gz.tbi": "cc3f9dfc7f3db8c5fa5bcea6318668751467dc244270fe40f20b2d6c572452cb"
+          }
+        },
+        "all": {
+          "metrics": {
+            "snp": {
+              "TPBaseline": 3269777.0,
+              "TPCall": 3269486.0,
+              "FP": 2585.0,
+              "FN": 5819.0,
+              "truth_total": 3275596.0,
+              "query_total": 3272071.0,
+              "precision": 0.9992099804680278,
+              "recall": 0.9982235293973982,
+              "f1": 0.9987165113487064
+            },
+            "indel": {
+              "TPBaseline": 415826.0,
+              "TPCall": 416065.0,
+              "FP": 546.0,
+              "FN": 827.0,
+              "truth_total": 416653.0,
+              "query_total": 416611.0,
+              "precision": 0.9986894249071676,
+              "recall": 0.9980151348964246,
+              "f1": 0.9983521660474414
+            }
+          },
+          "preparation_sha256": "ef1095e20094021c5908b19b1cbf010b45fb53c2236b31c0a2ed0369fb2f0e66",
+          "outputs_sha256": {
+            "snp_roc.tsv.gz": "531131ce7018ffab92ab556ab6d12c0a39da3a3404b334895816c6a821845bc2",
+            "indel_roc.tsv.gz": "2a30d287c2eaa6bc113fa77d71e7470ae53300eaa738b2bd2cc477b5d4dc91a7"
+          },
+          "complexity_exclusions": 0
+        },
+        "shared": {
+          "metrics": {
+            "snp": {
+              "TPBaseline": 2812868.0,
+              "TPCall": 2812836.0,
+              "FP": 380.0,
+              "FN": 558.0,
+              "truth_total": 2813426.0,
+              "query_total": 2813216.0,
+              "precision": 0.999864923276421,
+              "recall": 0.9998016653005979,
+              "f1": 0.9998332932879497
+            },
+            "indel": {
+              "TPBaseline": 350562.0,
+              "TPCall": 350580.0,
+              "FP": 146.0,
+              "FN": 192.0,
+              "truth_total": 350754.0,
+              "query_total": 350726.0,
+              "precision": 0.9995837206252174,
+              "recall": 0.9994526078106023,
+              "f1": 0.9995181599181956
+            }
+          },
+          "preparation_sha256": "ef1095e20094021c5908b19b1cbf010b45fb53c2236b31c0a2ed0369fb2f0e66",
+          "outputs_sha256": {
+            "snp_roc.tsv.gz": "c540aa606ca8e9ce2b21c41af3f287a3e13093c765298a2518f69be1dda5030c",
+            "indel_roc.tsv.gz": "d0d2fb279169091e7c1929bb02b9cb0f48d2967979b26b3caf9183fd3f70b22b"
+          },
+          "complexity_exclusions": 0
+        }
+      }
+    },
+    "HG007": {
+      "3.3.2": {
+        "preparation": {
+          "manifest_sha256": "0ce7c1b9485eee5710f5331d855c225f1b6f45e8f43aecef0e595f1fb75ca0d4",
+          "mask_sizes_bp": {
+            "all": 2344731076,
+            "all-difficult": 62502384,
+            "all-complement": 2282228692,
+            "shared": 2290552572,
+            "shared-difficult": 55964751,
+            "shared-complement": 2234587821
+          },
+          "sample_labels": {
+            "query": "HG007_NA24695_Mother_HiSeq_40x",
+            "3.3.2": "INTEGRATION",
+            "4.2.1": "HG007"
+          },
+          "prepared_sha256": {
+            "work/HG007/3.3.2/shared-difficult.bed": "0c95d18271cefe836e448137c27066191b3da14ac218d6ff4c755c4187a3bed6",
+            "work/HG007/3.3.2/shared.bed": "c49d95e0c8da901893c8f38f356051794328d9821fb19e901dc246cdff0a7164",
+            "work/HG007/3.3.2/all-difficult.bed": "b522d48e1e66d967fe5f71395372542c03ccf873e996cec97eaa07e795ba6315",
+            "work/HG007/3.3.2/all-complement.bed": "84400e4df7bacfdfb3dbbd58385639d7cf182a60577de90a21c6fc374dcc549f",
+            "work/HG007/3.3.2/shared-complement.bed": "f49cc84f3ff02e2a6f55b9446c00f8bd0fd0921258f76a275c5087bb61b3fcf6",
+            "work/HG007/3.3.2/all.bed": "8258f08993aaedec90f204fe20f1ba66b9d606873a1aa8cce958d0d65ccd3700",
+            "HG007/HG007.vcf.gz.tbi": "60a9b39edd5918f6795c888ee9929708ac27b20c59e5560cca9bbb3be329fe80"
+          }
+        },
+        "all": {
+          "metrics": {
+            "snp": {
+              "TPBaseline": 2998871.0,
+              "TPCall": 2998808.0,
+              "FP": 3879.0,
+              "FN": 1168.0,
+              "truth_total": 3000039.0,
+              "query_total": 3002687.0,
+              "precision": 0.9987081570606593,
+              "recall": 0.9996106717279342,
+              "f1": 0.9991592105898004
+            },
+            "indel": {
+              "TPBaseline": 406831.0,
+              "TPCall": 407176.0,
+              "FP": 1179.0,
+              "FN": 721.0,
+              "truth_total": 407552.0,
+              "query_total": 408355.0,
+              "precision": 0.9971128062592597,
+              "recall": 0.9982309005967337,
+              "f1": 0.9976715401649375
+            }
+          },
+          "preparation_sha256": "2710490176503c41ad2bb3334f6a3f0e26ce3a983066ba4f6e7441eff8a89a92",
+          "outputs_sha256": {
+            "snp_roc.tsv.gz": "a0df0c821afe567767c0463355587002a435067a57b38b450770bc31701db2aa",
+            "indel_roc.tsv.gz": "fc8a34537ddbd006d9232e2ebef1560eba3c25440c444f583232690d849d615f"
+          },
+          "complexity_exclusions": 0
+        },
+        "shared": {
+          "metrics": {
+            "snp": {
+              "TPBaseline": 2898498.0,
+              "TPCall": 2898513.0,
+              "FP": 1674.0,
+              "FN": 401.0,
+              "truth_total": 2898899.0,
+              "query_total": 2900187.0,
+              "precision": 0.9994227958404062,
+              "recall": 0.9998616716208464,
+              "f1": 0.9996421855604049
+            },
+            "indel": {
+              "TPBaseline": 342502.0,
+              "TPCall": 342517.0,
+              "FP": 291.0,
+              "FN": 234.0,
+              "truth_total": 342736.0,
+              "query_total": 342808.0,
+              "precision": 0.9991511283283937,
+              "recall": 0.9993172587647635,
+              "f1": 0.9992341866414602
+            }
+          },
+          "preparation_sha256": "2710490176503c41ad2bb3334f6a3f0e26ce3a983066ba4f6e7441eff8a89a92",
+          "outputs_sha256": {
+            "snp_roc.tsv.gz": "ed002790e88fcc97c29fb1bbc29c5af50adad02914f0bc6796a37f5d5180bd7b",
+            "indel_roc.tsv.gz": "f6b8213aaf7713e77a8e93fae443a0fbe2f6fd2796f11ed30ef20efa986582dc"
+          },
+          "complexity_exclusions": 0
+        }
+      },
+      "4.2.1": {
+        "preparation": {
+          "manifest_sha256": "0ce7c1b9485eee5710f5331d855c225f1b6f45e8f43aecef0e595f1fb75ca0d4",
+          "mask_sizes_bp": {
+            "all": 2517124728,
+            "all-difficult": 142165287,
+            "all-complement": 2374959441,
+            "shared": 2290552572,
+            "shared-difficult": 55964751,
+            "shared-complement": 2234587821
+          },
+          "sample_labels": {
+            "query": "HG007_NA24695_Mother_HiSeq_40x",
+            "3.3.2": "INTEGRATION",
+            "4.2.1": "HG007"
+          },
+          "prepared_sha256": {
+            "work/HG007/4.2.1/shared-difficult.bed": "0c95d18271cefe836e448137c27066191b3da14ac218d6ff4c755c4187a3bed6",
+            "work/HG007/4.2.1/shared.bed": "c49d95e0c8da901893c8f38f356051794328d9821fb19e901dc246cdff0a7164",
+            "work/HG007/4.2.1/all-difficult.bed": "4843193c44376fd298636c8efa4d0a2673134bdc22c8f4d2c1ca6b8b3cf79437",
+            "work/HG007/4.2.1/all-complement.bed": "4f886c5157e87a851852a3b39edb2a571effc0987390713db4f5c83e7fb41aba",
+            "work/HG007/4.2.1/shared-complement.bed": "f49cc84f3ff02e2a6f55b9446c00f8bd0fd0921258f76a275c5087bb61b3fcf6",
+            "work/HG007/4.2.1/all.bed": "e8dcb609c8697c723b99daa14e7bf1d75d2c34eafa4d166c38d918a37013d4e9",
+            "HG007/HG007.vcf.gz.tbi": "60a9b39edd5918f6795c888ee9929708ac27b20c59e5560cca9bbb3be329fe80"
+          }
+        },
+        "all": {
+          "metrics": {
+            "snp": {
+              "TPBaseline": 3277534.0,
+              "TPCall": 3277163.0,
+              "FP": 2120.0,
+              "FN": 6911.0,
+              "truth_total": 3284445.0,
+              "query_total": 3279283.0,
+              "precision": 0.9993535172170258,
+              "recall": 0.9978958393274967,
+              "f1": 0.9986241463344683
+            },
+            "indel": {
+              "TPBaseline": 429008.0,
+              "TPCall": 429287.0,
+              "FP": 618.0,
+              "FN": 1166.0,
+              "truth_total": 430174.0,
+              "query_total": 429905.0,
+              "precision": 0.9985624731045231,
+              "recall": 0.9972894689125795,
+              "f1": 0.9979255650316252
+            }
+          },
+          "preparation_sha256": "5312deeb15f7e3c6b339c8746ef90aa69092fce87e6f35bd1cd0420a7ac0128f",
+          "outputs_sha256": {
+            "snp_roc.tsv.gz": "4e5f618d0f2ec4f4b4168454ea005c624896f00fe2651384409500e3d1addd39",
+            "indel_roc.tsv.gz": "aa7d88b5f76aee5a68845a1eece4d3ae1f314e41dce6fd912234e04d2e7f5625"
+          },
+          "complexity_exclusions": 0
+        },
+        "shared": {
+          "metrics": {
+            "snp": {
+              "TPBaseline": 2900048.0,
+              "TPCall": 2900022.0,
+              "FP": 165.0,
+              "FN": 568.0,
+              "truth_total": 2900616.0,
+              "query_total": 2900187.0,
+              "precision": 0.9999431071168859,
+              "recall": 0.9998041795260041,
+              "f1": 0.9998736384956163
+            },
+            "indel": {
+              "TPBaseline": 342630.0,
+              "TPCall": 342642.0,
+              "FP": 166.0,
+              "FN": 277.0,
+              "truth_total": 342907.0,
+              "query_total": 342808.0,
+              "precision": 0.9995157639261627,
+              "recall": 0.9991922008008002,
+              "f1": 0.9993539561732881
+            }
+          },
+          "preparation_sha256": "5312deeb15f7e3c6b339c8746ef90aa69092fce87e6f35bd1cd0420a7ac0128f",
+          "outputs_sha256": {
+            "snp_roc.tsv.gz": "f9a02fc65dd9f0299b011623c017591fb7573b2c22d8eef5950f4d1938879e8d",
+            "indel_roc.tsv.gz": "2215e98d9eb7e3656dd435930443fdf0b1fb945db7d6ce5f07990cd79191f17a"
+          },
+          "complexity_exclusions": 0
+        }
+      }
+    }
+  }
+}

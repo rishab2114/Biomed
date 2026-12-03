@@ -1,0 +1,441 @@
+{
+  "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils",
+  "fetched_utc": "2026-12-01T16:03:48.314185+00:00",
+  "previous_total": 12000,
+  "previous_catalog_sha256": "d1769b1a0c522cac2eff50434840eb12319a7d9d27b65aa3947ad69098749c6f",
+  "new": 50000,
+  "total": 62000,
+  "catalog_sha256": "45a75ca34d30c8f35ba66705ac64cd9057c53e434b0dc088f07ae64913692130",
+  "frames": {
+    "Human genome sequencing": {
+      "query": "(\"whole genome sequencing\"[Title/Abstract] OR \"genome sequencing\"[Title/Abstract] OR \"genomic sequencing\"[Title/Abstract]) AND (Humans[MeSH Terms] OR human[Title/Abstract]) AND (\"2000/01/01\"[Date - Publication] : \"2026/11/30\"[Date - Publication])",
+      "pages": [
+        {
+          "retstart": 0,
+          "sha256": "629f941685079155da2d8d324d8b5ba54aa2afd40839046aa407638ba4a9d292",
+          "returned": 1400
+        },
+        {
+          "retstart": 1400,
+          "sha256": "feed6ad712e1117ce99149df95a38988d976568d4b7dad05481d631e91ee47e2",
+          "returned": 1400
+        },
+        {
+          "retstart": 2800,
+          "sha256": "d0ef4361a38c1045bc4cb546506345b8346a6eeedb163be4fece67ed38a42a1c",
+          "returned": 1400
+        },
+        {
+          "retstart": 4200,
+          "sha256": "6347dd4d713f86f4bd7c03b7be98d8a32adcf1c02c66e48f10635a5527d43193",
+          "returned": 1400
+        },
+        {
+          "retstart": 5600,
+          "sha256": "ced4f9c49900d105c22afdbb9f066b5810d4161acb26030fb336481c8dab4fa8",
+          "returned": 1400
+        },
+        {
+          "retstart": 7000,
+          "sha256": "afff4a7e1d145b724c80214853d78b70ab5a8071580b760710a1bdc875ef8a47",
+          "returned": 1400
+        },
+        {
+          "retstart": 8400,
+          "sha256": "b3700d948b5dba0b658559758d75fc1b07aeb50c5907bf9b660124865e66cd23",
+          "returned": 1400
+        }
+      ],
+      "hit_count": 35959,
+      "quota": 5000,
+      "accepted": 4983,
+      "excluded_ahead_of_issue_year_cutoff": 17
+    },
+    "Human genetic variation": {
+      "query": "(\"genetic variation\"[Title/Abstract] OR \"structural variation\"[Title/Abstract] OR \"genome-wide association\"[Title/Abstract] OR \"variant calling\"[Title/Abstract]) AND (Humans[MeSH Terms] OR human[Title/Abstract]) AND (\"2000/01/01\"[Date - Publication] : \"2026/11/30\"[Date - Publication])",
+      "pages": [
+        {
+          "retstart": 0,
+          "sha256": "0d5ec726ff7682df9e96b974080dc99cf6c308b187b98c7d597aa4f1bc7b8931",
+          "returned": 1400
+        },
+        {
+          "retstart": 1400,
+          "sha256": "45a6c8af4efbd87a58f909766cba11a3d452dc4150e14484ae21ba905b05e5f4",
+          "returned": 1400
+        },
+        {
+          "retstart": 2800,
+          "sha256": "ccee9206ce0955d3ab7b8e60f5fd6514d794a56378084ef943e822e4747c7534",
+          "returned": 1400
+        },
+        {
+          "retstart": 4200,
+          "sha256": "3fe4a33f1f1a673e0c20cea4f5e491e6e5aed3da1d4ad8cb28eb81e57241d884",
+          "returned": 1400
+        },
+        {
+          "retstart": 5600,
+          "sha256": "465742107f0a41593fb299cccc6716396a5cf6274ef908acd621d1bcffcb5fd2",
+          "returned": 1400
+        },
+        {
+          "retstart": 7000,
+          "sha256": "b71d67f92221d67fc0dea3db04a73202b63530f54fda44e6ef18c9ae0724868a",
+          "returned": 1400
+        }
+      ],
+      "hit_count": 65460,
+      "quota": 5000,
+      "accepted": 4989,
+      "excluded_ahead_of_issue_year_cutoff": 11
+    },
+    "Human sequencing analysis": {
+      "query": "(\"genome assembly\"[Title/Abstract] OR \"read alignment\"[Title/Abstract] OR \"long-read sequencing\"[Title/Abstract] OR \"next generation sequencing\"[Title/Abstract]) AND (Humans[MeSH Terms] OR human[Title/Abstract]) AND (\"2000/01/01\"[Date - Publication] : \"2026/11/30\"[Date - Publication])",
+      "pages": [
+        {
+          "retstart": 0,
+          "sha256": "201f7e6479b8cd52c8b017c0c334b6757f6c5470f1c590620b498e2bce2e37eb",
+          "returned": 1400
+        },
+        {
+          "retstart": 1400,
+          "sha256": "5952fe2fcd0575f4647d4d271913dbaf8c528db774473daad0e34bc59a3701af",
+          "returned": 1400
+        },
+        {
+          "retstart": 2800,
+          "sha256": "cb449d322c9f7865c1fd97063b68ed52b83bbbfadb0bdae5e9e8fa055924e123",
+          "returned": 1400
+        },
+        {
+          "retstart": 4200,
+          "sha256": "a187f43ddee059dd6a6d6b92f6a1a315f9f6a94a8d19b246cd3a0f043fa5dd32",
+          "returned": 1400
+        },
+        {
+          "retstart": 5600,
+          "sha256": "87a74ee1465a85778e7dcc45aeb84a3f4f5b5aa061f438c4d6659ccb8424840f",
+          "returned": 1400
+        },
+        {
+          "retstart": 7000,
+          "sha256": "6e5595a314a66a10161cdd8cf994e3c55726db2e7abf0edb4bc35da741190486",
+          "returned": 1400
+        }
+      ],
+      "hit_count": 54989,
+      "quota": 5000,
+      "accepted": 4974,
+      "excluded_ahead_of_issue_year_cutoff": 26
+    },
+    "Clinical genetics and rare disease": {
+      "query": "(\"rare disease\"[Title/Abstract] OR \"clinical genetics\"[Title/Abstract] OR \"Mendelian disease\"[Title/Abstract] OR \"genetic diagnosis\"[Title/Abstract]) AND (Humans[MeSH Terms] OR human[Title/Abstract]) AND (\"2000/01/01\"[Date - Publication] : \"2026/11/30\"[Date - Publication])",
+      "pages": [
+        {
+          "retstart": 0,
+          "sha256": "eeee3e68df61fb2418044eea8d23e0401887283f7b67861665c9a6cf8ff9dd90",
+          "returned": 1400
+        },
+        {
+          "retstart": 1400,
+          "sha256": "ebf98667553e351a2a598cff16354cf6aa4bcf22d910e96c16c72a49e9e2445c",
+          "returned": 1400
+        },
+        {
+          "retstart": 2800,
+          "sha256": "4b5dcf05922295c34f965f8b7ceb2d6a7070706e334028dbe3413ccdc7bdd24b",
+          "returned": 1400
+        },
+        {
+          "retstart": 4200,
+          "sha256": "7fea75b7f625e2d5e1c27fb057a2f07eb2f4b86193753e6464b2768626b672b1",
+          "returned": 1400
+        },
+        {
+          "retstart": 5600,
+          "sha256": "c174990fc0499de70a590475aab2b0844d49bc11435035f89eccd70a86449aba",
+          "returned": 1400
+        },
+        {
+          "retstart": 7000,
+          "sha256": "b61b656f480bc7c110361aaaeee252e939175fcc55581bd21abddc9fe937ebcc",
+          "returned": 1400
+        }
+      ],
+      "hit_count": 32876,
+      "quota": 5000,
+      "accepted": 4994,
+      "excluded_ahead_of_issue_year_cutoff": 6
+    },
+    "Analytical chemistry and measurement": {
+      "query": "(\"mass spectrometry\"[Title/Abstract] OR \"chromatography\"[Title/Abstract] OR \"analytical chemistry\"[Title/Abstract]) AND (\"2000/01/01\"[Date - Publication] : \"2026/11/30\"[Date - Publication])",
+      "pages": [
+        {
+          "retstart": 0,
+          "sha256": "abdeab7d9d95ad8b124d51a66b708e2d2e087d85e3f52a32611147cf098139cd",
+          "returned": 1400
+        },
+        {
+          "retstart": 1400,
+          "sha256": "5a123e7fea43b4daf00cd451b47ad0bdb75d57dd2e30e8ee4f15faca63ca0248",
+          "returned": 1400
+        },
+        {
+          "retstart": 2800,
+          "sha256": "6cb1b3306e660d210a41c606a712b732f94e0e1ba8fc28d9f09b5f42f5267e5d",
+          "returned": 1400
+        },
+        {
+          "retstart": 4200,
+          "sha256": "237fd03a4be7427d7f0529e2760b7346a4dbd7a7524c22b73f1f0ed6b2a2fe91",
+          "returned": 1400
+        },
+        {
+          "retstart": 5600,
+          "sha256": "63b3d2088489b762627672c4923ca646f159b8139309b96f0a2aea243816aa09",
+          "returned": 1400
+        },
+        {
+          "retstart": 7000,
+          "sha256": "6a4ebde8adc182a85fec0d3692967140a247d9539b5d916500af3cd7c3f73678",
+          "returned": 1400
+        },
+        {
+          "retstart": 8400,
+          "sha256": "e7561f8a6a8c790f26e42e501dd725bbffe5e9b02951ba6d25eec87d532f36da",
+          "returned": 1400
+        }
+      ],
+      "hit_count": 524513,
+      "quota": 5000,
+      "accepted": 4815,
+      "excluded_ahead_of_issue_year_cutoff": 185
+    },
+    "Reference materials and metrology": {
+      "query": "(\"reference material\"[Title/Abstract] OR \"measurement uncertainty\"[Title/Abstract] OR \"method comparison\"[Title/Abstract] OR \"interlaboratory\"[Title/Abstract] OR \"quality control\"[Title/Abstract]) AND (\"2000/01/01\"[Date - Publication] : \"2026/11/30\"[Date - Publication])",
+      "pages": [
+        {
+          "retstart": 0,
+          "sha256": "e028bae5d90b1e59fc809989c5cca5f548aa44f724301fb7e58da0f18bef2fcd",
+          "returned": 1400
+        },
+        {
+          "retstart": 1400,
+          "sha256": "b034cf7b01fbc532b8546d61f26e9aa12d9e4a383b02f2f7a565e567f8ecb579",
+          "returned": 1400
+        },
+        {
+          "retstart": 2800,
+          "sha256": "a0a4c674c84d3d997bd2a226d703aab930e46578e6f172875e1ddded606d3539",
+          "returned": 1400
+        },
+        {
+          "retstart": 4200,
+          "sha256": "81b78017ed5c5b6a9ffa4dbab38a0b9dc337fd9ebd3215e777d42debd3a8eebd",
+          "returned": 1400
+        },
+        {
+          "retstart": 5600,
+          "sha256": "294f680ad86f55931fa1210b57388281c45175eb5c289e6774dba91e995333a7",
+          "returned": 1400
+        },
+        {
+          "retstart": 7000,
+          "sha256": "c59328179306f8015644c7dbee487dcaf0a65969f75828e7487c8c8ea89e910b",
+          "returned": 1400
+        }
+      ],
+      "hit_count": 86840,
+      "quota": 5000,
+      "accepted": 4821,
+      "excluded_ahead_of_issue_year_cutoff": 179
+    },
+    "Scientific retrieval and evidence synthesis": {
+      "query": "(\"literature search\"[Title/Abstract] OR \"systematic review\"[Title/Abstract] OR \"information retrieval\"[Title/Abstract] OR \"evidence synthesis\"[Title/Abstract]) AND (\"2000/01/01\"[Date - Publication] : \"2026/11/30\"[Date - Publication])",
+      "pages": [
+        {
+          "retstart": 0,
+          "sha256": "57ff5287fa1589d99cb9031f25a51da39f73a87eb2c36641d7b25fb9cf56e27a",
+          "returned": 1400
+        },
+        {
+          "retstart": 1400,
+          "sha256": "6db09233f31fa4491aeaf89ca650ff1ccca843aff43e4bbfadfb82bcfde2896f",
+          "returned": 1400
+        },
+        {
+          "retstart": 2800,
+          "sha256": "85d8484c8c389cd1265aa142b89c5b2e336331c7f56a29a54a97898538a6837f",
+          "returned": 1400
+        },
+        {
+          "retstart": 4200,
+          "sha256": "195aad9580682e76cfa07185c8eb29ec8aadf5a5d6b50a729571bb9622c6dd7e",
+          "returned": 1400
+        },
+        {
+          "retstart": 5600,
+          "sha256": "4db8d3cafc097b5b3c49908fca6e4b1c5ffdf1114953e8b0d0f4b653a0a11b1e",
+          "returned": 1400
+        },
+        {
+          "retstart": 7000,
+          "sha256": "57afa0118850060373bd28cc7c37670ead86dd6ae342564cb5cb928eab0743b7",
+          "returned": 1400
+        },
+        {
+          "retstart": 8400,
+          "sha256": "e89f438b4a2f1e4464127ce5840e5845ddc7cf8a8fdc30f709f7f03a9df064bb",
+          "returned": 1400
+        }
+      ],
+      "hit_count": 500820,
+      "quota": 5000,
+      "accepted": 4940,
+      "excluded_ahead_of_issue_year_cutoff": 60
+    },
+    "Biomedical machine learning": {
+      "query": "(\"deep learning\"[Title/Abstract] OR \"machine learning\"[Title/Abstract] OR \"knowledge graph\"[Title/Abstract]) AND (\"2000/01/01\"[Date - Publication] : \"2026/11/30\"[Date - Publication])",
+      "pages": [
+        {
+          "retstart": 0,
+          "sha256": "ce8e2f2afacc1f8b0af16389d2e78f949a2d5cf49e875c6c872df7a2ebe3e125",
+          "returned": 1400
+        },
+        {
+          "retstart": 1400,
+          "sha256": "55f80b39e534aac616ae4b70dfe621e6f84cf7caa7598ce11899ec64dc8bd6d1",
+          "returned": 1400
+        },
+        {
+          "retstart": 2800,
+          "sha256": "feda774aec93acb53808048880c7165ea4453dba412360590affb66c6a4c6336",
+          "returned": 1400
+        },
+        {
+          "retstart": 4200,
+          "sha256": "efb51ebe86047bef488e7fbb170f2d2b0cbee9e616c16015dad50ef26aaba850",
+          "returned": 1400
+        },
+        {
+          "retstart": 5600,
+          "sha256": "d65411f19f9f04a554103c4e6ad4f056baeb62e8d89c644016ea337ccad5d22f",
+          "returned": 1400
+        },
+        {
+          "retstart": 7000,
+          "sha256": "9fad3a979c10379b3b49dbe197a2307cf34b048276bdc0153c8051e27ff52310",
+          "returned": 1400
+        }
+      ],
+      "hit_count": 320610,
+      "quota": 5000,
+      "accepted": 4889,
+      "excluded_ahead_of_issue_year_cutoff": 111
+    },
+    "Benchmark evaluation and reproducibility": {
+      "query": "(\"reproducibility\"[Title/Abstract] OR \"benchmarking\"[Title/Abstract] OR \"external validation\"[Title/Abstract] OR \"diagnostic accuracy\"[Title/Abstract]) AND (\"2000/01/01\"[Date - Publication] : \"2026/11/30\"[Date - Publication])",
+      "pages": [
+        {
+          "retstart": 0,
+          "sha256": "a99b39774b36d7c9210ec6aa630cca9378a0f256f6d5cb26615231b326ce120b",
+          "returned": 1400
+        },
+        {
+          "retstart": 1400,
+          "sha256": "5be61020071d5a40f2c20c6435fd9e2e3afd3baf27cd4013e3f0700f42477bcb",
+          "returned": 1400
+        },
+        {
+          "retstart": 2800,
+          "sha256": "0dfa81c957cd6a0b20a1414710df89647b644e606adb8660a5dd6d0171fac9c3",
+          "returned": 1400
+        },
+        {
+          "retstart": 4200,
+          "sha256": "533507ccbef32fe680964fe8705a8468df1371ed2d52049a1fcafa47c7685f2b",
+          "returned": 1400
+        },
+        {
+          "retstart": 5600,
+          "sha256": "51d7fdcbb23d7d36545ba441dce7f1e24252e232a3b45eac3e6abab1a456b4c5",
+          "returned": 1400
+        },
+        {
+          "retstart": 7000,
+          "sha256": "32fa9fc6065d4e5f5f947a87432be37841538fc5f30874143cebb2c571a0a1c4",
+          "returned": 1400
+        },
+        {
+          "retstart": 8400,
+          "sha256": "a2917988c08e2aa63d36ec47778dccd1b079f54a14f14e2b5e389dd721c13465",
+          "returned": 1400
+        }
+      ],
+      "hit_count": 254404,
+      "quota": 5000,
+      "accepted": 4910,
+      "excluded_ahead_of_issue_year_cutoff": 90
+    },
+    "Statistical methods and study design": {
+      "query": "(\"sensitivity analysis\"[Title/Abstract] OR \"experimental design\"[Title/Abstract] OR \"simulation study\"[Title/Abstract] OR \"uncertainty quantification\"[Title/Abstract]) AND (\"2000/01/01\"[Date - Publication] : \"2026/11/30\"[Date - Publication])",
+      "pages": [
+        {
+          "retstart": 0,
+          "sha256": "51160d791ca25e291d69b803ca59074d903c6ab710ee6d37a0d8e3707976b946",
+          "returned": 1400
+        },
+        {
+          "retstart": 1400,
+          "sha256": "cdca0633c41a6b9cfe24ce9ee14ce8925a3d2485bec575e4982b686c4a5fffb6",
+          "returned": 1400
+        },
+        {
+          "retstart": 2800,
+          "sha256": "17527ebb95a56ce5e504e9ccdd0c0cdc163f887c44aa58221f3cc93a8003d7c7",
+          "returned": 1400
+        },
+        {
+          "retstart": 4200,
+          "sha256": "323644b2f018e4fb083a936a0c4d45e0770a5a62f0bd0ed8aa5d4094f21e61a5",
+          "returned": 1400
+        },
+        {
+          "retstart": 5600,
+          "sha256": "a0ec5245b89d408cd8da0da4bc4a7849199cda0db6896d3b9c35bc9ee2fc8fa9",
+          "returned": 1400
+        },
+        {
+          "retstart": 7000,
+          "sha256": "67fb8c4f36f34afd006b8e4f8f9bba7486249050b5a3dd2bbbb86045a0f353a6",
+          "returned": 1400
+        }
+      ],
+      "hit_count": 128192,
+      "quota": 5000,
+      "accepted": 4899,
+      "excluded_ahead_of_issue_year_cutoff": 101
+    },
+    "Human sequencing and benchmark methods": {
+      "query": "(\"human genome reference\"[Title/Abstract] OR \"genome in a bottle\"[Title/Abstract] OR \"human whole genome\"[Title/Abstract] OR \"human genome assembly\"[Title/Abstract] OR \"sequencing accuracy\"[Title/Abstract] OR \"variant detection\"[Title/Abstract]) AND (Humans[MeSH Terms] OR human[Title/Abstract]) AND (\"2000/01/01\"[Date - Publication] : \"2026/11/30\"[Date - Publication])",
+      "pages": [
+        {
+          "retstart": 0,
+          "sha256": "5aa2684a32f1365b5456bd25ac121f43e450f0ba027f27343c71dc5eeb307746",
+          "returned": 1400
+        },
+        {
+          "retstart": 1400,
+          "sha256": "d1f3ca7e0e4ccec9e175bcc9d43be76341fe075f99e4bab1d2b88081549c64bf",
+          "returned": 305
+        }
+      ],
+      "hit_count": 1705,
+      "quota": 786,
+      "accepted": 786
+    }
+  },
+  "format": "bibliographic metadata JSON Lines",
+  "selection": "PubMed title/abstract queries and metadata. Open-access status and individual topical fit not adjudicated."
+}

@@ -1,0 +1,20 @@
+{
+  "target": 10000,
+  "scope": "Peer-reviewed or PubMed-indexed open full-text articles about human genomics and related human sequencing analysis; early publication or metadata variants may exist.",
+  "retrieval": "Europe PMC search results, then batched PMC EFetch JATS XML; prior citation-benchmark XML preserved by checksum.",
+  "queries": {
+    "variant_analysis": "(TITLE_ABS:human OR TITLE_ABS:germline OR TITLE_ABS:biobank) AND (TITLE_ABS:\"variant calling\" OR TITLE_ABS:\"structural variants\" OR TITLE_ABS:\"genetic variants\" OR TITLE_ABS:genotyping) AND OPEN_ACCESS:Y AND HAS_FT:Y AND SRC:MED AND FIRST_PDATE:[2000-01-01 TO 2026-12-03] AND NOT (TITLE:viral OR TITLE:virus OR TITLE:bacterial OR TITLE:microbial OR TITLE:metagenom* OR TITLE:vaccine OR TITLE:crispr OR TITLE:pathogen*)",
+    "population_genomics": "(TITLE_ABS:human OR TITLE_ABS:patients OR TITLE_ABS:biobank) AND (TITLE_ABS:\"genotype imputation\" OR TITLE_ABS:\"population genetics\" OR TITLE_ABS:\"linkage disequilibrium\" OR TITLE_ABS:\"genetic ancestry\") AND OPEN_ACCESS:Y AND HAS_FT:Y AND SRC:MED AND FIRST_PDATE:[2000-01-01 TO 2026-12-03] AND NOT (TITLE:viral OR TITLE:virus OR TITLE:bacterial OR TITLE:microbial OR TITLE:metagenom* OR TITLE:vaccine OR TITLE:crispr OR TITLE:pathogen*)",
+    "association_statistics": "(TITLE_ABS:human OR TITLE_ABS:participants OR TITLE_ABS:patients OR TITLE_ABS:biobank) AND (TITLE_ABS:GWAS OR TITLE_ABS:\"genome-wide association study\" OR TITLE_ABS:\"polygenic score\") AND OPEN_ACCESS:Y AND HAS_FT:Y AND SRC:MED AND FIRST_PDATE:[2000-01-01 TO 2026-12-03] AND NOT (TITLE:viral OR TITLE:virus OR TITLE:bacterial OR TITLE:microbial OR TITLE:metagenom* OR TITLE:vaccine OR TITLE:crispr OR TITLE:pathogen*)",
+    "sequencing_measurement": "(TITLE_ABS:human OR TITLE_ABS:patients OR TITLE_ABS:participants) AND (TITLE_ABS:\"whole genome sequencing\" OR TITLE_ABS:\"whole exome sequencing\" OR TITLE_ABS:\"human reference genome\" OR TITLE_ABS:\"long read sequencing\") AND OPEN_ACCESS:Y AND HAS_FT:Y AND SRC:MED AND FIRST_PDATE:[2000-01-01 TO 2026-12-03] AND NOT (TITLE:viral OR TITLE:virus OR TITLE:bacterial OR TITLE:microbial OR TITLE:metagenom* OR TITLE:vaccine OR TITLE:crispr OR TITLE:pathogen*)",
+    "reference_cohorts": "(TITLE_ABS:patients OR TITLE_ABS:human OR TITLE_ABS:participants) AND (TITLE_ABS:\"exome sequencing\" OR TITLE_ABS:\"genome sequencing\" OR TITLE_ABS:genotyping) AND (TITLE_ABS:cohort OR TITLE_ABS:\"reference panel\" OR TITLE_ABS:benchmark*) AND OPEN_ACCESS:Y AND HAS_FT:Y AND SRC:MED AND FIRST_PDATE:[2000-01-01 TO 2026-12-03] AND NOT (TITLE:viral OR TITLE:virus OR TITLE:bacterial OR TITLE:microbial OR TITLE:metagenom* OR TITLE:vaccine OR TITLE:crispr OR TITLE:pathogen*)"
+  },
+  "validation": [
+    "PMCID matches requested source",
+    "Human-focused article title/abstract screening for additions",
+    "At least one eligible Methods, Results or Discussion paragraph",
+    "Deduplicate normalized title, DOI, PMID and PMCID",
+    "SHA-256 for every article XML"
+  ],
+  "benchmark_scope": "The legacy citation judgments and benchmark scores still refer to the frozen 145-paper cohort."
+}

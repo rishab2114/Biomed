@@ -1,0 +1,11 @@
+{
+  "scope": "Bounds only from previously recorded aggregate counts. No paired agreement outcomes.",
+  "intersection_of_correct_support_predictions": [
+    0,
+    35
+  ],
+  "intersection_of_false_support_predictions": [
+    0,
+    7
+  ]
+}

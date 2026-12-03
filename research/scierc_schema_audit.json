@@ -1,0 +1,84 @@
+{
+  "source": "https://nlp.cs.washington.edu/sciIE/data/sciERC_processed.tar.gz",
+  "splits": {
+    "train": {
+      "source_member": "processed_data/json/train.json",
+      "sha256": "04970819bd215fce8c60b3a64fccca15388b49eab2010bdc5f6d322b463568c3",
+      "documents": 350,
+      "entity_mentions": {
+        "Material": 542,
+        "OtherScientificTerm": 1536,
+        "Generic": 950,
+        "Method": 1445,
+        "Task": 894,
+        "Metric": 231
+      },
+      "relation_annotations": {
+        "CONJUNCTION": 400,
+        "FEATURE-OF": 173,
+        "HYPONYM-OF": 298,
+        "USED-FOR": 1690,
+        "PART-OF": 179,
+        "COMPARE": 166,
+        "EVALUATE-FOR": 313
+      },
+      "coreference_clusters": 720
+    },
+    "test": {
+      "source_member": "processed_data/json/test.json",
+      "sha256": "7424da64e6214a90e39b09e47a74b3ded57dde86b4a7f848b3625d2c8ecdfbe1",
+      "documents": 100,
+      "entity_mentions": {
+        "Task": 263,
+        "OtherScientificTerm": 522,
+        "Material": 158,
+        "Generic": 241,
+        "Method": 430,
+        "Metric": 71
+      },
+      "relation_annotations": {
+        "PART-OF": 63,
+        "USED-FOR": 533,
+        "HYPONYM-OF": 67,
+        "CONJUNCTION": 123,
+        "FEATURE-OF": 59,
+        "EVALUATE-FOR": 91,
+        "COMPARE": 38
+      },
+      "coreference_clusters": 195
+    },
+    "dev": {
+      "source_member": "processed_data/json/dev.json",
+      "sha256": "61f21b224129e580a654b036ee6fffeeb1a0311f1009a38ea931c13612db040e",
+      "documents": 50,
+      "entity_mentions": {
+        "Generic": 147,
+        "Task": 127,
+        "Material": 71,
+        "OtherScientificTerm": 212,
+        "Method": 216,
+        "Metric": 38
+      },
+      "relation_annotations": {
+        "USED-FOR": 214,
+        "FEATURE-OF": 32,
+        "CONJUNCTION": 59,
+        "HYPONYM-OF": 44,
+        "PART-OF": 27,
+        "EVALUATE-FOR": 50,
+        "COMPARE": 29
+      },
+      "coreference_clusters": 100
+    }
+  },
+  "predicate_review_mapping": {
+    "USED-FOR": "Candidate method-to-use or resource-to-task relation. Review direction and intended use.",
+    "EVALUATE-FOR": "Candidate evaluation relation. Require a run, comparator, scope and outcome for a measured claim.",
+    "COMPARE": "Candidate comparison. Separate design, outcome and evidence polarity.",
+    "HYPONYM-OF": "Broader/narrower concept navigation, not interchangeability.",
+    "PART-OF": "Structural containment. Distinguish a document part from an experimental input.",
+    "FEATURE-OF": "Attribute attribution. Keep qualifiers and source passages.",
+    "CONJUNCTION": "Linked mention without a specific scientific claim."
+  },
+  "scope": "Schema inventory and mapping candidates. No entity or relation model evaluation was run."
+}

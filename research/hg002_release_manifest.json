@@ -1,0 +1,65 @@
+{
+  "status": "Inputs locked before scoring.",
+  "sample": "HG002",
+  "query_sample_label": "PrecisionFDA_v2_HG002_hg38",
+  "truth_sample_label": "HG002",
+  "reference": "GRCh38 chr1\u2013chr22, NCBI GCA_000001405.15 no-ALT scoring FASTA",
+  "query": "Illumina 35\u00d7 DRAGEN 4.2.4, published hard-filtered callset",
+  "comparator": "RTG Tools 3.12.1 vcfeval, direct invocation; index regenerated from verified FASTA",
+  "score_policy": "Genotype-aware, RTG default filter policy, QUAL ordering and last ROC row. For both releases, restrict records read and evaluated to the same BED for each comparison. This bounded input rule prevents non-overlapping draft REF conflicts from entering a run. Score both releases on one common unmasked FASTA and verify every query and older truth REF allele and every draft truth REF allele overlapping the released autosomal assessment mask.",
+  "files": {
+    "query.vcf.gz": {
+      "url": "https://zenodo.org/api/records/8350256/files/HG002_35x.hard-filtered.vcf.gz/content",
+      "sha256": "ca709e24e99531494a10b225a057fa4ad172957367e84c6869ac457d5b1bb93f",
+      "published_md5": "388f58faa52a8811fe19b06533d2c3d5"
+    },
+    "old.vcf.gz": {
+      "url": "https://giab.s3.amazonaws.com/release/AshkenazimTrio/HG002_NA24385_son/NISTv4.2.1/GRCh38/HG002_GRCh38_1_22_v4.2.1_benchmark.vcf.gz",
+      "sha256": "adb4d4a50048aa13353a06b84fcfcbca09a5d17525efaa4cea44f8822e81175c"
+    },
+    "old.vcf.gz.tbi": {
+      "url": "https://giab.s3.amazonaws.com/release/AshkenazimTrio/HG002_NA24385_son/NISTv4.2.1/GRCh38/HG002_GRCh38_1_22_v4.2.1_benchmark.vcf.gz.tbi",
+      "sha256": "23162712553413b10f88916c28bd1238deb703a7237be2910440773beea71894"
+    },
+    "4.2.1.bed": {
+      "url": "https://giab.s3.amazonaws.com/release/AshkenazimTrio/HG002_NA24385_son/NISTv4.2.1/GRCh38/HG002_GRCh38_1_22_v4.2.1_benchmark_noinconsistent.bed",
+      "sha256": "fba9a57c36ec88e5d14ea3e259c8866c7935f4998d3ec0fa2d6c3962da5b5575"
+    },
+    "draft.vcf.gz": {
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/AshkenazimTrio/HG002_NA24385_son/v5.0q/HG002_GRCh38_v5.0q_smvar.vcf.gz",
+      "sha256": "c7f9d7a4781f1f0a8a42ec54b051d6b95db1935c5e12318bae219740f9c50dc8",
+      "published_md5": "c71acc71069bf7cd7f51eb8fb0c1a1ab"
+    },
+    "draft.vcf.gz.tbi": {
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/AshkenazimTrio/HG002_NA24385_son/v5.0q/HG002_GRCh38_v5.0q_smvar.vcf.gz.tbi",
+      "sha256": "4d77f6eb74eebf676572c70d13a0b353e3e8c81468f250739c91ad1343102eb2",
+      "published_md5": "58cab2a06e29b74a5bdc190ead079083"
+    },
+    "5.0q.bed": {
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/AshkenazimTrio/HG002_NA24385_son/v5.0q/HG002_GRCh38_v5.0q_smvar.benchmark.bed",
+      "sha256": "ef7d898dd421ea357bb9db915894ab3e5c6c1689e36ccf619befda4bbf1cef5b",
+      "published_md5": "3366858af85875cbb3c579412ffa4c56"
+    },
+    "NIST_HG002_v5.0q_variant-benchmarksets_README.md": {
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/AshkenazimTrio/HG002_NA24385_son/v5.0q/NIST_HG002_v5.0q_variant-benchmarksets_README.md",
+      "sha256": "14d71c9f54a7a9fcf93cb1eabe5298468e8f0bb8f60844345a6f08a53cbfb4b0"
+    }
+  },
+  "phase2_files": {
+    "reference": {
+      "path": "grch38.fa.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/001/405/GCA_000001405.15_GRCh38/seqs_for_alignment_pipelines.ucsc_ids/GCA_000001405.15_GRCh38_no_alt_analysis_set.fna.gz",
+      "sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02"
+    },
+    "difficult": {
+      "path": "difficult.bed.gz",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/genome-stratifications/v3.6/GRCh38@all/Union/GRCh38_alllowmapandsegdupregions.bed.gz",
+      "sha256": "dfcfbbe52e10daa94522087f0e7c4d183da5595379c47845e2c38e594bcb9252"
+    },
+    "comparator": {
+      "path": "rtg-tools.tar.bz2",
+      "url": "https://anaconda.org/bioconda/rtg-tools/3.12.1/download/noarch/rtg-tools-3.12.1-hdfd78af_0.tar.bz2",
+      "sha256": "5742960e4a41ab50d468fbd154ba6a6561b97a019631289ed92e4e21b38f7ad1"
+    }
+  }
+}

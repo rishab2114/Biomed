@@ -1,0 +1,50 @@
+{
+  "compared_records": {
+    "query.vcf.gz": 4789717,
+    "old.vcf.gz": 4048342,
+    "draft.vcf.gz": 5702387
+  },
+  "masked_reference_mismatches": {
+    "query.vcf.gz": {
+      "all_autosomes": 4
+    },
+    "old.vcf.gz": {
+      "all_autosomes": 17,
+      "old": 17
+    },
+    "draft.vcf.gz": {}
+  },
+  "intervals_with_reference_changes": {
+    "old": {
+      "chr9": 12,
+      "chr13": 1
+    },
+    "draft": {},
+    "shared": {}
+  },
+  "inputs": {
+    "release_configuration": {
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/AshkenazimTrio/HG002_NA24385_son/v5.0q/defrabb_files/resources.yml",
+      "sha256": "647cf37376764d67cd7db5a9e4aff75dadb1e519ecbc2f898abcf09444b13729"
+    },
+    "draft_reference": {
+      "url": "https://giab-data.s3.amazonaws.com/giab-test-data/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.gz",
+      "sha256": "b37cb9a9c0f8716fdb13e2c5c60f08cb8be40de39c3088176f1f62d9e8eeeed8"
+    },
+    "common_reference": {
+      "path": "grch38.fa.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/001/405/GCA_000001405.15_GRCh38/seqs_for_alignment_pipelines.ucsc_ids/GCA_000001405.15_GRCh38_no_alt_analysis_set.fna.gz",
+      "sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02"
+    },
+    "old_mask": {
+      "url": "https://giab.s3.amazonaws.com/release/AshkenazimTrio/HG002_NA24385_son/NISTv4.2.1/GRCh38/HG002_GRCh38_1_22_v4.2.1_benchmark_noinconsistent.bed",
+      "sha256": "fba9a57c36ec88e5d14ea3e259c8866c7935f4998d3ec0fa2d6c3962da5b5575"
+    },
+    "draft_mask": {
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/AshkenazimTrio/HG002_NA24385_son/v5.0q/HG002_GRCh38_v5.0q_smvar.benchmark.bed",
+      "sha256": "ef7d898dd421ea357bb9db915894ab3e5c6c1689e36ccf619befda4bbf1cef5b",
+      "published_md5": "3366858af85875cbb3c579412ffa4c56"
+    }
+  },
+  "method": "Compared uppercase bases of equal-length autosomes across both FASTAs, then compared every REF allele with the draft FASTA. Counts in intervals_with_reference_changes are counts of merged intervals with at least one differing base."
+}

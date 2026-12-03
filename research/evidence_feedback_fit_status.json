@@ -1,0 +1,13 @@
+{
+  "state": "awaiting_reviewed_training_examples",
+  "reviewed_eligible": 0,
+  "consensus_states": {
+    "awaiting_independent_reviews": 117
+  },
+  "inputs_sha256": {
+    "open_discovery_blind_cards.json": "3cdd54c18a3da8f1bec2b14596375ac496918e908daab9bbc5c4e2b27c4ce0c6",
+    "evidence_feedback.csv": "8a34ea8ac0aae1b13154c2ce4eddcf98b31cdea24ae1deba2d43296a9d133137",
+    "evidence_feedback_split.json": "9ab84ef0d7240e242c09b7ea293273327ccb5a508eb6fa4e4db079c12b468202",
+    "scifact_verifier_head.npz": "55032e0317ac32662d1318073d511bcc0d90d753ad86cf45fe14efa9024ce2ae"
+  }
+}

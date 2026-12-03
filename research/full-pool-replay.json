@@ -1,0 +1,251 @@
+[
+  {
+    "evaluation": "full",
+    "training_through": 2022,
+    "evaluation_through": 2024,
+    "training_papers": 89,
+    "evaluation_papers": 59,
+    "k": 3,
+    "minimum_candidates": 4,
+    "scored_anchors_with_later_comentions": 48,
+    "methods": {
+      "graph": {
+        "hits_at_k": 33,
+        "mean_reciprocal_rank": 0.5466257122507122
+      },
+      "lexical": {
+        "hits_at_k": 10,
+        "mean_reciprocal_rank": 0.21927717114001288
+      },
+      "popularity": {
+        "hits_at_k": 6,
+        "mean_reciprocal_rank": 0.16781510357400856
+      }
+    }
+  },
+  {
+    "evaluation": "full",
+    "training_through": 2023,
+    "evaluation_through": 2025,
+    "training_papers": 122,
+    "evaluation_papers": 56,
+    "k": 3,
+    "minimum_candidates": 4,
+    "scored_anchors_with_later_comentions": 45,
+    "methods": {
+      "graph": {
+        "hits_at_k": 21,
+        "mean_reciprocal_rank": 0.41692783969379715
+      },
+      "lexical": {
+        "hits_at_k": 11,
+        "mean_reciprocal_rank": 0.24097215255152638
+      },
+      "popularity": {
+        "hits_at_k": 3,
+        "mean_reciprocal_rank": 0.1223036987600512
+      }
+    }
+  },
+  {
+    "evaluation": "full",
+    "training_through": 2024,
+    "evaluation_through": 2026,
+    "training_papers": 148,
+    "evaluation_papers": 52,
+    "k": 3,
+    "minimum_candidates": 4,
+    "scored_anchors_with_later_comentions": 45,
+    "methods": {
+      "graph": {
+        "hits_at_k": 25,
+        "mean_reciprocal_rank": 0.4617573422283567
+      },
+      "lexical": {
+        "hits_at_k": 14,
+        "mean_reciprocal_rank": 0.27532336724130535
+      },
+      "popularity": {
+        "hits_at_k": 6,
+        "mean_reciprocal_rank": 0.1454278990928832
+      }
+    }
+  },
+  {
+    "evaluation": "genomics",
+    "cutoff": 2022,
+    "through": 2024,
+    "k": 3,
+    "corpus_papers": 200,
+    "added_scope": "all",
+    "added_training_papers": 60,
+    "training_papers_by_scope": {
+      "genomics": 29,
+      "all": 89,
+      "earlier_extension": 56
+    },
+    "genomics_anchors": 22,
+    "scopes": {
+      "genomics": {
+        "graph": {
+          "hits_at_k": 16,
+          "mrr": 0.6317821067821068
+        },
+        "lexical": {
+          "hits_at_k": 10,
+          "mrr": 0.4372491145218418
+        },
+        "popularity": {
+          "hits_at_k": 19,
+          "mrr": 0.7734848484848484
+        }
+      },
+      "all": {
+        "graph": {
+          "hits_at_k": 17,
+          "mrr": 0.6355699855699856
+        },
+        "lexical": {
+          "hits_at_k": 10,
+          "mrr": 0.4372491145218418
+        },
+        "popularity": {
+          "hits_at_k": 19,
+          "mrr": 0.7734848484848484
+        }
+      },
+      "earlier_extension": {
+        "graph": {
+          "hits_at_k": 16,
+          "mrr": 0.6317821067821068
+        },
+        "lexical": {
+          "hits_at_k": 10,
+          "mrr": 0.4372491145218418
+        },
+        "popularity": {
+          "hits_at_k": 19,
+          "mrr": 0.7734848484848484
+        }
+      }
+    }
+  },
+  {
+    "evaluation": "genomics",
+    "cutoff": 2023,
+    "through": 2025,
+    "k": 3,
+    "corpus_papers": 200,
+    "added_scope": "all",
+    "added_training_papers": 77,
+    "training_papers_by_scope": {
+      "genomics": 45,
+      "all": 122,
+      "earlier_extension": 78
+    },
+    "genomics_anchors": 24,
+    "scopes": {
+      "genomics": {
+        "graph": {
+          "hits_at_k": 11,
+          "mrr": 0.4976686507936508
+        },
+        "lexical": {
+          "hits_at_k": 8,
+          "mrr": 0.3439882832545876
+        },
+        "popularity": {
+          "hits_at_k": 16,
+          "mrr": 0.5523809523809524
+        }
+      },
+      "all": {
+        "graph": {
+          "hits_at_k": 12,
+          "mrr": 0.5011408730158731
+        },
+        "lexical": {
+          "hits_at_k": 7,
+          "mrr": 0.3431780980694024
+        },
+        "popularity": {
+          "hits_at_k": 15,
+          "mrr": 0.5697420634920635
+        }
+      },
+      "earlier_extension": {
+        "graph": {
+          "hits_at_k": 11,
+          "mrr": 0.4976686507936508
+        },
+        "lexical": {
+          "hits_at_k": 7,
+          "mrr": 0.3425993943656987
+        },
+        "popularity": {
+          "hits_at_k": 16,
+          "mrr": 0.5523809523809524
+        }
+      }
+    }
+  },
+  {
+    "evaluation": "genomics",
+    "cutoff": 2024,
+    "through": 2026,
+    "k": 3,
+    "corpus_papers": 200,
+    "added_scope": "all",
+    "added_training_papers": 87,
+    "training_papers_by_scope": {
+      "genomics": 61,
+      "all": 148,
+      "earlier_extension": 101
+    },
+    "genomics_anchors": 22,
+    "scopes": {
+      "genomics": {
+        "graph": {
+          "hits_at_k": 15,
+          "mrr": 0.5340454136506768
+        },
+        "lexical": {
+          "hits_at_k": 9,
+          "mrr": 0.3709337160424117
+        },
+        "popularity": {
+          "hits_at_k": 15,
+          "mrr": 0.5655499803227076
+        }
+      },
+      "all": {
+        "graph": {
+          "hits_at_k": 15,
+          "mrr": 0.5352453102453102
+        },
+        "lexical": {
+          "hits_at_k": 9,
+          "mrr": 0.3749741200828157
+        },
+        "popularity": {
+          "hits_at_k": 15,
+          "mrr": 0.5670995670995671
+        }
+      },
+      "earlier_extension": {
+        "graph": {
+          "hits_at_k": 15,
+          "mrr": 0.5340454136506768
+        },
+        "lexical": {
+          "hits_at_k": 9,
+          "mrr": 0.3723767174854131
+        },
+        "popularity": {
+          "hits_at_k": 15,
+          "mrr": 0.5655499803227076
+        }
+      }
+    }
+  }
+]

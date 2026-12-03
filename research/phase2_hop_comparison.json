@@ -1,0 +1,32 @@
+{
+  "runs": {
+    "3": {
+      "anchors_per_question_total": 40,
+      "max_path_hops_explored": 3,
+      "anchor_candidate_pairs_reached": 679,
+      "examined_path_extensions": 8197,
+      "graph_both_role_hits_out_of_eight": 7,
+      "graph_exact_controls_hits_out_of_two": 1
+    },
+    "30": {
+      "anchors_per_question_total": 40,
+      "max_path_hops_explored": 30,
+      "anchor_candidate_pairs_reached": 4532,
+      "examined_path_extensions": 202713,
+      "graph_both_role_hits_out_of_eight": 7,
+      "graph_exact_controls_hits_out_of_two": 1
+    }
+  },
+  "membership_changes": [
+    {
+      "question": "Q04",
+      "arm": "graph",
+      "added_pmids": [
+        "40903110"
+      ],
+      "removed_pmids": [
+        "37541406"
+      ]
+    }
+  ]
+}

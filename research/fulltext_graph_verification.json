@@ -1,0 +1,15 @@
+{
+  "xml_checksums": 10000,
+  "paper_identity_fields": 4,
+  "prior_sources_preserved": 145,
+  "structural_edges_reconciled": 1474388,
+  "outer_arc_scores_reconciled": 50000,
+  "exact_top_five_papers_spot_checked": 128,
+  "semantic_candidate_scores_recomputed": {
+    "within": 23948,
+    "cross": 283857,
+    "permuted_cross": 280031
+  },
+  "shortlists_and_target_ranks_recomputed": 3836,
+  "benchmark_clean_queries": 137
+}

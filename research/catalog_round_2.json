@@ -1,0 +1,12 @@
+{
+  "round": 2,
+  "evaluation": "scifact_open_external_round.json",
+  "evaluation_sha256": "79f2d631474f4825bd54fa73dfa06ee29d8c522ea9e76e1f0834d0fbe30297e2",
+  "evaluation_scope": "SciFact-Open's released pooled candidate subset",
+  "held_evaluation_query_count": 206,
+  "growth_manifest": "geometric_catalog_2.json",
+  "growth_manifest_sha256": "ce820f0ec542d1f8886d778fc3985c87ce229a6a99916e2e6b56848a2dc23934",
+  "previous_total": 77500,
+  "total": 155000,
+  "release_note": "This binds the catalog promotion to a completed round. The evaluation corpus is recorded in the evaluation receipt."
+}

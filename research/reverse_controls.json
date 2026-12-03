@@ -1,0 +1,34 @@
+{
+  "minimum_distinct_papers_per_bridge_side": 2,
+  "atoms": {
+    "human pangenome reference": ["\\bpangenom(?:e|ic|es)\\b|graph.based reference|graph reference"],
+    "small-variant measurement error": ["small variant|variant calling|variant detection", "accuracy|false.positiv|false.negativ|recall|\\berrors?\\b|precision"],
+    "stable isotopic internal standard": ["isotop(?:e|ic|ically).{0,35}(?:label|internal standard)|deuterium.{0,30}(?:label|internal standard)|isotope dilution", "internal standard|isotope dilution|\\blc.ms"],
+    "matrix effect in LC-MS": ["matrix effect|ion suppression", "mass spectrometry|lc.ms|lc/ms|electrospray"]
+  },
+  "controls": [
+    {
+      "id": "pangenome_mapping",
+      "type": "established",
+      "endpoints": ["human pangenome reference", "small-variant measurement error"],
+      "published_claim": "The Human Pangenome Reference Consortium reported fewer short-read small-variant discovery errors under its draft-pangenome workflow versus its GRCh38 comparison.",
+      "landmark_pmids": ["37165242"],
+      "conservative_year_cap": 2021
+    },
+    {
+      "id": "isotope_matrix",
+      "type": "established",
+      "endpoints": ["stable isotopic internal standard", "matrix effect in LC-MS"],
+      "published_claim": "A properly matched, co-eluting isotopically labeled internal standard can compensate for some matrix effects in LC-MS. Individual assays still need validation.",
+      "landmark_pmids": ["21159347", "30530114"],
+      "conservative_year_cap": 2009
+    },
+    {
+      "id": "mismatched_chemistry_genomics",
+      "type": "negative diagnostic",
+      "endpoints": ["human pangenome reference", "matrix effect in LC-MS"],
+      "published_claim": "Intentionally mismatched measurement systems. Counts provide a warning about generic bridge terms.",
+      "landmark_pmids": []
+    }
+  ]
+}

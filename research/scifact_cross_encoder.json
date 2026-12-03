@@ -1,0 +1,133 @@
+{
+  "source_sha256": "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be",
+  "previous_receipt_sha256": "3cf84065939393548bd8cfbd504ab8a0d1bafa28f4a9179114e697b913a77e4d",
+  "model": "https://huggingface.co/Xenova/nli-deberta-v3-small",
+  "model_sha256": {
+    "config.json": "95300a238aaea78dfa0b100a3b53bf8bc233da8e7f3da54dc077135340d76b4f",
+    "model.onnx": "4edae6adf6ef735d3983a052113e8a235da2e9ac6a6cadf33f3fc088117e6051",
+    "tokenizer.json": "a86f883318afa11c8c10466f1bf4efaeb6ded28a52cbe57217a8fa0d0a2a87df"
+  },
+  "evaluation_pairs": 322,
+  "complete_rationale_denominator": 209,
+  "scope": "Zero-shot NLI on reused cited SciFact development pairs; no specialist or open retrieval labels.",
+  "results": {
+    "lexical_window": {
+      "report": {
+        "contradicted": {
+          "precision": 0.4186046511627907,
+          "recall": 0.5070422535211268,
+          "f1-score": 0.4585987261146497,
+          "support": 71.0
+        },
+        "insufficient": {
+          "precision": 0.46296296296296297,
+          "recall": 0.6637168141592921,
+          "f1-score": 0.5454545454545454,
+          "support": 113.0
+        },
+        "supported": {
+          "precision": 0.8108108108108109,
+          "recall": 0.43478260869565216,
+          "f1-score": 0.5660377358490566,
+          "support": 138.0
+        },
+        "accuracy": 0.531055900621118,
+        "macro avg": {
+          "precision": 0.5641261416455216,
+          "recall": 0.5351805587920236,
+          "f1-score": 0.5233636691394171,
+          "support": 322.0
+        },
+        "weighted avg": {
+          "precision": 0.6022597420474064,
+          "recall": 0.531055900621118,
+          "f1-score": 0.5351244743406011,
+          "support": 322.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          36,
+          27,
+          8
+        ],
+        [
+          32,
+          75,
+          6
+        ],
+        [
+          18,
+          60,
+          60
+        ]
+      ],
+      "rationale_covered": 129,
+      "high_confidence_support": {
+        "threshold": 0.85,
+        "accepted": 61,
+        "correct": 54,
+        "precision": 0.8852459016393442
+      }
+    },
+    "abstract_context": {
+      "report": {
+        "contradicted": {
+          "precision": 0.49122807017543857,
+          "recall": 0.39436619718309857,
+          "f1-score": 0.4375,
+          "support": 71.0
+        },
+        "insufficient": {
+          "precision": 0.4461538461538462,
+          "recall": 0.7699115044247787,
+          "f1-score": 0.564935064935065,
+          "support": 113.0
+        },
+        "supported": {
+          "precision": 0.6857142857142857,
+          "recall": 0.34782608695652173,
+          "f1-score": 0.46153846153846156,
+          "support": 138.0
+        },
+        "accuracy": 0.5062111801242236,
+        "macro avg": {
+          "precision": 0.5410320673478568,
+          "recall": 0.5040345961881331,
+          "f1-score": 0.4879911754911756,
+          "support": 322.0
+        },
+        "weighted avg": {
+          "precision": 0.5587613323801621,
+          "recall": 0.5062111801242236,
+          "f1-score": 0.4925231988508386,
+          "support": 322.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          28,
+          35,
+          8
+        ],
+        [
+          12,
+          87,
+          14
+        ],
+        [
+          17,
+          73,
+          48
+        ]
+      ],
+      "rationale_covered": 182,
+      "high_confidence_support": {
+        "threshold": 0.85,
+        "accepted": 51,
+        "correct": 35,
+        "precision": 0.6862745098039216
+      }
+    }
+  }
+}

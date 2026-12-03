@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biomed · Benchmark review</title>
+<style><!-- CSS --></style>
+</head>
+<body>
+<main class="study">
+  <header class="study-head"><strong>Biomed</strong><span>Benchmark review pilot</span></header>
+  <section id="setup" class="card study-setup">
+    <h1>Verify a benchmark comparison</h1>
+    <p>Review eight practice comparisons. Some contain planted errors. For each one, decide whether the records support the claim and select the two records that justify your decision.</p>
+    <p>Use the reviewer code and seat assigned by the coordinator. The timer starts when a task opens. Keep this tab open, then download and return your response file to the coordinator.</p>
+    <form id="start-form">
+      <label for="reviewer">Reviewer code</label>
+      <input required id="reviewer" maxlength="24" pattern="[A-Za-z0-9_\-]+" placeholder="Example: reviewer-01" autocomplete="off">
+      <label for="seat">Assigned seat</label>
+      <select required id="seat"><option value="">Choose A or B</option><option>A</option><option>B</option></select>
+      <button class="button primary" type="submit">Begin review</button>
+    </form>
+  </section>
+
+  <div id="active" hidden>
+    <section class="card task-card">
+      <p class="eyebrow" id="progress"></p>
+      <h1 id="case-title" tabindex="-1"></h1>
+      <p id="claim"></p>
+      <p id="view-label" class="control-label"></p>
+    </section>
+    <section class="card evidence-panel" aria-labelledby="records-title">
+      <h2 id="records-title">Run records</h2>
+      <div id="records"></div>
+    </section>
+    <form class="card decision-panel" id="decision-form">
+      <fieldset>
+        <legend>Do the records support the claim?</legend>
+        <label><input type="radio" name="decision" value="accept" required> Yes, the evidence supports it</label>
+        <label><input type="radio" name="decision" value="reject" required> No, the records disagree</label>
+      </fieldset>
+      <p id="selection-status" aria-live="polite">Select two evidence records.</p>
+      <button class="button primary" type="submit">Record decision</button>
+    </form>
+  </div>
+
+  <section class="card study-setup" id="finished" hidden>
+    <h1>Review complete</h1>
+    <p>All eight decisions are recorded. Download your response file and send it to the coordinator.</p>
+    <button class="button primary" type="button" id="download">Download responses</button>
+  </section>
+</main>
+<script id="study-data" type="application/json"><!-- DATA --></script>
+<script><!-- JS --></script>
+</body>
+</html>

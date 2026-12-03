@@ -1,0 +1,316 @@
+{
+  "sources": {
+    "ga4gh": {
+      "date": "2019-03-11",
+      "title": "Best practices for benchmarking germline small-variant calls in human genomes",
+      "url": "https://doi.org/10.1038/s41587-019-0054-x",
+      "evidence": "The authors describe a reference comparison with representation-aware matching, confident-region boundaries, stratification, and separate precision and recall."
+    },
+    "wfa": {
+      "date": "2021-05-01",
+      "title": "Fast gap-affine pairwise alignment using the wavefront algorithm",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32915952/",
+      "evidence": "The paper describes an exact gap-affine alignment algorithm based on extending wavefronts. Alignment scores can quantify how different two sequence representations are."
+    },
+    "vcfdist": {
+      "date": "2023-12-09",
+      "title": "vcfdist: accurately benchmarking phased small variant calls in human genomes",
+      "url": "https://doi.org/10.1038/s41467-023-43876-x",
+      "evidence": "The published small-variant comparison uses phased sequence alignments and partial credit to evaluate calls with different representations."
+    },
+    "interpret": {
+      "date": "2019-09-19",
+      "title": "InterpretML: A Unified Framework for Machine Learning Interpretability",
+      "url": "https://arxiv.org/abs/1909.09223",
+      "evidence": "The paper describes explainable boosting, a supervised additive approach that produces inspectable feature effects while predicting labeled outcomes."
+    },
+    "wagner": {
+      "date": "2022-05-11",
+      "title": "Benchmarking challenging small variants with linked and long reads",
+      "url": "https://doi.org/10.1016/j.xgen.2022.100128",
+      "evidence": "The authors expand the usable regions of human whole-genome benchmark sets. Performance measured over earlier confident regions can omit difficult-to-map and duplicated intervals."
+    },
+    "cmrg": {
+      "date": "2022-02-07",
+      "title": "Curated variation benchmarks for challenging medically relevant autosomal genes",
+      "url": "https://doi.org/10.1038/s41587-021-01158-1",
+      "evidence": "The paper uses haplotype-resolved human assemblies to curate reference calls for a panel of difficult autosomal genes and checks candidate errors."
+    },
+    "t2t": {
+      "date": "2022-04-01",
+      "title": "The complete sequence of a human genome",
+      "url": "https://doi.org/10.1126/science.abj6987",
+      "evidence": "The CHM13 reference adds sequence absent from earlier reference builds, so pre-existing interval definitions cannot describe every new region."
+    },
+    "y": {
+      "date": "2023-08-23",
+      "title": "The complete sequence of a human Y chromosome",
+      "url": "https://doi.org/10.1038/s41586-023-06457-y",
+      "evidence": "The HG002 Y assembly resolves complex regions that are incomplete in the older reference. Existing X and Y sequence representation differs from autosomes in coverage and ploidy."
+    },
+    "zook": {
+      "date": "2020-06-15",
+      "title": "A robust benchmark for detection of germline large deletions and insertions",
+      "url": "https://doi.org/10.1038/s41587-020-0640-y",
+      "evidence": "The authors curate human sequence-resolved insertion and deletion truth calls, allowing a comparison to check the sequence and size of alternative representations."
+    },
+    "chaisson": {
+      "date": "2019-04-16",
+      "title": "Multi-platform discovery of haplotype-resolved structural variation in human genomes",
+      "url": "https://doi.org/10.1038/s41467-018-08148-z",
+      "evidence": "This study combines independent technologies and computational callsets so reproducible human structural variants can be distinguished from method-specific calls."
+    },
+    "tan": {
+      "date": "2015-07-01",
+      "title": "Unified representation of genetic variants",
+      "url": "https://doi.org/10.1093/bioinformatics/btv112",
+      "evidence": "A common minimal and left-aligned representation reduces avoidable record discrepancies when comparing variants describing the same local event."
+    },
+    "efron": {
+      "date": "1979-01-01",
+      "title": "Bootstrap methods: Another look at the jackknife",
+      "url": "https://doi.org/10.1214/aos/1176344552",
+      "evidence": "Resampling units with replacement estimates the sampling variability of a statistic computed on the same units."
+    },
+    "mcnemar": {
+      "date": "1947-06-01",
+      "title": "Note on the sampling error of the difference between correlated proportions or percentages",
+      "url": "https://doi.org/10.1007/BF02295996",
+      "evidence": "Paired discordance counts compare the corresponding binary outcomes of two methods on the same cases."
+    },
+    "calibration": {
+      "date": "2017-08-01",
+      "title": "On Calibration of Modern Neural Networks",
+      "url": "https://proceedings.mlr.press/v70/guo17a.html",
+      "evidence": "Reliability plots compare stated prediction confidence with observed accuracy. Calibration is assessed on data separate from fitting."
+    },
+    "truth_v1": {
+      "date": "2016-04-26",
+      "title": "PrecisionFDA Truth Challenge",
+      "url": "https://precision.fda.gov/challenges/truth",
+      "evidence": "The first Truth Challenge evaluated public human variant submissions in a common framework. Its published report emphasized aggregate comparisons, while the later task can ask whether performance differs by region."
+    }
+  },
+  "methods": [
+    {
+      "id": "edit_alignment",
+      "source": "wfa",
+      "intervention": "Use sequence alignment scores as a graded comparison of the two representations.",
+      "requirements": [
+        "callsets"
+      ],
+      "family": "matching"
+    },
+    {
+      "id": "phase_comparison",
+      "source": "vcfdist",
+      "intervention": "Compare phased local sequence representations with an alignment-based scorer.",
+      "requirements": [
+        "callsets",
+        "phase"
+      ],
+      "family": "matching"
+    },
+    {
+      "id": "stratified_scoring",
+      "source": "ga4gh",
+      "intervention": "Score the fixed calls within predeclared genomic strata and report per-stratum metrics.",
+      "requirements": [
+        "callsets",
+        "regions"
+      ],
+      "family": "evaluation"
+    },
+    {
+      "id": "additive_error_model",
+      "source": "interpret",
+      "intervention": "Fit and validate an interpretable additive classifier of error using recorded covariates.",
+      "requirements": [
+        "features",
+        "labels",
+        "heldout"
+      ],
+      "family": "error_model"
+    },
+    {
+      "id": "assembly_reference",
+      "source": "cmrg",
+      "intervention": "Compare fixed query calls against a curated truth set based on an independent public human assembly.",
+      "requirements": [
+        "callsets",
+        "assembly"
+      ],
+      "family": "reference"
+    },
+    {
+      "id": "sequence_resolved_matching",
+      "source": "zook",
+      "intervention": "Use sequence-resolved human structural variation as the comparison reference and track agreement in sequence and size.",
+      "requirements": [
+        "callsets",
+        "sequence_resolved"
+      ],
+      "family": "matching"
+    },
+    {
+      "id": "platform_consensus",
+      "source": "chaisson",
+      "intervention": "Compare independently available callsets across technologies and track agreement separately from single-source calls.",
+      "requirements": [
+        "callsets",
+        "replicates"
+      ],
+      "family": "reference"
+    },
+    {
+      "id": "record_normalization",
+      "source": "tan",
+      "intervention": "Normalize variants to a minimal left-aligned representation before comparing results.",
+      "requirements": [
+        "callsets"
+      ],
+      "family": "matching"
+    },
+    {
+      "id": "cluster_uncertainty",
+      "source": "efron",
+      "intervention": "Resample predeclared benchmark groups and estimate an interval for the paired score difference.",
+      "requirements": [
+        "paired_counts",
+        "groups"
+      ],
+      "family": "statistics"
+    },
+    {
+      "id": "paired_disagreement",
+      "source": "mcnemar",
+      "intervention": "Tabulate discordant binary outcomes under paired analysis of the same benchmark units.",
+      "requirements": [
+        "matched_units",
+        "paired_counts"
+      ],
+      "family": "statistics"
+    },
+    {
+      "id": "reliability_calibration",
+      "source": "calibration",
+      "intervention": "Assess calibration by comparing confidence with observed accuracy in a held-out evaluation.",
+      "requirements": [
+        "confidence",
+        "labels",
+        "heldout"
+      ],
+      "family": "error_model"
+    }
+  ],
+  "historical": [
+    {
+      "id": "R01",
+      "limitation": "ga4gh",
+      "question": "How can the score distinguish close matches from substantially different phased representations?",
+      "data": "Public human phased small-variant benchmark records",
+      "comparator": "Existing haplotype-aware binary credit",
+      "fixed": "Candidate and truth calls, eligible intervals and reference",
+      "metric": "Agreement of scores for equivalent representations and separation of true mismatches",
+      "fields": [
+        "callsets",
+        "phase",
+        "regions"
+      ],
+      "cutoff": "2021-12-31"
+    },
+    {
+      "id": "R02",
+      "limitation": "zook",
+      "question": "How can we evaluate discrepancies caused by different reported sizes when biological changes occupy one local region?",
+      "data": "Public phased human small and structural variant records",
+      "comparator": "Separate score runs for each size class",
+      "fixed": "Query and truth calls, reference and eligible regions",
+      "metric": "Count previously unmatched events explained by a joint comparison",
+      "fields": [
+        "callsets",
+        "phase",
+        "regions",
+        "sequence_resolved"
+      ],
+      "cutoff": "2023-12-31"
+    },
+    {
+      "id": "R03",
+      "limitation": "wagner",
+      "question": "How can we predict where a pipeline will make errors and still explain which local features account for the prediction?",
+      "data": "Public human benchmark call outcomes with region features",
+      "comparator": "Single pooled error rate or prevalence-only model",
+      "fixed": "Feature definition, data split and outcome label",
+      "metric": "Held-out error prediction and inspectable feature contributions",
+      "fields": [
+        "callsets",
+        "regions",
+        "features",
+        "labels",
+        "heldout"
+      ],
+      "cutoff": "2023-06-30"
+    },
+    {
+      "id": "R04",
+      "limitation": "t2t",
+      "question": "How can a benchmarking report describe context-dependent performance on newly represented human reference intervals?",
+      "data": "Public human callsets and reference intervals for the new assembly",
+      "comparator": "One genome-wide comparison on each reference",
+      "fixed": "Query pipeline, reference per run, eligibility rules and scorer",
+      "metric": "Precision and recall by difficult-region context, with denominators",
+      "fields": [
+        "callsets",
+        "regions"
+      ],
+      "cutoff": "2022-12-31"
+    },
+    {
+      "id": "R05",
+      "limitation": "y",
+      "question": "How can we check small-variant errors in human sex-chromosome regions with incomplete benchmark coverage?",
+      "data": "Public HG002 sex-chromosome callsets and available independent assembly",
+      "comparator": "Existing sex-chromosome benchmark coverage",
+      "fixed": "Human sample, query calls, scorer and common-region reporting",
+      "metric": "Newly evaluable territory and verified false-positive and false-negative counts",
+      "fields": [
+        "callsets",
+        "assembly",
+        "regions"
+      ],
+      "cutoff": "2023-12-31"
+    },
+    {
+      "id": "R06",
+      "limitation": "truth_v1",
+      "question": "How can a cross-platform challenge expose differences that pooled performance on easier regions obscures?",
+      "data": "Deposited public human small-variant callsets for a common reference material",
+      "comparator": "A single pooled challenge ranking",
+      "fixed": "Truth release, submission set, reference, scorer and comparison universe",
+      "metric": "Within-stratum precision and recall changes in harder regions",
+      "fields": [
+        "callsets",
+        "regions",
+        "replicates"
+      ],
+      "cutoff": "2019-12-31"
+    },
+    {
+      "id": "R07",
+      "limitation": "chaisson",
+      "question": "How can a comparison avoid collapsing distinct human structural alleles from nearby loci solely because calls appear close?",
+      "data": "Public human sequence-resolved structural variant calls",
+      "comparator": "Position-based or broadly permissive matching",
+      "fixed": "Callsets, samples and reference",
+      "metric": "Retention of distinct alleles and changes in apparent allele frequency",
+      "fields": [
+        "callsets",
+        "sequence_resolved",
+        "replicates"
+      ],
+      "cutoff": "2021-12-31"
+    }
+  ],
+  "prospective": []
+}

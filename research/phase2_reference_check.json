@@ -1,0 +1,14 @@
+{
+  "autosomal_records_checked": {
+    "HG003_truth": 4000097,
+    "HG003_query": 4771125,
+    "HG005_truth": 3856856,
+    "HG005_query": 4739441
+  },
+  "ref_mismatches_by_chromosome": {
+    "HG003_truth": {},
+    "HG003_query": {},
+    "HG005_truth": {},
+    "HG005_query": {}
+  }
+}

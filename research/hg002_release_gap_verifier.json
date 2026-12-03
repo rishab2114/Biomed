@@ -1,0 +1,380 @@
+{
+  "scope": "Deterministic validation on receipt-derived controls, not a text-model accuracy measure.",
+  "checks": 32,
+  "counts": {
+    "supported": 4,
+    "wrong_context": 16,
+    "insufficient": 8,
+    "contradicted": 4
+  },
+  "results": [
+    {
+      "scorer": "rtg",
+      "variant": "indel",
+      "case": "reported_gap",
+      "expected": "supported",
+      "decision": "supported",
+      "computed_delta_pp": -0.6919841334085186,
+      "sources": [
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16",
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      ],
+      "outputs": [
+        "e7e39f4b24a6d1c71e8b6a6460841352dfea10d9a863c7760887486abcc9add8",
+        "0d5d2937b65aa122aaf8700f4cc7989d92ec811730fda4c6e14592ed26016a18"
+      ]
+    },
+    {
+      "scorer": "rtg",
+      "variant": "indel",
+      "case": "reversed_releases",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.truth_release"
+      ]
+    },
+    {
+      "scorer": "rtg",
+      "variant": "indel",
+      "case": "substituted_scorer",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "newer.scorer"
+      ]
+    },
+    {
+      "scorer": "rtg",
+      "variant": "indel",
+      "case": "substituted_variant",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "newer.variant_class"
+      ]
+    },
+    {
+      "scorer": "rtg",
+      "variant": "indel",
+      "case": "substituted_region",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "newer.region_sha256"
+      ]
+    },
+    {
+      "scorer": "rtg",
+      "variant": "indel",
+      "case": "missing_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer endpoint"
+      ]
+    },
+    {
+      "scorer": "rtg",
+      "variant": "indel",
+      "case": "missing_provenance",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer.provenance"
+      ]
+    },
+    {
+      "scorer": "rtg",
+      "variant": "indel",
+      "case": "invented_number",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "computed_delta_pp": -0.6919841334085186,
+      "sources": [
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16",
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      ],
+      "outputs": [
+        "e7e39f4b24a6d1c71e8b6a6460841352dfea10d9a863c7760887486abcc9add8",
+        "0d5d2937b65aa122aaf8700f4cc7989d92ec811730fda4c6e14592ed26016a18"
+      ]
+    },
+    {
+      "scorer": "rtg",
+      "variant": "snp",
+      "case": "reported_gap",
+      "expected": "supported",
+      "decision": "supported",
+      "computed_delta_pp": -0.37158181713173866,
+      "sources": [
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16",
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      ],
+      "outputs": [
+        "101079211376dd55546f23994b952fb02b5e1b91b25e97697afc5edbb6ef1c6f",
+        "c67cdd80ebea3d6d331999c8acaa689561a21a78975cf07e714818064a426bac"
+      ]
+    },
+    {
+      "scorer": "rtg",
+      "variant": "snp",
+      "case": "reversed_releases",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.truth_release"
+      ]
+    },
+    {
+      "scorer": "rtg",
+      "variant": "snp",
+      "case": "substituted_scorer",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "newer.scorer"
+      ]
+    },
+    {
+      "scorer": "rtg",
+      "variant": "snp",
+      "case": "substituted_variant",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "newer.variant_class"
+      ]
+    },
+    {
+      "scorer": "rtg",
+      "variant": "snp",
+      "case": "substituted_region",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "newer.region_sha256"
+      ]
+    },
+    {
+      "scorer": "rtg",
+      "variant": "snp",
+      "case": "missing_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer endpoint"
+      ]
+    },
+    {
+      "scorer": "rtg",
+      "variant": "snp",
+      "case": "missing_provenance",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer.provenance"
+      ]
+    },
+    {
+      "scorer": "rtg",
+      "variant": "snp",
+      "case": "invented_number",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "computed_delta_pp": -0.37158181713173866,
+      "sources": [
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16",
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      ],
+      "outputs": [
+        "101079211376dd55546f23994b952fb02b5e1b91b25e97697afc5edbb6ef1c6f",
+        "c67cdd80ebea3d6d331999c8acaa689561a21a78975cf07e714818064a426bac"
+      ]
+    },
+    {
+      "scorer": "xcmp",
+      "variant": "indel",
+      "case": "reported_gap",
+      "expected": "supported",
+      "decision": "supported",
+      "computed_delta_pp": -0.7058151642161725,
+      "sources": [
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16",
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      ],
+      "outputs": [
+        "cea8221016e35ad7866a01ab22e799f734e0c4529087b496a6fc7aaadcab252b",
+        "75a6cf0c54e919f73974fb6753cd188804e2fcc7d80c8f74fd751a26c2e420b4"
+      ]
+    },
+    {
+      "scorer": "xcmp",
+      "variant": "indel",
+      "case": "reversed_releases",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.truth_release"
+      ]
+    },
+    {
+      "scorer": "xcmp",
+      "variant": "indel",
+      "case": "substituted_scorer",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "newer.scorer"
+      ]
+    },
+    {
+      "scorer": "xcmp",
+      "variant": "indel",
+      "case": "substituted_variant",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "newer.variant_class"
+      ]
+    },
+    {
+      "scorer": "xcmp",
+      "variant": "indel",
+      "case": "substituted_region",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "newer.region_sha256"
+      ]
+    },
+    {
+      "scorer": "xcmp",
+      "variant": "indel",
+      "case": "missing_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer endpoint"
+      ]
+    },
+    {
+      "scorer": "xcmp",
+      "variant": "indel",
+      "case": "missing_provenance",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer.provenance"
+      ]
+    },
+    {
+      "scorer": "xcmp",
+      "variant": "indel",
+      "case": "invented_number",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "computed_delta_pp": -0.7058151642161725,
+      "sources": [
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16",
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      ],
+      "outputs": [
+        "cea8221016e35ad7866a01ab22e799f734e0c4529087b496a6fc7aaadcab252b",
+        "75a6cf0c54e919f73974fb6753cd188804e2fcc7d80c8f74fd751a26c2e420b4"
+      ]
+    },
+    {
+      "scorer": "xcmp",
+      "variant": "snp",
+      "case": "reported_gap",
+      "expected": "supported",
+      "decision": "supported",
+      "computed_delta_pp": -0.37248281632979996,
+      "sources": [
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16",
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      ],
+      "outputs": [
+        "cea8221016e35ad7866a01ab22e799f734e0c4529087b496a6fc7aaadcab252b",
+        "75a6cf0c54e919f73974fb6753cd188804e2fcc7d80c8f74fd751a26c2e420b4"
+      ]
+    },
+    {
+      "scorer": "xcmp",
+      "variant": "snp",
+      "case": "reversed_releases",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.truth_release"
+      ]
+    },
+    {
+      "scorer": "xcmp",
+      "variant": "snp",
+      "case": "substituted_scorer",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "newer.scorer"
+      ]
+    },
+    {
+      "scorer": "xcmp",
+      "variant": "snp",
+      "case": "substituted_variant",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "newer.variant_class"
+      ]
+    },
+    {
+      "scorer": "xcmp",
+      "variant": "snp",
+      "case": "substituted_region",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "newer.region_sha256"
+      ]
+    },
+    {
+      "scorer": "xcmp",
+      "variant": "snp",
+      "case": "missing_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer endpoint"
+      ]
+    },
+    {
+      "scorer": "xcmp",
+      "variant": "snp",
+      "case": "missing_provenance",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer.provenance"
+      ]
+    },
+    {
+      "scorer": "xcmp",
+      "variant": "snp",
+      "case": "invented_number",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "computed_delta_pp": -0.37248281632979996,
+      "sources": [
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16",
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      ],
+      "outputs": [
+        "cea8221016e35ad7866a01ab22e799f734e0c4529087b496a6fc7aaadcab252b",
+        "75a6cf0c54e919f73974fb6753cd188804e2fcc7d80c8f74fd751a26c2e420b4"
+      ]
+    }
+  ]
+}

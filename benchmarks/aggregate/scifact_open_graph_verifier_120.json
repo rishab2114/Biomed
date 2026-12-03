@@ -1,0 +1,343 @@
+{
+  "source_sha256": "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be",
+  "candidate_index_documents": 5183,
+  "budgets": {
+    "graph_seeds": 100,
+    "candidate_pool": 200,
+    "final_shortlist": 100
+  },
+  "verifier": {
+    "training_pairs": 448,
+    "calibration_pairs": 146,
+    "heldout_pairs": 322,
+    "calibration_claims": 121,
+    "macro_f1": 0.48964493350300664,
+    "preset_0.85": {
+      "threshold": 0.85,
+      "accepted": 0,
+      "correct": 0,
+      "false_support": 0,
+      "precision": null,
+      "coverage": 0.0
+    },
+    "calibration_operating_point": null,
+    "best_calibration_precision_at_required_count": {
+      "threshold": 0.59,
+      "accepted": 30,
+      "correct": 22,
+      "false_support": 8,
+      "precision": 0.7333333333333333,
+      "coverage": 0.2054794520547945
+    },
+    "test_at_calibrated_point": null
+  },
+  "primary_120": {
+    "bm25": {
+      "hit": 0.95,
+      "recall": 0.94,
+      "matched": 1.0166666666666666
+    },
+    "graph": {
+      "hit": 0.9583333333333334,
+      "recall": 0.95,
+      "matched": 1.0333333333333334
+    },
+    "shuffled_graph": {
+      "hit": 0.95,
+      "recall": 0.94,
+      "matched": 1.0166666666666666
+    },
+    "bm25_verifier": {
+      "hit": 0.9583333333333334,
+      "recall": 0.9483333333333334,
+      "matched": 1.025
+    },
+    "graph_verifier": {
+      "hit": 0.9583333333333334,
+      "recall": 0.95,
+      "matched": 1.0333333333333334
+    },
+    "bm25_pool": {
+      "hit": 0.9666666666666667,
+      "recall": 0.9583333333333334,
+      "matched": 1.0416666666666667
+    },
+    "graph_pool": {
+      "hit": 0.9833333333333333,
+      "recall": 0.9791666666666666,
+      "matched": 1.0666666666666667
+    }
+  },
+  "primary_paired_recall": {
+    "graph_minus_bm25": {
+      "mean_difference": 0.01,
+      "bootstrap_95": [
+        0.0,
+        0.028416666666666594
+      ],
+      "wins": 2,
+      "losses": 0,
+      "ties": 118
+    },
+    "graph_minus_shuffled_graph": {
+      "mean_difference": 0.01,
+      "bootstrap_95": [
+        0.0,
+        0.028416666666666594
+      ],
+      "wins": 2,
+      "losses": 0,
+      "ties": 118
+    },
+    "graph_verifier_minus_graph": {
+      "mean_difference": 0.0,
+      "bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 120
+    }
+  },
+  "primary_by_label": {
+    "supported": {
+      "bm25": {
+        "hit": 0.95,
+        "recall": 0.9416666666666667,
+        "matched": 1.0333333333333334
+      },
+      "graph": {
+        "hit": 0.9666666666666667,
+        "recall": 0.9583333333333334,
+        "matched": 1.05
+      },
+      "shuffled_graph": {
+        "hit": 0.95,
+        "recall": 0.9416666666666667,
+        "matched": 1.0333333333333334
+      },
+      "bm25_verifier": {
+        "hit": 0.9666666666666667,
+        "recall": 0.9583333333333334,
+        "matched": 1.05
+      },
+      "graph_verifier": {
+        "hit": 0.9666666666666667,
+        "recall": 0.9583333333333334,
+        "matched": 1.05
+      },
+      "bm25_pool": {
+        "hit": 0.9833333333333333,
+        "recall": 0.975,
+        "matched": 1.0666666666666667
+      },
+      "graph_pool": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "matched": 1.1
+      }
+    },
+    "contradicted": {
+      "bm25": {
+        "hit": 0.95,
+        "recall": 0.9383333333333332,
+        "matched": 1.0
+      },
+      "graph": {
+        "hit": 0.95,
+        "recall": 0.9416666666666667,
+        "matched": 1.0166666666666666
+      },
+      "shuffled_graph": {
+        "hit": 0.95,
+        "recall": 0.9383333333333332,
+        "matched": 1.0
+      },
+      "bm25_verifier": {
+        "hit": 0.95,
+        "recall": 0.9383333333333332,
+        "matched": 1.0
+      },
+      "graph_verifier": {
+        "hit": 0.95,
+        "recall": 0.9416666666666667,
+        "matched": 1.0166666666666666
+      },
+      "bm25_pool": {
+        "hit": 0.95,
+        "recall": 0.9416666666666667,
+        "matched": 1.0166666666666666
+      },
+      "graph_pool": {
+        "hit": 0.9666666666666667,
+        "recall": 0.9583333333333334,
+        "matched": 1.0333333333333334
+      }
+    }
+  },
+  "degree_preserving_graph_swaps": 514698,
+  "all_evidence_labelled": {
+    "claims": 188,
+    "result": {
+      "bm25": {
+        "hit": 0.9627659574468085,
+        "recall": 0.9537234042553192,
+        "matched": 1.053191489361702
+      },
+      "graph": {
+        "hit": 0.9680851063829787,
+        "recall": 0.9627659574468085,
+        "matched": 1.0691489361702127
+      },
+      "shuffled_graph": {
+        "hit": 0.9627659574468085,
+        "recall": 0.9537234042553192,
+        "matched": 1.053191489361702
+      },
+      "bm25_verifier": {
+        "hit": 0.9680851063829787,
+        "recall": 0.9590425531914895,
+        "matched": 1.0585106382978724
+      },
+      "graph_verifier": {
+        "hit": 0.9680851063829787,
+        "recall": 0.9627659574468085,
+        "matched": 1.0691489361702127
+      },
+      "bm25_pool": {
+        "hit": 0.9787234042553191,
+        "recall": 0.973404255319149,
+        "matched": 1.0797872340425532
+      },
+      "graph_pool": {
+        "hit": 0.9840425531914894,
+        "recall": 0.9813829787234043,
+        "matched": 1.0904255319148937
+      }
+    }
+  },
+  "primary_ids": [
+    42,
+    48,
+    49,
+    50,
+    51,
+    53,
+    54,
+    56,
+    57,
+    113,
+    115,
+    118,
+    124,
+    129,
+    130,
+    133,
+    142,
+    146,
+    171,
+    180,
+    183,
+    185,
+    212,
+    216,
+    217,
+    219,
+    230,
+    233,
+    236,
+    239,
+    249,
+    274,
+    275,
+    295,
+    298,
+    327,
+    338,
+    380,
+    385,
+    386,
+    399,
+    436,
+    443,
+    452,
+    513,
+    516,
+    521,
+    525,
+    532,
+    533,
+    539,
+    549,
+    578,
+    589,
+    597,
+    598,
+    619,
+    674,
+    692,
+    693,
+    718,
+    721,
+    728,
+    756,
+    759,
+    770,
+    781,
+    793,
+    805,
+    808,
+    811,
+    832,
+    837,
+    839,
+    847,
+    852,
+    859,
+    873,
+    879,
+    880,
+    882,
+    903,
+    904,
+    922,
+    960,
+    985,
+    993,
+    1020,
+    1021,
+    1024,
+    1041,
+    1049,
+    1088,
+    1104,
+    1107,
+    1110,
+    1121,
+    1130,
+    1137,
+    1140,
+    1144,
+    1180,
+    1216,
+    1221,
+    1225,
+    1232,
+    1241,
+    1259,
+    1270,
+    1271,
+    1290,
+    1319,
+    1320,
+    1336,
+    1337,
+    1359,
+    1370,
+    1379,
+    1382,
+    1389
+  ],
+  "scope": "Open retrieval within the released SciFact corpus. Only annotated evidence IDs receive recall credit. Other documents are unjudged. Exact document and claim isolation; research-family overlap unverified."
+}

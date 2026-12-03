@@ -1,0 +1,226 @@
+{
+  "round": 1,
+  "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils",
+  "growth": [
+    5,
+    4
+  ],
+  "fetched_utc": "2026-12-01T17:20:36.360888+00:00",
+  "previous_total": 62000,
+  "total": 77500,
+  "new": 15500,
+  "previous_catalog_sha256": "45a75ca34d30c8f35ba66705ac64cd9057c53e434b0dc088f07ae64913692130",
+  "catalog_sha256": "b67b01e852d9bc816aacfa3612b82759f82e1c10920991b5e37a0fc0cfb3602f",
+  "frames": {
+    "Human sequencing evaluation": {
+      "query": "(\"variant calling\"[Title/Abstract] OR \"genome in a bottle\"[Title/Abstract] OR \"pangenome\"[Title/Abstract] OR \"genome sequencing\"[Title/Abstract]) AND (Humans[MeSH Terms] OR human[Title/Abstract]) AND (\"2000/01/01\"[Date - Publication] : \"2026/11/30\"[Date - Publication])",
+      "pages": [
+        {
+          "retstart": 0,
+          "sha256": "d96a1a6d1094fe412a5e3a705f1fc86691e2c2f5887d86b4549b40237cf18ddd",
+          "returned": 1400
+        },
+        {
+          "retstart": 1400,
+          "sha256": "def3ae6cf03685f4f3286b85adad509befa7f268161968c7a62e17b7eee53b2f",
+          "returned": 1400
+        },
+        {
+          "retstart": 2800,
+          "sha256": "c9e231f465ed461e163a85ca62d22b86f43b73c2b0eba38064aa00dda321081a",
+          "returned": 1400
+        },
+        {
+          "retstart": 4200,
+          "sha256": "81a0a756375d0239566793edb35045d261335e5dc13bc3e9a526608907721e33",
+          "returned": 1400
+        },
+        {
+          "retstart": 5600,
+          "sha256": "6a28946b0097ea9e33792d9e3b576e7376ad7e3d658cb8d7e696bf92291063a7",
+          "returned": 1400
+        },
+        {
+          "retstart": 7000,
+          "sha256": "0469526d9c39832eecf1ebdb051e077ea9699d13c10d98d444f84950e0cb4163",
+          "returned": 1400
+        },
+        {
+          "retstart": 8400,
+          "sha256": "eaf2e86bef9f2d46f2a70e78b624dc76ecb789ed487793867a2e01f96d3f68ff",
+          "returned": 1400
+        }
+      ],
+      "hit_count": 34974,
+      "accepted": 2682
+    },
+    "Human diagnostics and reproducibility": {
+      "query": "(\"genetic diagnosis\"[Title/Abstract] OR \"interlaboratory\"[Title/Abstract] OR \"diagnostic accuracy\"[Title/Abstract] OR \"reproducibility\"[Title/Abstract]) AND (Humans[MeSH Terms] OR human[Title/Abstract]) AND (\"2000/01/01\"[Date - Publication] : \"2026/11/30\"[Date - Publication])",
+      "pages": [
+        {
+          "retstart": 0,
+          "sha256": "fea98cfeadd2b504a92eddebf9649f5a46e223823ea3938e436aa180d1097445",
+          "returned": 1400
+        },
+        {
+          "retstart": 1400,
+          "sha256": "d6cfcb04655fd6918b96235f81824de1f42babb5c32e9976ef73d306f17a0b10",
+          "returned": 1400
+        },
+        {
+          "retstart": 2800,
+          "sha256": "1477f74d83d4c73ba90fcb7387a8635830690cca2fffd3f717569ac3d3e3c6b3",
+          "returned": 1400
+        },
+        {
+          "retstart": 4200,
+          "sha256": "35389ab958afb979a103c653207d470d0de6e7285807089add3072a3d1f1f561",
+          "returned": 1400
+        },
+        {
+          "retstart": 5600,
+          "sha256": "abf4fe8fd65d8680103c91a0fb7627018ceab0f75957a47904e420a9d45a8c9e",
+          "returned": 1400
+        },
+        {
+          "retstart": 7000,
+          "sha256": "5322e77d6ee03c175565d86e792561c18ecedcd9cd6dbd5f98805ebb81a95b95",
+          "returned": 1400
+        },
+        {
+          "retstart": 8400,
+          "sha256": "5b5c4eb09e3c3ed0a85983d8f9f0273f870c65d09e89d3a19bd59c26ac76a508",
+          "returned": 1400
+        }
+      ],
+      "hit_count": 139865,
+      "accepted": 4442
+    },
+    "Measurement and study design": {
+      "query": "(\"measurement uncertainty\"[Title/Abstract] OR \"reference material\"[Title/Abstract] OR \"sensitivity analysis\"[Title/Abstract] OR \"method comparison\"[Title/Abstract]) AND (\"2000/01/01\"[Date - Publication] : \"2026/11/30\"[Date - Publication])",
+      "pages": [
+        {
+          "retstart": 0,
+          "sha256": "1a7338f5779b84a0c8455ac4f8b2ea07ccf7499575cf744bbbd2ed00c6ee581d",
+          "returned": 1400
+        },
+        {
+          "retstart": 1400,
+          "sha256": "6a1193990569c6871929c3e3c75f6085e1b298e66b411e112c49400d7e8cff1a",
+          "returned": 1400
+        },
+        {
+          "retstart": 2800,
+          "sha256": "e9b96232caf1dbd35ae567103f390210c5563769686f6c65dca4c2c7552bf841",
+          "returned": 1400
+        },
+        {
+          "retstart": 4200,
+          "sha256": "bcf545016f64f049d72c63947516edce104ab2317b404f5e623d075e031d142e",
+          "returned": 1400
+        },
+        {
+          "retstart": 5600,
+          "sha256": "22ba6fc47bb982c7164908b992a9c1eb89a87767186beac18b84b32ea395bac2",
+          "returned": 1400
+        },
+        {
+          "retstart": 7000,
+          "sha256": "001c55abd72770b659ffafdb578d063f02bc18fcd49adf1d25cea2e1b8bdf9e0",
+          "returned": 1400
+        },
+        {
+          "retstart": 8400,
+          "sha256": "5ad8e0b9d9009ea99007c638510492bff154eb8acc762ad941e1e2de3144a32a",
+          "returned": 1400
+        }
+      ],
+      "hit_count": 65399,
+      "accepted": 3100
+    },
+    "Evidence search and research synthesis": {
+      "query": "(\"literature based discovery\"[Title/Abstract] OR \"literature search\"[Title/Abstract] OR \"systematic review\"[Title/Abstract] OR \"information retrieval\"[Title/Abstract]) AND (\"2000/01/01\"[Date - Publication] : \"2026/11/30\"[Date - Publication])",
+      "pages": [
+        {
+          "retstart": 0,
+          "sha256": "b2a230a3aba656384d178ea1b12c0f3c2c0eb63824cff1fc63d5b5232c6664d4",
+          "returned": 1400
+        },
+        {
+          "retstart": 1400,
+          "sha256": "f1406ce7bfe13bd6bf760f15d9239b3a229429ee5c8b115a11219f75b6736fa9",
+          "returned": 1400
+        },
+        {
+          "retstart": 2800,
+          "sha256": "20717f623d2466aaa03d614e384ffa496fd23aaf281ca87a31027f01a41acc77",
+          "returned": 1400
+        },
+        {
+          "retstart": 4200,
+          "sha256": "62cb6036638ce882fa37bbb4943eea1a47431972aa8a5c5e262b121d1c5f245d",
+          "returned": 1400
+        },
+        {
+          "retstart": 5600,
+          "sha256": "3e08d79eec2166f8838e50c601f3f2295b0e5314373d44a08275c0457a1e09af",
+          "returned": 1400
+        },
+        {
+          "retstart": 7000,
+          "sha256": "9ad4d4998a339cb3045075e49c89e37551f2b430603f6ddf705ef507992f4fbb",
+          "returned": 1400
+        },
+        {
+          "retstart": 8400,
+          "sha256": "77f1a49079c5156b3dbbd00932baad3fc3413a835d27a57cb6c6eafa5fa2166f",
+          "returned": 1400
+        }
+      ],
+      "hit_count": 495086,
+      "accepted": 3100
+    },
+    "Biomedical methods and machine learning": {
+      "query": "(\"benchmarking\"[Title/Abstract] OR \"machine learning\"[Title/Abstract] OR \"external validation\"[Title/Abstract] OR \"uncertainty quantification\"[Title/Abstract]) AND (\"2000/01/01\"[Date - Publication] : \"2026/11/30\"[Date - Publication])",
+      "pages": [
+        {
+          "retstart": 0,
+          "sha256": "c273cd3d5e314ad4937f7e39207a1139691ea8f185321db8631381b46ed2107d",
+          "returned": 1400
+        },
+        {
+          "retstart": 1400,
+          "sha256": "1100f9a3a7b3a369fe1b511af6693bd6adcd93be9f876840508b7be1b4adc7a3",
+          "returned": 1400
+        },
+        {
+          "retstart": 2800,
+          "sha256": "9acafd3c50bc7a9c9267a25b6a2594a5c22a6f023cb82a60ae7a1b2febb236f0",
+          "returned": 1400
+        },
+        {
+          "retstart": 4200,
+          "sha256": "c2411ab300fdccb8b8d8089554c4c7a8a8712269bc545f4df0387993329d07e8",
+          "returned": 1400
+        },
+        {
+          "retstart": 5600,
+          "sha256": "cbe8ab1dbb15d796de9a7d604986eb9795af65afb16b2e9f4cb12d54923e525c",
+          "returned": 1400
+        },
+        {
+          "retstart": 7000,
+          "sha256": "ad920720e8af5a567a58912a82fa0eb5db4479fede0383fc70577da7e7c2fd11",
+          "returned": 1400
+        },
+        {
+          "retstart": 8400,
+          "sha256": "4c0e10e6b190a10138ef3a02a4b75299931353976b97891162cf637a19e0c5f9",
+          "returned": 1400
+        }
+      ],
+      "hit_count": 271305,
+      "accepted": 2176
+    }
+  }
+}

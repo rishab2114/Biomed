@@ -1,0 +1,528 @@
+{
+  "nodes": {
+    "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16": {
+      "type": "Receipt",
+      "name": "hg002_scorer_sensitivity_autosomes.json"
+    },
+    "Reference:d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d": {
+      "type": "Reference",
+      "assembly": "GRCh38"
+    },
+    "Callset:80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de": {
+      "type": "Callset",
+      "sample": "HG002",
+      "phase_policy": "PASS diploid complete genotypes, REF span wholly in a shared stratum, phase removed consistently after tallying"
+    },
+    "RegionSet:1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d": {
+      "type": "RegionSet",
+      "scope": "difficult",
+      "bases": 115962724,
+      "chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22"
+      ]
+    },
+    "BenchmarkTruth:23aec3a09dcb57a11d65c7e4a9ee79e0f137cd4e5f4eedbe193f19c9b9bf591d": {
+      "type": "BenchmarkTruth",
+      "release": "v5.0q draft",
+      "sample": "HG002"
+    },
+    "Scorer:rtg": {
+      "type": "Scorer",
+      "version": "RTG vcfeval 3.12.1"
+    },
+    "Run:rtg/difficult/draft": {
+      "type": "Run"
+    },
+    "Measurement:rtg/difficult/draft/indel": {
+      "type": "Measurement",
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "RTG vcfeval 3.12.1",
+        "truth_release": "v5.0q draft",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "indel",
+        "metric": "truth_side_recall"
+      },
+      "truth_matched": 13540.0,
+      "truth_total": 13887.0,
+      "recall": 0.9750126017138331,
+      "output_sha256": "0d5d2937b65aa122aaf8700f4cc7989d92ec811730fda4c6e14592ed26016a18",
+      "source_receipt": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    "Measurement:rtg/difficult/draft/snp": {
+      "type": "Measurement",
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "RTG vcfeval 3.12.1",
+        "truth_release": "v5.0q draft",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "snp",
+        "metric": "truth_side_recall"
+      },
+      "truth_matched": 216605.0,
+      "truth_total": 220308.0,
+      "recall": 0.9831917134193947,
+      "output_sha256": "c67cdd80ebea3d6d331999c8acaa689561a21a78975cf07e714818064a426bac",
+      "source_receipt": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    "BenchmarkTruth:f26059451812e0d377a6f0dca3b7646d3024d0a7b911b3837d6b797f6421b0c7": {
+      "type": "BenchmarkTruth",
+      "release": "v4.2.1",
+      "sample": "HG002"
+    },
+    "Run:rtg/difficult/old": {
+      "type": "Run"
+    },
+    "Measurement:rtg/difficult/old/indel": {
+      "type": "Measurement",
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "RTG vcfeval 3.12.1",
+        "truth_release": "v4.2.1",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "indel",
+        "metric": "truth_side_recall"
+      },
+      "truth_matched": 13750.0,
+      "truth_total": 14003.0,
+      "recall": 0.9819324430479183,
+      "output_sha256": "e7e39f4b24a6d1c71e8b6a6460841352dfea10d9a863c7760887486abcc9add8",
+      "source_receipt": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    "Measurement:rtg/difficult/old/snp": {
+      "type": "Measurement",
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "RTG vcfeval 3.12.1",
+        "truth_release": "v4.2.1",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "snp",
+        "metric": "truth_side_recall"
+      },
+      "truth_matched": 216340.0,
+      "truth_total": 219210.0,
+      "recall": 0.9869075315907121,
+      "output_sha256": "101079211376dd55546f23994b952fb02b5e1b91b25e97697afc5edbb6ef1c6f",
+      "source_receipt": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    "Scorer:xcmp": {
+      "type": "Scorer",
+      "version": "hap.py 0.3.15 xcmp"
+    },
+    "Run:xcmp/difficult/draft": {
+      "type": "Run"
+    },
+    "Measurement:xcmp/difficult/draft/indel": {
+      "type": "Measurement",
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "hap.py 0.3.15 xcmp",
+        "truth_release": "v5.0q draft",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "indel",
+        "metric": "truth_side_recall"
+      },
+      "truth_matched": 13549,
+      "truth_total": 13898,
+      "recall": 0.974888473161606,
+      "output_sha256": "75a6cf0c54e919f73974fb6753cd188804e2fcc7d80c8f74fd751a26c2e420b4",
+      "source_receipt": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    "Measurement:xcmp/difficult/draft/snp": {
+      "type": "Measurement",
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "hap.py 0.3.15 xcmp",
+        "truth_release": "v5.0q draft",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "snp",
+        "metric": "truth_side_recall"
+      },
+      "truth_matched": 216600,
+      "truth_total": 220308,
+      "recall": 0.983169017920366,
+      "output_sha256": "75a6cf0c54e919f73974fb6753cd188804e2fcc7d80c8f74fd751a26c2e420b4",
+      "source_receipt": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    "Run:xcmp/difficult/old": {
+      "type": "Run"
+    },
+    "Measurement:xcmp/difficult/old/indel": {
+      "type": "Measurement",
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "hap.py 0.3.15 xcmp",
+        "truth_release": "v4.2.1",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "indel",
+        "metric": "truth_side_recall"
+      },
+      "truth_matched": 13761,
+      "truth_total": 14014,
+      "recall": 0.9819466248037677,
+      "output_sha256": "cea8221016e35ad7866a01ab22e799f734e0c4529087b496a6fc7aaadcab252b",
+      "source_receipt": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    "Measurement:xcmp/difficult/old/snp": {
+      "type": "Measurement",
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "hap.py 0.3.15 xcmp",
+        "truth_release": "v4.2.1",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "snp",
+        "metric": "truth_side_recall"
+      },
+      "truth_matched": 216337,
+      "truth_total": 219210,
+      "recall": 0.986893846083664,
+      "output_sha256": "cea8221016e35ad7866a01ab22e799f734e0c4529087b496a6fc7aaadcab252b",
+      "source_receipt": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    }
+  },
+  "edges": [
+    {
+      "from": "Run:rtg/difficult/draft",
+      "relation": "uses_callset",
+      "to": "Callset:80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de"
+    },
+    {
+      "from": "Run:rtg/difficult/draft",
+      "relation": "uses_reference",
+      "to": "Reference:d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d"
+    },
+    {
+      "from": "Run:rtg/difficult/draft",
+      "relation": "evaluates_on",
+      "to": "RegionSet:1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d"
+    },
+    {
+      "from": "Run:rtg/difficult/draft",
+      "relation": "compares_against",
+      "to": "BenchmarkTruth:23aec3a09dcb57a11d65c7e4a9ee79e0f137cd4e5f4eedbe193f19c9b9bf591d"
+    },
+    {
+      "from": "Run:rtg/difficult/draft",
+      "relation": "runs_scorer",
+      "to": "Scorer:rtg"
+    },
+    {
+      "from": "Run:rtg/difficult/draft",
+      "relation": "documented_by",
+      "to": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    {
+      "from": "Run:rtg/difficult/draft",
+      "relation": "reports_measurement",
+      "to": "Measurement:rtg/difficult/draft/indel"
+    },
+    {
+      "from": "Run:rtg/difficult/draft",
+      "relation": "reports_measurement",
+      "to": "Measurement:rtg/difficult/draft/snp"
+    },
+    {
+      "from": "Run:rtg/difficult/old",
+      "relation": "uses_callset",
+      "to": "Callset:80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de"
+    },
+    {
+      "from": "Run:rtg/difficult/old",
+      "relation": "uses_reference",
+      "to": "Reference:d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d"
+    },
+    {
+      "from": "Run:rtg/difficult/old",
+      "relation": "evaluates_on",
+      "to": "RegionSet:1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d"
+    },
+    {
+      "from": "Run:rtg/difficult/old",
+      "relation": "compares_against",
+      "to": "BenchmarkTruth:f26059451812e0d377a6f0dca3b7646d3024d0a7b911b3837d6b797f6421b0c7"
+    },
+    {
+      "from": "Run:rtg/difficult/old",
+      "relation": "runs_scorer",
+      "to": "Scorer:rtg"
+    },
+    {
+      "from": "Run:rtg/difficult/old",
+      "relation": "documented_by",
+      "to": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    {
+      "from": "Run:rtg/difficult/old",
+      "relation": "reports_measurement",
+      "to": "Measurement:rtg/difficult/old/indel"
+    },
+    {
+      "from": "Run:rtg/difficult/old",
+      "relation": "reports_measurement",
+      "to": "Measurement:rtg/difficult/old/snp"
+    },
+    {
+      "from": "Run:xcmp/difficult/draft",
+      "relation": "uses_callset",
+      "to": "Callset:80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de"
+    },
+    {
+      "from": "Run:xcmp/difficult/draft",
+      "relation": "uses_reference",
+      "to": "Reference:d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d"
+    },
+    {
+      "from": "Run:xcmp/difficult/draft",
+      "relation": "evaluates_on",
+      "to": "RegionSet:1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d"
+    },
+    {
+      "from": "Run:xcmp/difficult/draft",
+      "relation": "compares_against",
+      "to": "BenchmarkTruth:23aec3a09dcb57a11d65c7e4a9ee79e0f137cd4e5f4eedbe193f19c9b9bf591d"
+    },
+    {
+      "from": "Run:xcmp/difficult/draft",
+      "relation": "runs_scorer",
+      "to": "Scorer:xcmp"
+    },
+    {
+      "from": "Run:xcmp/difficult/draft",
+      "relation": "documented_by",
+      "to": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    {
+      "from": "Run:xcmp/difficult/draft",
+      "relation": "reports_measurement",
+      "to": "Measurement:xcmp/difficult/draft/indel"
+    },
+    {
+      "from": "Run:xcmp/difficult/draft",
+      "relation": "reports_measurement",
+      "to": "Measurement:xcmp/difficult/draft/snp"
+    },
+    {
+      "from": "Run:xcmp/difficult/old",
+      "relation": "uses_callset",
+      "to": "Callset:80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de"
+    },
+    {
+      "from": "Run:xcmp/difficult/old",
+      "relation": "uses_reference",
+      "to": "Reference:d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d"
+    },
+    {
+      "from": "Run:xcmp/difficult/old",
+      "relation": "evaluates_on",
+      "to": "RegionSet:1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d"
+    },
+    {
+      "from": "Run:xcmp/difficult/old",
+      "relation": "compares_against",
+      "to": "BenchmarkTruth:f26059451812e0d377a6f0dca3b7646d3024d0a7b911b3837d6b797f6421b0c7"
+    },
+    {
+      "from": "Run:xcmp/difficult/old",
+      "relation": "runs_scorer",
+      "to": "Scorer:xcmp"
+    },
+    {
+      "from": "Run:xcmp/difficult/old",
+      "relation": "documented_by",
+      "to": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    {
+      "from": "Run:xcmp/difficult/old",
+      "relation": "reports_measurement",
+      "to": "Measurement:xcmp/difficult/old/indel"
+    },
+    {
+      "from": "Run:xcmp/difficult/old",
+      "relation": "reports_measurement",
+      "to": "Measurement:xcmp/difficult/old/snp"
+    }
+  ],
+  "measurements": [
+    {
+      "id": "Measurement:rtg/difficult/draft/indel",
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "RTG vcfeval 3.12.1",
+        "truth_release": "v5.0q draft",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "indel",
+        "metric": "truth_side_recall"
+      },
+      "truth_matched": 13540.0,
+      "truth_total": 13887.0,
+      "recall": 0.9750126017138331,
+      "output_sha256": "0d5d2937b65aa122aaf8700f4cc7989d92ec811730fda4c6e14592ed26016a18",
+      "source_receipt": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    {
+      "id": "Measurement:rtg/difficult/draft/snp",
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "RTG vcfeval 3.12.1",
+        "truth_release": "v5.0q draft",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "snp",
+        "metric": "truth_side_recall"
+      },
+      "truth_matched": 216605.0,
+      "truth_total": 220308.0,
+      "recall": 0.9831917134193947,
+      "output_sha256": "c67cdd80ebea3d6d331999c8acaa689561a21a78975cf07e714818064a426bac",
+      "source_receipt": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    {
+      "id": "Measurement:rtg/difficult/old/indel",
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "RTG vcfeval 3.12.1",
+        "truth_release": "v4.2.1",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "indel",
+        "metric": "truth_side_recall"
+      },
+      "truth_matched": 13750.0,
+      "truth_total": 14003.0,
+      "recall": 0.9819324430479183,
+      "output_sha256": "e7e39f4b24a6d1c71e8b6a6460841352dfea10d9a863c7760887486abcc9add8",
+      "source_receipt": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    {
+      "id": "Measurement:rtg/difficult/old/snp",
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "RTG vcfeval 3.12.1",
+        "truth_release": "v4.2.1",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "snp",
+        "metric": "truth_side_recall"
+      },
+      "truth_matched": 216340.0,
+      "truth_total": 219210.0,
+      "recall": 0.9869075315907121,
+      "output_sha256": "101079211376dd55546f23994b952fb02b5e1b91b25e97697afc5edbb6ef1c6f",
+      "source_receipt": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    {
+      "id": "Measurement:xcmp/difficult/draft/indel",
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "hap.py 0.3.15 xcmp",
+        "truth_release": "v5.0q draft",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "indel",
+        "metric": "truth_side_recall"
+      },
+      "truth_matched": 13549,
+      "truth_total": 13898,
+      "recall": 0.974888473161606,
+      "output_sha256": "75a6cf0c54e919f73974fb6753cd188804e2fcc7d80c8f74fd751a26c2e420b4",
+      "source_receipt": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    {
+      "id": "Measurement:xcmp/difficult/draft/snp",
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "hap.py 0.3.15 xcmp",
+        "truth_release": "v5.0q draft",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "snp",
+        "metric": "truth_side_recall"
+      },
+      "truth_matched": 216600,
+      "truth_total": 220308,
+      "recall": 0.983169017920366,
+      "output_sha256": "75a6cf0c54e919f73974fb6753cd188804e2fcc7d80c8f74fd751a26c2e420b4",
+      "source_receipt": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    {
+      "id": "Measurement:xcmp/difficult/old/indel",
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "hap.py 0.3.15 xcmp",
+        "truth_release": "v4.2.1",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "indel",
+        "metric": "truth_side_recall"
+      },
+      "truth_matched": 13761,
+      "truth_total": 14014,
+      "recall": 0.9819466248037677,
+      "output_sha256": "cea8221016e35ad7866a01ab22e799f734e0c4529087b496a6fc7aaadcab252b",
+      "source_receipt": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    },
+    {
+      "id": "Measurement:xcmp/difficult/old/snp",
+      "context": {
+        "sample": "HG002",
+        "callset_sha256": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+        "reference_sha256": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d",
+        "scorer": "hap.py 0.3.15 xcmp",
+        "truth_release": "v4.2.1",
+        "region_sha256": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+        "variant_class": "snp",
+        "metric": "truth_side_recall"
+      },
+      "truth_matched": 216337,
+      "truth_total": 219210,
+      "recall": 0.986893846083664,
+      "output_sha256": "cea8221016e35ad7866a01ab22e799f734e0c4529087b496a6fc7aaadcab252b",
+      "source_receipt": "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+    }
+  ]
+}

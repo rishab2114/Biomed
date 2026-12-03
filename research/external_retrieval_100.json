@@ -1,0 +1,1730 @@
+{
+  "source": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/nfcorpus.zip",
+  "source_sha256": "efe5be03f8c5b86a5870102d0599d227c8c6e2484328e68c6522560385671b0b",
+  "split": "BEIR NFCorpus test",
+  "sampling": "biomed-screen-20261202",
+  "model": "Xenova/bge-small-en-v1.5, quantized ONNX",
+  "query_count": 100,
+  "document_count": 3633,
+  "budget": 8,
+  "scores": {
+    "bm25": {
+      "ndcg_at_8": 0.34256396123582866,
+      "recall_at_8": 0.14250982522627825,
+      "hit_at_8": 0.69
+    },
+    "semantic": {
+      "ndcg_at_8": 0.34576713224228484,
+      "recall_at_8": 0.1292014162342917,
+      "hit_at_8": 0.62
+    },
+    "semantic_role_graph": {
+      "ndcg_at_8": 0.3277981477297938,
+      "recall_at_8": 0.11852296439339725,
+      "hit_at_8": 0.63
+    }
+  },
+  "query_metrics": {
+    "PLAIN-3161": {
+      "bm25": {
+        "ndcg_at_8": 0.5039082691907902,
+        "recall_at_8": 0.023255813953488372,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.6890691312375623,
+        "recall_at_8": 0.09302325581395349,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.6360806778870348,
+        "recall_at_8": 0.06976744186046512,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-956": {
+      "bm25": {
+        "ndcg_at_8": 0.3631452740884575,
+        "recall_at_8": 0.019417475728155338,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.8067492731263584,
+        "recall_at_8": 0.02912621359223301,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.8112689688197959,
+        "recall_at_8": 0.02912621359223301,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1877": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-721": {
+      "bm25": {
+        "ndcg_at_8": 1.0,
+        "recall_at_8": 0.32,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 1.0,
+        "recall_at_8": 0.32,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.8358912271816661,
+        "recall_at_8": 0.24,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1441": {
+      "bm25": {
+        "ndcg_at_8": 0.47401203179625306,
+        "recall_at_8": 0.021505376344086023,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.647939623894138,
+        "recall_at_8": 0.021505376344086023,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.7322538581500236,
+        "recall_at_8": 0.026881720430107527,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1710": {
+      "bm25": {
+        "ndcg_at_8": 1.0,
+        "recall_at_8": 0.5,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 1.0,
+        "recall_at_8": 0.5,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.9156857657441142,
+        "recall_at_8": 0.4375,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-551": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-2600": {
+      "bm25": {
+        "ndcg_at_8": 0.2219993242830383,
+        "recall_at_8": 0.2,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.6813968195574701,
+        "recall_at_8": 0.3,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.6813968195574701,
+        "recall_at_8": 0.3,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-3352": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.05361544484877119,
+        "recall_at_8": 0.02564102564102564,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.05361544484877119,
+        "recall_at_8": 0.02564102564102564,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-2354": {
+      "bm25": {
+        "ndcg_at_8": 0.5087403079104241,
+        "recall_at_8": 0.4,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.5531464700081437,
+        "recall_at_8": 0.4,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.5531464700081437,
+        "recall_at_8": 0.4,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-2071": {
+      "bm25": {
+        "ndcg_at_8": 0.5946976087835997,
+        "recall_at_8": 0.08888888888888889,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.5538065703587013,
+        "recall_at_8": 0.1111111111111111,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.47401203179625306,
+        "recall_at_8": 0.08888888888888889,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-3382": {
+      "bm25": {
+        "ndcg_at_8": 0.1847918858580757,
+        "recall_at_8": 0.14285714285714285,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.34470204424158457,
+        "recall_at_8": 0.2857142857142857,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.34470204424158457,
+        "recall_at_8": 0.2857142857142857,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-33": {
+      "bm25": {
+        "ndcg_at_8": 0.15958907712489634,
+        "recall_at_8": 0.03125,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.3794140541514857,
+        "recall_at_8": 0.0625,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.3794140541514857,
+        "recall_at_8": 0.0625,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-3085": {
+      "bm25": {
+        "ndcg_at_8": 0.3065735963827292,
+        "recall_at_8": 0.5,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-3332": {
+      "bm25": {
+        "ndcg_at_8": 0.36290775158875305,
+        "recall_at_8": 0.14285714285714285,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.7876849877937326,
+        "recall_at_8": 0.35714285714285715,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.7346965344432052,
+        "recall_at_8": 0.2857142857142857,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1342": {
+      "bm25": {
+        "ndcg_at_8": 0.4695140628038534,
+        "recall_at_8": 0.1875,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.510383374527714,
+        "recall_at_8": 0.1875,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.510383374527714,
+        "recall_at_8": 0.1875,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1611": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-2580": {
+      "bm25": {
+        "ndcg_at_8": 0.42603310473147377,
+        "recall_at_8": 0.08695652173913043,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.23500917950522376,
+        "recall_at_8": 0.08695652173913043,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.23500917950522376,
+        "recall_at_8": 0.08695652173913043,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1919": {
+      "bm25": {
+        "ndcg_at_8": 0.9156857657441142,
+        "recall_at_8": 0.25925925925925924,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.8358912271816661,
+        "recall_at_8": 0.2222222222222222,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.8358912271816661,
+        "recall_at_8": 0.2222222222222222,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-3402": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-1621": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-1398": {
+      "bm25": {
+        "ndcg_at_8": 1.0,
+        "recall_at_8": 0.07766990291262135,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 1.0,
+        "recall_at_8": 0.07766990291262135,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.9156857657441142,
+        "recall_at_8": 0.06796116504854369,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1363": {
+      "bm25": {
+        "ndcg_at_8": 0.2529427027676571,
+        "recall_at_8": 0.09090909090909091,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.18216582889104613,
+        "recall_at_8": 0.18181818181818182,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.18216582889104613,
+        "recall_at_8": 0.18181818181818182,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1794": {
+      "bm25": {
+        "ndcg_at_8": 1.0,
+        "recall_at_8": 1.0,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.6509209298071326,
+        "recall_at_8": 1.0,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.6509209298071326,
+        "recall_at_8": 1.0,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1506": {
+      "bm25": {
+        "ndcg_at_8": 0.34304271142002485,
+        "recall_at_8": 0.13333333333333333,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.15958907712489637,
+        "recall_at_8": 0.06666666666666667,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.15958907712489637,
+        "recall_at_8": 0.06666666666666667,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-2500": {
+      "bm25": {
+        "ndcg_at_8": 0.13716144203352837,
+        "recall_at_8": 0.14285714285714285,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-806": {
+      "bm25": {
+        "ndcg_at_8": 0.9098999913476322,
+        "recall_at_8": 0.07291666666666667,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 1.0,
+        "recall_at_8": 0.08333333333333333,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.8358912271816661,
+        "recall_at_8": 0.0625,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-468": {
+      "bm25": {
+        "ndcg_at_8": 0.3089507797355703,
+        "recall_at_8": 0.2,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.4157817431806704,
+        "recall_at_8": 0.1,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.4157817431806704,
+        "recall_at_8": 0.1,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-3116": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-2040": {
+      "bm25": {
+        "ndcg_at_8": 0.7322538581500236,
+        "recall_at_8": 0.03787878787878788,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.7932119127470836,
+        "recall_at_8": 0.045454545454545456,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.6291031399287498,
+        "recall_at_8": 0.030303030303030304,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-3014": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-1485": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-997": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-499": {
+      "bm25": {
+        "ndcg_at_8": 0.5390031312763821,
+        "recall_at_8": 0.08823529411764706,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.29688809590528403,
+        "recall_at_8": 0.08823529411764706,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.29688809590528403,
+        "recall_at_8": 0.08823529411764706,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-2910": {
+      "bm25": {
+        "ndcg_at_8": 0.2623290727644914,
+        "recall_at_8": 0.06666666666666667,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.2623290727644914,
+        "recall_at_8": 0.06666666666666667,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.2623290727644914,
+        "recall_at_8": 0.06666666666666667,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1656": {
+      "bm25": {
+        "ndcg_at_8": 0.15958907712489637,
+        "recall_at_8": 0.03571428571428571,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.09785159463516042,
+        "recall_at_8": 0.03571428571428571,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.09785159463516042,
+        "recall_at_8": 0.03571428571428571,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1098": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-1827": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-2820": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-488": {
+      "bm25": {
+        "ndcg_at_8": 1.0,
+        "recall_at_8": 0.5333333333333333,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 1.0,
+        "recall_at_8": 0.5333333333333333,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 1.0,
+        "recall_at_8": 0.5333333333333333,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-307": {
+      "bm25": {
+        "ndcg_at_8": 0.20210734650054762,
+        "recall_at_8": 0.3333333333333333,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.9134015924715543,
+        "recall_at_8": 1.0,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.7653606369886218,
+        "recall_at_8": 0.6666666666666666,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-691": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-2301": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-2271": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-751": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-1275": {
+      "bm25": {
+        "ndcg_at_8": 0.5214682725103094,
+        "recall_at_8": 0.05454545454545454,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.6233173655322678,
+        "recall_at_8": 0.07272727272727272,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.6233173655322678,
+        "recall_at_8": 0.07272727272727272,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1353": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-924": {
+      "bm25": {
+        "ndcg_at_8": 0.2529427027676571,
+        "recall_at_8": 0.03125,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.5615798830425319,
+        "recall_at_8": 0.125,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.5615798830425319,
+        "recall_at_8": 0.125,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-3452": {
+      "bm25": {
+        "ndcg_at_8": 0.6218898730286981,
+        "recall_at_8": 0.23529411764705882,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.5032247674355009,
+        "recall_at_8": 0.11764705882352941,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.5032247674355009,
+        "recall_at_8": 0.11764705882352941,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-3312": {
+      "bm25": {
+        "ndcg_at_8": 0.03172076544515158,
+        "recall_at_8": 0.07692307692307693,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.12740381769096773,
+        "recall_at_8": 0.15384615384615385,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.03835237068708666,
+        "recall_at_8": 0.07692307692307693,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1690": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-987": {
+      "bm25": {
+        "ndcg_at_8": 0.23463936301137822,
+        "recall_at_8": 0.3333333333333333,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-2386": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.1990365012701236,
+        "recall_at_8": 0.10526315789473684,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.1990365012701236,
+        "recall_at_8": 0.10526315789473684,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1419": {
+      "bm25": {
+        "ndcg_at_8": 0.3618791953854131,
+        "recall_at_8": 0.03076923076923077,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.5829485244140089,
+        "recall_at_8": 0.07692307692307693,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.5829485244140089,
+        "recall_at_8": 0.07692307692307693,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-2810": {
+      "bm25": {
+        "ndcg_at_8": 0.043358872528941626,
+        "recall_at_8": 0.125,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-2197": {
+      "bm25": {
+        "ndcg_at_8": 0.9098999913476322,
+        "recall_at_8": 0.1206896551724138,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.7457912185292984,
+        "recall_at_8": 0.08620689655172414,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.7457912185292984,
+        "recall_at_8": 0.08620689655172414,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-603": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-1752": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-3281": {
+      "bm25": {
+        "ndcg_at_8": 0.4157817431806704,
+        "recall_at_8": 0.038461538461538464,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.2623290727644914,
+        "recall_at_8": 0.038461538461538464,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.2623290727644914,
+        "recall_at_8": 0.038461538461538464,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-782": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-2281": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-2860": {
+      "bm25": {
+        "ndcg_at_8": 1.0,
+        "recall_at_8": 1.0,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.8175295903539446,
+        "recall_at_8": 1.0,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.8065735963827292,
+        "recall_at_8": 1.0,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-3181": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-3302": {
+      "bm25": {
+        "ndcg_at_8": 0.2739463297646517,
+        "recall_at_8": 0.05405405405405406,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.052988453350527494,
+        "recall_at_8": 0.02702702702702703,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-291": {
+      "bm25": {
+        "ndcg_at_8": 0.4125317798925535,
+        "recall_at_8": 0.15384615384615385,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.510383374527714,
+        "recall_at_8": 0.23076923076923078,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.510383374527714,
+        "recall_at_8": 0.23076923076923078,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-112": {
+      "bm25": {
+        "ndcg_at_8": 0.4957761448259864,
+        "recall_at_8": 0.03571428571428571,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.6367574806492899,
+        "recall_at_8": 0.07142857142857142,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.6367574806492899,
+        "recall_at_8": 0.07142857142857142,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-441": {
+      "bm25": {
+        "ndcg_at_8": 0.970285723756421,
+        "recall_at_8": 1.0,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.7076834393911172,
+        "recall_at_8": 0.8,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.6540093280602414,
+        "recall_at_8": 0.6,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1557": {
+      "bm25": {
+        "ndcg_at_8": 0.3197220782574702,
+        "recall_at_8": 0.11538461538461539,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.28606042850872493,
+        "recall_at_8": 0.07692307692307693,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.28606042850872493,
+        "recall_at_8": 0.07692307692307693,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1249": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-371": {
+      "bm25": {
+        "ndcg_at_8": 0.13770577618809332,
+        "recall_at_8": 0.5,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.27541155237618664,
+        "recall_at_8": 0.5,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.27541155237618664,
+        "recall_at_8": 0.5,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-902": {
+      "bm25": {
+        "ndcg_at_8": 0.6366824387328317,
+        "recall_at_8": 0.5,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.5135312443624667,
+        "recall_at_8": 0.5,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.3903800499921017,
+        "recall_at_8": 0.25,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-2177": {
+      "bm25": {
+        "ndcg_at_8": 0.2354078440015845,
+        "recall_at_8": 0.08333333333333333,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.38391202314388534,
+        "recall_at_8": 0.125,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.38391202314388534,
+        "recall_at_8": 0.125,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-407": {
+      "bm25": {
+        "ndcg_at_8": 0.7262287617954056,
+        "recall_at_8": 0.3333333333333333,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.7262287617954056,
+        "recall_at_8": 0.3333333333333333,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.7262287617954056,
+        "recall_at_8": 0.3333333333333333,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-2740": {
+      "bm25": {
+        "ndcg_at_8": 0.47559765462882575,
+        "recall_at_8": 0.06,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.7614205456917084,
+        "recall_at_8": 0.1,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.6278760013165627,
+        "recall_at_8": 0.06,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-2019": {
+      "bm25": {
+        "ndcg_at_8": 0.46927872602275644,
+        "recall_at_8": 0.3333333333333333,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-2460": {
+      "bm25": {
+        "ndcg_at_8": 0.41304197643767204,
+        "recall_at_8": 0.06451612903225806,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.16500506103843782,
+        "recall_at_8": 0.06451612903225806,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.1311654284411629,
+        "recall_at_8": 0.03225806451612903,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-2430": {
+      "bm25": {
+        "ndcg_at_8": 0.4391299594133696,
+        "recall_at_8": 0.06521739130434782,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.6514148680505504,
+        "recall_at_8": 0.10869565217391304,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.5716203294881023,
+        "recall_at_8": 0.08695652173913043,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-2291": {
+      "bm25": {
+        "ndcg_at_8": 0.45221360703148816,
+        "recall_at_8": 0.4,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-2124": {
+      "bm25": {
+        "ndcg_at_8": 0.4125317798925535,
+        "recall_at_8": 0.11764705882352941,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.586946022800807,
+        "recall_at_8": 0.23529411764705882,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.5824263271073694,
+        "recall_at_8": 0.23529411764705882,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-2790": {
+      "bm25": {
+        "ndcg_at_8": 0.7380396325465056,
+        "recall_at_8": 0.0847457627118644,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.7269547345639102,
+        "recall_at_8": 0.0847457627118644,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.7269547345639102,
+        "recall_at_8": 0.0847457627118644,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-3442": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-3097": {
+      "bm25": {
+        "ndcg_at_8": 0.515157140670655,
+        "recall_at_8": 0.25,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.515157140670655,
+        "recall_at_8": 0.25,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.5723968229673945,
+        "recall_at_8": 0.5,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-2830": {
+      "bm25": {
+        "ndcg_at_8": 0.45819933371607996,
+        "recall_at_8": 0.3333333333333333,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.7262287617954056,
+        "recall_at_8": 0.3333333333333333,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.7262287617954056,
+        "recall_at_8": 0.3333333333333333,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-2470": {
+      "bm25": {
+        "ndcg_at_8": 0.10848528306219803,
+        "recall_at_8": 0.0136986301369863,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.7608981366475781,
+        "recall_at_8": 0.0821917808219178,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.7288724900642571,
+        "recall_at_8": 0.0684931506849315,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-934": {
+      "bm25": {
+        "ndcg_at_8": 0.7606163843126555,
+        "recall_at_8": 0.0594059405940594,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.44293981265090565,
+        "recall_at_8": 0.039603960396039604,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.4384201169574681,
+        "recall_at_8": 0.039603960396039604,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-2710": {
+      "bm25": {
+        "ndcg_at_8": 0.6278760013165627,
+        "recall_at_8": 0.14285714285714285,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.7288724900642571,
+        "recall_at_8": 0.23809523809523808,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.7288724900642571,
+        "recall_at_8": 0.23809523809523808,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-3037": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-91": {
+      "bm25": {
+        "ndcg_at_8": 0.1264713513838286,
+        "recall_at_8": 0.03125,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.3843340493782335,
+        "recall_at_8": 0.09375,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.35622930462627156,
+        "recall_at_8": 0.078125,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1950": {
+      "bm25": {
+        "ndcg_at_8": 0.28606042850872493,
+        "recall_at_8": 0.15384615384615385,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.3794140541514857,
+        "recall_at_8": 0.15384615384615385,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.3794140541514857,
+        "recall_at_8": 0.15384615384615385,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1857": {
+      "bm25": {
+        "ndcg_at_8": 0.647939623894138,
+        "recall_at_8": 0.12121212121212122,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.647939623894138,
+        "recall_at_8": 0.12121212121212122,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.647939623894138,
+        "recall_at_8": 0.12121212121212122,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1784": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-1473": {
+      "bm25": {
+        "ndcg_at_8": 1.0,
+        "recall_at_8": 1.0,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-2364": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-2750": {
+      "bm25": {
+        "ndcg_at_8": 0.47694868885043407,
+        "recall_at_8": 0.06779661016949153,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.52185912714311,
+        "recall_at_8": 0.0847457627118644,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.4420645885806618,
+        "recall_at_8": 0.06779661016949153,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-946": {
+      "bm25": {
+        "ndcg_at_8": 0.3794140541514857,
+        "recall_at_8": 0.06451612903225806,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-1909": {
+      "bm25": {
+        "ndcg_at_8": 1.0,
+        "recall_at_8": 0.017278617710583154,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.9098999913476322,
+        "recall_at_8": 0.01511879049676026,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.8255857570917466,
+        "recall_at_8": 0.012958963282937365,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-1721": {
+      "bm25": {
+        "ndcg_at_8": 0.6847976174359673,
+        "recall_at_8": 0.16129032258064516,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.23938361568734454,
+        "recall_at_8": 0.06451612903225806,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.15958907712489637,
+        "recall_at_8": 0.03225806451612903,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-2375": {
+      "bm25": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.0,
+        "recall_at_8": 0.0,
+        "hit_at_8": 0.0
+      }
+    },
+    "PLAIN-1288": {
+      "bm25": {
+        "ndcg_at_8": 0.6913628197251253,
+        "recall_at_8": 0.025510204081632654,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.713939571491275,
+        "recall_at_8": 0.030612244897959183,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.5498307986729412,
+        "recall_at_8": 0.02040816326530612,
+        "hit_at_8": 1.0
+      }
+    },
+    "PLAIN-3191": {
+      "bm25": {
+        "ndcg_at_8": 0.15248823075377904,
+        "recall_at_8": 0.125,
+        "hit_at_8": 1.0
+      },
+      "semantic": {
+        "ndcg_at_8": 0.4000285234132503,
+        "recall_at_8": 0.125,
+        "hit_at_8": 1.0
+      },
+      "semantic_role_graph": {
+        "ndcg_at_8": 0.4000285234132503,
+        "recall_at_8": 0.125,
+        "hit_at_8": 1.0
+      }
+    }
+  },
+  "scope": "External general-biomedical retrieval check using author-provided link-derived judgments."
+}

@@ -1,0 +1,20 @@
+{
+  "H01": {
+    "target_pmid":"37165242",
+    "published_result":"The study reported 34% fewer short-read small-variant discovery errors relative to its GRCh38 workflows.",
+    "design":"Compare a draft human pangenome workflow with GRCh38 workflows on short-read data and measure small-variant discovery errors.",
+    "roles":{"reference_graph":["30125266","28360232"],"short_read_graph_calling":["34783230"],"accuracy_evaluation":["30858580","30936564","30013044"]}
+  },
+  "H02": {
+    "target_pmid":"38071244",
+    "published_result":"The study demonstrated variant-representation bias in existing accuracy evaluations and introduced a phased evaluation method.",
+    "design":"Compare how phased, biologically equivalent call representations score under different benchmarking approaches. Separate representation and phase-sensitive effects.",
+    "roles":{"representation_aware_evaluation":["30858580","24894505"],"resolved_haplotypes":["33526886","33288906","32963235"],"benchmark_truth":["30936564","30013044","36452119"]}
+  },
+  "H03": {
+    "target_pmid":"35132260",
+    "published_result":"The authors characterized 273 challenging autosomal genes in HG002 and identified false reference duplications that contributed to missed variants.",
+    "design":"Use a haplotype-resolved human assembly, curate benchmark variants on both reference builds and examine difficult genes with reference-specific missed calls.",
+    "roles":{"assembly_truth_for_complex_locus":["32963235"],"repetitive_mapping_problem":["33035301","30125266"],"benchmark_scope_and_limits":["30858580","30936564"]}
+  }
+}

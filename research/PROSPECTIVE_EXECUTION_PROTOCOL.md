@@ -1,0 +1,11 @@
+# Public-data tests of computational proposals
+
+These tests are fixed before the execution command is run. They use released human benchmark summary tables and archived BioMed receipts. The underlying experiments and some headline scores were already known to the project. These runs test whether specific follow-up comparisons are executable and informative. They do not establish that a proposal was overlooked or independently approved.
+
+| Test | Proposal it investigates | Comparison | Decision fixed in advance |
+| --- | --- | --- | --- |
+| Held-out difficult-region recall | P02 stratification on fixed calls | Fit a median difficult-minus-overall recall offset by variant type on precisionFDA HG003. Predict difficult-region recall on HG004. Compare against using the unadjusted overall recall. Reverse the split as a sensitivity check. | Lower mean absolute error is better. Report a paired 95% bootstrap interval grouped by anonymized submission. A positive lower bound passes the primary check. |
+| Release mask harmonization | P05 stratum reporting, adapted to compare *releases on one reference build* | Recalculate old-to-new recall differences under release-specific and shared eligible regions for three already scored human samples and both variant classes. | Report every contrast. Describe the gap as attenuated only when its magnitude decreases. Report sign flips and size changes. The paired contrast does not identify a causal fraction explained by the mask. |
+| Scorer robustness | P03 scorer discordance, restricted to the available aggregate results | Recalculate the old-to-draft recall change using both scorers on the fixed HG002 shared-difficult region inputs. | The aggregate shift passes the descriptive check if its sign agrees and the two scorer-specific gaps differ by at most 0.10 percentage points for each variant class. Aggregate results cannot determine where the scorers disagree. |
+
+The held-out test excludes HG002 from model fitting and testing, uses complete all-region and difficult-region pairs, keeps the same anonymized pipelines in both methods, and does not define a separate technology-specific offset. HG003 and HG004 are from the same benchmark family. This test does not verify transfer to independent families or newly sequenced samples. The reference for the release and scorer analyses is GRCh38.

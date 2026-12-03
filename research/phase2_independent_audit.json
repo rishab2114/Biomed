@@ -1,0 +1,136 @@
+{
+  "original_challenge_sha256": "01642729bd3671d6ab4d9452e14c320c5b9d67fcac25093c3c482c851664c3ae",
+  "original_recomputed": {
+    "SNP": {
+      "paired_rows": 48,
+      "gap_pp": -8.3979
+    },
+    "INDEL": {
+      "paired_rows": 48,
+      "gap_pp": -8.761
+    }
+  },
+  "phase2_endpoints_matching_saved": 24,
+  "phase2_independently_read_endpoints": {
+    "HG003/all/indel": {
+      "recall": 0.9976547228687319,
+      "precision": 0.9985144724889825,
+      "truth_records": 504418.0
+    },
+    "HG003/all/snp": {
+      "recall": 0.9979684325675887,
+      "precision": 0.999361951609447,
+      "truth_records": 3327480.0
+    },
+    "HG003/all-difficult/indel": {
+      "recall": 0.9758536585365853,
+      "precision": 0.9941676490662034,
+      "truth_records": 16400.0
+    },
+    "HG003/all-difficult/snp": {
+      "recall": 0.9753139534883721,
+      "precision": 0.9946215525179117,
+      "truth_records": 258000.0
+    },
+    "HG003/all-complement/indel": {
+      "recall": 0.9983866702472884,
+      "precision": 0.998659500940809,
+      "truth_records": 487811.0
+    },
+    "HG003/all-complement/snp": {
+      "recall": 0.9998726168601848,
+      "precision": 0.9997527466620799,
+      "truth_records": 3069480.0
+    },
+    "HG003/shared/indel": {
+      "recall": 0.9989101349736145,
+      "precision": 0.9993753839589347,
+      "truth_records": 389039.0
+    },
+    "HG003/shared/snp": {
+      "recall": 0.9989019072300935,
+      "precision": 0.9995241907982476,
+      "truth_records": 3221950.0
+    },
+    "HG003/shared-difficult/indel": {
+      "recall": 0.9856066314996232,
+      "precision": 0.996272630457934,
+      "truth_records": 13270.0
+    },
+    "HG003/shared-difficult/snp": {
+      "recall": 0.9863150696640739,
+      "precision": 0.9964903495404646,
+      "truth_records": 233980.0
+    },
+    "HG003/shared-complement/indel": {
+      "recall": 0.9993796393920998,
+      "precision": 0.9994836539203709,
+      "truth_records": 375588.0
+    },
+    "HG003/shared-complement/snp": {
+      "recall": 0.9998875490717778,
+      "precision": 0.9997593919946136,
+      "truth_records": 2987970.0
+    },
+    "HG005/all/indel": {
+      "recall": 0.9980175349751472,
+      "precision": 0.9986990293126459,
+      "truth_records": 416653.0
+    },
+    "HG005/all/snp": {
+      "recall": 0.9982238346853519,
+      "precision": 0.9992099869869423,
+      "truth_records": 3275596.0
+    },
+    "HG005/all-difficult/indel": {
+      "recall": 0.9773047905293504,
+      "precision": 0.990506329113924,
+      "truth_records": 16303.0
+    },
+    "HG005/all-difficult/snp": {
+      "recall": 0.9803717655396609,
+      "precision": 0.9920162091605136,
+      "truth_records": 259626.0
+    },
+    "HG005/all-complement/indel": {
+      "recall": 0.9988578483562514,
+      "precision": 0.9990231740099331,
+      "truth_records": 400122.0
+    },
+    "HG005/all-complement/snp": {
+      "recall": 0.9997606076983524,
+      "precision": 0.9998222583011342,
+      "truth_records": 3015970.0
+    },
+    "HG005/shared/indel": {
+      "recall": 0.9987827540384535,
+      "precision": 0.9992499156479535,
+      "truth_records": 385296.0
+    },
+    "HG005/shared/snp": {
+      "recall": 0.998969630474716,
+      "precision": 0.999562721645466,
+      "truth_records": 3203705.0
+    },
+    "HG005/shared-difficult/indel": {
+      "recall": 0.9849242480782148,
+      "precision": 0.9947324855143351,
+      "truth_records": 13399.0
+    },
+    "HG005/shared-difficult/snp": {
+      "recall": 0.9884225269865987,
+      "precision": 0.9955729399683843,
+      "truth_records": 236321.0
+    },
+    "HG005/shared-complement/indel": {
+      "recall": 0.9992789651535696,
+      "precision": 0.999405592806866,
+      "truth_records": 371688.0
+    },
+    "HG005/shared-complement/snp": {
+      "recall": 0.9998095966009117,
+      "precision": 0.9998783315582997,
+      "truth_records": 2967384.0
+    }
+  }
+}

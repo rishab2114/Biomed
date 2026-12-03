@@ -1,0 +1,290 @@
+{
+  "status": "comparison_complete",
+  "source": {
+    "sample": "HG002",
+    "chromosomes": [
+      "chr20",
+      "chr22"
+    ],
+    "scopes_bp": {
+      "difficult": 3453301,
+      "complement": 82884548
+    },
+    "calls": {
+      "query": {
+        "difficult": {
+          "eligible": 6903,
+          "heterozygous": 4286,
+          "phased_heterozygous": 768
+        },
+        "complement": {
+          "eligible": 120735,
+          "heterozygous": 77189,
+          "phased_heterozygous": 6371
+        }
+      },
+      "old": {
+        "difficult": {
+          "eligible": 6938,
+          "heterozygous": 4312
+        },
+        "complement": {
+          "eligible": 120747,
+          "heterozygous": 77207
+        }
+      },
+      "draft": {
+        "difficult": {
+          "eligible": 6940,
+          "heterozygous": 4312,
+          "phased_heterozygous": 4312
+        },
+        "complement": {
+          "eligible": 120801,
+          "heterozygous": 77254,
+          "phased_heterozygous": 77254
+        }
+      }
+    },
+    "selection": "PASS diploid complete genotypes, REF span wholly in a shared stratum, phase removed consistently after tallying",
+    "sha256": {
+      "draft.complement.vcf.gz": "1b3855c7e4c5014306804664e174f803346588cc5a4df995c711abf3171ed30a",
+      "draft.difficult.vcf.gz": "d08e42ef3ff8c10218d691ccb63152df9fb1252c1fc0203e1799b1ea51d26a29",
+      "old.complement.vcf.gz": "22d89d669ea21242c0014fa489e078679ca051a8e6af9efc48421b7d252fb98d",
+      "old.difficult.vcf.gz": "15ecbcf16282a8d953b8592468267045d5743238d35d6dc1607de6efde0d4b9e",
+      "query.complement.vcf.gz": "8cee678635f7aa5d7f3b640843bb1b5598c7b837e4a9b47b891b059329965729",
+      "query.difficult.vcf.gz": "18e834a2980f4b161844b17544d254de449b96644c7cc4dff1cdd8e6b605ba90",
+      "complement.bed": "a07bda74e06214e4e362a9657febfb7be5a1fe9cd24b7baae269ff12c5970b42",
+      "difficult.bed": "8ed6571b02d12af2e3c5b93d53c171010f297d9d0c29a989e15ed812e54215ed",
+      "pilot.fa": "d2e64da5d999903ee3613ba2dd749eefbdf150602351d4681cc442d448ffc5b1"
+    }
+  },
+  "scores": {
+    "rtg/difficult/old": {
+      "snp": {
+        "TPBaseline": 6391.0,
+        "TPCall": 6389.0,
+        "FP": 27.0,
+        "FN": 58.0,
+        "truth_total": 6449.0,
+        "query_total": 6416.0,
+        "precision": 0.995791770573566,
+        "recall": 0.9910063575748178,
+        "f1": 0.9933933009880374,
+        "output_sha256": "d5b022bc1d255942b2b3cfe3a18130dc62afb77fd7e754947d0496560ef46d09"
+      },
+      "indel": {
+        "TPBaseline": 481.0,
+        "TPCall": 482.0,
+        "FP": 4.0,
+        "FN": 7.0,
+        "truth_total": 488.0,
+        "query_total": 486.0,
+        "precision": 0.9917695473251029,
+        "recall": 0.985655737704918,
+        "f1": 0.9887031911672516,
+        "output_sha256": "7d2a3c639a67295a53e2dc633a742fce314c402c8dda046b680042a30fe49bfe"
+      }
+    },
+    "xcmp/difficult/old": {
+      "snp": {
+        "truth_total": 6449,
+        "true_positives_baseline": 6391,
+        "false_negatives": 58,
+        "query_total": 6417,
+        "true_positives_call": 6390,
+        "false_positives": 27,
+        "query_unknown": 0,
+        "recall": 0.9910059999999999,
+        "precision": 0.995792,
+        "output_sha256": "001773702e21d6b70d6699df884b9875cb1d3135eb0f4df72a46f6f9e6d5cf41"
+      },
+      "indel": {
+        "truth_total": 489,
+        "true_positives_baseline": 482,
+        "false_negatives": 7,
+        "query_total": 496,
+        "true_positives_call": 492,
+        "false_positives": 4,
+        "query_unknown": 0,
+        "recall": 0.985685,
+        "precision": 0.991935,
+        "output_sha256": "001773702e21d6b70d6699df884b9875cb1d3135eb0f4df72a46f6f9e6d5cf41"
+      }
+    },
+    "rtg/difficult/draft": {
+      "snp": {
+        "TPBaseline": 6407.0,
+        "TPCall": 6388.0,
+        "FP": 28.0,
+        "FN": 58.0,
+        "truth_total": 6465.0,
+        "query_total": 6416.0,
+        "precision": 0.9956359102244389,
+        "recall": 0.9910286156225832,
+        "f1": 0.9933269205108207,
+        "output_sha256": "b03654a5f48cd44ea14ec6872f5aeabf1cb5d24656ef2a8a584d542ca0e1bc7e"
+      },
+      "indel": {
+        "TPBaseline": 466.0,
+        "TPCall": 481.0,
+        "FP": 5.0,
+        "FN": 8.0,
+        "truth_total": 474.0,
+        "query_total": 486.0,
+        "precision": 0.9897119341563786,
+        "recall": 0.9831223628691983,
+        "f1": 0.9864061434198077,
+        "output_sha256": "590c8d3416f072812008967ebe25087f732b2bf3b8ac82802be0c319c2867b69"
+      }
+    },
+    "xcmp/difficult/draft": {
+      "snp": {
+        "truth_total": 6465,
+        "true_positives_baseline": 6407,
+        "false_negatives": 58,
+        "query_total": 6417,
+        "true_positives_call": 6389,
+        "false_positives": 28,
+        "query_unknown": 0,
+        "recall": 0.991029,
+        "precision": 0.9956370000000001,
+        "output_sha256": "c837bb1b1a652d5a41b30089b2b1c9a0195878b79f2d2f1d0c7c4d8183b8dc7d"
+      },
+      "indel": {
+        "truth_total": 475,
+        "true_positives_baseline": 467,
+        "false_negatives": 8,
+        "query_total": 496,
+        "true_positives_call": 491,
+        "false_positives": 5,
+        "query_unknown": 0,
+        "recall": 0.983158,
+        "precision": 0.9899190000000001,
+        "output_sha256": "c837bb1b1a652d5a41b30089b2b1c9a0195878b79f2d2f1d0c7c4d8183b8dc7d"
+      }
+    },
+    "rtg/complement/old": {
+      "snp": {
+        "TPBaseline": 103705.0,
+        "TPCall": 103705.0,
+        "FP": 7.0,
+        "FN": 5.0,
+        "truth_total": 103710.0,
+        "query_total": 103712.0,
+        "precision": 0.999932505399568,
+        "recall": 0.9999517886414039,
+        "f1": 0.9999421469275198,
+        "output_sha256": "b568f7985d6d83876f665297084ee891348016566b3cdc38cffc8e92f5237321"
+      },
+      "indel": {
+        "TPBaseline": 16993.0,
+        "TPCall": 16994.0,
+        "FP": 18.0,
+        "FN": 33.0,
+        "truth_total": 17026.0,
+        "query_total": 17012.0,
+        "precision": 0.9989419233482247,
+        "recall": 0.9980617878538706,
+        "f1": 0.9985016616508602,
+        "output_sha256": "35b003726378a5deb7d092130e817acbaed0a7dca6fb63884d930fb698f25989"
+      }
+    },
+    "xcmp/complement/old": {
+      "snp": {
+        "truth_total": 103710,
+        "true_positives_baseline": 103705,
+        "false_negatives": 5,
+        "query_total": 103754,
+        "true_positives_call": 103747,
+        "false_positives": 7,
+        "query_unknown": 0,
+        "recall": 0.9999520000000001,
+        "precision": 0.999933,
+        "output_sha256": "e0f314d8e0dc59d0e0698b458077ef2ffe8c35ae1b46ab474555b7b828c1ee3e"
+      },
+      "indel": {
+        "truth_total": 17037,
+        "true_positives_baseline": 17005,
+        "false_negatives": 32,
+        "query_total": 17707,
+        "true_positives_call": 17689,
+        "false_positives": 18,
+        "query_unknown": 0,
+        "recall": 0.998122,
+        "precision": 0.998983,
+        "output_sha256": "e0f314d8e0dc59d0e0698b458077ef2ffe8c35ae1b46ab474555b7b828c1ee3e"
+      }
+    },
+    "rtg/complement/draft": {
+      "snp": {
+        "TPBaseline": 103819.0,
+        "TPCall": 103704.0,
+        "FP": 8.0,
+        "FN": 10.0,
+        "truth_total": 103829.0,
+        "query_total": 103712.0,
+        "precision": 0.999922863313792,
+        "recall": 0.9999036877943541,
+        "f1": 0.9999132754621399,
+        "output_sha256": "ebe9b874e52851bf90c23ab384c42bb56ba7544c8980c92ab08ca6bbce43c22f"
+      },
+      "indel": {
+        "TPBaseline": 16914.0,
+        "TPCall": 16989.0,
+        "FP": 23.0,
+        "FN": 39.0,
+        "truth_total": 16953.0,
+        "query_total": 17012.0,
+        "precision": 0.9986480131671761,
+        "recall": 0.9976995222084587,
+        "f1": 0.9981735423675555,
+        "output_sha256": "892915c29419d2f69332c7242275bd7544735894fb6dbb146892b9e33ed90757"
+      }
+    },
+    "xcmp/complement/draft": {
+      "snp": {
+        "truth_total": 103829,
+        "true_positives_baseline": 103817,
+        "false_negatives": 12,
+        "query_total": 103754,
+        "true_positives_call": 103746,
+        "false_positives": 8,
+        "query_unknown": 0,
+        "recall": 0.999884,
+        "precision": 0.999923,
+        "output_sha256": "5b3e15b3d8d57e0cc7feacc059d7e8c9756bfe6e3fdb840f45ab6732ff031b38"
+      },
+      "indel": {
+        "truth_total": 16964,
+        "true_positives_baseline": 16924,
+        "false_negatives": 40,
+        "query_total": 17707,
+        "true_positives_call": 17673,
+        "false_positives": 34,
+        "query_unknown": 0,
+        "recall": 0.997642,
+        "precision": 0.99808,
+        "output_sha256": "5b3e15b3d8d57e0cc7feacc059d7e8c9756bfe6e3fdb840f45ab6732ff031b38"
+      }
+    }
+  },
+  "old_release": "v4.2.1",
+  "draft_release": "v5.0q draft",
+  "rtg_jar_sha256": "fe560a3f2c939f2011e2b10d9dbece657aa45974cc78d3dcc25fd37233aa37b4",
+  "happy_entrypoint_sha256": "c2be55ae76d6f8e8efc91a701ddfda56fefa23fa1c511afd552ebe696cb38ff8",
+  "draft_minus_old_indel_recall_pp": {
+    "difficult": {
+      "rtg": -0.2533374835719693,
+      "xcmp": -0.2527000000000057
+    },
+    "complement": {
+      "rtg": -0.036226564541186335,
+      "xcmp": -0.04799999999999249
+    }
+  },
+  "xcmp_minus_rtg_gap_pp": {
+    "difficult": 0.0006374835719635819,
+    "complement": -0.011773435458806158
+  }
+}

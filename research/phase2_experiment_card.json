@@ -1,0 +1,23 @@
+{
+  "experiment_id": "dragen-4.2.4-hg003-hg005",
+  "question": "Under one fixed DRAGEN caller version, does difficult-region recall fall below all-region recall for short indels in both public callsets?",
+  "samples": ["HG003", "HG005"],
+  "workflow": "Deposited DRAGEN 4.2.4 short-read WGS callsets, with sample-specific read inputs",
+  "reference_build": "GRCh38",
+  "truth_release": "GIAB v4.2.1",
+  "stratum_release": "GIAB v3.6 GRCh38 all low-mappability and segmental-duplication regions",
+  "variant_class": "Short indels primary, SNVs secondary",
+  "comparator": "RTG Tools vcfeval 3.12.1",
+  "metric": "Within-sample difficult-minus-all recall in percentage points",
+  "falsifier": "A nonnegative short-indel recall gap for HG005 rejects directional replication on this sample.",
+  "source_cutoff": "2026-12-01",
+  "evidence": [
+    {"pmid": "29348164", "quote": "produce equivalent clinical sample (CS) results among different measurement procedures (MPs) for the same measurand"},
+    {"pmid": "29348165", "quote": "difference in bias between an RM and clinical samples (CSs) measured using 2 different measurement procedures (MPs)"},
+    {"pmid": "35720974", "quote": "updated Genome in a Bottle benchmark sets and genome stratifications"},
+    {"pmid": "30858580", "quote": "stratify performance by variant type and genome context"}
+  ],
+  "counterevidence": "Benchmark release, genomic context and callset composition can change observed differences. The DRAGEN study already evaluated both samples, including a genome-wide comparison. The IFCC papers support the measurement analogy only.",
+  "prior_work": "https://doi.org/10.1038/s41587-024-02382-1",
+  "review_status": "Development case interpreted by the project analyst. Independent scientific review is pending."
+}

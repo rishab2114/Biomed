@@ -1,6 +1,6 @@
 # BioMed research preview
 
-BioMed explores whether a literature graph can recover exact evidence for questions about published human-genomics benchmarks. This repository is a review snapshot of the completed matched-budget experiment.
+BioMed explores whether a literature graph can recover exact evidence for questions about published human-genomics benchmarks. The completed matched-budget experiment is shown below. The [project archive](ARCHIVE.md) links to the source, manuscript, benchmark receipts, research plans, audit and project log.
 
 ## Results
 

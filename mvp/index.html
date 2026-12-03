@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biomed · Benchmark audit</title>
+<style><!-- CSS --></style>
+</head>
+<body>
+<a class="sr-skip" href="#workspace">Skip to content</a>
+<div class="shell">
+  <aside class="rail">
+    <div class="brand"><div class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></div><span>Biomed</span></div>
+    <nav aria-label="Workspace">
+      <button type="button" data-view="audit" aria-current="page"><span aria-hidden="true">◫</span> Benchmark audit</button>
+      <button type="button" data-view="evidence"><span aria-hidden="true">≡</span> Evidence library</button>
+      <button type="button" data-view="expander"><span aria-hidden="true">◈</span> Graph expander</button>
+      <button type="button" data-view="context"><span aria-hidden="true">⋈</span> Contextual graph</button>
+    </nav>
+    <div class="rail-section" id="cases-section">
+      <h2>Case studies</h2>
+      <div id="case-list"></div>
+    </div>
+    <div class="rail-foot"><span></span> Public research data</div>
+  </aside>
+  <main id="workspace" tabindex="-1">
+    <header class="topbar">
+      <p>Biomed workspace <span aria-hidden="true">/</span> <strong id="section-title">Benchmark audit</strong></p>
+      <button class="button" id="export" type="button">Download audit <span aria-hidden="true">↓</span></button>
+    </header>
+    <div id="audit-view" class="main-inner">
+      <section class="hero" aria-labelledby="case-title">
+        <div class="hero-copy">
+          <span class="eyebrow">GIAB RELEASE COMPARISON</span>
+          <h1 id="case-title"></h1>
+          <p id="case-subtitle"></p>
+          <div class="hero-meta"><span>GRCh38 autosomes</span><span id="case-family"></span></div>
+        </div>
+        <div class="hero-result" aria-live="polite">
+          <p id="hero-metric"></p>
+          <strong id="hero-value"></strong>
+          <span id="hero-context"></span>
+        </div>
+      </section>
+      <section class="controls" aria-label="Comparison settings">
+        <div><div class="control-label" id="region-label">Regions</div><div id="scopes" class="seg" role="group" aria-labelledby="region-label"></div></div>
+        <div><div class="control-label" id="variant-label">Variant class</div><div id="variants" class="seg" role="group" aria-labelledby="variant-label"></div></div>
+      </section>
+      <div class="cards">
+        <section class="card chart-card" aria-labelledby="chart-title">
+          <div class="card-header"><div><h2 id="chart-title">Score comparison</h2><p id="chart-description"></p></div><div class="seg small" id="metrics" role="group" aria-label="Chart metric"></div></div>
+          <div id="chart-content"></div>
+        </section>
+        <section class="card count-card" aria-labelledby="counts-title">
+          <div class="card-header"><div><h2 id="counts-title">Scoring totals</h2><p>Counts used in precision and recall</p></div></div>
+          <div id="counts"></div>
+        </section>
+      </div>
+      <section class="card graph-card" aria-labelledby="graph-title">
+        <div class="card-header"><div><h2 id="graph-title">Evidence graph</h2><p>Follow the callset through both releases to the score.</p></div><button type="button" class="button" id="expand-case">Expand case <span aria-hidden="true">↗</span></button></div>
+        <div id="trace"></div>
+        <div id="detail" class="detail" aria-live="polite"></div>
+      </section>
+      <p class="footnote">Completed research runs. Scope and method details are in the evidence graph.</p>
+    </div>
+    <div id="evidence-view" class="main-inner" hidden>
+      <section class="library-heading"><span class="eyebrow">LITERATURE CATALOG</span><h1>Evidence library</h1><p id="catalog-coverage"></p></section>
+      <div class="library-options">
+        <label for="search">Find papers by topic, title, PMID, or DOI</label>
+        <input type="search" id="search" placeholder="Try low mappability or benchmark coverage">
+        <button type="button" id="explore" class="button" aria-expanded="false" aria-controls="related-controls">Explore related evidence <span aria-hidden="true">↗</span></button>
+      </div>
+      <div id="related-controls" class="card related-controls" hidden><label for="example">Recorded graph query</label><select id="example"></select><p>Graph-selected papers from the masked supplement experiment.</p></div>
+      <p id="evidence-status" class="control-label" aria-live="polite"></p>
+      <div id="papers" class="paper-list"></div>
+      <button class="button" id="more-papers" type="button" hidden>Show more papers</button>
+    </div>
+    <div id="expander-view" class="main-inner" hidden>
+      <section class="library-heading"><span class="eyebrow">BENCHMARK AND LITERATURE CONNECTIONS</span><h1>Graph expander</h1>
+        <p>Start with a sample, a paper, or a topic. Open a connection to see its source.</p>
+      </section>
+      <section class="card expander-entry" aria-label="Find a graph node">
+        <label for="node-search">Find a starting point</label>
+        <input type="search" id="node-search" placeholder="Try HG002, stratification, or tandem repeats">
+        <div id="node-results" class="node-results"></div>
+      </section>
+      <section class="card expander-card" aria-labelledby="focus-title">
+        <div id="node-trail" class="node-trail" aria-label="Traversal history"></div>
+        <div id="node-focus"></div>
+        <div id="node-filters" class="seg node-filters" role="group" aria-label="Connection types"></div>
+        <p id="node-status" class="control-label" aria-live="polite"></p>
+        <div id="node-neighbors" class="node-neighbors"></div>
+        <button id="more-neighbors" type="button" class="button" hidden>Show more connections</button>
+      </section>
+    </div>
+    <div id="context-view" class="main-inner" hidden>
+      <section class="library-heading"><h1>Contextual graph</h1>
+        <p>Browse model-suggested links from source abstracts. Open the paper to check whether the passage supports the relationship.</p>
+      </section>
+      <section class="card expander-entry" aria-labelledby="experiment-example">
+        <h2 id="experiment-example">Does the hard-to-map recall gap depend on the scorer?</h2>
+        <p>Compare two scorers on the same public human callsets, truth releases, and eligible shared regions. Check whether any change is concentrated where equivalent variants are represented differently.</p>
+        <p><a href="https://pubmed.ncbi.nlm.nih.gov/38071244/" target="_blank" rel="noopener noreferrer">Read the related vcfdist paper ↗</a></p>
+      </section>
+      <div class="library-options">
+        <label for="context-role">Relationship</label>
+        <select id="context-role"></select>
+        <label id="context-snapshot-label" hidden>Abstract snapshot
+          <select id="context-snapshot">
+            <option value="original">200 abstracts · review examples</option>
+            <option value="expanded">Expanded abstracts · unreviewed suggestions</option>
+          </select>
+        </label>
+        <label><input type="checkbox" id="context-rejected"> Show candidates rejected in review</label>
+        <label id="context-paper-label" hidden>Starting paper
+          <select id="context-paper"></select>
+        </label>
+      </div>
+      <p id="context-description" class="control-label" aria-live="polite"></p>
+      <div id="context-results" class="paper-list"></div>
+    </div>
+  </main>
+</div>
+<script type="application/json" id="demo-data"><!-- DATA --></script>
+<script><!-- JS --></script>
+<script><!-- EXPANDER --></script>
+<script><!-- CONTEXT --></script>
+</body>
+</html>

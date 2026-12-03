@@ -1,0 +1,36 @@
+{
+  "partitions": {
+    "challenge_transfer": "train",
+    "release_masks": "train",
+    "scorer_robustness": "train",
+    "representation_audit": "calibration",
+    "execution_controls": "test",
+    "public_reproducibility": "test"
+  },
+  "exclude_paper_ids": [
+    "PMC10552390",
+    "PMC11177688",
+    "PMC11737182",
+    "PMC12000612",
+    "PMC12167061",
+    "PMC12370714",
+    "PMC12562651",
+    "PMC13332965",
+    "PMC13620131",
+    "PMC13683362",
+    "PMC13732440",
+    "PMC3559437",
+    "PMC4414822",
+    "PMC4501077",
+    "PMC4625715",
+    "PMC4627745",
+    "PMC4658170",
+    "PMC8501795"
+  ],
+  "candidate_counts_after_quarantine": {
+    "train": 34,
+    "calibration": 7,
+    "test": 22
+  },
+  "policy": "Assigned by question family before obtaining reviewer labels. Cross-partition candidate papers are held out of all training and scoring partitions."
+}

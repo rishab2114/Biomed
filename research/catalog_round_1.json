@@ -1,0 +1,12 @@
+{
+  "round": 1,
+  "evaluation": "external_retrieval_100.json",
+  "evaluation_sha256": "abaf157307ba4413e8db8a257aa638a7da36499a242b69b1f291ca96e6c22851",
+  "evaluation_scope": "External general-biomedical retrieval check using author-provided link-derived judgments.",
+  "held_evaluation_query_count": 100,
+  "growth_manifest": "geometric_catalog_1.json",
+  "growth_manifest_sha256": "921743cd4c711a4619fafe1b1e0a12c94686a6b0d075a0aa92f08a0681c43174",
+  "previous_total": 62000,
+  "total": 77500,
+  "release_note": "This binds the catalog promotion to a completed round. The evaluation corpus is recorded in the evaluation receipt."
+}

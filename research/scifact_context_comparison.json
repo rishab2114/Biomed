@@ -1,0 +1,187 @@
+{
+  "source_sha256": "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be",
+  "prior_receipt_sha256": "3cf84065939393548bd8cfbd504ab8a0d1bafa28f4a9179114e697b913a77e4d",
+  "train_pairs": 594,
+  "evaluation_pairs": 322,
+  "support_or_contradiction_pairs": 209,
+  "scope": "Development replay on cited SciFact papers, exact document IDs disjoint; no independent specialist evaluation.",
+  "results": {
+    "lexical_window": {
+      "report": {
+        "contradicted": {
+          "precision": 0.3287671232876712,
+          "recall": 0.3380281690140845,
+          "f1-score": 0.3333333333333333,
+          "support": 71.0
+        },
+        "insufficient": {
+          "precision": 0.5970149253731343,
+          "recall": 0.7079646017699115,
+          "f1-score": 0.6477732793522267,
+          "support": 113.0
+        },
+        "supported": {
+          "precision": 0.6173913043478261,
+          "recall": 0.5144927536231884,
+          "f1-score": 0.5612648221343873,
+          "support": 138.0
+        },
+        "accuracy": 0.5434782608695652,
+        "macro avg": {
+          "precision": 0.5143911176695438,
+          "recall": 0.5201618414690614,
+          "f1-score": 0.5141238116066491,
+          "support": 322.0
+        },
+        "weighted avg": {
+          "precision": 0.5465998519272944,
+          "recall": 0.5434782608695652,
+          "f1-score": 0.5413651946832725,
+          "support": 322.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          24,
+          22,
+          25
+        ],
+        [
+          14,
+          80,
+          19
+        ],
+        [
+          35,
+          32,
+          71
+        ]
+      ],
+      "high_confidence_support": {
+        "threshold": 0.85,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null
+      },
+      "rationale_covered": 129
+    },
+    "hybrid_window": {
+      "report": {
+        "contradicted": {
+          "precision": 0.30434782608695654,
+          "recall": 0.29577464788732394,
+          "f1-score": 0.3,
+          "support": 71.0
+        },
+        "insufficient": {
+          "precision": 0.5851851851851851,
+          "recall": 0.6991150442477876,
+          "f1-score": 0.6370967741935484,
+          "support": 113.0
+        },
+        "supported": {
+          "precision": 0.5847457627118644,
+          "recall": 0.5,
+          "f1-score": 0.5390625,
+          "support": 138.0
+        },
+        "accuracy": 0.5248447204968945,
+        "macro avg": {
+          "precision": 0.4914262579946687,
+          "recall": 0.4982965640450372,
+          "f1-score": 0.4920530913978494,
+          "support": 322.0
+        },
+        "weighted avg": {
+          "precision": 0.5230730957525997,
+          "recall": 0.5248447204968945,
+          "f1-score": 0.5207532934281707,
+          "support": 322.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          21,
+          20,
+          30
+        ],
+        [
+          15,
+          79,
+          19
+        ],
+        [
+          33,
+          36,
+          69
+        ]
+      ],
+      "high_confidence_support": {
+        "threshold": 0.85,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null
+      },
+      "rationale_covered": 151
+    },
+    "abstract_context": {
+      "report": {
+        "contradicted": {
+          "precision": 0.30434782608695654,
+          "recall": 0.29577464788732394,
+          "f1-score": 0.3,
+          "support": 71.0
+        },
+        "insufficient": {
+          "precision": 0.5714285714285714,
+          "recall": 0.7079646017699115,
+          "f1-score": 0.6324110671936759,
+          "support": 113.0
+        },
+        "supported": {
+          "precision": 0.6017699115044248,
+          "recall": 0.4927536231884058,
+          "f1-score": 0.5418326693227091,
+          "support": 138.0
+        },
+        "accuracy": 0.5248447204968945,
+        "macro avg": {
+          "precision": 0.49251543633998424,
+          "recall": 0.49883095761521373,
+          "f1-score": 0.49141457883879497,
+          "support": 322.0
+        },
+        "weighted avg": {
+          "precision": 0.5255415279851339,
+          "recall": 0.5248447204968945,
+          "f1-score": 0.5202961458367057,
+          "support": 322.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          21,
+          24,
+          26
+        ],
+        [
+          14,
+          80,
+          19
+        ],
+        [
+          34,
+          36,
+          68
+        ]
+      ],
+      "high_confidence_support": {
+        "threshold": 0.85,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null
+      },
+      "rationale_covered": 181
+    }
+  }
+}

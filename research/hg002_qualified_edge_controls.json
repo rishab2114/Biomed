@@ -1,0 +1,784 @@
+{
+  "scope": "Receipt-derived controls, not expert assessment of new abstract links.",
+  "nodes": {
+    "Receipt": 1,
+    "Reference": 1,
+    "Callset": 1,
+    "RegionSet": 1,
+    "BenchmarkTruth": 2,
+    "Scorer": 2,
+    "Run": 4,
+    "Measurement": 8
+  },
+  "relations": {
+    "uses_callset": 4,
+    "uses_reference": 4,
+    "evaluates_on": 4,
+    "compares_against": 4,
+    "runs_scorer": 4,
+    "documented_by": 4,
+    "reports_measurement": 8
+  },
+  "controls": [
+    {
+      "measurement": "Measurement:rtg/difficult/draft/indel",
+      "evidence": "Measurement:rtg/difficult/draft/indel",
+      "expected": "supported",
+      "decision": "supported",
+      "fields": []
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/indel",
+      "evidence": "Measurement:rtg/difficult/draft/indel",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "fields": []
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/indel",
+      "evidence": "Measurement:rtg/difficult/draft/indel",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "truth_release"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/indel",
+      "evidence": "Measurement:rtg/difficult/draft/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "sample"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/indel",
+      "evidence": "Measurement:rtg/difficult/draft/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "callset_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/indel",
+      "evidence": "Measurement:rtg/difficult/draft/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "reference_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/indel",
+      "evidence": "Measurement:rtg/difficult/draft/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "scorer"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/indel",
+      "evidence": "Measurement:rtg/difficult/draft/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "truth_release"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/indel",
+      "evidence": "Measurement:rtg/difficult/draft/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "region_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/indel",
+      "evidence": "Measurement:rtg/difficult/draft/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "variant_class"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/indel",
+      "evidence": "Measurement:rtg/difficult/draft/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "metric"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/snp",
+      "evidence": "Measurement:rtg/difficult/draft/snp",
+      "expected": "supported",
+      "decision": "supported",
+      "fields": []
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/snp",
+      "evidence": "Measurement:rtg/difficult/draft/snp",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "fields": []
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/snp",
+      "evidence": "Measurement:rtg/difficult/draft/snp",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "truth_release"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/snp",
+      "evidence": "Measurement:rtg/difficult/draft/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "sample"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/snp",
+      "evidence": "Measurement:rtg/difficult/draft/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "callset_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/snp",
+      "evidence": "Measurement:rtg/difficult/draft/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "reference_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/snp",
+      "evidence": "Measurement:rtg/difficult/draft/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "scorer"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/snp",
+      "evidence": "Measurement:rtg/difficult/draft/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "truth_release"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/snp",
+      "evidence": "Measurement:rtg/difficult/draft/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "region_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/snp",
+      "evidence": "Measurement:rtg/difficult/draft/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "variant_class"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/draft/snp",
+      "evidence": "Measurement:rtg/difficult/draft/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "metric"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/indel",
+      "evidence": "Measurement:rtg/difficult/old/indel",
+      "expected": "supported",
+      "decision": "supported",
+      "fields": []
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/indel",
+      "evidence": "Measurement:rtg/difficult/old/indel",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "fields": []
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/indel",
+      "evidence": "Measurement:rtg/difficult/old/indel",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "truth_release"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/indel",
+      "evidence": "Measurement:rtg/difficult/old/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "sample"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/indel",
+      "evidence": "Measurement:rtg/difficult/old/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "callset_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/indel",
+      "evidence": "Measurement:rtg/difficult/old/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "reference_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/indel",
+      "evidence": "Measurement:rtg/difficult/old/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "scorer"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/indel",
+      "evidence": "Measurement:rtg/difficult/old/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "truth_release"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/indel",
+      "evidence": "Measurement:rtg/difficult/old/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "region_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/indel",
+      "evidence": "Measurement:rtg/difficult/old/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "variant_class"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/indel",
+      "evidence": "Measurement:rtg/difficult/old/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "metric"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/snp",
+      "evidence": "Measurement:rtg/difficult/old/snp",
+      "expected": "supported",
+      "decision": "supported",
+      "fields": []
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/snp",
+      "evidence": "Measurement:rtg/difficult/old/snp",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "fields": []
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/snp",
+      "evidence": "Measurement:rtg/difficult/old/snp",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "truth_release"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/snp",
+      "evidence": "Measurement:rtg/difficult/old/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "sample"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/snp",
+      "evidence": "Measurement:rtg/difficult/old/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "callset_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/snp",
+      "evidence": "Measurement:rtg/difficult/old/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "reference_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/snp",
+      "evidence": "Measurement:rtg/difficult/old/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "scorer"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/snp",
+      "evidence": "Measurement:rtg/difficult/old/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "truth_release"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/snp",
+      "evidence": "Measurement:rtg/difficult/old/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "region_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/snp",
+      "evidence": "Measurement:rtg/difficult/old/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "variant_class"
+      ]
+    },
+    {
+      "measurement": "Measurement:rtg/difficult/old/snp",
+      "evidence": "Measurement:rtg/difficult/old/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "metric"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/indel",
+      "evidence": "Measurement:xcmp/difficult/draft/indel",
+      "expected": "supported",
+      "decision": "supported",
+      "fields": []
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/indel",
+      "evidence": "Measurement:xcmp/difficult/draft/indel",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "fields": []
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/indel",
+      "evidence": "Measurement:xcmp/difficult/draft/indel",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "truth_release"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/indel",
+      "evidence": "Measurement:xcmp/difficult/draft/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "sample"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/indel",
+      "evidence": "Measurement:xcmp/difficult/draft/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "callset_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/indel",
+      "evidence": "Measurement:xcmp/difficult/draft/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "reference_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/indel",
+      "evidence": "Measurement:xcmp/difficult/draft/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "scorer"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/indel",
+      "evidence": "Measurement:xcmp/difficult/draft/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "truth_release"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/indel",
+      "evidence": "Measurement:xcmp/difficult/draft/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "region_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/indel",
+      "evidence": "Measurement:xcmp/difficult/draft/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "variant_class"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/indel",
+      "evidence": "Measurement:xcmp/difficult/draft/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "metric"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/snp",
+      "evidence": "Measurement:xcmp/difficult/draft/snp",
+      "expected": "supported",
+      "decision": "supported",
+      "fields": []
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/snp",
+      "evidence": "Measurement:xcmp/difficult/draft/snp",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "fields": []
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/snp",
+      "evidence": "Measurement:xcmp/difficult/draft/snp",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "truth_release"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/snp",
+      "evidence": "Measurement:xcmp/difficult/draft/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "sample"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/snp",
+      "evidence": "Measurement:xcmp/difficult/draft/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "callset_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/snp",
+      "evidence": "Measurement:xcmp/difficult/draft/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "reference_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/snp",
+      "evidence": "Measurement:xcmp/difficult/draft/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "scorer"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/snp",
+      "evidence": "Measurement:xcmp/difficult/draft/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "truth_release"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/snp",
+      "evidence": "Measurement:xcmp/difficult/draft/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "region_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/snp",
+      "evidence": "Measurement:xcmp/difficult/draft/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "variant_class"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/draft/snp",
+      "evidence": "Measurement:xcmp/difficult/draft/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "metric"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/indel",
+      "evidence": "Measurement:xcmp/difficult/old/indel",
+      "expected": "supported",
+      "decision": "supported",
+      "fields": []
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/indel",
+      "evidence": "Measurement:xcmp/difficult/old/indel",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "fields": []
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/indel",
+      "evidence": "Measurement:xcmp/difficult/old/indel",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "truth_release"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/indel",
+      "evidence": "Measurement:xcmp/difficult/old/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "sample"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/indel",
+      "evidence": "Measurement:xcmp/difficult/old/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "callset_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/indel",
+      "evidence": "Measurement:xcmp/difficult/old/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "reference_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/indel",
+      "evidence": "Measurement:xcmp/difficult/old/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "scorer"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/indel",
+      "evidence": "Measurement:xcmp/difficult/old/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "truth_release"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/indel",
+      "evidence": "Measurement:xcmp/difficult/old/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "region_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/indel",
+      "evidence": "Measurement:xcmp/difficult/old/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "variant_class"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/indel",
+      "evidence": "Measurement:xcmp/difficult/old/indel",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "metric"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/snp",
+      "evidence": "Measurement:xcmp/difficult/old/snp",
+      "expected": "supported",
+      "decision": "supported",
+      "fields": []
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/snp",
+      "evidence": "Measurement:xcmp/difficult/old/snp",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "fields": []
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/snp",
+      "evidence": "Measurement:xcmp/difficult/old/snp",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "truth_release"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/snp",
+      "evidence": "Measurement:xcmp/difficult/old/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "sample"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/snp",
+      "evidence": "Measurement:xcmp/difficult/old/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "callset_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/snp",
+      "evidence": "Measurement:xcmp/difficult/old/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "reference_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/snp",
+      "evidence": "Measurement:xcmp/difficult/old/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "scorer"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/snp",
+      "evidence": "Measurement:xcmp/difficult/old/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "truth_release"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/snp",
+      "evidence": "Measurement:xcmp/difficult/old/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "region_sha256"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/snp",
+      "evidence": "Measurement:xcmp/difficult/old/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "variant_class"
+      ]
+    },
+    {
+      "measurement": "Measurement:xcmp/difficult/old/snp",
+      "evidence": "Measurement:xcmp/difficult/old/snp",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "metric"
+      ]
+    }
+  ]
+}

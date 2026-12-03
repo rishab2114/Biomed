@@ -1,0 +1,182 @@
+{
+  "status": "comparison_complete",
+  "source": {
+    "sample": "HG002",
+    "chromosomes": [
+      "chr1",
+      "chr2",
+      "chr3",
+      "chr4",
+      "chr5",
+      "chr6",
+      "chr7",
+      "chr8",
+      "chr9",
+      "chr10",
+      "chr11",
+      "chr12",
+      "chr13",
+      "chr14",
+      "chr15",
+      "chr16",
+      "chr17",
+      "chr18",
+      "chr19",
+      "chr20",
+      "chr21",
+      "chr22"
+    ],
+    "scopes_bp": {
+      "difficult": 115962724
+    },
+    "calls": {
+      "query": {
+        "difficult": {
+          "eligible": 231029,
+          "heterozygous": 138422,
+          "phased_heterozygous": 21580
+        }
+      },
+      "old": {
+        "difficult": {
+          "eligible": 233224,
+          "heterozygous": 139949
+        }
+      },
+      "draft": {
+        "difficult": {
+          "eligible": 234207,
+          "heterozygous": 140888,
+          "phased_heterozygous": 140888
+        }
+      }
+    },
+    "selection": "PASS diploid complete genotypes, REF span wholly in a shared stratum, phase removed consistently after tallying",
+    "sha256": {
+      "draft.difficult.vcf.gz": "23aec3a09dcb57a11d65c7e4a9ee79e0f137cd4e5f4eedbe193f19c9b9bf591d",
+      "old.difficult.vcf.gz": "f26059451812e0d377a6f0dca3b7646d3024d0a7b911b3837d6b797f6421b0c7",
+      "query.difficult.vcf.gz": "80e4aa15c351dc23952def74e5450cdced0eaedc530608bc385ccf64ff7de0de",
+      "difficult.bed": "1516fc27fdf552b223e22d091c1b4a7ee6e1178ca8edc8195eb091e33a2bcd7d",
+      "pilot.fa": "d9bd9439a32a294cb76e3e5df3b0241f250c8b14c6f6465da22d774b3bf4390d"
+    }
+  },
+  "scores": {
+    "rtg/difficult/old": {
+      "snp": {
+        "TPBaseline": 216340.0,
+        "TPCall": 216313.0,
+        "FP": 867.0,
+        "FN": 2870.0,
+        "truth_total": 219210.0,
+        "query_total": 217180.0,
+        "precision": 0.9960079196979464,
+        "recall": 0.9869075315907121,
+        "f1": 0.9914368429930673,
+        "output_sha256": "101079211376dd55546f23994b952fb02b5e1b91b25e97697afc5edbb6ef1c6f"
+      },
+      "indel": {
+        "TPBaseline": 13750.0,
+        "TPCall": 13769.0,
+        "FP": 69.0,
+        "FN": 253.0,
+        "truth_total": 14003.0,
+        "query_total": 13838.0,
+        "precision": 0.995013730307848,
+        "recall": 0.9819324430479183,
+        "f1": 0.9884298077867623,
+        "output_sha256": "e7e39f4b24a6d1c71e8b6a6460841352dfea10d9a863c7760887486abcc9add8"
+      }
+    },
+    "xcmp/difficult/old": {
+      "snp": {
+        "truth_total": 219210,
+        "true_positives_baseline": 216337,
+        "false_negatives": 2873,
+        "query_total": 217196,
+        "true_positives_call": 216327,
+        "false_positives": 869,
+        "query_unknown": 0,
+        "recall": 0.986894,
+        "precision": 0.995999,
+        "output_sha256": "cea8221016e35ad7866a01ab22e799f734e0c4529087b496a6fc7aaadcab252b"
+      },
+      "indel": {
+        "truth_total": 14014,
+        "true_positives_baseline": 13761,
+        "false_negatives": 253,
+        "query_total": 14036,
+        "true_positives_call": 13965,
+        "false_positives": 71,
+        "query_unknown": 0,
+        "recall": 0.9819469999999999,
+        "precision": 0.994942,
+        "output_sha256": "cea8221016e35ad7866a01ab22e799f734e0c4529087b496a6fc7aaadcab252b"
+      }
+    },
+    "rtg/difficult/draft": {
+      "snp": {
+        "TPBaseline": 216605.0,
+        "TPCall": 216340.0,
+        "FP": 840.0,
+        "FN": 3703.0,
+        "truth_total": 220308.0,
+        "query_total": 217180.0,
+        "precision": 0.9961322405378027,
+        "recall": 0.9831917134193947,
+        "f1": 0.9896196753528927,
+        "output_sha256": "c67cdd80ebea3d6d331999c8acaa689561a21a78975cf07e714818064a426bac"
+      },
+      "indel": {
+        "TPBaseline": 13540.0,
+        "TPCall": 13760.0,
+        "FP": 78.0,
+        "FN": 347.0,
+        "truth_total": 13887.0,
+        "query_total": 13838.0,
+        "precision": 0.9943633473045238,
+        "recall": 0.9750126017138331,
+        "f1": 0.9845929059786872,
+        "output_sha256": "0d5d2937b65aa122aaf8700f4cc7989d92ec811730fda4c6e14592ed26016a18"
+      }
+    },
+    "xcmp/difficult/draft": {
+      "snp": {
+        "truth_total": 220308,
+        "true_positives_baseline": 216600,
+        "false_negatives": 3708,
+        "query_total": 217196,
+        "true_positives_call": 216353,
+        "false_positives": 843,
+        "query_unknown": 0,
+        "recall": 0.9831690000000001,
+        "precision": 0.9961190000000001,
+        "output_sha256": "75a6cf0c54e919f73974fb6753cd188804e2fcc7d80c8f74fd751a26c2e420b4"
+      },
+      "indel": {
+        "truth_total": 13898,
+        "true_positives_baseline": 13549,
+        "false_negatives": 349,
+        "query_total": 14036,
+        "true_positives_call": 13952,
+        "false_positives": 84,
+        "query_unknown": 0,
+        "recall": 0.9748879999999999,
+        "precision": 0.994015,
+        "output_sha256": "75a6cf0c54e919f73974fb6753cd188804e2fcc7d80c8f74fd751a26c2e420b4"
+      }
+    }
+  },
+  "old_release": "v4.2.1",
+  "draft_release": "v5.0q draft",
+  "rtg_jar_sha256": "fe560a3f2c939f2011e2b10d9dbece657aa45974cc78d3dcc25fd37233aa37b4",
+  "happy_entrypoint_sha256": "c2be55ae76d6f8e8efc91a701ddfda56fefa23fa1c511afd552ebe696cb38ff8",
+  "draft_minus_old_indel_recall_pp": {
+    "difficult": {
+      "rtg": -0.6919841334085186,
+      "xcmp": -0.7059000000000037
+    }
+  },
+  "xcmp_minus_rtg_gap_pp": {
+    "difficult": -0.013915866591485138
+  }
+}

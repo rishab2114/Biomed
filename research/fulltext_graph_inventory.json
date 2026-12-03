@@ -1,0 +1,98 @@
+{
+  "nodes": {
+    "papers": 10000,
+    "sections": 119363,
+    "passages": 1355025,
+    "total": 1484388,
+    "semantic_passage_sample": 26672
+  },
+  "containment": {
+    "paper_to_section": {
+      "results": 44632,
+      "discussion": 17338,
+      "methods": 57393
+    },
+    "section_to_passage": {
+      "results": 490380,
+      "discussion": 449296,
+      "methods": 415349
+    },
+    "total": 1474388
+  },
+  "outer": {
+    "directed_arcs": 50000,
+    "undirected_unique_pairs": 39389,
+    "mutual_pairs": 10611,
+    "cross_acquisition_group_pairs": 21815,
+    "by_acquisition_group_pair": {
+      "citation_benchmark / citation_benchmark": 328,
+      "citation_benchmark / variant_analysis": 383,
+      "citation_benchmark / population_genomics": 84,
+      "citation_benchmark / sequencing_measurement": 98,
+      "citation_benchmark / reference_cohorts": 82,
+      "association_statistics / citation_benchmark": 4,
+      "association_statistics / variant_analysis": 2866,
+      "association_statistics / association_statistics": 4436,
+      "association_statistics / population_genomics": 3540,
+      "population_genomics / population_genomics": 4332,
+      "population_genomics / reference_cohorts": 2088,
+      "reference_cohorts / variant_analysis": 2419,
+      "reference_cohorts / reference_cohorts": 4141,
+      "reference_cohorts / sequencing_measurement": 3465,
+      "sequencing_measurement / sequencing_measurement": 1930,
+      "variant_analysis / variant_analysis": 2407,
+      "population_genomics / variant_analysis": 2737,
+      "sequencing_measurement / variant_analysis": 1261,
+      "population_genomics / sequencing_measurement": 757,
+      "association_statistics / reference_cohorts": 1514,
+      "association_statistics / sequencing_measurement": 517
+    },
+    "union_connectivity": {
+      "components": 1,
+      "largest_component_papers": 10000,
+      "isolates": 0
+    },
+    "mutual_connectivity": {
+      "components": 2445,
+      "largest_component_papers": 5830,
+      "isolates": 1914
+    }
+  },
+  "inner": {
+    "compared": 23948,
+    "by_threshold": {
+      "0.55": 21327,
+      "0.65": 11732,
+      "0.75": 3000
+    },
+    "by_section_pair": {
+      "methods\u2013results": 6744,
+      "discussion\u2013methods": 6138,
+      "discussion\u2013results": 8445
+    }
+  },
+  "bridges": {
+    "compared": 283857,
+    "by_threshold": {
+      "0.55": 248179,
+      "0.65": 107057,
+      "0.75": 9900
+    },
+    "by_section_pair": {
+      "methods\u2013methods": 21534,
+      "methods\u2013results": 50216,
+      "discussion\u2013methods": 46316,
+      "results\u2013results": 32911,
+      "discussion\u2013results": 64055,
+      "discussion\u2013discussion": 33147
+    },
+    "paper_pairs_with_at_least_one_bridge": 39163,
+    "permuted_compared": 280031,
+    "permuted_by_threshold": {
+      "0.55": 212863,
+      "0.65": 46935,
+      "0.75": 674
+    }
+  },
+  "total_undirected_semantic_and_containment": 1783283
+}

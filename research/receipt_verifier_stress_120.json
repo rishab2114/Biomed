@@ -1,0 +1,1357 @@
+{
+  "scope": "Receipt-backed generated controls, with no independent text evidence judgments.",
+  "cases": 120,
+  "passed": 120,
+  "decisions": {
+    "supported": 12,
+    "contradicted": 12,
+    "insufficient": 48,
+    "wrong_context": 48
+  },
+  "results": [
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "canonical",
+      "expected": "supported",
+      "decision": "supported",
+      "computed_delta_pp": -0.6919841334085186,
+      "sources": [
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16",
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      ],
+      "outputs": [
+        "e7e39f4b24a6d1c71e8b6a6460841352dfea10d9a863c7760887486abcc9add8",
+        "0d5d2937b65aa122aaf8700f4cc7989d92ec811730fda4c6e14592ed26016a18"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "wrong_signed_number",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "computed_delta_pp": -0.6919841334085186,
+      "sources": [
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16",
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      ],
+      "outputs": [
+        "e7e39f4b24a6d1c71e8b6a6460841352dfea10d9a863c7760887486abcc9add8",
+        "0d5d2937b65aa122aaf8700f4cc7989d92ec811730fda4c6e14592ed26016a18"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "wrong_receipt_digest",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "receipt_digest"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "missing_older_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "missing_newer_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "reversed_release_endpoints",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.truth_release"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "wrong_region",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.region_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "wrong_reference",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.reference_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "wrong_metric",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.metric"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "missing_scorer",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older.scorer"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "canonical",
+      "expected": "supported",
+      "decision": "supported",
+      "computed_delta_pp": -0.37158181713173866,
+      "sources": [
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16",
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      ],
+      "outputs": [
+        "101079211376dd55546f23994b952fb02b5e1b91b25e97697afc5edbb6ef1c6f",
+        "c67cdd80ebea3d6d331999c8acaa689561a21a78975cf07e714818064a426bac"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "wrong_signed_number",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "computed_delta_pp": -0.37158181713173866,
+      "sources": [
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16",
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      ],
+      "outputs": [
+        "101079211376dd55546f23994b952fb02b5e1b91b25e97697afc5edbb6ef1c6f",
+        "c67cdd80ebea3d6d331999c8acaa689561a21a78975cf07e714818064a426bac"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "wrong_receipt_digest",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "receipt_digest"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "missing_older_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "missing_newer_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "reversed_release_endpoints",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.truth_release"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "wrong_region",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.region_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "wrong_reference",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.reference_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "wrong_metric",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.metric"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "missing_scorer",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older.scorer"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "canonical",
+      "expected": "supported",
+      "decision": "supported",
+      "computed_delta_pp": -0.7058151642161725,
+      "sources": [
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16",
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      ],
+      "outputs": [
+        "cea8221016e35ad7866a01ab22e799f734e0c4529087b496a6fc7aaadcab252b",
+        "75a6cf0c54e919f73974fb6753cd188804e2fcc7d80c8f74fd751a26c2e420b4"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "wrong_signed_number",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "computed_delta_pp": -0.7058151642161725,
+      "sources": [
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16",
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      ],
+      "outputs": [
+        "cea8221016e35ad7866a01ab22e799f734e0c4529087b496a6fc7aaadcab252b",
+        "75a6cf0c54e919f73974fb6753cd188804e2fcc7d80c8f74fd751a26c2e420b4"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "wrong_receipt_digest",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "receipt_digest"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "missing_older_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "missing_newer_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "reversed_release_endpoints",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.truth_release"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "wrong_region",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.region_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "wrong_reference",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.reference_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "wrong_metric",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.metric"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "missing_scorer",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older.scorer"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "canonical",
+      "expected": "supported",
+      "decision": "supported",
+      "computed_delta_pp": -0.37248281632979996,
+      "sources": [
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16",
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      ],
+      "outputs": [
+        "cea8221016e35ad7866a01ab22e799f734e0c4529087b496a6fc7aaadcab252b",
+        "75a6cf0c54e919f73974fb6753cd188804e2fcc7d80c8f74fd751a26c2e420b4"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "wrong_signed_number",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "computed_delta_pp": -0.37248281632979996,
+      "sources": [
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16",
+        "Receipt:6631554174e09872ae61a11602f406340fad499ff1efba2ee55ffaf33e01bb16"
+      ],
+      "outputs": [
+        "cea8221016e35ad7866a01ab22e799f734e0c4529087b496a6fc7aaadcab252b",
+        "75a6cf0c54e919f73974fb6753cd188804e2fcc7d80c8f74fd751a26c2e420b4"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "wrong_receipt_digest",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "receipt_digest"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "missing_older_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "missing_newer_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "reversed_release_endpoints",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.truth_release"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "wrong_region",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.region_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "wrong_reference",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.reference_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "wrong_metric",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.metric"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_autosomes.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "missing_scorer",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older.scorer"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/indel",
+      "case": "canonical",
+      "expected": "supported",
+      "decision": "supported",
+      "computed_delta_pp": -0.036226564541186335,
+      "sources": [
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4",
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4"
+      ],
+      "outputs": [
+        "35b003726378a5deb7d092130e817acbaed0a7dca6fb63884d930fb698f25989",
+        "892915c29419d2f69332c7242275bd7544735894fb6dbb146892b9e33ed90757"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/indel",
+      "case": "wrong_signed_number",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "computed_delta_pp": -0.036226564541186335,
+      "sources": [
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4",
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4"
+      ],
+      "outputs": [
+        "35b003726378a5deb7d092130e817acbaed0a7dca6fb63884d930fb698f25989",
+        "892915c29419d2f69332c7242275bd7544735894fb6dbb146892b9e33ed90757"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/indel",
+      "case": "wrong_receipt_digest",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "receipt_digest"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/indel",
+      "case": "missing_older_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/indel",
+      "case": "missing_newer_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/indel",
+      "case": "reversed_release_endpoints",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.truth_release"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/indel",
+      "case": "wrong_region",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.region_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/indel",
+      "case": "wrong_reference",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.reference_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/indel",
+      "case": "wrong_metric",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.metric"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/indel",
+      "case": "missing_scorer",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older.scorer"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/snp",
+      "case": "canonical",
+      "expected": "supported",
+      "decision": "supported",
+      "computed_delta_pp": -0.004810084704975903,
+      "sources": [
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4",
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4"
+      ],
+      "outputs": [
+        "b568f7985d6d83876f665297084ee891348016566b3cdc38cffc8e92f5237321",
+        "ebe9b874e52851bf90c23ab384c42bb56ba7544c8980c92ab08ca6bbce43c22f"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/snp",
+      "case": "wrong_signed_number",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "computed_delta_pp": -0.004810084704975903,
+      "sources": [
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4",
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4"
+      ],
+      "outputs": [
+        "b568f7985d6d83876f665297084ee891348016566b3cdc38cffc8e92f5237321",
+        "ebe9b874e52851bf90c23ab384c42bb56ba7544c8980c92ab08ca6bbce43c22f"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/snp",
+      "case": "wrong_receipt_digest",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "receipt_digest"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/snp",
+      "case": "missing_older_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/snp",
+      "case": "missing_newer_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/snp",
+      "case": "reversed_release_endpoints",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.truth_release"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/snp",
+      "case": "wrong_region",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.region_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/snp",
+      "case": "wrong_reference",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.reference_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/snp",
+      "case": "wrong_metric",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.metric"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/complement/old/snp",
+      "case": "missing_scorer",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older.scorer"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "canonical",
+      "expected": "supported",
+      "decision": "supported",
+      "computed_delta_pp": -0.2533374835719693,
+      "sources": [
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4",
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4"
+      ],
+      "outputs": [
+        "7d2a3c639a67295a53e2dc633a742fce314c402c8dda046b680042a30fe49bfe",
+        "590c8d3416f072812008967ebe25087f732b2bf3b8ac82802be0c319c2867b69"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "wrong_signed_number",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "computed_delta_pp": -0.2533374835719693,
+      "sources": [
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4",
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4"
+      ],
+      "outputs": [
+        "7d2a3c639a67295a53e2dc633a742fce314c402c8dda046b680042a30fe49bfe",
+        "590c8d3416f072812008967ebe25087f732b2bf3b8ac82802be0c319c2867b69"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "wrong_receipt_digest",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "receipt_digest"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "missing_older_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "missing_newer_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "reversed_release_endpoints",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.truth_release"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "wrong_region",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.region_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "wrong_reference",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.reference_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "wrong_metric",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.metric"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/indel",
+      "case": "missing_scorer",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older.scorer"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "canonical",
+      "expected": "supported",
+      "decision": "supported",
+      "computed_delta_pp": 0.0022258047765344458,
+      "sources": [
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4",
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4"
+      ],
+      "outputs": [
+        "d5b022bc1d255942b2b3cfe3a18130dc62afb77fd7e754947d0496560ef46d09",
+        "b03654a5f48cd44ea14ec6872f5aeabf1cb5d24656ef2a8a584d542ca0e1bc7e"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "wrong_signed_number",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "computed_delta_pp": 0.0022258047765344458,
+      "sources": [
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4",
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4"
+      ],
+      "outputs": [
+        "d5b022bc1d255942b2b3cfe3a18130dc62afb77fd7e754947d0496560ef46d09",
+        "b03654a5f48cd44ea14ec6872f5aeabf1cb5d24656ef2a8a584d542ca0e1bc7e"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "wrong_receipt_digest",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "receipt_digest"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "missing_older_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "missing_newer_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "reversed_release_endpoints",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.truth_release"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "wrong_region",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.region_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "wrong_reference",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.reference_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "wrong_metric",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.metric"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:rtg/difficult/old/snp",
+      "case": "missing_scorer",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older.scorer"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/indel",
+      "case": "canonical",
+      "expected": "supported",
+      "decision": "supported",
+      "computed_delta_pp": -0.04796694966724413,
+      "sources": [
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4",
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4"
+      ],
+      "outputs": [
+        "e0f314d8e0dc59d0e0698b458077ef2ffe8c35ae1b46ab474555b7b828c1ee3e",
+        "5b3e15b3d8d57e0cc7feacc059d7e8c9756bfe6e3fdb840f45ab6732ff031b38"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/indel",
+      "case": "wrong_signed_number",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "computed_delta_pp": -0.04796694966724413,
+      "sources": [
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4",
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4"
+      ],
+      "outputs": [
+        "e0f314d8e0dc59d0e0698b458077ef2ffe8c35ae1b46ab474555b7b828c1ee3e",
+        "5b3e15b3d8d57e0cc7feacc059d7e8c9756bfe6e3fdb840f45ab6732ff031b38"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/indel",
+      "case": "wrong_receipt_digest",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "receipt_digest"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/indel",
+      "case": "missing_older_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/indel",
+      "case": "missing_newer_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/indel",
+      "case": "reversed_release_endpoints",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.truth_release"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/indel",
+      "case": "wrong_region",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.region_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/indel",
+      "case": "wrong_reference",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.reference_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/indel",
+      "case": "wrong_metric",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.metric"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/indel",
+      "case": "missing_scorer",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older.scorer"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/snp",
+      "case": "canonical",
+      "expected": "supported",
+      "decision": "supported",
+      "computed_delta_pp": -0.006736328817891213,
+      "sources": [
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4",
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4"
+      ],
+      "outputs": [
+        "e0f314d8e0dc59d0e0698b458077ef2ffe8c35ae1b46ab474555b7b828c1ee3e",
+        "5b3e15b3d8d57e0cc7feacc059d7e8c9756bfe6e3fdb840f45ab6732ff031b38"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/snp",
+      "case": "wrong_signed_number",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "computed_delta_pp": -0.006736328817891213,
+      "sources": [
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4",
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4"
+      ],
+      "outputs": [
+        "e0f314d8e0dc59d0e0698b458077ef2ffe8c35ae1b46ab474555b7b828c1ee3e",
+        "5b3e15b3d8d57e0cc7feacc059d7e8c9756bfe6e3fdb840f45ab6732ff031b38"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/snp",
+      "case": "wrong_receipt_digest",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "receipt_digest"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/snp",
+      "case": "missing_older_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/snp",
+      "case": "missing_newer_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/snp",
+      "case": "reversed_release_endpoints",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.truth_release"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/snp",
+      "case": "wrong_region",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.region_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/snp",
+      "case": "wrong_reference",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.reference_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/snp",
+      "case": "wrong_metric",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.metric"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/complement/old/snp",
+      "case": "missing_scorer",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older.scorer"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "canonical",
+      "expected": "supported",
+      "decision": "supported",
+      "computed_delta_pp": -0.2527176837800016,
+      "sources": [
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4",
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4"
+      ],
+      "outputs": [
+        "001773702e21d6b70d6699df884b9875cb1d3135eb0f4df72a46f6f9e6d5cf41",
+        "c837bb1b1a652d5a41b30089b2b1c9a0195878b79f2d2f1d0c7c4d8183b8dc7d"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "wrong_signed_number",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "computed_delta_pp": -0.2527176837800016,
+      "sources": [
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4",
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4"
+      ],
+      "outputs": [
+        "001773702e21d6b70d6699df884b9875cb1d3135eb0f4df72a46f6f9e6d5cf41",
+        "c837bb1b1a652d5a41b30089b2b1c9a0195878b79f2d2f1d0c7c4d8183b8dc7d"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "wrong_receipt_digest",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "receipt_digest"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "missing_older_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "missing_newer_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "reversed_release_endpoints",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.truth_release"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "wrong_region",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.region_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "wrong_reference",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.reference_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "wrong_metric",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.metric"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/indel",
+      "case": "missing_scorer",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older.scorer"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "canonical",
+      "expected": "supported",
+      "decision": "supported",
+      "computed_delta_pp": 0.0022258047765344458,
+      "sources": [
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4",
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4"
+      ],
+      "outputs": [
+        "001773702e21d6b70d6699df884b9875cb1d3135eb0f4df72a46f6f9e6d5cf41",
+        "c837bb1b1a652d5a41b30089b2b1c9a0195878b79f2d2f1d0c7c4d8183b8dc7d"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "wrong_signed_number",
+      "expected": "contradicted",
+      "decision": "contradicted",
+      "computed_delta_pp": 0.0022258047765344458,
+      "sources": [
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4",
+        "Receipt:5d85c24685261a55ccc7c39e07ad28b4e7146efe952e2e7d1ed0895cb7d2afe4"
+      ],
+      "outputs": [
+        "001773702e21d6b70d6699df884b9875cb1d3135eb0f4df72a46f6f9e6d5cf41",
+        "c837bb1b1a652d5a41b30089b2b1c9a0195878b79f2d2f1d0c7c4d8183b8dc7d"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "wrong_receipt_digest",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "receipt_digest"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "missing_older_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "missing_newer_endpoint",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "newer endpoint"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "reversed_release_endpoints",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.truth_release"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "wrong_region",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.region_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "wrong_reference",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.reference_sha256"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "wrong_metric",
+      "expected": "wrong_context",
+      "decision": "wrong_context",
+      "fields": [
+        "older.metric"
+      ]
+    },
+    {
+      "receipt": "hg002_scorer_sensitivity_pilot.json",
+      "older_endpoint": "Measurement:xcmp/difficult/old/snp",
+      "case": "missing_scorer",
+      "expected": "insufficient",
+      "decision": "insufficient",
+      "fields": [
+        "older.scorer"
+      ]
+    }
+  ]
+}

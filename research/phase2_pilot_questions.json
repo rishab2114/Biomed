@@ -1,0 +1,12 @@
+[
+  {"id": "Q01", "question": "Which test could distinguish low-mappability short-indel errors from a generic loss of variant recall on an Illumina whole-genome callset?"},
+  {"id": "Q02", "question": "Design a public benchmark to test whether short-read false negatives change with segmental duplication sequence identity after controlling for assessed sequence."},
+  {"id": "Q03", "question": "How could we compare short insertion and deletion sensitivity in long tandem repeats at matched variant sizes and assessed intervals?"},
+  {"id": "Q04", "question": "Which test could compare linear and pangenome references on the same human reads, while separating a mapping difference from a change in which intervals can be assessed?"},
+  {"id": "Q05", "question": "How could we test if clustered short indels account for relative caller ranking sensitivity when the same calls are scored with different representation-aware comparators?"},
+  {"id": "Q06", "question": "Design a public benchmark to measure the effect of read depth on short-indel recall separately from changes in the assessed confident region."},
+  {"id": "Q07", "question": "How would we compare fixed human whole-genome callsets across two truth-set releases to distinguish scoring changes on shared intervals from new benchmark coverage?"},
+  {"id": "Q08", "question": "Design a study of cross-centre human reference-material comparability using two callsets made from the same public reference sample. What would separate centre effects from caller effects?"},
+  {"id": "Q09", "question": "Does a published human benchmark already test whether graph-reference mapping changes small-variant calling performance relative to a linear reference in specific genomic contexts?"},
+  {"id": "Q10", "question": "Does a published study already compare how representation-aware scoring can change the relative performance of small-variant submissions from precisionFDA V2?"}
+]

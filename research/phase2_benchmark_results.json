@@ -1,0 +1,385 @@
+{
+  "experiment_id": "dragen-4.2.4-hg003-hg005",
+  "inputs": {
+    "status": "checks_passed",
+    "errors": [],
+    "pending": [],
+    "verified_sha256": {
+      "reference": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+      "difficult": "dfcfbbe52e10daa94522087f0e7c4d183da5595379c47845e2c38e594bcb9252",
+      "comparator": "5742960e4a41ab50d468fbd154ba6a6561b97a019631289ed92e4e21b38f7ad1",
+      "HG003_truth": "a4f8fefa826f8d2c9457eacf6f4b2f6bfa29daef429d570ce04254c5e7b1121e",
+      "HG003_truth_index": "989305947e5af2e81ca8ad1087262a12cc87499b36163c49a7878dc9e18fcaa5",
+      "HG003_confidence": "652afd3046705af3200f9c87c255fef11bb212dd76c75a19999c9b2df8a3180c",
+      "HG003_query": "6d7d5cf2421b179ca66df5616a510aca686b3704f9e0579c18af0a5c23abb45d",
+      "HG005_truth": "42a86ee9bf1ea1b8e4ee6a352fc24d7a52b9030c62ee56baeb978e3dff475cf4",
+      "HG005_truth_index": "5d8e65ab012a0e8f6a44cf0f5c98df6848c7c8f48a062de1491804d7d0380733",
+      "HG005_confidence": "24141b618d3b33c1595e73c25e7958673a190482534bd28d0122af1f61758195",
+      "HG005_query": "cf6148650f04a4e8c945a8ba846c8c4005ba75bf9311eee0568a0c3a4d485c7a"
+    },
+    "manifest_sha256": "2c2609deb529d6d646a2b4216db5ebe2324f85b48c5a4dd96d91fe6ade24ceec",
+    "jar_sha256": "fe560a3f2c939f2011e2b10d9dbece657aa45974cc78d3dcc25fd37233aa37b4",
+    "mask_sizes_bp": {
+      "HG003": {
+        "all": 2528531102,
+        "all-difficult": 143831524,
+        "all-complement": 2384699578,
+        "shared": 2461697967,
+        "shared-difficult": 129283739,
+        "shared-complement": 2332414228
+      },
+      "HG005": {
+        "all": 2503728811,
+        "all-difficult": 141622268,
+        "all-complement": 2362106543,
+        "shared": 2461697967,
+        "shared-difficult": 129283739,
+        "shared-complement": 2332414228
+      }
+    }
+  },
+  "by_sample_stratum": {
+    "HG003": {
+      "all": {
+        "indel": {
+          "TPBaseline": 503235.0,
+          "TPCall": 503449.0,
+          "FP": 749.0,
+          "FN": 1183.0,
+          "truth_total": 504418.0,
+          "query_total": 504198.0,
+          "precision": 0.9985144724889825,
+          "recall": 0.9976547228687319,
+          "f1": 0.9980844125318737
+        },
+        "snp": {
+          "TPBaseline": 3320720.0,
+          "TPCall": 3320512.0,
+          "FP": 2120.0,
+          "FN": 6760.0,
+          "truth_total": 3327480.0,
+          "query_total": 3322632.0,
+          "precision": 0.999361951609447,
+          "recall": 0.9979684325675887,
+          "f1": 0.9986647059658074
+        }
+      },
+      "all-difficult": {
+        "indel": {
+          "TPBaseline": 16004.0,
+          "TPCall": 16023.0,
+          "FP": 94.0,
+          "FN": 396.0,
+          "truth_total": 16400.0,
+          "query_total": 16117.0,
+          "precision": 0.9941676490662034,
+          "recall": 0.9758536585365853,
+          "f1": 0.9849255272477311
+        },
+        "snp": {
+          "TPBaseline": 251631.0,
+          "TPCall": 251686.0,
+          "FP": 1361.0,
+          "FN": 6369.0,
+          "truth_total": 258000.0,
+          "query_total": 253047.0,
+          "precision": 0.9946215525179117,
+          "recall": 0.9753139534883721,
+          "f1": 0.9848731348343873
+        }
+      },
+      "all-complement": {
+        "indel": {
+          "TPBaseline": 487024.0,
+          "TPCall": 487224.0,
+          "FP": 654.0,
+          "FN": 787.0,
+          "truth_total": 487811.0,
+          "query_total": 487878.0,
+          "precision": 0.998659500940809,
+          "recall": 0.9983866702472884,
+          "f1": 0.9985230669573771
+        },
+        "snp": {
+          "TPBaseline": 3069089.0,
+          "TPCall": 3068967.0,
+          "FP": 759.0,
+          "FN": 391.0,
+          "truth_total": 3069480.0,
+          "query_total": 3069726.0,
+          "precision": 0.9997527466620799,
+          "recall": 0.9998726168601848,
+          "f1": 0.9998126781682433
+        }
+      },
+      "shared": {
+        "indel": {
+          "TPBaseline": 388615.0,
+          "TPCall": 388796.0,
+          "FP": 243.0,
+          "FN": 424.0,
+          "truth_total": 389039.0,
+          "query_total": 389039.0,
+          "precision": 0.9993753839589347,
+          "recall": 0.9989101349736145,
+          "f1": 0.9991427053056914
+        },
+        "snp": {
+          "TPBaseline": 3218412.0,
+          "TPCall": 3218246.0,
+          "FP": 1532.0,
+          "FN": 3538.0,
+          "truth_total": 3221950.0,
+          "query_total": 3219778.0,
+          "precision": 0.9995241907982476,
+          "recall": 0.9989019072300935,
+          "f1": 0.9992129521287165
+        }
+      },
+      "shared-difficult": {
+        "indel": {
+          "TPBaseline": 13079.0,
+          "TPCall": 13097.0,
+          "FP": 49.0,
+          "FN": 191.0,
+          "truth_total": 13270.0,
+          "query_total": 13146.0,
+          "precision": 0.996272630457934,
+          "recall": 0.9856066314996232,
+          "f1": 0.9909109300543676
+        },
+        "snp": {
+          "TPBaseline": 230778.0,
+          "TPCall": 230834.0,
+          "FP": 813.0,
+          "FN": 3202.0,
+          "truth_total": 233980.0,
+          "query_total": 231647.0,
+          "precision": 0.9964903495404646,
+          "recall": 0.9863150696640739,
+          "f1": 0.9913766010594035
+        }
+      },
+      "shared-complement": {
+        "indel": {
+          "TPBaseline": 375355.0,
+          "TPCall": 375523.0,
+          "FP": 194.0,
+          "FN": 233.0,
+          "truth_total": 375588.0,
+          "query_total": 375717.0,
+          "precision": 0.9994836539203709,
+          "recall": 0.9993796393920998,
+          "f1": 0.9994316439499416
+        },
+        "snp": {
+          "TPBaseline": 2987634.0,
+          "TPCall": 2987544.0,
+          "FP": 719.0,
+          "FN": 336.0,
+          "truth_total": 2987970.0,
+          "query_total": 2988263.0,
+          "precision": 0.9997593919946136,
+          "recall": 0.9998875490717778,
+          "f1": 0.9998234664264116
+        }
+      }
+    },
+    "HG005": {
+      "all": {
+        "indel": {
+          "TPBaseline": 415827.0,
+          "TPCall": 416070.0,
+          "FP": 542.0,
+          "FN": 826.0,
+          "truth_total": 416653.0,
+          "query_total": 416612.0,
+          "precision": 0.9986990293126459,
+          "recall": 0.9980175349751472,
+          "f1": 0.9983581658443325
+        },
+        "snp": {
+          "TPBaseline": 3269778.0,
+          "TPCall": 3269513.0,
+          "FP": 2585.0,
+          "FN": 5818.0,
+          "truth_total": 3275596.0,
+          "query_total": 3272098.0,
+          "precision": 0.9992099869869423,
+          "recall": 0.9982238346853519,
+          "f1": 0.998716667399706
+        }
+      },
+      "all-difficult": {
+        "indel": {
+          "TPBaseline": 15933.0,
+          "TPCall": 15963.0,
+          "FP": 153.0,
+          "FN": 370.0,
+          "truth_total": 16303.0,
+          "query_total": 16116.0,
+          "precision": 0.990506329113924,
+          "recall": 0.9773047905293504,
+          "f1": 0.9838612769584955
+        },
+        "snp": {
+          "TPBaseline": 254530.0,
+          "TPCall": 254596.0,
+          "FP": 2049.0,
+          "FN": 5096.0,
+          "truth_total": 259626.0,
+          "query_total": 256645.0,
+          "precision": 0.9920162091605136,
+          "recall": 0.9803717655396609,
+          "f1": 0.9861596145317121
+        }
+      },
+      "all-complement": {
+        "indel": {
+          "TPBaseline": 399665.0,
+          "TPCall": 399885.0,
+          "FP": 391.0,
+          "FN": 457.0,
+          "truth_total": 400122.0,
+          "query_total": 400276.0,
+          "precision": 0.9990231740099331,
+          "recall": 0.9988578483562514,
+          "f1": 0.998940504342702
+        },
+        "snp": {
+          "TPBaseline": 3015248.0,
+          "TPCall": 3015076.0,
+          "FP": 536.0,
+          "FN": 722.0,
+          "truth_total": 3015970.0,
+          "query_total": 3015612.0,
+          "precision": 0.9998222583011342,
+          "recall": 0.9997606076983524,
+          "f1": 0.999791432049346
+        }
+      },
+      "shared": {
+        "indel": {
+          "TPBaseline": 384827.0,
+          "TPCall": 385001.0,
+          "FP": 289.0,
+          "FN": 469.0,
+          "truth_total": 385296.0,
+          "query_total": 385290.0,
+          "precision": 0.9992499156479535,
+          "recall": 0.9987827540384535,
+          "f1": 0.9990162802294895
+        },
+        "snp": {
+          "TPBaseline": 3200404.0,
+          "TPCall": 3200222.0,
+          "FP": 1400.0,
+          "FN": 3301.0,
+          "truth_total": 3203705.0,
+          "query_total": 3201622.0,
+          "precision": 0.999562721645466,
+          "recall": 0.998969630474716,
+          "f1": 0.9992660880562275
+        }
+      },
+      "shared-difficult": {
+        "indel": {
+          "TPBaseline": 13197.0,
+          "TPCall": 13219.0,
+          "FP": 70.0,
+          "FN": 202.0,
+          "truth_total": 13399.0,
+          "query_total": 13289.0,
+          "precision": 0.9947324855143351,
+          "recall": 0.9849242480782148,
+          "f1": 0.9898040692703527
+        },
+        "snp": {
+          "TPBaseline": 233585.0,
+          "TPCall": 233654.0,
+          "FP": 1039.0,
+          "FN": 2736.0,
+          "truth_total": 236321.0,
+          "query_total": 234693.0,
+          "precision": 0.9955729399683843,
+          "recall": 0.9884225269865987,
+          "f1": 0.9919848482651356
+        }
+      },
+      "shared-complement": {
+        "indel": {
+          "TPBaseline": 371420.0,
+          "TPCall": 371578.0,
+          "FP": 221.0,
+          "FN": 268.0,
+          "truth_total": 371688.0,
+          "query_total": 371799.0,
+          "precision": 0.999405592806866,
+          "recall": 0.9992789651535696,
+          "f1": 0.9993422749689389
+        },
+        "snp": {
+          "TPBaseline": 2966819.0,
+          "TPCall": 2966719.0,
+          "FP": 361.0,
+          "FN": 565.0,
+          "truth_total": 2967384.0,
+          "query_total": 2967080.0,
+          "precision": 0.9998783315582997,
+          "recall": 0.9998095966009117,
+          "f1": 0.9998439628982978
+        }
+      }
+    }
+  },
+  "paired_recall_gaps_pp": {
+    "all-difficult_minus_all": {
+      "indel": {
+        "HG003": -2.180106433214657,
+        "HG005": -2.071274444579685,
+        "HG005_minus_HG003": 0.10883198863497201
+      },
+      "snp": {
+        "HG003": -2.2654479079216583,
+        "HG005": -1.785206914569104,
+        "HG005_minus_HG003": 0.4802409933525542
+      }
+    },
+    "all-difficult_minus_all-complement": {
+      "indel": {
+        "HG003": -2.25330117107031,
+        "HG005": -2.155305782690098,
+        "HG005_minus_HG003": 0.09799538838021205
+      },
+      "snp": {
+        "HG003": -2.4558663371812672,
+        "HG005": -1.9388842158691522,
+        "HG005_minus_HG003": 0.5169821213121151
+      }
+    },
+    "shared-difficult_minus_shared": {
+      "indel": {
+        "HG003": -1.330350347399123,
+        "HG005": -1.3858505960238743,
+        "HG005_minus_HG003": -0.055500248624751336
+      },
+      "snp": {
+        "HG003": -1.2586837566019637,
+        "HG005": -1.054710348811727,
+        "HG005_minus_HG003": 0.20397340779023665
+      }
+    },
+    "shared-difficult_minus_shared-complement": {
+      "indel": {
+        "HG003": -1.3773007892476596,
+        "HG005": -1.435471707535485,
+        "HG005_minus_HG003": -0.05817091828782539
+      },
+      "snp": {
+        "HG003": -1.3572479407703897,
+        "HG005": -1.1387069614313017,
+        "HG005_minus_HG003": 0.218540979339088
+      }
+    }
+  }
+}

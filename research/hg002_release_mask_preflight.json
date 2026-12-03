@@ -1,0 +1,344 @@
+{
+  "sample": "HG002",
+  "reference": "GRCh38 autosomes",
+  "inputs": {
+    "4.2.1.bed": {
+      "url": "https://giab.s3.amazonaws.com/release/AshkenazimTrio/HG002_NA24385_son/NISTv4.2.1/GRCh38/HG002_GRCh38_1_22_v4.2.1_benchmark_noinconsistent.bed",
+      "sha256": "fba9a57c36ec88e5d14ea3e259c8866c7935f4998d3ec0fa2d6c3962da5b5575"
+    },
+    "5.0q.bed": {
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/AshkenazimTrio/HG002_NA24385_son/v5.0q/HG002_GRCh38_v5.0q_smvar.benchmark.bed",
+      "md5": "3366858af85875cbb3c579412ffa4c56",
+      "sha256": "ef7d898dd421ea357bb9db915894ab3e5c6c1689e36ccf619befda4bbf1cef5b"
+    },
+    "difficult": {
+      "path": "difficult.bed.gz",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/genome-stratifications/v3.6/GRCh38@all/Union/GRCh38_alllowmapandsegdupregions.bed.gz",
+      "sha256": "dfcfbbe52e10daa94522087f0e7c4d183da5595379c47845e2c38e594bcb9252"
+    }
+  },
+  "totals": {
+    "shared": {
+      "bp": 2496207096,
+      "difficult_bp": 115962724
+    },
+    "v4_2_1_only": {
+      "bp": 46035747,
+      "difficult_bp": 29303940
+    },
+    "v5_0q_only": {
+      "bp": 83105444,
+      "difficult_bp": 16425607
+    }
+  },
+  "per_chromosome": {
+    "chr1": {
+      "shared": {
+        "bp": 207975081,
+        "difficult_bp": 8685509
+      },
+      "v4_2_1_only": {
+        "bp": 7148401,
+        "difficult_bp": 5643502
+      },
+      "v5_0q_only": {
+        "bp": 6328932,
+        "difficult_bp": 881296
+      }
+    },
+    "chr2": {
+      "shared": {
+        "bp": 225009840,
+        "difficult_bp": 9802135
+      },
+      "v4_2_1_only": {
+        "bp": 2365220,
+        "difficult_bp": 1881822
+      },
+      "v5_0q_only": {
+        "bp": 6537011,
+        "difficult_bp": 1341448
+      }
+    },
+    "chr3": {
+      "shared": {
+        "bp": 186792114,
+        "difficult_bp": 7023856
+      },
+      "v4_2_1_only": {
+        "bp": 1171434,
+        "difficult_bp": 779540
+      },
+      "v5_0q_only": {
+        "bp": 5204474,
+        "difficult_bp": 571540
+      }
+    },
+    "chr4": {
+      "shared": {
+        "bp": 179389514,
+        "difficult_bp": 7891406
+      },
+      "v4_2_1_only": {
+        "bp": 971087,
+        "difficult_bp": 728637
+      },
+      "v5_0q_only": {
+        "bp": 4950907,
+        "difficult_bp": 926125
+      }
+    },
+    "chr5": {
+      "shared": {
+        "bp": 168395086,
+        "difficult_bp": 7492885
+      },
+      "v4_2_1_only": {
+        "bp": 1223992,
+        "difficult_bp": 720621
+      },
+      "v5_0q_only": {
+        "bp": 4974692,
+        "difficult_bp": 1135591
+      }
+    },
+    "chr6": {
+      "shared": {
+        "bp": 161518205,
+        "difficult_bp": 7180832
+      },
+      "v4_2_1_only": {
+        "bp": 752891,
+        "difficult_bp": 391983
+      },
+      "v5_0q_only": {
+        "bp": 4640570,
+        "difficult_bp": 705132
+      }
+    },
+    "chr7": {
+      "shared": {
+        "bp": 140236165,
+        "difficult_bp": 9804907
+      },
+      "v4_2_1_only": {
+        "bp": 4971925,
+        "difficult_bp": 2860456
+      },
+      "v5_0q_only": {
+        "bp": 6195095,
+        "difficult_bp": 2147001
+      }
+    },
+    "chr8": {
+      "shared": {
+        "bp": 131246339,
+        "difficult_bp": 4176213
+      },
+      "v4_2_1_only": {
+        "bp": 5248915,
+        "difficult_bp": 863720
+      },
+      "v5_0q_only": {
+        "bp": 3320277,
+        "difficult_bp": 312128
+      }
+    },
+    "chr9": {
+      "shared": {
+        "bp": 104344111,
+        "difficult_bp": 4747860
+      },
+      "v4_2_1_only": {
+        "bp": 3036533,
+        "difficult_bp": 2898926
+      },
+      "v5_0q_only": {
+        "bp": 3183153,
+        "difficult_bp": 424962
+      }
+    },
+    "chr10": {
+      "shared": {
+        "bp": 120889741,
+        "difficult_bp": 5810567
+      },
+      "v4_2_1_only": {
+        "bp": 2751136,
+        "difficult_bp": 2171221
+      },
+      "v5_0q_only": {
+        "bp": 4266715,
+        "difficult_bp": 922744
+      }
+    },
+    "chr11": {
+      "shared": {
+        "bp": 123145638,
+        "difficult_bp": 6610923
+      },
+      "v4_2_1_only": {
+        "bp": 1639889,
+        "difficult_bp": 1334547
+      },
+      "v5_0q_only": {
+        "bp": 4380759,
+        "difficult_bp": 920668
+      }
+    },
+    "chr12": {
+      "shared": {
+        "bp": 123252961,
+        "difficult_bp": 5013122
+      },
+      "v4_2_1_only": {
+        "bp": 813143,
+        "difficult_bp": 333181
+      },
+      "v5_0q_only": {
+        "bp": 4594739,
+        "difficult_bp": 724742
+      }
+    },
+    "chr13": {
+      "shared": {
+        "bp": 91306317,
+        "difficult_bp": 3822980
+      },
+      "v4_2_1_only": {
+        "bp": 1084524,
+        "difficult_bp": 673451
+      },
+      "v5_0q_only": {
+        "bp": 2338104,
+        "difficult_bp": 354152
+      }
+    },
+    "chr14": {
+      "shared": {
+        "bp": 81829147,
+        "difficult_bp": 2675846
+      },
+      "v4_2_1_only": {
+        "bp": 978052,
+        "difficult_bp": 86399
+      },
+      "v5_0q_only": {
+        "bp": 2215968,
+        "difficult_bp": 246434
+      }
+    },
+    "chr15": {
+      "shared": {
+        "bp": 74373874,
+        "difficult_bp": 5144803
+      },
+      "v4_2_1_only": {
+        "bp": 1881713,
+        "difficult_bp": 1651913
+      },
+      "v5_0q_only": {
+        "bp": 2779311,
+        "difficult_bp": 1049980
+      }
+    },
+    "chr16": {
+      "shared": {
+        "bp": 68849328,
+        "difficult_bp": 4421536
+      },
+      "v4_2_1_only": {
+        "bp": 3868648,
+        "difficult_bp": 2198549
+      },
+      "v5_0q_only": {
+        "bp": 3321262,
+        "difficult_bp": 1125525
+      }
+    },
+    "chr17": {
+      "shared": {
+        "bp": 69701623,
+        "difficult_bp": 4569781
+      },
+      "v4_2_1_only": {
+        "bp": 2601498,
+        "difficult_bp": 1654958
+      },
+      "v5_0q_only": {
+        "bp": 3712185,
+        "difficult_bp": 753123
+      }
+    },
+    "chr18": {
+      "shared": {
+        "bp": 70509170,
+        "difficult_bp": 1891547
+      },
+      "v4_2_1_only": {
+        "bp": 1365119,
+        "difficult_bp": 1214263
+      },
+      "v5_0q_only": {
+        "bp": 1860144,
+        "difficult_bp": 178144
+      }
+    },
+    "chr19": {
+      "shared": {
+        "bp": 49461194,
+        "difficult_bp": 3772248
+      },
+      "v4_2_1_only": {
+        "bp": 739423,
+        "difficult_bp": 131646
+      },
+      "v5_0q_only": {
+        "bp": 3699913,
+        "difficult_bp": 675435
+      }
+    },
+    "chr20": {
+      "shared": {
+        "bp": 56450405,
+        "difficult_bp": 1600526
+      },
+      "v4_2_1_only": {
+        "bp": 465834,
+        "difficult_bp": 342169
+      },
+      "v5_0q_only": {
+        "bp": 1654514,
+        "difficult_bp": 152931
+      }
+    },
+    "chr21": {
+      "shared": {
+        "bp": 31643799,
+        "difficult_bp": 1970467
+      },
+      "v4_2_1_only": {
+        "bp": 126017,
+        "difficult_bp": 56380
+      },
+      "v5_0q_only": {
+        "bp": 1551828,
+        "difficult_bp": 619462
+      }
+    },
+    "chr22": {
+      "shared": {
+        "bp": 29887444,
+        "difficult_bp": 1852775
+      },
+      "v4_2_1_only": {
+        "bp": 830353,
+        "difficult_bp": 686056
+      },
+      "v5_0q_only": {
+        "bp": 1394891,
+        "difficult_bp": 257044
+      }
+    }
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "controls_available": 5,
+  "controls_total": 6,
+  "controls_passed": {
+    "graph": 2,
+    "keyword": 4
+  },
+  "by_control": {
+    "P01": {
+      "answerable_by_specified_sources": true,
+      "arms": {
+        "keyword": {
+          "roles": {
+            "general benchmarking standard": []
+          },
+          "all_roles_covered": false
+        },
+        "graph": {
+          "roles": {
+            "general benchmarking standard": []
+          },
+          "all_roles_covered": false
+        }
+      }
+    },
+    "P02": {
+      "answerable_by_specified_sources": false,
+      "arms": {
+        "keyword": {
+          "roles": {
+            "direct release comparison": []
+          },
+          "all_roles_covered": false
+        },
+        "graph": {
+          "roles": {
+            "direct release comparison": []
+          },
+          "all_roles_covered": false
+        }
+      }
+    },
+    "P03": {
+      "answerable_by_specified_sources": true,
+      "arms": {
+        "keyword": {
+          "roles": {
+            "continuous benchmarking tool": [
+              "39345270"
+            ]
+          },
+          "all_roles_covered": true
+        },
+        "graph": {
+          "roles": {
+            "continuous benchmarking tool": [
+              "39345270"
+            ]
+          },
+          "all_roles_covered": true
+        }
+      }
+    },
+    "P04": {
+      "answerable_by_specified_sources": true,
+      "arms": {
+        "keyword": {
+          "roles": {
+            "difficult-region error model": [
+              "39397114"
+            ]
+          },
+          "all_roles_covered": true
+        },
+        "graph": {
+          "roles": {
+            "difficult-region error model": []
+          },
+          "all_roles_covered": false
+        }
+      }
+    },
+    "P05": {
+      "answerable_by_specified_sources": true,
+      "arms": {
+        "keyword": {
+          "roles": {
+            "direct pipeline experiment": [
+              "40501862"
+            ]
+          },
+          "all_roles_covered": true
+        },
+        "graph": {
+          "roles": {
+            "direct pipeline experiment": [
+              "35927245"
+            ]
+          },
+          "all_roles_covered": true
+        }
+      }
+    },
+    "P06": {
+      "answerable_by_specified_sources": true,
+      "arms": {
+        "keyword": {
+          "roles": {
+            "analytical chemistry example": [
+              "36947170"
+            ],
+            "human germline reference-material evidence": [
+              "38012772",
+              "27271295"
+            ]
+          },
+          "all_roles_covered": true
+        },
+        "graph": {
+          "roles": {
+            "analytical chemistry example": [],
+            "human germline reference-material evidence": [
+              "38012772"
+            ]
+          },
+          "all_roles_covered": false
+        }
+      }
+    }
+  },
+  "different_source_sets": 24,
+  "mean_shared_sources": 2.5416666666666665,
+  "by_question_source_overlap": {
+    "R01": {
+      "shared": 2,
+      "graph_only": [
+        "38025398",
+        "38279154",
+        "39757418",
+        "39812976"
+      ],
+      "keyword_only": [
+        "17343863",
+        "30858580",
+        "38469786",
+        "41709342"
+      ]
+    },
+    "R02": {
+      "shared": 2,
+      "graph_only": [
+        "39779690",
+        "40858289",
+        "42395516",
+        "42427655"
+      ],
+      "keyword_only": [
+        "35132260",
+        "36449159",
+        "36452119",
+        "42644200"
+      ]
+    },
+    "R03": {
+      "shared": 4,
+      "graph_only": [
+        "31201313",
+        "33035301"
+      ],
+      "keyword_only": [
+        "23912826",
+        "36918777"
+      ]
+    },
+    "R04": {
+      "shared": 2,
+      "graph_only": [
+        "35397018",
+        "36330660",
+        "39206663",
+        "39812976"
+      ],
+      "keyword_only": [
+        "34156835",
+        "36449159",
+        "39397114",
+        "42395516"
+      ]
+    },
+    "R05": {
+      "shared": 2,
+      "graph_only": [
+        "38049885",
+        "38366034",
+        "38671154",
+        "42644200"
+      ],
+      "keyword_only": [
+        "36452119",
+        "37059810",
+        "39397114",
+        "41000953"
+      ]
+    },
+    "R06": {
+      "shared": 2,
+      "graph_only": [
+        "27271295",
+        "35357935",
+        "38055671",
+        "38130927"
+      ],
+      "keyword_only": [
+        "38015437",
+        "38049885",
+        "40501862",
+        "40957660"
+      ]
+    },
+    "S01": {
+      "shared": 3,
+      "graph_only": [
+        "34504351",
+        "37233706",
+        "40687987"
+      ],
+      "keyword_only": [
+        "30858580",
+        "38012772",
+        "40759746"
+      ]
+    },
+    "S02": {
+      "shared": 2,
+      "graph_only": [
+        "24894505",
+        "31406327",
+        "35397018",
+        "40971592"
+      ],
+      "keyword_only": [
+        "17343863",
+        "37566391",
+        "39424793",
+        "40014069"
+      ]
+    },
+    "S03": {
+      "shared": 2,
+      "graph_only": [
+        "30247488",
+        "32335671",
+        "34253730",
+        "41952156"
+      ],
+      "keyword_only": [
+        "10501650",
+        "39397114",
+        "39424793",
+        "42706330"
+      ]
+    },
+    "S04": {
+      "shared": 4,
+      "graph_only": [
+        "17343863",
+        "37526064"
+      ],
+      "keyword_only": [
+        "40759746",
+        "42618781"
+      ]
+    },
+    "S05": {
+      "shared": 2,
+      "graph_only": [
+        "34252945",
+        "34783230",
+        "35139158",
+        "37541406"
+      ],
+      "keyword_only": [
+        "31416434",
+        "36438654",
+        "36918777",
+        "37165242"
+      ]
+    },
+    "S06": {
+      "shared": 3,
+      "graph_only": [
+        "32807888",
+        "35292629",
+        "37115661"
+      ],
+      "keyword_only": [
+        "29133785",
+        "38071244",
+        "43053088"
+      ]
+    },
+    "M01": {
+      "shared": 2,
+      "graph_only": [
+        "34488830",
+        "38671154",
+        "40687987",
+        "42566707"
+      ],
+      "keyword_only": [
+        "24794936",
+        "37387146",
+        "38071244",
+        "40258889"
+      ]
+    },
+    "M02": {
+      "shared": 2,
+      "graph_only": [
+        "34504351",
+        "36438654",
+        "38055671",
+        "42395516"
+      ],
+      "keyword_only": [
+        "30350613",
+        "35753701",
+        "36409330",
+        "39206663"
+      ]
+    },
+    "M03": {
+      "shared": 4,
+      "graph_only": [
+        "38168361",
+        "42566707"
+      ],
+      "keyword_only": [
+        "36051874",
+        "39424793"
+      ]
+    },
+    "M04": {
+      "shared": 2,
+      "graph_only": [
+        "35132260",
+        "37541406",
+        "42395516",
+        "42412787"
+      ],
+      "keyword_only": [
+        "31416434",
+        "34488830",
+        "38049885",
+        "42618781"
+      ]
+    },
+    "M05": {
+      "shared": 2,
+      "graph_only": [
+        "30858580",
+        "33214604",
+        "35789222",
+        "41952156"
+      ],
+      "keyword_only": [
+        "30247488",
+        "38055671",
+        "39584701",
+        "40759746"
+      ]
+    },
+    "M06": {
+      "shared": 3,
+      "graph_only": [
+        "33035301",
+        "35927245",
+        "41952156"
+      ],
+      "keyword_only": [
+        "37115661",
+        "38486064",
+        "42427655"
+      ]
+    },
+    "P01": {
+      "shared": 2,
+      "graph_only": [
+        "34914532",
+        "38130927",
+        "38168361",
+        "40884802"
+      ],
+      "keyword_only": [
+        "38025398",
+        "38071244",
+        "39584701",
+        "40687987"
+      ]
+    },
+    "P02": {
+      "shared": 2,
+      "graph_only": [
+        "31406327",
+        "34252945",
+        "37316654",
+        "38055671"
+      ],
+      "keyword_only": [
+        "30936564",
+        "34722102",
+        "39397114",
+        "43053088"
+      ]
+    },
+    "P03": {
+      "shared": 3,
+      "graph_only": [
+        "30247488",
+        "39397114",
+        "42644200"
+      ],
+      "keyword_only": [
+        "36644891",
+        "41408154",
+        "41912700"
+      ]
+    },
+    "P04": {
+      "shared": 2,
+      "graph_only": [
+        "38168361",
+        "40462712",
+        "41912700",
+        "42395516"
+      ],
+      "keyword_only": [
+        "28360232",
+        "36918777",
+        "39397114",
+        "40501862"
+      ]
+    },
+    "P05": {
+      "shared": 4,
+      "graph_only": [
+        "35927245",
+        "40957660"
+      ],
+      "keyword_only": [
+        "40501862",
+        "42412787"
+      ]
+    },
+    "P06": {
+      "shared": 3,
+      "graph_only": [
+        "32963235",
+        "34252945",
+        "40687987"
+      ],
+      "keyword_only": [
+        "27271295",
+        "36947170",
+        "37196989"
+      ]
+    }
+  }
+}

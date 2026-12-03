@@ -1,0 +1,260 @@
+{
+  "corpus_sha256": "265bd6ce02d40f9c27f6cea644a95c2540f13c2847bb1dfedcfcc6e84202672b",
+  "model_sha256": {
+    "model.onnx": "6c9c6101a956d62dfb5e7190c538226c0c5bb9cb27b651234b6df063ee7dbfe4",
+    "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+  },
+  "questions_sha256": "ab82da9dbd210c727ef6121aa80eacef56a94852e18942bd9ec17b3095a7dd95",
+  "key_sha256": "0cde9008b986273f8eef8bd8caf4c415f78d97b9a319bea726601558d15479f1",
+  "budget": 8,
+  "cases": {
+    "H01": {
+      "question": "How could we test whether representing human reference diversity changes the accuracy of short-read small-variant calling compared with a standard linear reference?",
+      "year_cap": 2021,
+      "eligible_papers": 67,
+      "rankings": {
+        "bm25": [
+          "34783230",
+          "30858580",
+          "30125266",
+          "30013044",
+          "30824715",
+          "34914532",
+          "34252945",
+          "30247488"
+        ],
+        "semantic": [
+          "30858580",
+          "30936564",
+          "30013044",
+          "30824715",
+          "34783230",
+          "30247488",
+          "24894505",
+          "34252945"
+        ],
+        "bm25_plus_graph": [
+          "34783230",
+          "30858580",
+          "30125266",
+          "30013044",
+          "30824715",
+          "34914532",
+          "32801147",
+          "34252945"
+        ]
+      },
+      "graph_additions": [
+        "32801147",
+        "34252945"
+      ],
+      "unmasked_landmark_rank": {
+        "bm25_ranking": 25,
+        "semantic_ranking": 35
+      },
+      "matched_precursors": {
+        "bm25": {
+          "reference_graph": [
+            "30125266"
+          ],
+          "short_read_graph_calling": [
+            "34783230"
+          ],
+          "accuracy_evaluation": [
+            "30858580",
+            "30013044"
+          ]
+        },
+        "semantic": {
+          "reference_graph": [],
+          "short_read_graph_calling": [
+            "34783230"
+          ],
+          "accuracy_evaluation": [
+            "30858580",
+            "30936564",
+            "30013044"
+          ]
+        },
+        "bm25_plus_graph": {
+          "reference_graph": [
+            "30125266"
+          ],
+          "short_read_graph_calling": [
+            "34783230"
+          ],
+          "accuracy_evaluation": [
+            "30858580",
+            "30013044"
+          ]
+        }
+      }
+    },
+    "H02": {
+      "question": "How could we check whether two equivalent descriptions of a diploid small variant receive different scores in a human variant-calling benchmark?",
+      "year_cap": 2022,
+      "eligible_papers": 89,
+      "rankings": {
+        "bm25": [
+          "30013044",
+          "30858580",
+          "32963235",
+          "33214604",
+          "30936564",
+          "36452119",
+          "35927245",
+          "35720974"
+        ],
+        "semantic": [
+          "30013044",
+          "30858580",
+          "36452119",
+          "30936564",
+          "30824715",
+          "24894505",
+          "32963235",
+          "35132260"
+        ],
+        "bm25_plus_graph": [
+          "30013044",
+          "30858580",
+          "32963235",
+          "33214604",
+          "30936564",
+          "36452119",
+          "35927245",
+          "35720974"
+        ]
+      },
+      "graph_additions": [
+        "35927245",
+        "35720974"
+      ],
+      "unmasked_landmark_rank": {
+        "bm25_ranking": 13,
+        "semantic_ranking": 10
+      },
+      "matched_precursors": {
+        "bm25": {
+          "representation_aware_evaluation": [
+            "30858580"
+          ],
+          "resolved_haplotypes": [
+            "32963235"
+          ],
+          "benchmark_truth": [
+            "30013044",
+            "30936564",
+            "36452119"
+          ]
+        },
+        "semantic": {
+          "representation_aware_evaluation": [
+            "30858580",
+            "24894505"
+          ],
+          "resolved_haplotypes": [
+            "32963235"
+          ],
+          "benchmark_truth": [
+            "30013044",
+            "36452119",
+            "30936564"
+          ]
+        },
+        "bm25_plus_graph": {
+          "representation_aware_evaluation": [
+            "30858580"
+          ],
+          "resolved_haplotypes": [
+            "32963235"
+          ],
+          "benchmark_truth": [
+            "30013044",
+            "30936564",
+            "36452119"
+          ]
+        }
+      }
+    },
+    "H03": {
+      "question": "How could we assess variants in clinically important human autosomal loci where existing truth sets are sparse and the reference may contain duplicated sequence?",
+      "year_cap": 2020,
+      "eligible_papers": 54,
+      "rankings": {
+        "bm25": [
+          "30858580",
+          "18324950",
+          "30247488",
+          "32963235",
+          "33035301",
+          "30824715",
+          "31406327",
+          "30125266"
+        ],
+        "semantic": [
+          "30858580",
+          "24894505",
+          "30824715",
+          "30013044",
+          "28360232",
+          "33214604",
+          "30936564",
+          "31406327"
+        ],
+        "bm25_plus_graph": [
+          "30858580",
+          "18324950",
+          "30247488",
+          "32963235",
+          "33035301",
+          "30824715",
+          "24894505",
+          "31406327"
+        ]
+      },
+      "graph_additions": [
+        "24894505",
+        "31406327"
+      ],
+      "unmasked_landmark_rank": {
+        "bm25_ranking": 5,
+        "semantic_ranking": 1
+      },
+      "matched_precursors": {
+        "bm25": {
+          "assembly_truth_for_complex_locus": [
+            "32963235"
+          ],
+          "repetitive_mapping_problem": [
+            "33035301",
+            "30125266"
+          ],
+          "benchmark_scope_and_limits": [
+            "30858580"
+          ]
+        },
+        "semantic": {
+          "assembly_truth_for_complex_locus": [],
+          "repetitive_mapping_problem": [],
+          "benchmark_scope_and_limits": [
+            "30858580",
+            "30936564"
+          ]
+        },
+        "bm25_plus_graph": {
+          "assembly_truth_for_complex_locus": [
+            "32963235"
+          ],
+          "repetitive_mapping_problem": [
+            "33035301"
+          ],
+          "benchmark_scope_and_limits": [
+            "30858580"
+          ]
+        }
+      }
+    }
+  },
+  "status": "Exploratory historical precursor retrieval with analyst-written queries and role keys."
+}

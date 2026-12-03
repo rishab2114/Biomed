@@ -1,0 +1,50 @@
+{
+  "correct_v1": {
+    "valid": true,
+    "baseline_emitted_score": true,
+    "audit_rejection": null,
+    "guarded_scoring_completed": true
+  },
+  "correct_v2": {
+    "valid": true,
+    "baseline_emitted_score": true,
+    "audit_rejection": null,
+    "guarded_scoring_completed": true
+  },
+  "wrong_sample": {
+    "valid": false,
+    "baseline_emitted_score": true,
+    "audit_rejection": "missing or changed prepared artifact: query.vcf.gz",
+    "guarded_scoring_completed": false
+  },
+  "wrong_build_same_lengths": {
+    "valid": false,
+    "baseline_emitted_score": true,
+    "audit_rejection": "missing or changed prepared artifact: scoring.fa",
+    "guarded_scoring_completed": false
+  },
+  "wrong_mask_release": {
+    "valid": false,
+    "baseline_emitted_score": true,
+    "audit_rejection": "missing or changed prepared artifact: scope.bed",
+    "guarded_scoring_completed": false
+  },
+  "wrong_truth_release": {
+    "valid": false,
+    "baseline_emitted_score": true,
+    "audit_rejection": "missing or changed prepared artifact: truth.vcf.gz",
+    "guarded_scoring_completed": false
+  },
+  "missing_mask": {
+    "valid": false,
+    "baseline_emitted_score": false,
+    "audit_rejection": "missing or changed prepared artifact: scope.bed",
+    "guarded_scoring_completed": false
+  },
+  "altered_mask": {
+    "valid": false,
+    "baseline_emitted_score": true,
+    "audit_rejection": "missing or changed prepared artifact: scope.bed",
+    "guarded_scoring_completed": false
+  }
+}

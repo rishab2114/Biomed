@@ -1,0 +1,124 @@
+{
+  "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+  "fetched_utc": "2026-12-01T15:16:09.245612+00:00",
+  "curated": 200,
+  "new": 11800,
+  "total": 12000,
+  "policy": "Bibliographic metadata only. Europe PMC marks records as OA; reuse rights for article text vary.",
+  "selection": "Source-ranked within each discovery frame, quota capped, with PMID, DOI and normalized-title deduplication.",
+  "frames": {
+    "Human sequencing and variant calling": {
+      "query": "((TITLE_ABS:\"genome sequencing\" OR TITLE_ABS:\"variant calling\" OR TITLE_ABS:pangenome) AND (TITLE_ABS:human OR MESH:Humans)) AND SRC:MED AND OPEN_ACCESS:Y AND FIRST_PDATE:[2000-01-01 TO 2026-11-30]",
+      "hit_count": 6433,
+      "pages": [
+        {
+          "cursor": "*",
+          "rows": 1000,
+          "sha256": "4ff2de13db1576b07a59d6133b6b5ef95e21d9b1801e59317c71d75d619bb258"
+        },
+        {
+          "cursor": "AoIIQARypyg1MzgzNDU5OA==",
+          "rows": 1000,
+          "sha256": "3c8ee6e55b7dbe5316e1498045160ed00cb7ec2a8712a5533d7a19427ebf19e4"
+        },
+        {
+          "cursor": "AoIIP71LYig1MTYxNDAxMw==",
+          "rows": 1000,
+          "sha256": "08008d67f43341bfac81370896344312c53e58868815e81d91c45aba0cd8a563"
+        },
+        {
+          "cursor": "AoIIP4iLvCg0OTgyOTM1OQ==",
+          "rows": 1000,
+          "sha256": "0caf63939fbe0cc1a8fa9693e26da603ecc7eefb2b333a21306e796e1777a9db"
+        },
+        {
+          "cursor": "AoIIP1JFAyg0MzMwODk1Nw==",
+          "rows": 1000,
+          "sha256": "86ed86558af016b658f71228d355c2fbb2d2c0912205d0a78708609f88bd8ca3"
+        }
+      ],
+      "quota": 3900,
+      "accepted": 3900
+    },
+    "Analytical measurement and chemistry": {
+      "query": "((TITLE_ABS:\"mass spectrometry\" OR TITLE_ABS:\"analytical chemistry\" OR TITLE_ABS:\"reference material\") AND (TITLE_ABS:validation OR TITLE_ABS:calibration OR TITLE_ABS:benchmark)) AND SRC:MED AND OPEN_ACCESS:Y AND FIRST_PDATE:[2000-01-01 TO 2026-11-30]",
+      "hit_count": 7032,
+      "pages": [
+        {
+          "cursor": "*",
+          "rows": 1000,
+          "sha256": "29b4fb8250bce45ab5868fe89c5dfc1c96f8428a00b43d57740a7ac1fe8614a2"
+        },
+        {
+          "cursor": "AoIIQCO4Tyg1NTM0MjQ3OQ==",
+          "rows": 1000,
+          "sha256": "8719fd19b5d9f06d7ad5073c5f9185aa368a82a7388d554725b1ee754a3316e6"
+        },
+        {
+          "cursor": "AoIIQACLECg0ODA3NzM2Nw==",
+          "rows": 1000,
+          "sha256": "173404dba2543d705b4247f72fcc7100449c22f9af0b9929baab64545ae38f00"
+        },
+        {
+          "cursor": "AoIIP8LN3Sg1MDM4NTYyNA==",
+          "rows": 1000,
+          "sha256": "97e0b6e08c54805acde6a1f5710dc92303fd07e7e2346e6cbc12b21ee6e79276"
+        }
+      ],
+      "quota": 2900,
+      "accepted": 2900
+    },
+    "Biomedical discovery and evidence retrieval": {
+      "query": "(TITLE_ABS:(\"literature-based discovery\" OR \"information retrieval\" OR \"knowledge graph\" OR \"evidence synthesis\" OR \"systematic review automation\" OR \"hypothesis generation\")) AND SRC:MED AND OPEN_ACCESS:Y AND FIRST_PDATE:[2000-01-01 TO 2026-11-30]",
+      "hit_count": 7807,
+      "pages": [
+        {
+          "cursor": "*",
+          "rows": 1000,
+          "sha256": "dd2d0003e6fa0025417daa9ee3ba45f5a325812b98b85ab404860e38a448c6c3"
+        },
+        {
+          "cursor": "AoIIQACj1yg1NDYzNjAwNw==",
+          "rows": 1000,
+          "sha256": "199647613cf272832038d27bdb0c18c89d6b07ee0ab2ce6315427cbdd58ba544"
+        },
+        {
+          "cursor": "AoIIP9EjFig1NjMwMzQ5Mg==",
+          "rows": 1000,
+          "sha256": "f5d7cdc3d0532d534db31372c6a154cb1665c8bc9ce4c6cc8b24b3ff6cb3d605"
+        },
+        {
+          "cursor": "AoIIP6r01ig0NzQ1NzYwMA==",
+          "rows": 1000,
+          "sha256": "bdbc961d9b7841c18d618cb2f34a00118a00cad7fe7477e137cedda794dc193d"
+        }
+      ],
+      "quota": 2900,
+      "accepted": 2900
+    },
+    "Statistical evaluation and reproducibility": {
+      "query": "(TITLE_ABS:(\"reproducibility\" OR \"method comparison\" OR \"diagnostic accuracy\" OR \"measurement agreement\")) AND SRC:MED AND OPEN_ACCESS:Y AND FIRST_PDATE:[2000-01-01 TO 2026-11-30]",
+      "hit_count": 68257,
+      "pages": [
+        {
+          "cursor": "*",
+          "rows": 1000,
+          "sha256": "af38c61ca8763738ef92fcc8b56829cc406bd6f26554f394219dcc95dd1df21e"
+        },
+        {
+          "cursor": "AoIIQB/hzSg1NTQ0OTY4Mg==",
+          "rows": 1000,
+          "sha256": "14746a0cab9384cdc635bcec0f77926f10666cee4b4bb4684b2b09547d00f725"
+        },
+        {
+          "cursor": "AoIIQA9SXCg1NjQyNjE1MQ==",
+          "rows": 1000,
+          "sha256": "e8aa45a04312ab1570e201ea6f39318d77cd07b203399c1e1fae616fbde685a4"
+        }
+      ],
+      "quota": 2100,
+      "accepted": 2100
+    }
+  },
+  "catalog_sha256": "d1769b1a0c522cac2eff50434840eb12319a7d9d27b65aa3947ad69098749c6f"
+}

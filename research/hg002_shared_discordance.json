@@ -1,0 +1,218 @@
+{
+  "v4.2.1": {
+    "false_positive_query_records": 1613,
+    "also_false_positive_in_other_release": 1456,
+    "false_positive_in_this_release_only": 157,
+    "other_true_positive_file_sha256": "f422a40684757d6e5b63368fb8a635a9567c29d974476ea169802bb83932d6c3",
+    "sample": [
+      {
+        "class": "snp",
+        "chromosome": "chr1",
+        "position_1_based": 10587920,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "different_or_filtered_truth_record_at_anchor",
+          "v5.0q": "same_ref_alt_pass_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "snp",
+        "chromosome": "chr1",
+        "position_1_based": 18372870,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "no_truth_record_at_anchor",
+          "v5.0q": "different_or_filtered_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "snp",
+        "chromosome": "chr2",
+        "position_1_based": 38773404,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "no_truth_record_at_anchor",
+          "v5.0q": "same_ref_alt_pass_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "snp",
+        "chromosome": "chr2",
+        "position_1_based": 38773408,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "no_truth_record_at_anchor",
+          "v5.0q": "same_ref_alt_pass_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "snp",
+        "chromosome": "chr4",
+        "position_1_based": 22678929,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "no_truth_record_at_anchor",
+          "v5.0q": "different_or_filtered_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "indel",
+        "chromosome": "chr1",
+        "position_1_based": 10587895,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "different_or_filtered_truth_record_at_anchor",
+          "v5.0q": "same_ref_alt_pass_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "indel",
+        "chromosome": "chr1",
+        "position_1_based": 75304307,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "no_truth_record_at_anchor",
+          "v5.0q": "no_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "indel",
+        "chromosome": "chr1",
+        "position_1_based": 75304309,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "no_truth_record_at_anchor",
+          "v5.0q": "no_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "indel",
+        "chromosome": "chr1",
+        "position_1_based": 151353752,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "different_or_filtered_truth_record_at_anchor",
+          "v5.0q": "same_ref_alt_pass_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "indel",
+        "chromosome": "chr1",
+        "position_1_based": 167177177,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "no_truth_record_at_anchor",
+          "v5.0q": "same_ref_alt_pass_truth_record_at_anchor"
+        }
+      }
+    ]
+  },
+  "v5.0q": {
+    "false_positive_query_records": 1515,
+    "also_false_positive_in_other_release": 1456,
+    "false_positive_in_this_release_only": 59,
+    "other_true_positive_file_sha256": "96701ecda7b3e2f5d8878ad5b7f99b1eef1e83f78a44db7a298912725dcc3bb7",
+    "sample": [
+      {
+        "class": "snp",
+        "chromosome": "chr3",
+        "position_1_based": 186848229,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "same_ref_alt_pass_truth_record_at_anchor",
+          "v5.0q": "no_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "snp",
+        "chromosome": "chr7",
+        "position_1_based": 72981603,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "same_ref_alt_pass_truth_record_at_anchor",
+          "v5.0q": "no_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "snp",
+        "chromosome": "chr7",
+        "position_1_based": 72981742,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "same_ref_alt_pass_truth_record_at_anchor",
+          "v5.0q": "no_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "snp",
+        "chromosome": "chr7",
+        "position_1_based": 102492278,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "same_ref_alt_pass_truth_record_at_anchor",
+          "v5.0q": "same_ref_alt_pass_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "snp",
+        "chromosome": "chr7",
+        "position_1_based": 143799179,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "same_ref_alt_pass_truth_record_at_anchor",
+          "v5.0q": "same_ref_alt_pass_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "indel",
+        "chromosome": "chr1",
+        "position_1_based": 240960546,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "same_ref_alt_pass_truth_record_at_anchor",
+          "v5.0q": "no_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "indel",
+        "chromosome": "chr2",
+        "position_1_based": 60835364,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "same_ref_alt_pass_truth_record_at_anchor",
+          "v5.0q": "same_ref_alt_pass_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "indel",
+        "chromosome": "chr2",
+        "position_1_based": 199409650,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "same_ref_alt_pass_truth_record_at_anchor",
+          "v5.0q": "same_ref_alt_pass_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "indel",
+        "chromosome": "chr3",
+        "position_1_based": 76256357,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "same_ref_alt_pass_truth_record_at_anchor",
+          "v5.0q": "different_or_filtered_truth_record_at_anchor"
+        }
+      },
+      {
+        "class": "indel",
+        "chromosome": "chr3",
+        "position_1_based": 82486011,
+        "exact_query_record_in_other_tp_file": true,
+        "truth_records_at_same_anchor": {
+          "v4.2.1": "same_ref_alt_pass_truth_record_at_anchor",
+          "v5.0q": "different_or_filtered_truth_record_at_anchor"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,3952 @@
+[
+  {
+    "id": "30247488",
+    "year": 2018,
+    "field": "variant calling",
+    "title": "A universal SNP and small-indel variant caller using deep neural networks",
+    "author": "Poplin, Ryan",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/nbt.4235",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30247488/",
+    "summary": "DeepVariant learns to call human small variants from images of aligned reads. The original work provides a short-read machine-learning comparator; newer models and platforms require separate evaluation.",
+    "concepts": [
+      "machine learning",
+      "short reads",
+      "small variants",
+      "read alignment"
+    ]
+  },
+  {
+    "id": "30858580",
+    "year": 2019,
+    "field": "benchmarking",
+    "title": "Best practices for benchmarking germline small-variant calls in human genomes",
+    "author": "Krusche, Peter",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-019-0054-x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30858580/",
+    "summary": "GA4GH recommends representation-aware comparison, explicit benchmark regions and accuracy metrics by variant type and genomic context. Benchmark confidence and coverage limit interpretation.",
+    "concepts": [
+      "small variants",
+      "truth sets",
+      "stratification",
+      "variant representation",
+      "benchmark coverage"
+    ]
+  },
+  {
+    "id": "30936564",
+    "year": 2019,
+    "field": "benchmarking",
+    "title": "An open resource for accurately benchmarking small variant and reference calls",
+    "author": "Zook, Justin M.",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-019-0074-6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30936564/",
+    "summary": "GIAB integrated short- and linked-read datasets to expand human small-variant truth sets. Confident regions and calls were still incomplete; expanded coverage changes what can be evaluated.",
+    "concepts": [
+      "small variants",
+      "truth sets",
+      "benchmark coverage",
+      "short reads",
+      "stratification"
+    ]
+  },
+  {
+    "id": "31406327",
+    "year": 2019,
+    "field": "sequencing",
+    "title": "Accurate circular consensus long-read sequencing improves variant detection and assembly of a human genome",
+    "author": "Wenger, Aaron M.",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-019-0217-9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31406327/",
+    "summary": "High-fidelity long reads supported human genome assembly and variant calling in HG002. Discordance analysis also identified possible errors in the earlier GIAB reference labels.",
+    "concepts": [
+      "long reads",
+      "small variants",
+      "structural variants",
+      "genome assembly",
+      "truth sets"
+    ]
+  },
+  {
+    "id": "33526886",
+    "year": 2021,
+    "field": "genome assembly",
+    "title": "Haplotype-resolved de novo assembly using phased assembly graphs with hifiasm",
+    "author": "Cheng, Haoyu",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-020-01056-5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33526886/",
+    "summary": "Hifiasm represents haplotypes in a phased assembly graph built from long, high-fidelity reads. Assembly performance addresses a different endpoint from variant-call accuracy.",
+    "concepts": [
+      "genome assembly",
+      "long reads",
+      "phased haplotypes",
+      "assembly graphs"
+    ]
+  },
+  {
+    "id": "35132260",
+    "year": 2022,
+    "field": "benchmarking",
+    "title": "Curated variation benchmarks for challenging medically relevant autosomal genes",
+    "author": "Wagner, Justin",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-021-01158-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35132260/",
+    "summary": "An assembly-based HG002 benchmark covered difficult genes missed by standard benchmarks. Some false duplications in linear references led to missed calls. The benchmark targeted a selected set of genes.",
+    "concepts": [
+      "genome assembly",
+      "small variants",
+      "structural variants",
+      "truth sets",
+      "benchmark coverage",
+      "segmental duplications",
+      "reference errors"
+    ]
+  },
+  {
+    "id": "35357935",
+    "year": 2022,
+    "field": "reference genomes",
+    "title": "A complete reference genome improves analysis of human genetic variation",
+    "author": "Aganezov, Sergey",
+    "journal": "Science",
+    "doi": "10.1126/science.abl3533",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35357935/",
+    "summary": "The study compared mapping and variant discovery using T2T-CHM13 and prior human references. Correcting deficiencies in the reference can change the types and locations of errors.",
+    "concepts": [
+      "reference errors",
+      "read alignment",
+      "short reads",
+      "long reads",
+      "small variants"
+    ]
+  },
+  {
+    "id": "35720974",
+    "year": 2022,
+    "field": "benchmarking",
+    "title": "PrecisionFDA Truth Challenge V2: Calling variants from short and long reads in difficult-to-map regions",
+    "author": "Olson, Nathan D.",
+    "journal": "Cell Genomics",
+    "doi": "10.1016/j.xgen.2022.100129",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35720974/",
+    "summary": "A community challenge assessed submitted human variant calls across read technologies and difficult regions. Its rankings are specific to the submitted workflows, samples, benchmark version and strata.",
+    "concepts": [
+      "short reads",
+      "long reads",
+      "small variants",
+      "truth sets",
+      "low mappability",
+      "stratification",
+      "machine learning",
+      "graph mapping"
+    ]
+  },
+  {
+    "id": "36452119",
+    "year": 2022,
+    "field": "benchmarking",
+    "title": "Benchmarking challenging small variants with linked and long reads",
+    "author": "Wagner, Justin",
+    "journal": "Cell Genomics",
+    "doi": "10.1016/j.xgen.2022.100128",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36452119/",
+    "summary": "Linked and long reads expanded GIAB benchmark coverage across difficult regions, including some segmental duplications. The small-variant release still excludes some settings where comparisons are unreliable.",
+    "concepts": [
+      "long reads",
+      "small variants",
+      "truth sets",
+      "benchmark coverage",
+      "segmental duplications",
+      "low mappability"
+    ]
+  },
+  {
+    "id": "37165242",
+    "year": 2023,
+    "field": "reference genomes",
+    "title": "A draft human pangenome reference",
+    "author": "Liao, Wen-Wei",
+    "journal": "Nature",
+    "doi": "10.1038/s41586-023-05896-x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37165242/",
+    "summary": "A human pangenome graph built from phased assemblies reduced small-variant discovery errors in the tested short-read workflows. Benchmark results depend on the tested samples and workflows.",
+    "concepts": [
+      "graph mapping",
+      "genome assembly",
+      "phased haplotypes",
+      "structural variants",
+      "small variants",
+      "short reads"
+    ]
+  },
+  {
+    "id": "38663087",
+    "year": 2024,
+    "field": "reference genomes",
+    "title": "Beyond the Human Genome Project: The Age of Complete Human Genome Sequences and Pangenome References",
+    "author": "Taylor, Dylan J.",
+    "journal": "Annual Review of Genomics and Human Genetics",
+    "doi": "10.1146/annurev-genom-021623-081639",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38663087/",
+    "summary": "This review connects advances in long-read assembly and pangenome reference design with improved representation of difficult contexts. Use it for context and references; its discussion is not an independent benchmark experiment.",
+    "concepts": [
+      "long reads",
+      "genome assembly",
+      "segmental duplications",
+      "graph mapping",
+      "reference errors"
+    ]
+  },
+  {
+    "id": "39003441",
+    "year": 2024,
+    "field": "read alignment",
+    "title": "Enhancing SNV identification in whole-genome sequencing data through the incorporation of known genetic variants into the minimap2 index",
+    "author": "Guguchkin, Egor",
+    "journal": "BMC Bioinformatics",
+    "doi": "10.1186/s12859-024-05862-y",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39003441/",
+    "summary": "A variant-aware linear alignment index used prior human variant data to improve small-variant identification in the studied workflows. Population-dependent priors should be evaluated on independent samples.",
+    "concepts": [
+      "read alignment",
+      "small variants",
+      "short reads",
+      "graph mapping",
+      "truth sets"
+    ]
+  },
+  {
+    "id": "39424793",
+    "year": 2024,
+    "field": "benchmarking",
+    "title": "The GIAB genomic stratifications resource for human reference genomes",
+    "author": "Dwarshuis, Nathan",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-024-53260-y",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39424793/",
+    "summary": "The authors defined genome-context intervals and used them to compare sequencing performance. Context definitions and intervals are tied to an assembly; strata can overlap.",
+    "concepts": [
+      "stratification",
+      "reference errors",
+      "segmental duplications",
+      "low mappability",
+      "long reads",
+      "small variants",
+      "benchmark coverage"
+    ]
+  },
+  {
+    "id": "41709342",
+    "year": 2026,
+    "field": "variant calling",
+    "title": "A universal indel filtering workflow for both long-read and short-read NGS data",
+    "author": "Bhuyan, Md Shariful Islam",
+    "journal": "BMC Research Notes",
+    "doi": "10.1186/s13104-025-07445-3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41709342/",
+    "summary": "A gradient-boosting filter used genome annotations to improve indel precision in the studied callsets. The paper reuses GIAB and precisionFDA material, so its results do not provide an independent test of gains on new samples.",
+    "concepts": [
+      "machine learning",
+      "short reads",
+      "long reads",
+      "small variants",
+      "low mappability",
+      "truth sets"
+    ]
+  },
+  {
+    "id": "27271295",
+    "year": 2016,
+    "publication_date": "2016 Jun 07",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "Extensive sequencing of seven human genomes to characterize benchmark reference materials",
+    "author": "Justin M Zook",
+    "journal": "Scientific data",
+    "doi": "10.1038/sdata.2016.25",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27271295/",
+    "summary": "Defines the GIAB reference-material sequencing collection across seven humans and several technologies, giving a source for provenance and sample selection.",
+    "concepts": [
+      "truth sets",
+      "sequencing platforms",
+      "benchmark coverage",
+      "human reference samples"
+    ]
+  },
+  {
+    "id": "31201313",
+    "year": 2019,
+    "publication_date": "2019 Jun 14",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "High-coverage, long-read sequencing of Han Chinese trio reference samples",
+    "author": "Ying-Chih Wang",
+    "journal": "Scientific data",
+    "doi": "10.1038/s41597-019-0098-2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31201313/",
+    "summary": "Publishes high-coverage long reads for a GIAB Han Chinese trio. The family members are useful for phasing and have correlated genomes.",
+    "concepts": [
+      "long reads",
+      "phased haplotypes",
+      "human reference samples",
+      "population diversity"
+    ]
+  },
+  {
+    "id": "39779690",
+    "year": 2025,
+    "publication_date": "2025 Jan 08",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "Small variant benchmark from a complete assembly of X and Y chromosomes",
+    "author": "Justin Wagner",
+    "journal": "Nature communications",
+    "doi": "10.1038/s41467-024-55710-z",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39779690/",
+    "summary": "Builds small-variant truth labels for the HG002 sex chromosomes from complete assembly; ploidy and repeat context require separate evaluation from the autosomes.",
+    "concepts": [
+      "small variants",
+      "truth sets",
+      "genome assembly",
+      "sex chromosomes"
+    ]
+  },
+  {
+    "id": "41952156",
+    "year": 2026,
+    "publication_date": "2026 Apr 08",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "Benchmarking of sequencing technologies defines optimal strategies for genetic variants detection in a human genome",
+    "author": "Robert J M Eveleigh",
+    "journal": "Genome biology",
+    "doi": "10.1186/s13059-026-04048-4",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41952156/",
+    "summary": "Compares short- and long-read platforms for human variant detection. The rankings depend on the assessed variant classes and tested workflow.",
+    "concepts": [
+      "sequencing platforms",
+      "small variants",
+      "structural variants",
+      "difficult regions"
+    ]
+  },
+  {
+    "id": "40759746",
+    "year": 2025,
+    "publication_date": "2025 Aug",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "The Platinum Pedigree: a long-read benchmark for genetic variants",
+    "author": "Zev Kronenberg",
+    "journal": "Nature methods",
+    "doi": "10.1038/s41592-025-02750-y",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40759746/",
+    "summary": "Uses pedigree transmission and multiple technologies to extend variant truth into harder regions; training use of the pedigree matters when selecting an independent holdout.",
+    "concepts": [
+      "truth sets",
+      "long reads",
+      "phased haplotypes",
+      "family-based validation"
+    ]
+  },
+  {
+    "id": "40884802",
+    "year": 2025,
+    "publication_date": "2025 Jan 06",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "BVSim: A benchmarking variation simulator mimicking human variation spectrum",
+    "author": "Yongyi Luo",
+    "journal": "GigaScience",
+    "doi": "10.1093/gigascience/giaf095",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40884802/",
+    "summary": "Presents a human variation simulator for method benchmarking. Simulated truth complements real reference-sample comparisons.",
+    "concepts": [
+      "simulation",
+      "truth sets",
+      "small variants",
+      "structural variants"
+    ]
+  },
+  {
+    "id": "38012772",
+    "year": 2023,
+    "publication_date": "2023 Nov 27",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "Quartet DNA reference materials and datasets for comprehensively evaluating germline variant calling performance",
+    "author": "Luyao Ren",
+    "journal": "Genome biology",
+    "doi": "10.1186/s13059-023-03109-2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38012772/",
+    "summary": "Uses a Chinese quartet and sequencing across centres to examine variant concordance and define benchmark calls. Pedigree concordance supplies a separate consistency check.",
+    "concepts": [
+      "truth sets",
+      "family-based validation",
+      "sequencing platforms",
+      "population diversity"
+    ]
+  },
+  {
+    "id": "32963235",
+    "year": 2020,
+    "publication_date": "2020 Sep 22",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "A diploid assembly-based benchmark for variants in the major histocompatibility complex",
+    "author": "Chen-Shan Chin",
+    "journal": "Nature communications",
+    "doi": "10.1038/s41467-020-18564-9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32963235/",
+    "summary": "Uses a diploid assembly to benchmark a highly variable immune-region locus. Region-specific results should be kept separate from a genome-wide estimate.",
+    "concepts": [
+      "genome assembly",
+      "truth sets",
+      "phased haplotypes",
+      "low mappability"
+    ]
+  },
+  {
+    "id": "39345270",
+    "year": 2024,
+    "publication_date": "2023",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "NCBench: providing an open, reproducible, transparent, adaptable, and continuous benchmark approach for DNA-sequencing-based variant calling",
+    "author": "Friederike Hanssen",
+    "journal": "F1000Research",
+    "doi": "10.12688/f1000research.140344.2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39345270/",
+    "summary": "Provides a continuous germline variant-call benchmarking platform with precision, recall and error summaries, making it a direct comparator for the execution layer.",
+    "concepts": [
+      "reproducible benchmarking",
+      "small variants",
+      "truth sets",
+      "error stratification"
+    ]
+  },
+  {
+    "id": "24894505",
+    "year": 2014,
+    "publication_date": "2014 Oct",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "SMaSH: a benchmarking toolkit for human genome variant calling",
+    "author": "Ameet Talwalkar",
+    "journal": "Bioinformatics (Oxford, England)",
+    "doi": "10.1093/bioinformatics/btu345",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24894505/",
+    "summary": "Assesses human variant calling with synthetic and real benchmark inputs and standardized performance metrics.",
+    "concepts": [
+      "reproducible benchmarking",
+      "small variants",
+      "simulation",
+      "truth sets"
+    ]
+  },
+  {
+    "id": "30013044",
+    "year": 2018,
+    "publication_date": "2018 Aug",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "A synthetic-diploid benchmark for accurate variant-calling evaluation",
+    "author": "Heng Li",
+    "journal": "Nature methods",
+    "doi": "10.1038/s41592-018-0054-7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30013044/",
+    "summary": "Builds a human synthetic-diploid benchmark using assemblies of two homozygous lines to address biases toward easy regions in earlier callsets.",
+    "concepts": [
+      "simulation",
+      "truth sets",
+      "genome assembly",
+      "small variants"
+    ]
+  },
+  {
+    "id": "42644200",
+    "year": 2026,
+    "publication_date": "2026",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "Benchmarking of Oxford Nanopore whole genome sequencing for germline variant and CpG methylation detection across Canada's national platform for genome sequencing and analysis",
+    "author": "Jose Hector Galvez",
+    "journal": "Frontiers in genetics",
+    "doi": "10.3389/fgene.2026.1863034",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42644200/",
+    "summary": "Compares Oxford Nanopore germline variant and methylation detection across sequencing centres using HG002 and matched benchmark datasets.",
+    "concepts": [
+      "long reads",
+      "sequencing platforms",
+      "reproducible benchmarking",
+      "human reference samples"
+    ]
+  },
+  {
+    "id": "37059810",
+    "year": 2023,
+    "publication_date": "2023 Jul",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "Variant calling and benchmarking in an era of complete human genome sequences",
+    "author": "Nathan D Olson",
+    "journal": "Nature reviews. Genetics",
+    "doi": "10.1038/s41576-023-00590-0",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37059810/",
+    "summary": "Reviews how assembly, long reads and pangenomes extend small-variant evaluation into harder genome contexts.",
+    "concepts": [
+      "benchmark coverage",
+      "small variants",
+      "difficult regions",
+      "genome assembly"
+    ]
+  },
+  {
+    "id": "38071244",
+    "year": 2023,
+    "publication_date": "2023 Dec 09",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "vcfdist: accurately benchmarking phased small variant calls in human genomes",
+    "author": "Tim Dunn",
+    "journal": "Nature communications",
+    "doi": "10.1038/s41467-023-43876-x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38071244/",
+    "summary": "Shows that the comparator and representation of complex local changes can alter conclusions about caller accuracy; provides a phase-aware comparison tool.",
+    "concepts": [
+      "variant representation",
+      "phased haplotypes",
+      "small variants",
+      "reproducible benchmarking"
+    ]
+  },
+  {
+    "id": "39584701",
+    "year": 2024,
+    "publication_date": "2024 Nov 22",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "Repun: an accurate small variant representation unification method for multiple sequencing platforms",
+    "author": "Zhenxian Zheng",
+    "journal": "Briefings in bioinformatics",
+    "doi": "10.1093/bib/bbae613",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39584701/",
+    "summary": "Proposes a representation unification method tied to read alignments across platforms; relevant to whether disagreement reflects biology or encoding.",
+    "concepts": [
+      "variant representation",
+      "read alignment",
+      "small variants",
+      "sequencing platforms"
+    ]
+  },
+  {
+    "id": "34504351",
+    "year": 2021,
+    "publication_date": "2021 Sep",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "Performance assessment of DNA sequencing platforms in the ABRF Next-Generation Sequencing Study",
+    "author": "Jonathan Foox",
+    "journal": "Nature biotechnology",
+    "doi": "10.1038/s41587-021-01049-5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34504351/",
+    "summary": "Benchmarks sequencing instruments and shows context-dependent mapping and error tradeoffs. The human comparisons can inform stratum and platform choices.",
+    "concepts": [
+      "sequencing platforms",
+      "short reads",
+      "long reads",
+      "homopolymers"
+    ]
+  },
+  {
+    "id": "33214604",
+    "year": 2020,
+    "publication_date": "2020 Nov 19",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "Accuracy and efficiency of germline variant calling pipelines for human genome data",
+    "author": "Sen Zhao",
+    "journal": "Scientific reports",
+    "doi": "10.1038/s41598-020-77218-4",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33214604/",
+    "summary": "Compares accuracy and runtime of human germline pipelines, illustrating that aligner and caller choices jointly shape measured performance.",
+    "concepts": [
+      "small variants",
+      "read alignment",
+      "reproducible benchmarking",
+      "caller comparison"
+    ]
+  },
+  {
+    "id": "30824715",
+    "year": 2019,
+    "publication_date": "2019 Mar 01",
+    "field": "benchmarking",
+    "scope": "genomics",
+    "selection_group": "benchmarking",
+    "title": "Comparative analysis of whole-genome sequencing pipelines to minimize false negative findings",
+    "author": "Kyu-Baek Hwang",
+    "journal": "Scientific reports",
+    "doi": "10.1038/s41598-019-39108-2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30824715/",
+    "summary": "Compares aligner–caller combinations on two human genomes to characterize missed calls. Different pipelines can produce quite different sensitivity.",
+    "concepts": [
+      "read alignment",
+      "short reads",
+      "caller comparison",
+      "false negatives"
+    ]
+  },
+  {
+    "id": "39397114",
+    "year": 2024,
+    "publication_date": "2024 Oct 13",
+    "field": "variant calling",
+    "scope": "genomics",
+    "selection_group": "difficult",
+    "title": "StratoMod: predicting sequencing and variant calling errors with interpretable machine learning",
+    "author": "Nathan Dwarshuis",
+    "journal": "Communications biology",
+    "doi": "10.1038/s42003-024-06981-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39397114/",
+    "summary": "Predicts context-specific variant calling errors and compares graph versus linear reference effects on recall. A direct prior-work control for proposing error prediction itself.",
+    "concepts": [
+      "machine learning",
+      "low mappability",
+      "homopolymers",
+      "error stratification",
+      "graph mapping"
+    ]
+  },
+  {
+    "id": "41526966",
+    "year": 2026,
+    "publication_date": "2026 Jan 12",
+    "field": "variant calling",
+    "scope": "genomics",
+    "selection_group": "difficult",
+    "title": "SDrecall: a sensitive approach for variant detection in segmental duplications",
+    "author": "Xing Tian Yang",
+    "journal": "Genome biology",
+    "doi": "10.1186/s13059-025-03928-5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41526966/",
+    "summary": "Develops and validates a short-read method for difficult segmental duplications using long-read benchmarks, a direct control for targeted duplication recall.",
+    "concepts": [
+      "segmental duplications",
+      "read alignment",
+      "short reads",
+      "small variants",
+      "false negatives"
+    ]
+  },
+  {
+    "id": "38015437",
+    "year": 2024,
+    "publication_date": "2024 Jan 11",
+    "field": "variant calling",
+    "scope": "genomics",
+    "selection_group": "difficult",
+    "title": "Exome-wide benchmark of difficult-to-sequence regions using short-read next-generation DNA sequencing",
+    "author": "Atsushi Hijikata",
+    "journal": "Nucleic acids research",
+    "doi": "10.1093/nar/gkad1140",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38015437/",
+    "summary": "Benchmarks short-read detection across difficult regions in the human exome; exome targeting and whole-genome pipelines have different coverage.",
+    "concepts": [
+      "short reads",
+      "difficult regions",
+      "error stratification",
+      "small variants"
+    ]
+  },
+  {
+    "id": "38671154",
+    "year": 2024,
+    "publication_date": "2025 Mar",
+    "field": "variant calling",
+    "scope": "genomics",
+    "selection_group": "difficult",
+    "title": "Analysis and benchmarking of small and large genomic variants across tandem repeats",
+    "author": "Adam C English",
+    "journal": "Nature biotechnology",
+    "doi": "10.1038/s41587-024-02225-z",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38671154/",
+    "summary": "Defines tandem-repeat regions and compares variant types and callers there. Its repeat definitions and benchmark assumptions should be pinned.",
+    "concepts": [
+      "tandem repeats",
+      "small variants",
+      "structural variants",
+      "truth sets"
+    ]
+  },
+  {
+    "id": "38366034",
+    "year": 2024,
+    "publication_date": "2024 Jul",
+    "field": "variant calling",
+    "scope": "genomics",
+    "selection_group": "difficult",
+    "title": "Sequencing and characterizing short tandem repeats in the human genome",
+    "author": "Hope A Tanudisastro",
+    "journal": "Nature reviews. Genetics",
+    "doi": "10.1038/s41576-024-00692-3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38366034/",
+    "summary": "Reviews approaches to sequencing and genotyping short tandem repeats and the limits imposed by read length and repeat complexity.",
+    "concepts": [
+      "tandem repeats",
+      "sequencing platforms",
+      "small variants",
+      "difficult regions"
+    ]
+  },
+  {
+    "id": "41345522",
+    "year": 2025,
+    "publication_date": "2025 Dec 04",
+    "field": "variant calling",
+    "scope": "genomics",
+    "selection_group": "difficult",
+    "title": "Analysis of clinically relevant large tandem repeats using nanopore sequencing",
+    "author": "Silvia Madritsch",
+    "journal": "Scientific reports",
+    "doi": "10.1038/s41598-025-30441-3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41345522/",
+    "summary": "Studies large human tandem repeats with nanopore sequencing, illustrating that long reads still face alignment and repeat representation issues.",
+    "concepts": [
+      "tandem repeats",
+      "long reads",
+      "read alignment",
+      "difficult regions"
+    ]
+  },
+  {
+    "id": "41107551",
+    "year": 2025,
+    "publication_date": "2025 Nov",
+    "field": "variant calling",
+    "scope": "genomics",
+    "selection_group": "difficult",
+    "title": "Locityper enables targeted genotyping of complex polymorphic genes",
+    "author": "Timofey Prodanov",
+    "journal": "Nature genetics",
+    "doi": "10.1038/s41588-025-02362-4",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41107551/",
+    "summary": "Uses locus-level haplotype references to genotype complex human genes from whole-genome data. Individual locus performance has a narrower scope than whole-genome calling.",
+    "concepts": [
+      "phased haplotypes",
+      "difficult regions",
+      "short reads",
+      "long reads",
+      "population diversity"
+    ]
+  },
+  {
+    "id": "33035301",
+    "year": 2020,
+    "publication_date": "2020 Nov 04",
+    "field": "variant calling",
+    "scope": "genomics",
+    "selection_group": "difficult",
+    "title": "Sensitive alignment using paralogous sequence variants improves long-read mapping and variant calling in segmental duplications",
+    "author": "Timofey Prodanov",
+    "journal": "Nucleic acids research",
+    "doi": "10.1093/nar/gkaa829",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33035301/",
+    "summary": "Evaluates DuploMap and shows why highly similar human duplications remain problematic even for long reads.",
+    "concepts": [
+      "segmental duplications",
+      "read alignment",
+      "long reads",
+      "small variants"
+    ]
+  },
+  {
+    "id": "38972030",
+    "year": 2024,
+    "publication_date": "2024 Jul 07",
+    "field": "variant calling",
+    "scope": "genomics",
+    "selection_group": "difficult",
+    "title": "Unveiling novel genetic variants in 370 challenging medically relevant genes using the long read sequencing data of 41 samples from 19 global populations",
+    "author": "Yanfeng Ji",
+    "journal": "Molecular genetics and genomics : MGG",
+    "doi": "10.1007/s00438-024-02158-x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38972030/",
+    "summary": "Characterizes challenging human genes across 41 people from 19 reported populations; supports checking ancestry coverage in methods evaluation.",
+    "concepts": [
+      "segmental duplications",
+      "long reads",
+      "small variants",
+      "population diversity"
+    ]
+  },
+  {
+    "id": "42566707",
+    "year": 2026,
+    "publication_date": "2026 Jul 03",
+    "field": "variant calling",
+    "scope": "genomics",
+    "selection_group": "difficult",
+    "title": "VCboost: reducing false positives in long-read variant calling for single-nucleotide polymorphism and indel detection in challenging genomic regions",
+    "author": "Yuchen Zhang",
+    "journal": "Briefings in bioinformatics",
+    "doi": "10.1093/bib/bbag405",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42566707/",
+    "summary": "Tests a machine-learning post-calling filter targeting false calls in difficult human regions, giving a precision-focused comparison alongside recall.",
+    "concepts": [
+      "machine learning",
+      "long reads",
+      "small variants",
+      "difficult regions"
+    ]
+  },
+  {
+    "id": "34488830",
+    "year": 2021,
+    "publication_date": "2021 Sep 06",
+    "field": "variant calling",
+    "scope": "genomics",
+    "selection_group": "difficult",
+    "title": "NanoCaller for accurate detection of SNPs and indels in difficult-to-map regions from long-read sequencing by haplotype-aware deep neural networks",
+    "author": "Mian Umair Ahsan",
+    "journal": "Genome biology",
+    "doi": "10.1186/s13059-021-02472-2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34488830/",
+    "summary": "NanoCaller uses read phasing and deep neural networks for long-read SNV and indel calling, including hard-to-map contexts.",
+    "concepts": [
+      "low mappability",
+      "long reads",
+      "machine learning",
+      "phased haplotypes"
+    ]
+  },
+  {
+    "id": "40713517",
+    "year": 2025,
+    "publication_date": "2025 Jul 25",
+    "field": "variant calling",
+    "scope": "genomics",
+    "selection_group": "difficult",
+    "title": "Accurate human genome analysis with element avidity sequencing",
+    "author": "Andrew Carroll",
+    "journal": "BMC bioinformatics",
+    "doi": "10.1186/s12859-025-06191-4",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40713517/",
+    "summary": "Benchmarks Element avidity sequencing for human genome analysis. It is relevant to testing whether a workflow effect transfers between read platforms.",
+    "concepts": [
+      "sequencing platforms",
+      "short reads",
+      "small variants",
+      "caller comparison"
+    ]
+  },
+  {
+    "id": "40957660",
+    "year": 2025,
+    "publication_date": "2025 Nov 03",
+    "field": "variant calling",
+    "scope": "genomics",
+    "selection_group": "difficult",
+    "title": "T2T-CHM13 improves read mapping and detection of clinically relevant genetic variation in the Swedish population",
+    "author": "Daniel Schmitz",
+    "journal": "Genome research",
+    "doi": "10.1101/gr.279320.124",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40957660/",
+    "summary": "Evaluates human mapping and variant detection in a Swedish dataset after reference changes from GRCh38 to T2T-CHM13.",
+    "concepts": [
+      "reference errors",
+      "read alignment",
+      "small variants",
+      "population diversity"
+    ]
+  },
+  {
+    "id": "42902030",
+    "year": 2026,
+    "publication_date": "2026 Oct 20",
+    "field": "variant calling",
+    "scope": "genomics",
+    "selection_group": "difficult",
+    "title": "Small variant calling in the era of long-read sequencing",
+    "author": "Zhenxian Zheng",
+    "journal": "Nature reviews. Genetics",
+    "doi": "10.1038/s41576-026-01020-7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42902030/",
+    "summary": "Reviews long-read small-variant callers and how platform-specific errors motivate different models, evaluations and applications.",
+    "concepts": [
+      "long reads",
+      "small variants",
+      "machine learning",
+      "caller comparison"
+    ]
+  },
+  {
+    "id": "40501862",
+    "year": 2025,
+    "publication_date": "2025 Jun 06",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "Pangenome-aware DeepVariant",
+    "author": "Mobin Asri",
+    "journal": "bioRxiv : the preprint server for biology",
+    "doi": "10.1101/2025.06.05.657102",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40501862/",
+    "summary": "Uses pangenome information in DeepVariant, showing that differences attributed to graph mapping can also originate at the caller.",
+    "concepts": [
+      "small variants",
+      "graph mapping",
+      "machine learning",
+      "reference errors"
+    ]
+  },
+  {
+    "id": "38168361",
+    "year": 2023,
+    "publication_date": "2023 Dec 15",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "Personalized Pangenome References",
+    "author": "Jouni Sirén",
+    "journal": "bioRxiv : the preprint server for biology",
+    "doi": "10.1101/2023.12.13.571553",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38168361/",
+    "summary": "Evaluates sample-personalized pangenome references against other mapping and genotyping workflows. Personalization and reference composition are distinct comparisons.",
+    "concepts": [
+      "graph mapping",
+      "population diversity",
+      "read alignment",
+      "phased haplotypes"
+    ]
+  },
+  {
+    "id": "38279113",
+    "year": 2024,
+    "publication_date": "2024 Jan 27",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "Co-linear chaining on pangenome graphs",
+    "author": "Jyotshna Rajput",
+    "journal": "Algorithms for molecular biology : AMB",
+    "doi": "10.1186/s13015-024-00250-w",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38279113/",
+    "summary": "Studies efficient matching and chaining on structurally complex pangenome graphs. Algorithmic performance should be checked separately from downstream caller accuracy.",
+    "concepts": [
+      "graph mapping",
+      "read alignment",
+      "algorithm design",
+      "sequencing platforms"
+    ]
+  },
+  {
+    "id": "39390579",
+    "year": 2024,
+    "publication_date": "2024 Oct 10",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "Graphasing: phasing diploid genome assembly graphs with single-cell strand sequencing",
+    "author": "Mir Henglin",
+    "journal": "Genome biology",
+    "doi": "10.1186/s13059-024-03409-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39390579/",
+    "summary": "Uses Strand-seq signal and assembly-graph topology for diploid phasing, an input to graph reference construction.",
+    "concepts": [
+      "genome assembly",
+      "assembly graphs",
+      "phased haplotypes",
+      "long reads"
+    ]
+  },
+  {
+    "id": "37316654",
+    "year": 2023,
+    "publication_date": "2023 Jul",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "A pangenome reference of 36 Chinese populations",
+    "author": "Yang Gao",
+    "journal": "Nature",
+    "doi": "10.1038/s41586-023-06173-7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37316654/",
+    "summary": "Builds phased genome assemblies from underrepresented Chinese populations and demonstrates how representation changes the variants visible in a reference.",
+    "concepts": [
+      "genome assembly",
+      "phased haplotypes",
+      "population diversity",
+      "structural variants"
+    ]
+  },
+  {
+    "id": "42618781",
+    "year": 2026,
+    "publication_date": "2026 Oct",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "An Icelandic pangenome reference",
+    "author": "Guillaume Holley",
+    "journal": "Nature",
+    "doi": "10.1038/s41586-026-10924-7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42618781/",
+    "summary": "Reports an Icelandic pangenome comparison and tests whether discovered variation replicates in an additional cohort. Population tailoring and graph representation both change.",
+    "concepts": [
+      "graph mapping",
+      "population diversity",
+      "low mappability",
+      "small variants"
+    ]
+  },
+  {
+    "id": "33288906",
+    "year": 2020,
+    "publication_date": "2021 Mar",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "Fully phased human genome assembly without parental data using single-cell strand sequencing and long reads",
+    "author": "David Porubsky",
+    "journal": "Nature biotechnology",
+    "doi": "10.1038/s41587-020-0719-5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33288906/",
+    "summary": "Combines long reads and Strand-seq to phase human diploid assemblies without parent data. Relevant when pedigree data are unavailable.",
+    "concepts": [
+      "genome assembly",
+      "phased haplotypes",
+      "long reads",
+      "human reference samples"
+    ]
+  },
+  {
+    "id": "34253730",
+    "year": 2021,
+    "publication_date": "2021 Jul 12",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "Profiling variable-number tandem repeat variation across populations using repeat-pangenome graphs",
+    "author": "Tsung-Yu Lu",
+    "journal": "Nature communications",
+    "doi": "10.1038/s41467-021-24378-0",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34253730/",
+    "summary": "Uses repeat pangenome graphs to characterize variable-number tandem repeats across populations; complements read-level coverage and caller benchmarks.",
+    "concepts": [
+      "tandem repeats",
+      "population diversity",
+      "graph mapping",
+      "small variants"
+    ]
+  },
+  {
+    "id": "34783230",
+    "year": 2021,
+    "publication_date": "2021 Nov 16",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "Fast alignment of reads to a variation graph with application to SNP detection",
+    "author": "Maurilio Monsu",
+    "journal": "Journal of integrative bioinformatics",
+    "doi": "10.1515/jib-2021-0032",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34783230/",
+    "summary": "Evaluates algorithms for mapping to variation graphs and SNP detection. Useful for connecting mapper design to measured variant performance.",
+    "concepts": [
+      "graph mapping",
+      "read alignment",
+      "algorithm design",
+      "small variants"
+    ]
+  },
+  {
+    "id": "40796583",
+    "year": 2025,
+    "publication_date": "2025 Aug 12",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "Phased genome assemblies and pangenome graphs of human populations of Japan and Saudi Arabia",
+    "author": "Maxat Kulmanov",
+    "journal": "Scientific data",
+    "doi": "10.1038/s41597-025-05652-y",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40796583/",
+    "summary": "Adds pangenome resources for Japanese and Saudi populations and compares downstream variant calling with existing references.",
+    "concepts": [
+      "genome assembly",
+      "graph mapping",
+      "population diversity",
+      "phased haplotypes"
+    ]
+  },
+  {
+    "id": "37171844",
+    "year": 2023,
+    "publication_date": "2023 May 04",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "Efficient short read mapping to a pangenome that is represented by a graph of ED strings",
+    "author": "Thomas Büchler",
+    "journal": "Bioinformatics (Oxford, England)",
+    "doi": "10.1093/bioinformatics/btad320",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37171844/",
+    "summary": "Tests a graph representation built from elastic-degenerate strings for efficient short-read mapping to a pangenome.",
+    "concepts": [
+      "graph mapping",
+      "read alignment",
+      "short reads",
+      "algorithm design"
+    ]
+  },
+  {
+    "id": "34914532",
+    "year": 2021,
+    "publication_date": "2021 Dec 17",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "Pangenomics enables genotyping of known structural variants in 5202 diverse genomes",
+    "author": "Jouni Sirén",
+    "journal": "Science (New York, N.Y.)",
+    "doi": "10.1126/science.abg8871",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34914532/",
+    "summary": "Introduces Giraffe and benchmarks graph mapping and genotyping known human structural variants, an endpoint distinct from germline SNV recall.",
+    "concepts": [
+      "graph mapping",
+      "short reads",
+      "structural variants",
+      "read alignment"
+    ]
+  },
+  {
+    "id": "40841174",
+    "year": 2025,
+    "publication_date": "2025 Dec 03",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "Pangenome-based genome inference using integer programming",
+    "author": "Ghanshyam Chandra",
+    "journal": "Genome research",
+    "doi": "10.1101/gr.280567.125",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40841174/",
+    "summary": "Tests alignment-free path inference from human sequencing reads in selected loci, including low-coverage inputs.",
+    "concepts": [
+      "graph mapping",
+      "algorithm design",
+      "short reads",
+      "phased haplotypes"
+    ]
+  },
+  {
+    "id": "35927245",
+    "year": 2022,
+    "publication_date": "2022 Aug 04",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "Pan-African genome demonstrates how population-specific genome graphs improve high-throughput sequencing data analysis",
+    "author": "H Serhat Tetikol",
+    "journal": "Nature communications",
+    "doi": "10.1038/s41467-022-31724-3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35927245/",
+    "summary": "Tests population-specific graphs for African-ancestry data. A fair comparison controls for differences in reference representation.",
+    "concepts": [
+      "graph mapping",
+      "population diversity",
+      "read alignment",
+      "reference errors"
+    ]
+  },
+  {
+    "id": "37494467",
+    "year": 2023,
+    "publication_date": "2023 Aug 01",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "Chaining for accurate alignment of erroneous long reads to acyclic variation graphs",
+    "author": "Jun Ma",
+    "journal": "Bioinformatics (Oxford, England)",
+    "doi": "10.1093/bioinformatics/btad460",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37494467/",
+    "summary": "Develops chaining for error-prone long reads on acyclic variation graphs, with speed and alignment quality as the primary questions.",
+    "concepts": [
+      "graph mapping",
+      "read alignment",
+      "long reads",
+      "algorithm design"
+    ]
+  },
+  {
+    "id": "28360232",
+    "year": 2017,
+    "publication_date": "2017 May",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "Genome graphs and the evolution of genome inference",
+    "author": "Benedict Paten",
+    "journal": "Genome research",
+    "doi": "10.1101/gr.214155.116",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28360232/",
+    "summary": "Explains why using genome graphs changes inference and how alternative paths address limitations of a single reference.",
+    "concepts": [
+      "graph mapping",
+      "genome assembly",
+      "reference errors",
+      "phased haplotypes"
+    ]
+  },
+  {
+    "id": "30125266",
+    "year": 2018,
+    "publication_date": "2018 Oct",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "Variation graph toolkit improves read mapping by representing genetic variation in the reference",
+    "author": "Erik Garrison",
+    "journal": "Nature biotechnology",
+    "doi": "10.1038/nbt.4227",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30125266/",
+    "summary": "Introduces the vg variation graph toolkit and tests how reference representations influence mapping accuracy and reference bias.",
+    "concepts": [
+      "graph mapping",
+      "read alignment",
+      "reference errors",
+      "short reads"
+    ]
+  },
+  {
+    "id": "34252945",
+    "year": 2021,
+    "publication_date": "2021 Jul 12",
+    "field": "reference genomes",
+    "scope": "genomics",
+    "selection_group": "pangenome",
+    "title": "A variant selection framework for genome graphs",
+    "author": "Chirag Jain",
+    "journal": "Bioinformatics (Oxford, England)",
+    "doi": "10.1093/bioinformatics/btab302",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34252945/",
+    "summary": "Studies how selecting variants for a reference graph affects read mapping. Useful for comparisons where graph contents may explain an observed gain.",
+    "concepts": [
+      "graph mapping",
+      "reference errors",
+      "read alignment",
+      "algorithm design"
+    ]
+  },
+  {
+    "id": "38572754",
+    "year": 2024,
+    "publication_date": "2024 Jul 05",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "PubTator 3.0: an AI-powered literature resource for unlocking biomedical knowledge",
+    "author": "Chih-Hsuan Wei",
+    "journal": "Nucleic acids research",
+    "doi": "10.1093/nar/gkae235",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38572754/",
+    "summary": "Provides normalized biomedical entity and relation search over publications. It is a direct comparison for evidence retrieval.",
+    "concepts": [
+      "literature retrieval",
+      "entity normalization",
+      "relation extraction",
+      "evidence provenance"
+    ]
+  },
+  {
+    "id": "38782169",
+    "year": 2024,
+    "publication_date": "2024 Jul",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "Enhancing the coverage of SemRep using a relation classification approach",
+    "author": "Shufan Ming",
+    "journal": "Journal of biomedical informatics",
+    "doi": "10.1016/j.jbi.2024.104658",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38782169/",
+    "summary": "Expands SemRep relation coverage with a relation classifier. Explicit predicates support a more discriminating graph than paper-level co-mentions alone.",
+    "concepts": [
+      "relation extraction",
+      "literature retrieval",
+      "knowledge graphs",
+      "entity normalization"
+    ]
+  },
+  {
+    "id": "36918777",
+    "year": 2023,
+    "publication_date": "2023 Mar 14",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "Avoiding background knowledge: literature based discovery from important information",
+    "author": "Judita Preiss",
+    "journal": "BMC bioinformatics",
+    "doi": "10.1186/s12859-022-04892-8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36918777/",
+    "summary": "Filters links derived from biomedical text to avoid repeatedly proposing background knowledge or uninformative paths.",
+    "concepts": [
+      "literature-based discovery",
+      "relation extraction",
+      "hypothesis ranking",
+      "evidence provenance"
+    ]
+  },
+  {
+    "id": "34722102",
+    "year": 2021,
+    "publication_date": "2021",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "Literature-based discovery approaches for evidence-based healthcare: a systematic review",
+    "author": "Sudha Cheerkoot-Jalim",
+    "journal": "Health and technology",
+    "doi": "10.1007/s12553-021-00605-y",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34722102/",
+    "summary": "Reviews literature-based discovery applications in healthcare and their validation, useful for distinguishing historical rediscovery from useful new claims.",
+    "concepts": [
+      "literature-based discovery",
+      "systematic review",
+      "hypothesis generation",
+      "novelty evaluation"
+    ]
+  },
+  {
+    "id": "37673376",
+    "year": 2023,
+    "publication_date": "2023 Oct",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "BioREx: Improving biomedical relation extraction by leveraging heterogeneous datasets",
+    "author": "Po-Ting Lai",
+    "journal": "Journal of biomedical informatics",
+    "doi": "10.1016/j.jbi.2023.104487",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37673376/",
+    "summary": "Combines heterogeneous biomedical relation-extraction datasets and evaluates transfer across datasets. Relevant to any typed relationship extraction.",
+    "concepts": [
+      "relation extraction",
+      "entity normalization",
+      "knowledge graphs",
+      "model evaluation"
+    ]
+  },
+  {
+    "id": "37541406",
+    "year": 2023,
+    "publication_date": "2023 Sep",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "Graph embedding-based link prediction for literature-based discovery in Alzheimer's Disease",
+    "author": "Yiyuan Pu",
+    "journal": "Journal of biomedical informatics",
+    "doi": "10.1016/j.jbi.2023.104464",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37541406/",
+    "summary": "Studies time-sliced link prediction in Alzheimer’s literature and shows that prediction-window design matters.",
+    "concepts": [
+      "literature-based discovery",
+      "temporal evaluation",
+      "link prediction",
+      "knowledge graphs"
+    ]
+  },
+  {
+    "id": "35936510",
+    "year": 2022,
+    "publication_date": "2022 Mar",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "Optimizations for Computing Relatedness in Biomedical Heterogeneous Information Networks: SemNet 2.0",
+    "author": "Anna Kirkpatrick",
+    "journal": "Big data and cognitive computing",
+    "doi": "10.3390/bdcc6010027",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35936510/",
+    "summary": "SemNet 2.0 ranks concepts connected to biomedical queries using a heterogeneous graph and improves the relatedness computations.",
+    "concepts": [
+      "literature-based discovery",
+      "knowledge graphs",
+      "hypothesis ranking",
+      "multi-hop reasoning"
+    ]
+  },
+  {
+    "id": "30857950",
+    "year": 2019,
+    "publication_date": "2019 May",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "A survey on literature based discovery approaches in biomedical domain",
+    "author": "Vishrawas Gopalakrishnan",
+    "journal": "Journal of biomedical informatics",
+    "doi": "10.1016/j.jbi.2019.103141",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30857950/",
+    "summary": "Surveys biomedical literature-based discovery methods and evaluation traditions, including connections across previously separate papers.",
+    "concepts": [
+      "literature-based discovery",
+      "systematic review",
+      "hypothesis generation",
+      "knowledge graphs"
+    ]
+  },
+  {
+    "id": "35789222",
+    "year": 2019,
+    "publication_date": "2018 Dec",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "Large-Scale Validation of Hypothesis Generation Systems via Candidate Ranking",
+    "author": "Justin Sybrandt",
+    "journal": "Proceedings : ... IEEE International Conference on Big Data. IEEE International Conference on Big Data",
+    "doi": "10.1109/bigdata.2018.8622637",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35789222/",
+    "summary": "Proposes large-scale retrospective ranking as a tractable alternative to narrowly validating a few historical hypotheses.",
+    "concepts": [
+      "literature-based discovery",
+      "hypothesis ranking",
+      "model evaluation",
+      "novelty evaluation"
+    ]
+  },
+  {
+    "id": "30304355",
+    "year": 2019,
+    "publication_date": "2019 May 01",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "LION LBD: a literature-based discovery system for cancer biology",
+    "author": "Sampo Pyysalo",
+    "journal": "Bioinformatics (Oxford, England)",
+    "doi": "10.1093/bioinformatics/bty845",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30304355/",
+    "summary": "LION offers literature-based discovery and evidence inspection in cancer biology; its evaluation discusses limits of treating later co-mentions as truth.",
+    "concepts": [
+      "literature-based discovery",
+      "multi-hop reasoning",
+      "evidence provenance",
+      "novelty evaluation"
+    ]
+  },
+  {
+    "id": "37196989",
+    "year": 2023,
+    "publication_date": "2023 Jun",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "From centralized to ad-hoc knowledge base construction for hypotheses generation",
+    "author": "Shaked Launer-Wachs",
+    "journal": "Journal of biomedical informatics",
+    "doi": "10.1016/j.jbi.2023.104383",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37196989/",
+    "summary": "Builds lightweight, task-specific knowledge bases from scientific literature to support researchers' hypothesis generation.",
+    "concepts": [
+      "literature-based discovery",
+      "knowledge graphs",
+      "hypothesis generation",
+      "literature retrieval"
+    ]
+  },
+  {
+    "id": "39196748",
+    "year": 2024,
+    "publication_date": "2024",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "Contrasting Multi-Source Temporal Knowledge Graphs for Biomedical Hypothesis Generation",
+    "author": "Huiwei Zhou",
+    "journal": "IEEE/ACM transactions on computational biology and bioinformatics",
+    "doi": "10.1109/TCBB.2024.3451051",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39196748/",
+    "summary": "Uses multiple temporal biomedical graphs to predict relationships, establishing prior work on temporally evaluated biomedical graph discovery.",
+    "concepts": [
+      "knowledge graphs",
+      "temporal evaluation",
+      "link prediction",
+      "hypothesis generation"
+    ]
+  },
+  {
+    "id": "28617217",
+    "year": 2017,
+    "publication_date": "2017 May 31",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "Quantifying and filtering knowledge generated by literature based discovery",
+    "author": "Judita Preiss",
+    "journal": "BMC bioinformatics",
+    "doi": "10.1186/s12859-017-1641-9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28617217/",
+    "summary": "Quantifies the growth of generated links and how filtering or path length changes the pool researchers must inspect.",
+    "concepts": [
+      "literature-based discovery",
+      "multi-hop reasoning",
+      "hypothesis ranking",
+      "model evaluation"
+    ]
+  },
+  {
+    "id": "41408154",
+    "year": 2025,
+    "publication_date": "2025 Dec 17",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "SKiM-GPT: combining biomedical literature-based discovery with large language model hypothesis evaluation",
+    "author": "Jack Freeman",
+    "journal": "BMC bioinformatics",
+    "doi": "10.1186/s12859-025-06350-7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41408154/",
+    "summary": "SKiM-GPT pairs PubMed co-occurrence leads with source-grounded LLM assessment and compares hypothesis ratings with expert judgments.",
+    "concepts": [
+      "literature-based discovery",
+      "large language models",
+      "evidence provenance",
+      "hypothesis ranking"
+    ]
+  },
+  {
+    "id": "31416434",
+    "year": 2019,
+    "publication_date": "2019 Aug 15",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "Indirect association and ranking hypotheses for literature based discovery",
+    "author": "Sam Henry",
+    "journal": "BMC bioinformatics",
+    "doi": "10.1186/s12859-019-2989-9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31416434/",
+    "summary": "Compares several indirect association measures with frequency and embedding-style approaches for ranking literature-derived hypotheses.",
+    "concepts": [
+      "literature-based discovery",
+      "hypothesis ranking",
+      "multi-hop reasoning",
+      "model evaluation"
+    ]
+  },
+  {
+    "id": "41148039",
+    "year": 2025,
+    "publication_date": "2025 Nov 01",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "ConceptDrift: leveraging spatial, temporal and semantic evolution of biomedical concepts for hypothesis generation",
+    "author": "Amir Hassan Shariatmadari",
+    "journal": "Bioinformatics (Oxford, England)",
+    "doi": "10.1093/bioinformatics/btaf563",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41148039/",
+    "summary": "ConceptDrift models how biomedical concepts evolve across time and semantic neighbourhoods for hypothesis generation.",
+    "concepts": [
+      "literature-based discovery",
+      "temporal evaluation",
+      "link prediction",
+      "hypothesis generation"
+    ]
+  },
+  {
+    "id": "21696594",
+    "year": 2011,
+    "publication_date": "2011 Jun 22",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "BioGraph: unsupervised biomedical knowledge discovery via automated hypothesis generation",
+    "author": "Anthony M L Liekens",
+    "journal": "Genome biology",
+    "doi": "10.1186/gb-2011-12-6-r57",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21696594/",
+    "summary": "BioGraph integrates data to rank candidate disease genes and provide supporting functional hypotheses, with retrospective controls.",
+    "concepts": [
+      "knowledge graphs",
+      "hypothesis generation",
+      "hypothesis ranking",
+      "evidence provenance"
+    ]
+  },
+  {
+    "id": "27435341",
+    "year": 2016,
+    "publication_date": "2016 Aug 05",
+    "field": "literature-based discovery",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "title": "Link Prediction on a Network of Co-occurring MeSH Terms: Towards Literature-based Discovery",
+    "author": "Andrej Kastrin",
+    "journal": "Methods of information in medicine",
+    "doi": "10.3414/ME15-01-0108",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27435341/",
+    "summary": "Uses MeSH term co-occurrence networks and link prediction to rank biomedical associations, a direct precedent for Biomed's graph formulation.",
+    "concepts": [
+      "literature-based discovery",
+      "link prediction",
+      "knowledge graphs",
+      "temporal evaluation"
+    ]
+  },
+  {
+    "id": "43053088",
+    "year": 2026,
+    "publication_date": "2026 Aug 22",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "Benchmarking generative AI tools for literature retrieval and summarization in genomic variant interpretation",
+    "author": "Andrea Gazzo",
+    "journal": "Genome biology",
+    "doi": "10.1186/s13059-026-04237-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43053088/",
+    "summary": "Blindly compares five AI tools on literature summaries for 40 human variants. The product comparison concerns interpretation of a given variant.",
+    "concepts": [
+      "literature retrieval",
+      "large language models",
+      "evidence provenance",
+      "model evaluation",
+      "variant interpretation"
+    ]
+  },
+  {
+    "id": "39288310",
+    "year": 2024,
+    "publication_date": "2024 Sep 02",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "Biomedical knowledge graph-optimized prompt generation for large language models",
+    "author": "Karthik Soman",
+    "journal": "Bioinformatics (Oxford, England)",
+    "doi": "10.1093/bioinformatics/btae560",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39288310/",
+    "summary": "Studies graph-retrieved context for biomedical LLM prompts and evaluates performance on biomedical knowledge tasks.",
+    "concepts": [
+      "knowledge graphs",
+      "large language models",
+      "literature retrieval",
+      "model evaluation"
+    ]
+  },
+  {
+    "id": "38994795",
+    "year": 2024,
+    "publication_date": "2024 Jul 11",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "Towards discovery: an end-to-end system for uncovering novel biomedical relations",
+    "author": "Tiago Almeida",
+    "journal": "Database : the journal of biological databases and curation",
+    "doi": "10.1093/database/baae057",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38994795/",
+    "summary": "Uses BioCreative data to extract relations and classify whether papers state them as novel. Detecting a novel claim in published text differs from validating an unseen one.",
+    "concepts": [
+      "relation extraction",
+      "entity normalization",
+      "novelty evaluation",
+      "model evaluation"
+    ]
+  },
+  {
+    "id": "35139158",
+    "year": 2022,
+    "publication_date": "2022 Apr 12",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "LinkExplorer: predicting, explaining and exploring links in large biomedical knowledge graphs",
+    "author": "Simon Ott",
+    "journal": "Bioinformatics (Oxford, England)",
+    "doi": "10.1093/bioinformatics/btac068",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35139158/",
+    "summary": "LinkExplorer provides an interface for inspecting and explaining biomedical link predictions using rules over graph paths.",
+    "concepts": [
+      "knowledge graphs",
+      "link prediction",
+      "multi-hop reasoning",
+      "evidence provenance"
+    ]
+  },
+  {
+    "id": "36053172",
+    "year": 2022,
+    "publication_date": "2022 Oct 14",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "BERN2: an advanced neural biomedical named entity recognition and normalization tool",
+    "author": "Mujeen Sung",
+    "journal": "Bioinformatics (Oxford, England)",
+    "doi": "10.1093/bioinformatics/btac598",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36053172/",
+    "summary": "BERN2 resolves biomedical mentions to normalized identifiers, lowering duplicate and synonym-induced graph errors.",
+    "concepts": [
+      "entity normalization",
+      "literature retrieval",
+      "relation extraction",
+      "model evaluation"
+    ]
+  },
+  {
+    "id": "39372928",
+    "year": 2024,
+    "publication_date": "2024 Sep 18",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "BioPathNet: Enhancing Link Prediction in Biomedical Knowledge Graphs through Path Representation Learning",
+    "author": "Yue Hu",
+    "journal": "Research square",
+    "doi": "10.21203/rs.3.rs-5057842/v1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39372928/",
+    "summary": "BioPathNet learns from typed biomedical paths and exposes influential paths. Its benchmarks provide comparisons for interpretable link prediction.",
+    "concepts": [
+      "knowledge graphs",
+      "link prediction",
+      "multi-hop reasoning",
+      "model evaluation"
+    ]
+  },
+  {
+    "id": "38168218",
+    "year": 2025,
+    "publication_date": "2025 Mar 04",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "A comprehensive large scale biomedical knowledge graph for AI powered data driven biomedical research",
+    "author": "Yuan Zhang",
+    "journal": "bioRxiv : the preprint server for biology",
+    "doi": "10.1101/2023.10.13.562216",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38168218/",
+    "summary": "iKraph integrates literature-derived relations and external data to rank indirect associations, with time-window analysis in a biomedical case study.",
+    "concepts": [
+      "knowledge graphs",
+      "relation extraction",
+      "literature-based discovery",
+      "evidence provenance"
+    ]
+  },
+  {
+    "id": "40971592",
+    "year": 2025,
+    "publication_date": "2025 Jan 06",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "A retrieval-augmented knowledge mining method with deep thinking LLMs for biomedical research and clinical support",
+    "author": "Yichun Feng",
+    "journal": "GigaScience",
+    "doi": "10.1093/gigascience/giaf109",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40971592/",
+    "summary": "Uses graph-assisted retrieval and a cross-document QA benchmark to study whether LLMs can synthesize biomedical evidence scattered across publications.",
+    "concepts": [
+      "knowledge graphs",
+      "large language models",
+      "literature retrieval",
+      "multi-hop reasoning"
+    ]
+  },
+  {
+    "id": "41912700",
+    "year": 2026,
+    "publication_date": "2026 Mar 30",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "Empowering AI data scientists using a multi-agent LLM framework with self-evolving capabilities for autonomous, tool-aware biomedical data analyses",
+    "author": "Dechao Bu",
+    "journal": "Nature biomedical engineering",
+    "doi": "10.1038/s41551-026-01634-6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41912700/",
+    "summary": "BioMedAgent uses tool-aware LLMs to compose and run biomedical data analyses; its benchmark measures execution of research tasks.",
+    "concepts": [
+      "research agents",
+      "large language models",
+      "reproducible benchmarking",
+      "model evaluation"
+    ]
+  },
+  {
+    "id": "41362614",
+    "year": 2025,
+    "publication_date": "2025 Dec 19",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "Multi agent large language models for biomedical hypothesis generation in drug combination discovery",
+    "author": "Qidi Xu",
+    "journal": "iScience",
+    "doi": "10.1016/j.isci.2025.113984",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41362614/",
+    "summary": "Uses multiple agents to generate and assess biomedical hypotheses in a drug-combination case study, showing prior work on collaborative reasoning.",
+    "concepts": [
+      "research agents",
+      "large language models",
+      "hypothesis generation",
+      "evidence provenance"
+    ]
+  },
+  {
+    "id": "41326303",
+    "year": 2025,
+    "publication_date": "2025 Dec 01",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "Towards an AI biomedical scientist: Accelerating discoveries in neurodegenerative disease",
+    "author": "Kaleigh F Roberts",
+    "journal": "The journal of prevention of Alzheimer's disease",
+    "doi": "10.1016/j.tjpad.2025.100398",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41326303/",
+    "summary": "Reviews existing AI biomedical scientist efforts and proposes scientist-in-the-loop tools across literature synthesis, experimental design and data interpretation.",
+    "concepts": [
+      "research agents",
+      "hypothesis generation",
+      "experiment design",
+      "literature retrieval"
+    ]
+  },
+  {
+    "id": "40462712",
+    "year": 2025,
+    "publication_date": "2025 Jun",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "Scientific hypothesis generation by large language models: laboratory validation in breast cancer treatment",
+    "author": "Abbi Abdel-Rehim",
+    "journal": "Journal of the Royal Society, Interface",
+    "doi": "10.1098/rsif.2024.0674",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40462712/",
+    "summary": "Uses laboratory follow-up to assess LLM-generated hypotheses in a human disease model, illustrating the difference between plausibility and experimental confirmation.",
+    "concepts": [
+      "large language models",
+      "hypothesis generation",
+      "experimental validation",
+      "model evaluation"
+    ]
+  },
+  {
+    "id": "42412787",
+    "year": 2026,
+    "publication_date": "2026 Jul 01",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "eGoT: enhanced graph-of-thoughts for multi-hop knowledge retrieval and hypothesis generation in biomedicine",
+    "author": "Nihar Sanda",
+    "journal": "Bioinformatics (Oxford, England)",
+    "doi": "10.1093/bioinformatics/btag216",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42412787/",
+    "summary": "eGoT constructs a graph from biomedical papers and uses graph and vector retrieval for source-traceable, multi-hop synthesis and hypothesis generation.",
+    "concepts": [
+      "knowledge graphs",
+      "large language models",
+      "multi-hop reasoning",
+      "hypothesis generation",
+      "evidence provenance"
+    ]
+  },
+  {
+    "id": "42744066",
+    "year": 2026,
+    "publication_date": "2026 Nov",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "Unifying temporal knowledge Graph and LLMs for Biomedical Hypothesis generation via temporal soft Prompting",
+    "author": "Lanlan Wang",
+    "journal": "Journal of biomedical informatics",
+    "doi": "10.1016/j.jbi.2026.105103",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42744066/",
+    "summary": "Combines temporal biomedical knowledge graphs and LLMs to predict hidden associations, a close precedent for the temporal graph and AI combination.",
+    "concepts": [
+      "knowledge graphs",
+      "large language models",
+      "temporal evaluation",
+      "hypothesis generation"
+    ]
+  },
+  {
+    "id": "42157957",
+    "year": 2026,
+    "publication_date": "2026",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "Automated biomedical hypothesis generation with time-aware hypergraph contrastive learning",
+    "author": "Amir Hassan Shariatmadari",
+    "journal": "Knowledge and information systems",
+    "doi": "10.1007/s10115-026-02785-3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42157957/",
+    "summary": "Uses time-aware hypergraphs to model future sets of co-mentioned concepts with hard negatives, going beyond pairwise literature replay.",
+    "concepts": [
+      "temporal evaluation",
+      "knowledge graphs",
+      "hypothesis generation",
+      "novelty evaluation"
+    ]
+  },
+  {
+    "id": "41258076",
+    "year": 2026,
+    "publication_date": "2026 Apr",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "A survey on large language models in biology and chemistry",
+    "author": "Islambek Ashyrmamatov",
+    "journal": "Experimental & molecular medicine",
+    "doi": "10.1038/s12276-025-01583-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41258076/",
+    "summary": "Surveys applications and validation of language models in biology and chemistry. Use it to map categories and limitations of existing tools.",
+    "concepts": [
+      "large language models",
+      "systematic review",
+      "research agents",
+      "model evaluation"
+    ]
+  },
+  {
+    "id": "42156544",
+    "year": 2026,
+    "publication_date": "2026 Jul",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "Accelerating scientific discovery with Co-Scientist",
+    "author": "Juraj Gottweis",
+    "journal": "Nature",
+    "doi": "10.1038/s41586-026-10644-y",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42156544/",
+    "summary": "Co-Scientist iteratively proposes and critiques evidence-conditioned hypotheses and reports selected biomedical experimental case studies.",
+    "concepts": [
+      "research agents",
+      "large language models",
+      "hypothesis generation",
+      "experimental validation",
+      "experiment design"
+    ]
+  },
+  {
+    "id": "42424436",
+    "year": 2026,
+    "publication_date": "2026 Aug 20",
+    "field": "biomedical AI",
+    "scope": "discovery",
+    "selection_group": "ai",
+    "title": "Autonomous biomedical research with an artificial intelligence agent",
+    "author": "Kexin Huang",
+    "journal": "Science (New York, N.Y.)",
+    "doi": "10.1126/science.adz4351",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42424436/",
+    "summary": "Biomni integrates published tools and databases with evidence retrieval, planning and executable biomedical analysis.",
+    "concepts": [
+      "research agents",
+      "large language models",
+      "literature retrieval",
+      "experiment design",
+      "model evaluation"
+    ]
+  },
+  {
+    "id": "18929516",
+    "title": "Key aspects of analytical method validation and linearity evaluation",
+    "doi": "10.1016/j.jchromb.2008.09.030",
+    "year": 2008,
+    "publication_date": "2009 Aug 01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18929516/",
+    "journal": "Journal of chromatography. B, Analytical technologies in the biomedical and life sciences",
+    "author": "Pedro Araujo",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Discusses validation and evidence for linearity across an analytical method's concentration range.",
+    "concepts": [
+      "response linearity",
+      "analytical validation",
+      "measurement range"
+    ]
+  },
+  {
+    "id": "19733857",
+    "title": "Critical analysis of several analytical method validation strategies in the framework of the fit for purpose concept",
+    "doi": "10.1016/j.chroma.2009.08.051",
+    "year": 2009,
+    "publication_date": "2010 May 07",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19733857/",
+    "journal": "Journal of chromatography. A",
+    "author": "A Bouabidi",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Compares analytical validation strategies against the performance needed for a specified use.",
+    "concepts": [
+      "fit for purpose",
+      "analytical validation",
+      "total analytical error"
+    ]
+  },
+  {
+    "id": "17343863",
+    "title": "Validation of analytical methods based on accuracy profiles",
+    "doi": "10.1016/j.chroma.2007.02.021",
+    "year": 2007,
+    "publication_date": "2007 Jul 27",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17343863/",
+    "journal": "Journal of chromatography. A",
+    "author": "Max Feinberg",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Uses accuracy profiles to combine bias and precision evidence across a method's evaluated concentration range.",
+    "concepts": [
+      "accuracy profiles",
+      "analytical validation",
+      "measurement uncertainty"
+    ]
+  },
+  {
+    "id": "38055671",
+    "title": "Current Practices in LC-MS Untargeted Metabolomics: A Scoping Review on the Use of Pooled Quality Control Samples",
+    "doi": "10.1021/acs.analchem.3c02924",
+    "year": 2023,
+    "publication_date": "2023 Dec 26",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38055671/",
+    "journal": "Analytical chemistry",
+    "author": "Corey D Broeckling",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Reviews the use and reporting of pooled quality-control samples in untargeted liquid chromatography–mass spectrometry.",
+    "concepts": [
+      "pooled quality control",
+      "metabolomics",
+      "batch effects"
+    ]
+  },
+  {
+    "id": "34156835",
+    "title": "Long-Term Metabolomics Reference Material",
+    "doi": "10.1021/acs.analchem.1c01294",
+    "year": 2021,
+    "publication_date": "2021 Jul 06",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34156835/",
+    "journal": "Analytical chemistry",
+    "author": "Goncalo J Gouveia",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Studies a stable metabolomics reference material for comparing measurements over time.",
+    "concepts": [
+      "reference materials",
+      "metabolomics",
+      "quality assurance"
+    ]
+  },
+  {
+    "id": "31732502",
+    "title": "Shared reference materials harmonize lipidomics across MS-based detection platforms and laboratories",
+    "doi": "10.1194/jlr.D119000393",
+    "year": 2019,
+    "publication_date": "2020 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31732502/",
+    "journal": "Journal of lipid research",
+    "author": "Alexander Triebl",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Evaluates harmonization of lipidomics results across platforms and laboratories using shared reference materials.",
+    "concepts": [
+      "reference materials",
+      "interlaboratory comparisons",
+      "lipidomics"
+    ]
+  },
+  {
+    "id": "32872787",
+    "title": "Untargeted Metabolomics Workshop Report: Quality Control Considerations from Sample Preparation to Data Analysis",
+    "doi": "10.1021/jasms.0c00224",
+    "year": 2020,
+    "publication_date": "2020 Sep 02",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32872787/",
+    "journal": "Journal of the American Society for Mass Spectrometry",
+    "author": "Prasad Phapale",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Summarizes quality controls for untargeted metabolomics across sample preparation, measurement and data processing.",
+    "concepts": [
+      "quality assurance",
+      "metabolomics",
+      "pooled quality control"
+    ]
+  },
+  {
+    "id": "40858289",
+    "title": "QC4Metabolomics: Real-Time and Retrospective Quality Control of Metabolomics Data",
+    "doi": "10.1021/acs.analchem.4c07078",
+    "year": 2025,
+    "publication_date": "2025 Sep 09",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40858289/",
+    "journal": "Analytical chemistry",
+    "author": "Jan Stanstrup",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Presents software to monitor and inspect metabolomics quality-control measurements during and after acquisition.",
+    "concepts": [
+      "quality assurance",
+      "metabolomics",
+      "batch effects"
+    ]
+  },
+  {
+    "id": "33808182",
+    "title": "Calibration-Curve-Locking Database for Semi-Quantitative Metabolomics by Gas Chromatography/Mass Spectrometry",
+    "doi": "10.3390/metabo11040207",
+    "year": 2021,
+    "publication_date": "2021 Mar 30",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33808182/",
+    "journal": "Metabolites",
+    "author": "Kosuke Hata",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Describes a gas chromatography–mass spectrometry database that uses stored calibration curves for semi-quantitative metabolomics.",
+    "concepts": [
+      "response linearity",
+      "calibration curves",
+      "metabolomics"
+    ]
+  },
+  {
+    "id": "32635301",
+    "title": "Compensate for or Minimize Matrix Effects? Strategies for Overcoming Matrix Effects in Liquid Chromatography-Mass Spectrometry Technique: A Tutorial Review",
+    "doi": "10.3390/molecules25133047",
+    "year": 2020,
+    "publication_date": "2020 Jul 03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32635301/",
+    "journal": "Molecules (Basel, Switzerland)",
+    "author": "Manuela Cortese",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Reviews approaches to identify, compensate for or reduce matrix effects in liquid chromatography–mass spectrometry.",
+    "concepts": [
+      "matrix effects",
+      "liquid chromatography mass spectrometry",
+      "measurement interference"
+    ]
+  },
+  {
+    "id": "30350613",
+    "title": "Calibration Using a Single-Point External Reference Material Harmonizes Quantitative Mass Spectrometry Proteomics Data between Platforms and Laboratories",
+    "doi": "10.1021/acs.analchem.8b04581",
+    "year": 2018,
+    "publication_date": "2018 Nov 06",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30350613/",
+    "journal": "Analytical chemistry",
+    "author": "Lindsay K Pino",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Tests whether calibration with a common external material harmonizes mass-spectrometry proteomics across instruments and laboratories.",
+    "concepts": [
+      "interlaboratory comparisons",
+      "reference materials",
+      "calibration curves"
+    ]
+  },
+  {
+    "id": "36660772",
+    "title": "Guidance on Which Calibrators in a Metrologically Traceable Calibration Hierarchy Must Be Commutable with Clinical Samples",
+    "doi": "10.1093/clinchem/hvac226",
+    "year": 2023,
+    "publication_date": "2023 Mar 01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36660772/",
+    "journal": "Clinical chemistry",
+    "author": "W Greg Miller",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Explains when materials in a calibration hierarchy must behave comparably to real samples across measurement procedures.",
+    "concepts": [
+      "commutability",
+      "calibration traceability",
+      "reference materials"
+    ]
+  },
+  {
+    "id": "32335671",
+    "title": "IFCC Working Group Recommendations for Correction of Bias Caused by Noncommutability of a Certified Reference Material Used in the Calibration Hierarchy of an End-User Measurement Procedure",
+    "doi": "10.1093/clinchem/hvaa048",
+    "year": 2020,
+    "publication_date": "2020 Jun 01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32335671/",
+    "journal": "Clinical chemistry",
+    "author": "W Greg Miller",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Provides guidance for measuring and handling bias introduced by a certified material that does not behave like actual specimens.",
+    "concepts": [
+      "commutability",
+      "measurement bias",
+      "reference materials"
+    ]
+  },
+  {
+    "id": "39206663",
+    "title": "Extent of Equivalence of Results for Urine Albumin among 3 Candidate Mass Spectrometry Reference Measurement Procedures",
+    "doi": "10.1093/clinchem/hvae122",
+    "year": 2024,
+    "publication_date": "2024 Nov 04",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39206663/",
+    "journal": "Clinical chemistry",
+    "author": "W Greg Miller",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Compares the equivalence of three candidate urine albumin measurement procedures on matched specimens.",
+    "concepts": [
+      "method agreement",
+      "measurement bias",
+      "calibration traceability"
+    ]
+  },
+  {
+    "id": "36330660",
+    "title": "Designing a quality assurance process for quality control of nuclear magnetic resonance metabolomics studies of human blood",
+    "doi": "10.1002/nbm.4868",
+    "year": 2022,
+    "publication_date": "2023 Apr",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36330660/",
+    "journal": "NMR in biomedicine",
+    "author": "Isabella H Muti",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Establishes and assesses quality-control checks for nuclear magnetic resonance measurements of human blood samples.",
+    "concepts": [
+      "quality assurance",
+      "metabolomics",
+      "measurement repeatability"
+    ]
+  },
+  {
+    "id": "10501650",
+    "title": "Measuring agreement in method comparison studies",
+    "doi": "10.1177/096228029900800204",
+    "year": 1999,
+    "publication_date": "1999 Jun",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10501650/",
+    "journal": "Statistical methods in medical research",
+    "author": "J M Bland",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Explains how paired observations reveal differences concealed by an aggregate correlation coefficient.",
+    "concepts": [
+      "method agreement",
+      "paired comparisons",
+      "measurement bias"
+    ]
+  },
+  {
+    "id": "12964746",
+    "title": "Strategies for the assessment of matrix effect in quantitative bioanalytical methods based on HPLC-MS/MS",
+    "doi": "10.1021/ac020361s",
+    "year": 2003,
+    "publication_date": "2003 Jul 01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12964746/",
+    "journal": "Analytical chemistry",
+    "author": "B K Matuszewski",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Studies how sample matrices affect selectivity and quantitative measurement in analytical mass spectrometry.",
+    "concepts": [
+      "matrix effects",
+      "liquid chromatography mass spectrometry",
+      "measurement interference"
+    ]
+  },
+  {
+    "id": "28986437",
+    "title": "Harmonizing lipidomics: NIST interlaboratory comparison exercise for lipidomics using SRM 1950-Metabolites in Frozen Human Plasma",
+    "doi": "10.1194/jlr.M079012",
+    "year": 2017,
+    "publication_date": "2017 Dec",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28986437/",
+    "journal": "Journal of lipid research",
+    "author": "John A Bowden",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Compares lipidomics measurements from laboratories analyzing a shared frozen human plasma reference material.",
+    "concepts": [
+      "interlaboratory comparisons",
+      "reference materials",
+      "lipidomics"
+    ]
+  },
+  {
+    "id": "35397018",
+    "title": "Reference materials for MS-based untargeted metabolomics and lipidomics: a review by the metabolomics quality assurance and quality control consortium (mQACC)",
+    "doi": "10.1007/s11306-021-01848-6",
+    "year": 2022,
+    "publication_date": "2022 Apr 09",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35397018/",
+    "journal": "Metabolomics : Official journal of the Metabolomic Society",
+    "author": "Katrice A Lippa",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Reviews reference material uses for untargeted metabolomics and lipidomics, including differences in fit for purpose.",
+    "concepts": [
+      "reference materials",
+      "metabolomics",
+      "quality assurance"
+    ]
+  },
+  {
+    "id": "23912826",
+    "title": "Comparison of multianalyte proficiency test results by sum of ranking differences, principal component analysis, and hierarchical cluster analysis",
+    "doi": "10.1007/s00216-013-7206-5",
+    "year": 2013,
+    "publication_date": "2013 Oct",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23912826/",
+    "journal": "Analytical and bioanalytical chemistry",
+    "author": "Biljana Škrbić",
+    "scope": "chemistry",
+    "field": "analytical chemistry",
+    "summary": "Uses rank differences to compare analytical methods across multi-analyte proficiency-test measurements.",
+    "concepts": [
+      "method ranking",
+      "analytical proficiency tests",
+      "multianalyte measurements"
+    ]
+  },
+  {
+    "id": "31179719",
+    "year": 2019,
+    "publication_date": "2019 Jun",
+    "title": "Ontology-based metabolomics data integration with quality control",
+    "author": "Patricia Buendia",
+    "journal": "Bioanalysis",
+    "doi": "10.4155/bio-2018-0303",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31179719/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_qc",
+    "added_in_edition": 200,
+    "summary": "Uses ontology concepts to make metabolomics data integration and quality checks traceable.",
+    "concepts": [
+      "ontology",
+      "metabolomics",
+      "quality assurance"
+    ]
+  },
+  {
+    "id": "39812976",
+    "year": 2025,
+    "publication_date": "2025",
+    "title": "Quality Control and Validation Issues in LC-MS-Based Metabolomics",
+    "author": "Olga Begou",
+    "journal": "Methods in molecular biology (Clifton, N.J.)",
+    "doi": "10.1007/978-1-0716-4334-1_3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39812976/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_qc",
+    "added_in_edition": 200,
+    "summary": "Reviews experimental and analytical considerations that affect LC–MS metabolomics quality.",
+    "concepts": [
+      "metabolomics",
+      "analytical validation",
+      "quality assurance"
+    ]
+  },
+  {
+    "id": "32851459",
+    "year": 2020,
+    "publication_date": "2020 Nov",
+    "title": "Nontargeted lipidomics of novel human plasma reference materials: hypertriglyceridemic, diabetic, and African-American",
+    "author": "Juan J Aristizabal-Henao",
+    "journal": "Analytical and bioanalytical chemistry",
+    "doi": "10.1007/s00216-020-02910-3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32851459/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_qc",
+    "added_in_edition": 200,
+    "summary": "Profiles distinct human plasma reference materials for assessing whether lipid measurements transfer across sample backgrounds.",
+    "concepts": [
+      "lipidomics",
+      "reference materials",
+      "matrix effects"
+    ]
+  },
+  {
+    "id": "37792961",
+    "year": 2023,
+    "publication_date": "2023 Oct 17",
+    "title": "LipidSpace: Simple Exploration, Reanalysis, and Quality Control of Large-Scale Lipidomics Studies",
+    "author": "Dominik Kopczynski",
+    "journal": "Analytical chemistry",
+    "doi": "10.1021/acs.analchem.3c02449",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37792961/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_qc",
+    "added_in_edition": 200,
+    "summary": "Presents software for inspecting and reanalyzing lipidomics studies and their quality-control evidence.",
+    "concepts": [
+      "lipidomics",
+      "quality assurance",
+      "reproducible benchmarking"
+    ]
+  },
+  {
+    "id": "35328113",
+    "year": 2022,
+    "publication_date": "2022 Feb 22",
+    "title": "A Real-Life Reproducibility Assessment for NMR Metabolomics",
+    "author": "Cristina Stavarache",
+    "journal": "Diagnostics (Basel, Switzerland)",
+    "doi": "10.3390/diagnostics12030559",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35328113/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_qc",
+    "added_in_edition": 200,
+    "summary": "Evaluates reproducibility in a practical NMR metabolomics setting.",
+    "concepts": [
+      "metabolomics",
+      "measurement repeatability",
+      "reproducible benchmarking"
+    ]
+  },
+  {
+    "id": "36856823",
+    "year": 2023,
+    "publication_date": "2023 Mar 01",
+    "title": "Model-driven data curation pipeline for LC-MS-based untargeted metabolomics",
+    "author": "Gabriel Riquelme",
+    "journal": "Metabolomics : Official journal of the Metabolomic Society",
+    "doi": "10.1007/s11306-023-01976-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36856823/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_qc",
+    "added_in_edition": 200,
+    "summary": "Uses a model-driven pipeline to inspect and curate untargeted LC–MS metabolomics measurements.",
+    "concepts": [
+      "metabolomics",
+      "data curation",
+      "quality assurance"
+    ]
+  },
+  {
+    "id": "42684415",
+    "year": 2026,
+    "publication_date": "2026 Sep 02",
+    "title": "Redefining reference materials for the evolving metabolomics landscape",
+    "author": "Tracey B Schock",
+    "journal": "Analytical and bioanalytical chemistry",
+    "doi": "10.1007/s00216-026-06769-8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42684415/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_qc",
+    "added_in_edition": 200,
+    "summary": "Discusses the need to align metabolomics reference materials with emerging measurement and comparison tasks.",
+    "concepts": [
+      "metabolomics",
+      "reference materials",
+      "quality assurance"
+    ]
+  },
+  {
+    "id": "34642781",
+    "year": 2021,
+    "publication_date": "2022 Jun",
+    "title": "Yeast-based reference materials for quantitative metabolomics",
+    "author": "Hendri Wasito",
+    "journal": "Analytical and bioanalytical chemistry",
+    "doi": "10.1007/s00216-021-03694-w",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34642781/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_qc",
+    "added_in_edition": 200,
+    "summary": "Studies yeast-derived reference materials as quality controls for quantitative metabolomics studies.",
+    "concepts": [
+      "metabolomics",
+      "reference materials",
+      "measurement repeatability"
+    ]
+  },
+  {
+    "id": "40997846",
+    "year": 2025,
+    "publication_date": "2025 Oct 07",
+    "title": "High-Accuracy Quantitative Nuclear Magnetic Resonance Using Improved Solvent Suppression Schemes",
+    "author": "Bruno C Garrido",
+    "journal": "Analytical chemistry",
+    "doi": "10.1021/acs.analchem.5c01139",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40997846/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_validation",
+    "added_in_edition": 200,
+    "summary": "Tests how solvent suppression choices influence quantitative NMR accuracy.",
+    "concepts": [
+      "response linearity",
+      "analytical validation",
+      "measurement bias"
+    ]
+  },
+  {
+    "id": "35534647",
+    "year": 2022,
+    "publication_date": "2022 May 09",
+    "title": "Biomarker Assay Validation by Mass Spectrometry",
+    "author": "Carmen Fernández-Metzler",
+    "journal": "The AAPS journal",
+    "doi": "10.1208/s12248-022-00707-z",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35534647/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_validation",
+    "added_in_edition": 200,
+    "summary": "Reviews mass-spectrometry biomarker assay validation and how the design depends on the measurement's intended role.",
+    "concepts": [
+      "analytical validation",
+      "liquid chromatography mass spectrometry",
+      "fit for purpose"
+    ]
+  },
+  {
+    "id": "37526064",
+    "year": 2023,
+    "publication_date": "2023 Jul",
+    "title": "A biomarker assay validation approach tailored to the context of use and bioanalytical platform",
+    "author": "Elizabeth S Hickford",
+    "journal": "Bioanalysis",
+    "doi": "10.4155/bio-2023-0110",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37526064/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_validation",
+    "added_in_edition": 200,
+    "summary": "Frames biomarker assay validation around context of use and the analytical platform. Platform selection is a study design condition.",
+    "concepts": [
+      "analytical validation",
+      "fit for purpose",
+      "analytical platforms"
+    ]
+  },
+  {
+    "id": "40903110",
+    "year": 2025,
+    "publication_date": "2025 Oct 22",
+    "title": "Rethinking calibration as a statistical estimation problem to improve measurement accuracy",
+    "author": "Song S Qian",
+    "journal": "Analytica chimica acta",
+    "doi": "10.1016/j.aca.2025.344395",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40903110/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_validation",
+    "added_in_edition": 200,
+    "summary": "Reframes calibration as statistical estimation to scrutinize precision and bias.",
+    "concepts": [
+      "calibration curves",
+      "measurement uncertainty",
+      "analytical validation"
+    ]
+  },
+  {
+    "id": "35609503",
+    "year": 2022,
+    "publication_date": "2022 Oct 01",
+    "title": "Development, validation, and uncertainty measurement of HPLC-DAD method for determination of some free amino acids in infant formula and medical food products for inborn errors of metabolism",
+    "author": "Hadis Vakili",
+    "journal": "Food chemistry",
+    "doi": "10.1016/j.foodchem.2022.133204",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35609503/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_validation",
+    "added_in_edition": 200,
+    "summary": "Reports validated amino-acid measurements in a food matrix and quantifies uncertainty.",
+    "concepts": [
+      "analytical validation",
+      "measurement uncertainty",
+      "calibration curves"
+    ]
+  },
+  {
+    "id": "21083095",
+    "year": 2009,
+    "publication_date": "2009 Nov",
+    "title": "Method validation and application of protein biomarkers: basic similarities and differences from biotherapeutics",
+    "author": "Jean W Lee",
+    "journal": "Bioanalysis",
+    "doi": "10.4155/bio.09.130",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21083095/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_validation",
+    "added_in_edition": 200,
+    "summary": "Compares assay validation requirements for protein biomarkers and other bioanalytical measurements.",
+    "concepts": [
+      "analytical validation",
+      "fit for purpose",
+      "quality assurance"
+    ]
+  },
+  {
+    "id": "40387742",
+    "year": 2025,
+    "publication_date": "2025 May 01",
+    "title": "Analytical Veriﬁcation and Method Comparison of the Maglumi X8 for Thyroid Function Tests",
+    "author": "Levent Deniz",
+    "journal": "Clinical laboratory",
+    "doi": "10.7754/Clin.Lab.2024.241017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40387742/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_stats",
+    "added_in_edition": 200,
+    "summary": "Evaluates analytical performance and agreement of a thyroid measurement platform against another procedure.",
+    "concepts": [
+      "method agreement",
+      "analytical validation",
+      "measurement repeatability"
+    ]
+  },
+  {
+    "id": "18324950",
+    "year": 2008,
+    "publication_date": "2008 Apr",
+    "title": "How to use linear regression and correlation in quantitative method comparison studies",
+    "author": "P J Twomey",
+    "journal": "International journal of clinical practice",
+    "doi": "10.1111/j.1742-1241.2008.01709.x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18324950/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_stats",
+    "added_in_edition": 200,
+    "summary": "Explains the use and limitations of regression and correlation in quantitative method comparison.",
+    "concepts": [
+      "method agreement",
+      "paired comparisons",
+      "measurement bias"
+    ]
+  },
+  {
+    "id": "37835844",
+    "year": 2023,
+    "publication_date": "2023 Sep 30",
+    "title": "Method Comparison and Clinical Performance of Breast Cancer Tumor Markers on Novel Multiplex Immunoassay and Automatized LOCI Technology Platforms",
+    "author": "Lars Schröder",
+    "journal": "Diagnostics (Basel, Switzerland)",
+    "doi": "10.3390/diagnostics13193101",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37835844/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_stats",
+    "added_in_edition": 200,
+    "summary": "Compares biomarker immunoassay platforms, showing why an evaluation should report agreement and performance separately.",
+    "concepts": [
+      "method agreement",
+      "paired comparisons",
+      "measurement bias"
+    ]
+  },
+  {
+    "id": "42706330",
+    "year": 2026,
+    "publication_date": "2026 Nov",
+    "title": "Quantitative method comparison in non-targeted analysis using cascade classification",
+    "author": "Nimesh P R Ranasinghe Arachchige",
+    "journal": "Analytical and bioanalytical chemistry",
+    "doi": "10.1007/s00216-026-06787-6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42706330/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_stats",
+    "added_in_edition": 200,
+    "summary": "Develops a quantitative comparison of non-targeted analytical methods using cascade classification.",
+    "concepts": [
+      "method agreement",
+      "multianalyte measurements",
+      "method ranking"
+    ]
+  },
+  {
+    "id": "35659284",
+    "year": 2022,
+    "publication_date": "2022 Jun 04",
+    "title": "Quantification of SNAP-25 with mass spectrometry and Simoa: a method comparison in Alzheimer's disease",
+    "author": "Johanna Nilsson",
+    "journal": "Alzheimer's research & therapy",
+    "doi": "10.1186/s13195-022-01021-8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35659284/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_stats",
+    "added_in_edition": 200,
+    "summary": "Compares two measurement platforms for the same analyte and illustrates method-specific performance differences.",
+    "concepts": [
+      "method agreement",
+      "paired comparisons",
+      "liquid chromatography mass spectrometry"
+    ]
+  },
+  {
+    "id": "40796057",
+    "year": 2025,
+    "publication_date": "2026 Jan 01",
+    "title": "Demonstrating commutability of an existing certified reference material for use with an end-user measurement procedure that was not included in the original commutability assessment",
+    "author": "W Greg Miller",
+    "journal": "Clinica chimica acta; international journal of clinical chemistry",
+    "doi": "10.1016/j.cca.2025.120548",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40796057/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_commutability",
+    "added_in_edition": 200,
+    "summary": "Examines how to assess an existing certified reference material when a new measurement procedure is introduced.",
+    "concepts": [
+      "commutability",
+      "reference materials",
+      "calibration traceability"
+    ]
+  },
+  {
+    "id": "38469786",
+    "year": 2024,
+    "publication_date": "2024 Mar 01",
+    "title": "Commutability and Uncertainty of Blood Hemoglobin A1c Testing Materials",
+    "author": "Wanutchaya Duanginta",
+    "journal": "Clinical laboratory",
+    "doi": "10.7754/Clin.Lab.2023.230712",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38469786/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_commutability",
+    "added_in_edition": 200,
+    "summary": "Compares HbA1c reference materials with attention to uncertainty and commutability.",
+    "concepts": [
+      "commutability",
+      "measurement uncertainty",
+      "reference materials"
+    ]
+  },
+  {
+    "id": "35647783",
+    "year": 2022,
+    "publication_date": "2022 Jul 26",
+    "title": "Performance of four regression frameworks with varying precision profiles in simulated reference material commutability assessment",
+    "author": "Corey Markus",
+    "journal": "Clinical chemistry and laboratory medicine",
+    "doi": "10.1515/cclm-2022-0205",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35647783/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_commutability",
+    "added_in_edition": 200,
+    "summary": "Simulates four regression frameworks to examine how unequal precision affects commutability judgments.",
+    "concepts": [
+      "commutability",
+      "measurement uncertainty",
+      "method agreement"
+    ]
+  },
+  {
+    "id": "36709509",
+    "year": 2023,
+    "publication_date": "2023 Jun 27",
+    "title": "Assessing the commutability of candidate reference materials for the harmonization of neurofilament light measurements in blood",
+    "author": "Ulf Andreasson",
+    "journal": "Clinical chemistry and laboratory medicine",
+    "doi": "10.1515/cclm-2022-1181",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36709509/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_commutability",
+    "added_in_edition": 200,
+    "summary": "Evaluates candidate materials for harmonizing neurofilament measurements across methods.",
+    "concepts": [
+      "commutability",
+      "reference materials",
+      "interlaboratory comparisons"
+    ]
+  },
+  {
+    "id": "29348165",
+    "year": 2018,
+    "publication_date": "2018 Mar",
+    "title": "IFCC Working Group Recommendations for Assessing Commutability Part 2: Using the Difference in Bias between a Reference Material and Clinical Samples",
+    "author": "Göran Nilsson",
+    "journal": "Clinical chemistry",
+    "doi": "10.1373/clinchem.2017.277541",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29348165/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_commutability",
+    "added_in_edition": 200,
+    "summary": "Describes a commutability criterion based on the difference between reference-material and clinical-sample measurement bias.",
+    "concepts": [
+      "commutability",
+      "measurement bias",
+      "reference materials"
+    ]
+  },
+  {
+    "id": "39904899",
+    "year": 2025,
+    "publication_date": "2025 May",
+    "title": "Commutability study on three CRMs evaluating their suitability for calibration, trueness verification and statistical quality control of methods measuring metal concentrations in human blood",
+    "author": "Thomas P J Linsinger",
+    "journal": "Analytical and bioanalytical chemistry",
+    "doi": "10.1007/s00216-025-05751-0",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39904899/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_commutability",
+    "added_in_edition": 200,
+    "summary": "Evaluates candidate materials for different metrology roles and distinguishes suitability for calibration from quality control.",
+    "concepts": [
+      "commutability",
+      "reference materials",
+      "calibration traceability"
+    ]
+  },
+  {
+    "id": "29348164",
+    "year": 2018,
+    "publication_date": "2018 Mar",
+    "title": "IFCC Working Group Recommendations for Assessing Commutability Part 3: Using the Calibration Effectiveness of a Reference Material",
+    "author": "Jeffrey R Budd",
+    "journal": "Clinical chemistry",
+    "doi": "10.1373/clinchem.2017.277558",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29348164/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_commutability",
+    "added_in_edition": 200,
+    "summary": "Frames commutability evaluation in terms of whether using a reference material improves calibration effectiveness.",
+    "concepts": [
+      "commutability",
+      "calibration traceability",
+      "reference materials"
+    ]
+  },
+  {
+    "id": "37566391",
+    "year": 2023,
+    "publication_date": "2023 Sep 01",
+    "title": "Recommendations for Setting a Criterion for Assessing Commutability of Secondary Calibrator Certified Reference Materials",
+    "author": "W Greg Miller",
+    "journal": "Clinical chemistry",
+    "doi": "10.1093/clinchem/hvad104",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37566391/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_commutability",
+    "added_in_edition": 200,
+    "summary": "Proposes how to set decision criteria for commutability of secondary certified reference materials.",
+    "concepts": [
+      "commutability",
+      "measurement uncertainty",
+      "calibration traceability"
+    ]
+  },
+  {
+    "id": "36051874",
+    "year": 2022,
+    "publication_date": "2022",
+    "title": "Perspectives for better batch effect correction in mass-spectrometry-based proteomics",
+    "author": "Ser-Xian Phua",
+    "journal": "Computational and structural biotechnology journal",
+    "doi": "10.1016/j.csbj.2022.08.022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36051874/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_batch",
+    "added_in_edition": 200,
+    "summary": "Discusses proteomics-specific batch effects and possible shortcomings of correction practices.",
+    "concepts": [
+      "batch effects",
+      "quality assurance",
+      "measurement bias"
+    ]
+  },
+  {
+    "id": "37233706",
+    "year": 2023,
+    "publication_date": "2023 May 16",
+    "title": "Instrumental Drift in Untargeted Metabolomics: Optimizing Data Quality with Intrastudy QC Samples",
+    "author": "Andre Märtens",
+    "journal": "Metabolites",
+    "doi": "10.3390/metabo13050665",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37233706/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_batch",
+    "added_in_edition": 200,
+    "summary": "Evaluates how within-study quality-control samples help diagnose and correct instrumental drift.",
+    "concepts": [
+      "metabolomics",
+      "batch effects",
+      "pooled quality control"
+    ]
+  },
+  {
+    "id": "32807888",
+    "year": 2020,
+    "publication_date": "2020 Aug 17",
+    "title": "Addressing the batch effect issue for LC/MS metabolomics data in data preprocessing",
+    "author": "Qin Liu",
+    "journal": "Scientific reports",
+    "doi": "10.1038/s41598-020-70850-0",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32807888/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_batch",
+    "added_in_edition": 200,
+    "summary": "Examines preprocessing choices for reducing batch effects in LC–MS measurements.",
+    "concepts": [
+      "metabolomics",
+      "batch effects",
+      "data curation"
+    ]
+  },
+  {
+    "id": "36438654",
+    "year": 2022,
+    "publication_date": "2022",
+    "title": "An anchored experimental design and meta-analysis approach to address batch effects in large-scale metabolomics",
+    "author": "Amanda O Shaver",
+    "journal": "Frontiers in molecular biosciences",
+    "doi": "10.3389/fmolb.2022.930204",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36438654/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_batch",
+    "added_in_edition": 200,
+    "summary": "Uses anchored experimental design and cross-study analysis to address batch variability.",
+    "concepts": [
+      "metabolomics",
+      "batch effects",
+      "reference materials"
+    ]
+  },
+  {
+    "id": "33238061",
+    "year": 2020,
+    "publication_date": "2022 May",
+    "title": "Evaluating and minimizing batch effects in metabolomics",
+    "author": "Wei Han",
+    "journal": "Mass spectrometry reviews",
+    "doi": "10.1002/mas.21672",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33238061/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_batch",
+    "added_in_edition": 200,
+    "summary": "Measures the importance of batch effects in metabolomics and assesses mitigation strategies.",
+    "concepts": [
+      "metabolomics",
+      "batch effects",
+      "quality assurance"
+    ]
+  },
+  {
+    "id": "36283260",
+    "year": 2022,
+    "publication_date": "2022 Dec 01",
+    "title": "Evaluation and correction of injection order effects in LC-MS/MS based targeted metabolomics",
+    "author": "Yang Yue",
+    "journal": "Journal of chromatography. B, Analytical technologies in the biomedical and life sciences",
+    "doi": "10.1016/j.jchromb.2022.123513",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36283260/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_batch",
+    "added_in_edition": 200,
+    "summary": "Studies how run order influences targeted metabolomics and compares corrected with uncorrected measurements.",
+    "concepts": [
+      "liquid chromatography mass spectrometry",
+      "batch effects",
+      "measurement bias"
+    ]
+  },
+  {
+    "id": "37115661",
+    "year": 2023,
+    "publication_date": "2023 May 09",
+    "title": "Concordance-Based Batch Effect Correction for Large-Scale Metabolomics",
+    "author": "Fanjing Guo",
+    "journal": "Analytical chemistry",
+    "doi": "10.1021/acs.analchem.2c05748",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37115661/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_batch",
+    "added_in_edition": 200,
+    "summary": "Presents a concordance-based approach for batch correction in large metabolomics studies.",
+    "concepts": [
+      "metabolomics",
+      "batch effects",
+      "measurement repeatability"
+    ]
+  },
+  {
+    "id": "42275003",
+    "year": 2026,
+    "publication_date": "2026 Jun 23",
+    "title": "Robust Metabolomics Data Normalization across Scales and Experimental Designs",
+    "author": "Matthijs Vynck",
+    "journal": "Analytical chemistry",
+    "doi": "10.1021/acs.analchem.5c06841",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42275003/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_batch",
+    "added_in_edition": 200,
+    "summary": "Studies normalization robustness across study sizes and different experimental designs.",
+    "concepts": [
+      "metabolomics",
+      "batch effects",
+      "data curation"
+    ]
+  },
+  {
+    "id": "34096716",
+    "year": 2021,
+    "publication_date": "2021 Jun 22",
+    "title": "Correction of Matrix Effects for Reliable Non-target Screening LC-ESI-MS Analysis of Wastewater",
+    "author": "Selina Tisler",
+    "journal": "Analytical chemistry",
+    "doi": "10.1021/acs.analchem.1c00357",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34096716/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_matrix",
+    "added_in_edition": 200,
+    "summary": "Examines how matrix effects influence comparability in environmental non-target screening.",
+    "concepts": [
+      "matrix effects",
+      "measurement bias",
+      "liquid chromatography mass spectrometry"
+    ]
+  },
+  {
+    "id": "40014069",
+    "year": 2025,
+    "publication_date": "2025 Apr",
+    "title": "Examining environmental matrix effects on quantitative non-targeted analysis estimates of per- and polyfluoroalkyl substances",
+    "author": "Shirley Pu",
+    "journal": "Analytical and bioanalytical chemistry",
+    "doi": "10.1007/s00216-025-05796-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40014069/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_matrix",
+    "added_in_edition": 200,
+    "summary": "Evaluates whether matrix composition changes quantitative estimates for environmental analyses.",
+    "concepts": [
+      "matrix effects",
+      "measurement uncertainty",
+      "multianalyte measurements"
+    ]
+  },
+  {
+    "id": "42274084",
+    "year": 2026,
+    "publication_date": "2026 Jun 23",
+    "title": "Matrix Effects in Desorption Electrospray Ionization across Mineral and Rock Substrates",
+    "author": "Mingtan Dong",
+    "journal": "Analytical chemistry",
+    "doi": "10.1021/acs.analchem.6c02239",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42274084/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_matrix",
+    "added_in_edition": 200,
+    "summary": "Investigates how different mineral backgrounds affect chemical imaging measurements.",
+    "concepts": [
+      "matrix effects",
+      "measurement bias",
+      "multianalyte measurements"
+    ]
+  },
+  {
+    "id": "24794936",
+    "year": 2014,
+    "publication_date": "2014 Aug 01",
+    "title": "Bioanalytical chromatographic method validation according to current regulations, with a special focus on the non-well defined parameters limit of quantification, robustness and matrix effect",
+    "author": "Oskar González",
+    "journal": "Journal of chromatography. A",
+    "doi": "10.1016/j.chroma.2014.03.077",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24794936/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_matrix",
+    "added_in_edition": 200,
+    "summary": "Reviews validation issues involving quantification limits, interference and robustness.",
+    "concepts": [
+      "matrix effects",
+      "analytical validation",
+      "measurement range"
+    ]
+  },
+  {
+    "id": "26780707",
+    "year": 2016,
+    "publication_date": "2016 Feb",
+    "title": "A study of inter-species ion suppression in electrospray ionization-mass spectrometry of some phospholipid classes",
+    "author": "Spiro Khoury",
+    "journal": "Analytical and bioanalytical chemistry",
+    "doi": "10.1007/s00216-015-9245-6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26780707/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_matrix",
+    "added_in_edition": 200,
+    "summary": "Evaluates ion suppression among phospholipid species and implications for quantitative comparability.",
+    "concepts": [
+      "lipidomics",
+      "matrix effects",
+      "measurement bias"
+    ]
+  },
+  {
+    "id": "39757418",
+    "year": 2025,
+    "publication_date": "2025 Jan 14",
+    "title": "Comprehensive, Quantitative Analysis of SRM 1950: the NIST Human Plasma Reference Material",
+    "author": "Rupasri Mandal",
+    "journal": "Analytical chemistry",
+    "doi": "10.1021/acs.analchem.4c05018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39757418/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_spectra",
+    "added_in_edition": 200,
+    "summary": "Expands quantitative characterization of NIST's human plasma reference material across compounds.",
+    "concepts": [
+      "reference materials",
+      "metabolomics",
+      "calibration traceability"
+    ]
+  },
+  {
+    "id": "36947170",
+    "year": 2023,
+    "publication_date": "2023 Jun",
+    "title": "Innovative reference materials for method validation in microplastic analysis including interlaboratory comparison exercises",
+    "author": "Elena Martínez-Francés",
+    "journal": "Analytical and bioanalytical chemistry",
+    "doi": "10.1007/s00216-023-04636-4",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36947170/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_spectra",
+    "added_in_edition": 200,
+    "summary": "Develops reference materials for comparing the performance of microplastic measurement methods across laboratories.",
+    "concepts": [
+      "reference materials",
+      "interlaboratory comparisons",
+      "analytical validation"
+    ]
+  },
+  {
+    "id": "31045344",
+    "year": 2019,
+    "publication_date": "2019 Jun 04",
+    "title": "Interlaboratory Comparison of Hydrogen-Deuterium Exchange Mass Spectrometry Measurements of the Fab Fragment of NISTmAb",
+    "author": "Jeffrey W Hudgens",
+    "journal": "Analytical chemistry",
+    "doi": "10.1021/acs.analchem.9b01100",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31045344/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_spectra",
+    "added_in_edition": 200,
+    "summary": "Compares measurement reproducibility across laboratories analyzing a common antibody reference material.",
+    "concepts": [
+      "interlaboratory comparisons",
+      "reference materials",
+      "measurement repeatability"
+    ]
+  },
+  {
+    "id": "29148710",
+    "year": 2017,
+    "publication_date": "2017 Dec 19",
+    "title": "LipidQC: Method Validation Tool for Visual Comparison to SRM 1950 Using NIST Interlaboratory Comparison Exercise Lipid Consensus Mean Estimate Values",
+    "author": "Candice Z Ulmer",
+    "journal": "Analytical chemistry",
+    "doi": "10.1021/acs.analchem.7b04042",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29148710/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_spectra",
+    "added_in_edition": 200,
+    "summary": "Provides a way to compare lipidomics measurements with consensus reference-material values.",
+    "concepts": [
+      "lipidomics",
+      "reference materials",
+      "method agreement"
+    ]
+  },
+  {
+    "id": "36587428",
+    "year": 2022,
+    "publication_date": "2023 Apr 01",
+    "title": "APMP-APLAC joint proficiency testing programs for elemental analysis in food with metrological reference values: Assessment of participants' performance considering measurement uncertainties",
+    "author": "Sook Heun Kim",
+    "journal": "Talanta",
+    "doi": "10.1016/j.talanta.2022.124184",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36587428/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_spectra",
+    "added_in_edition": 200,
+    "summary": "Compares proficiency-testing scores under uncertainty-aware assessment against metrological reference values.",
+    "concepts": [
+      "analytical proficiency tests",
+      "calibration traceability",
+      "measurement uncertainty"
+    ]
+  },
+  {
+    "id": "22962964",
+    "year": 2012,
+    "publication_date": "2012 Oct 16",
+    "title": "Sensitivity equation for quantitative analysis with multivariate curve resolution-alternating least-squares: theoretical and experimental approach",
+    "author": "María C Bauza",
+    "journal": "Analytical chemistry",
+    "doi": "10.1021/ac3019284",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22962964/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_spectra",
+    "added_in_edition": 200,
+    "summary": "Examines sensitivity for quantitative multivariate curve resolution using theoretical and empirical comparisons.",
+    "concepts": [
+      "multianalyte measurements",
+      "measurement uncertainty",
+      "response linearity"
+    ]
+  },
+  {
+    "id": "35292629",
+    "year": 2022,
+    "publication_date": "2022 Mar 15",
+    "title": "DIAMetAlyzer allows automated false-discovery rate-controlled analysis for data-independent acquisition in metabolomics",
+    "author": "Oliver Alka",
+    "journal": "Nature communications",
+    "doi": "10.1038/s41467-022-29006-z",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35292629/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_id",
+    "added_in_edition": 200,
+    "summary": "Implements false-discovery-controlled identification for data-independent metabolomics measurements.",
+    "concepts": [
+      "false discovery rate",
+      "metabolomics",
+      "model evaluation"
+    ]
+  },
+  {
+    "id": "36409330",
+    "year": 2023,
+    "publication_date": "2023",
+    "title": "Compound Identification Strategies in Mass Spectrometry-Based Metabolomics and Pharmacometabolomics",
+    "author": "Rylan Hissong",
+    "journal": "Handbook of experimental pharmacology",
+    "doi": "10.1007/164_2022_617",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36409330/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_id",
+    "added_in_edition": 200,
+    "summary": "Reviews the evidence levels and limitations of compound identification using mass spectrometry.",
+    "concepts": [
+      "metabolomics",
+      "entity normalization",
+      "measurement uncertainty"
+    ]
+  },
+  {
+    "id": "29133785",
+    "year": 2017,
+    "publication_date": "2017 Nov 14",
+    "title": "Significance estimation for large scale metabolomics annotations by spectral matching",
+    "author": "Kerstin Scheubert",
+    "journal": "Nature communications",
+    "doi": "10.1038/s41467-017-01318-5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29133785/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_id",
+    "added_in_edition": 200,
+    "summary": "Estimates significance in large-scale spectral matching to distinguish stronger from weaker metabolite annotations.",
+    "concepts": [
+      "false discovery rate",
+      "metabolomics",
+      "evidence provenance"
+    ]
+  },
+  {
+    "id": "38426325",
+    "year": 2024,
+    "publication_date": "2024 Jan 22",
+    "title": "Ion entropy and accurate entropy-based FDR estimation in metabolomics",
+    "author": "Shaowei An",
+    "journal": "Briefings in bioinformatics",
+    "doi": "10.1093/bib/bbae056",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38426325/",
+    "field": "analytical chemistry",
+    "scope": "chemistry",
+    "selection_group": "chemistry_id",
+    "added_in_edition": 200,
+    "summary": "Uses ion-entropy information to estimate annotation error in metabolomics.",
+    "concepts": [
+      "false discovery rate",
+      "spectral matching",
+      "model evaluation"
+    ]
+  },
+  {
+    "id": "38025398",
+    "year": 2023,
+    "publication_date": "2023",
+    "title": "Software pipelines for RNA-Seq, ChIP-Seq and germline variant calling analyses in common workflow language (CWL)",
+    "author": "Konstantinos A Kyritsis",
+    "journal": "Frontiers in bioinformatics",
+    "doi": "10.3389/fbinf.2023.1275593",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38025398/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Provides shareable configurations for several sequencing analyses including germline variant calling.",
+    "concepts": [
+      "reproducible benchmarking",
+      "workflow execution",
+      "small variants"
+    ]
+  },
+  {
+    "id": "38049885",
+    "year": 2023,
+    "publication_date": "2023 Dec 04",
+    "title": "Haplotype-resolved assemblies and variant benchmark of a Chinese Quartet",
+    "author": "Peng Jia",
+    "journal": "Genome biology",
+    "doi": "10.1186/s13059-023-03116-3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38049885/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Builds haplotype-resolved human assemblies and variant benchmarks from the Chinese Quartet samples.",
+    "concepts": [
+      "truth sets",
+      "genome assembly",
+      "phased haplotypes"
+    ]
+  },
+  {
+    "id": "39305906",
+    "year": 2024,
+    "publication_date": "2024 Oct 03",
+    "title": "Toward building a comprehensive human pan-genome: The SEN-GENOME project",
+    "author": "Amadou Gaye",
+    "journal": "American journal of human genetics",
+    "doi": "10.1016/j.ajhg.2024.08.017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39305906/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Discusses broadening representation in human reference genome resources through a pangenome initiative.",
+    "concepts": [
+      "reference errors",
+      "population diversity",
+      "genome assembly"
+    ]
+  },
+  {
+    "id": "36644891",
+    "year": 2023,
+    "publication_date": "2022 Dec 28",
+    "title": "xAtlas: scalable small variant calling across heterogeneous next-generation sequencing experiments",
+    "author": "Jesse Farek",
+    "journal": "GigaScience",
+    "doi": "10.1093/gigascience/giac125",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36644891/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Presents xAtlas and evaluates small-variant calling across heterogeneous sequencing datasets.",
+    "concepts": [
+      "small variants",
+      "caller comparison",
+      "sequencing platforms"
+    ]
+  },
+  {
+    "id": "38130927",
+    "year": 2023,
+    "publication_date": "2023",
+    "title": "Benchmarking long-read genome sequence alignment tools for human genomics applications",
+    "author": "Jonathan LoTempio",
+    "journal": "PeerJ",
+    "doi": "10.7717/peerj.16515",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38130927/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Compares long-read alignment software in representative human genomics applications.",
+    "concepts": [
+      "read alignment",
+      "long reads",
+      "caller comparison"
+    ]
+  },
+  {
+    "id": "35753701",
+    "year": 2022,
+    "publication_date": "2022 Jul 18",
+    "title": "A comprehensive benchmarking of WGS-based deletion structural variant callers",
+    "author": "Varuni Sarwal",
+    "journal": "Briefings in bioinformatics",
+    "doi": "10.1093/bib/bbac221",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35753701/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Benchmarks human deletion calls and evaluates differences between structural-variant callers.",
+    "concepts": [
+      "structural variants",
+      "caller comparison",
+      "truth sets"
+    ]
+  },
+  {
+    "id": "36449159",
+    "year": 2023,
+    "publication_date": "2023",
+    "title": "A Pangenome Approach to Detect and Genotype TE Insertion Polymorphisms",
+    "author": "Cristian Groza",
+    "journal": "Methods in molecular biology (Clifton, N.J.)",
+    "doi": "10.1007/978-1-0716-2883-6_5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36449159/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Uses human pangenome representations to characterize insertion polymorphisms for genotyping.",
+    "concepts": [
+      "graph mapping",
+      "structural variants",
+      "population diversity"
+    ]
+  },
+  {
+    "id": "39251346",
+    "year": 2024,
+    "publication_date": "2024 Sep 20",
+    "title": "Genetic complexity of killer-cell immunoglobulin-like receptor genes in human pangenome assemblies",
+    "author": "Tsung-Kai Hung",
+    "journal": "Genome research",
+    "doi": "10.1101/gr.278358.123",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39251346/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Characterizes variability and locus-specific ambiguity in human pangenome assemblies.",
+    "concepts": [
+      "graph mapping",
+      "genome assembly",
+      "difficult regions"
+    ]
+  },
+  {
+    "id": "40258889",
+    "year": 2025,
+    "publication_date": "2025 Apr 21",
+    "title": "Benchmarking of variant calling software for whole-exome sequencing using gold standard datasets",
+    "author": "Matthew Wong",
+    "journal": "Scientific reports",
+    "doi": "10.1038/s41598-025-97047-7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40258889/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Compares whole-exome variant calling workflows with gold-standard inputs and reports differences in performance.",
+    "concepts": [
+      "reproducible benchmarking",
+      "small variants",
+      "caller comparison"
+    ]
+  },
+  {
+    "id": "42427655",
+    "year": 2026,
+    "publication_date": "2026 Jul 03",
+    "title": "Pangenome-based human genome analysis improves trait association and genomic prediction",
+    "author": "Shuangjia Lu",
+    "journal": "bioRxiv : the preprint server for biology",
+    "doi": "10.64898/2026.07.01.735728",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42427655/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Preprint examining how pangenome-based human data analysis changes downstream association and prediction.",
+    "concepts": [
+      "graph mapping",
+      "population diversity",
+      "reference errors"
+    ],
+    "publication_status": "preprint"
+  },
+  {
+    "id": "38486064",
+    "year": 2024,
+    "publication_date": "2024 Mar 14",
+    "title": "Benchmarking long-read aligners and SV callers for structural variation detection in Oxford nanopore sequencing data",
+    "author": "Asmaa A Helal",
+    "journal": "Scientific reports",
+    "doi": "10.1038/s41598-024-56604-2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38486064/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Separates aligner and caller choices in an Oxford Nanopore structural-variant benchmark.",
+    "concepts": [
+      "read alignment",
+      "long reads",
+      "structural variants"
+    ]
+  },
+  {
+    "id": "37941142",
+    "year": 2023,
+    "publication_date": "2023 Dec 11",
+    "title": "BLR: a flexible pipeline for haplotype analysis of multiple linked-read technologies",
+    "author": "Pontus Höjer",
+    "journal": "Nucleic acids research",
+    "doi": "10.1093/nar/gkad1010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37941142/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Provides a common analysis workflow for multiple human linked-read platforms.",
+    "concepts": [
+      "phased haplotypes",
+      "short reads",
+      "workflow execution"
+    ]
+  },
+  {
+    "id": "37566612",
+    "year": 2023,
+    "publication_date": "2023 Aug",
+    "title": "VarSCAT: A computational tool for sequence context annotations of genomic variants",
+    "author": "Ning Wang",
+    "journal": "PLoS computational biology",
+    "doi": "10.1371/journal.pcbi.1010727",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37566612/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Annotates sequence context around genomic variants for downstream assessments of variant-calling performance.",
+    "concepts": [
+      "error stratification",
+      "small variants",
+      "homopolymers"
+    ]
+  },
+  {
+    "id": "40687987",
+    "year": 2025,
+    "publication_date": "2025",
+    "title": "ASVBM: Structural variant benchmarking with local joint analysis for multiple callsets",
+    "author": "Peizheng Mu",
+    "journal": "Computational and structural biotechnology journal",
+    "doi": "10.1016/j.csbj.2025.06.045",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40687987/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Evaluates multiple structural-variant callsets together to address how differences in encoding affect comparison.",
+    "concepts": [
+      "structural variants",
+      "variant representation",
+      "reproducible benchmarking"
+    ]
+  },
+  {
+    "id": "40057485",
+    "year": 2025,
+    "publication_date": "2025 Mar 08",
+    "title": "Genome-wide profiling of highly similar paralogous genes using HiFi sequencing",
+    "author": "Xiao Chen",
+    "journal": "Nature communications",
+    "doi": "10.1038/s41467-025-57505-2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40057485/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Studies computational phasing of highly similar human genes as a way to reduce ambiguous variant attribution.",
+    "concepts": [
+      "segmental duplications",
+      "long reads",
+      "phased haplotypes"
+    ]
+  },
+  {
+    "id": "37387146",
+    "year": 2023,
+    "publication_date": "2023 Jun 30",
+    "title": "A multilocus approach for accurate variant calling in low-copy repeats using whole-genome sequencing",
+    "author": "Timofey Prodanov",
+    "journal": "Bioinformatics (Oxford, England)",
+    "doi": "10.1093/bioinformatics/btad268",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37387146/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Evaluates a joint multilocus approach for human variant calling in difficult low-copy repeats.",
+    "concepts": [
+      "segmental duplications",
+      "short reads",
+      "small variants"
+    ]
+  },
+  {
+    "id": "38279154",
+    "year": 2024,
+    "publication_date": "2024 Jan 26",
+    "title": "LUSTR: a new customizable tool for calling genome-wide germline and somatic short tandem repeat variants",
+    "author": "Jinfeng Lu",
+    "journal": "BMC genomics",
+    "doi": "10.1186/s12864-023-09935-9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38279154/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Presents a configurable method for short tandem repeat calling across human sequence datasets.",
+    "concepts": [
+      "tandem repeats",
+      "small variants",
+      "caller comparison"
+    ]
+  },
+  {
+    "id": "32801147",
+    "year": 2020,
+    "publication_date": "2020 Sep",
+    "title": "HiCanu: accurate assembly of segmental duplications, satellites, and allelic variants from high-fidelity long reads",
+    "author": "Sergey Nurk",
+    "journal": "Genome research",
+    "doi": "10.1101/gr.263566.120",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32801147/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Evaluates HiCanu assembly performance in human repeats and regions with closely related copies.",
+    "concepts": [
+      "genome assembly",
+      "segmental duplications",
+      "long reads"
+    ]
+  },
+  {
+    "id": "41000953",
+    "year": 2025,
+    "publication_date": "2025 Sep 21",
+    "title": "A complete diploid human genome benchmark for personalized genomics",
+    "author": "Nancy F Hansen",
+    "journal": "bioRxiv : the preprint server for biology",
+    "doi": "10.1101/2025.09.21.677443",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41000953/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Preprint comparing calls and truth labels derived from a complete diploid human genome.",
+    "concepts": [
+      "truth sets",
+      "genome assembly",
+      "benchmark coverage"
+    ],
+    "publication_status": "preprint"
+  },
+  {
+    "id": "42395516",
+    "year": 2026,
+    "publication_date": "2026 Jun 28",
+    "title": "Short-Read Sequencing Benchmarking with Donor-Specific Assemblies",
+    "author": "Sean R McGee",
+    "journal": "bioRxiv : the preprint server for biology",
+    "doi": "10.64898/2026.06.24.734333",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42395516/",
+    "field": "human genomics",
+    "scope": "genomics",
+    "selection_group": "genomics",
+    "added_in_edition": 200,
+    "summary": "Preprint using donor-specific human assemblies to test short-read sequencing performance.",
+    "concepts": [
+      "short reads",
+      "truth sets",
+      "reproducible benchmarking"
+    ],
+    "publication_status": "preprint"
+  },
+  {
+    "id": "33746351",
+    "year": 2020,
+    "publication_date": "2020 Jul",
+    "title": "Benchmark and Best Practices for Biomedical Knowledge Graph Embeddings",
+    "author": "David Chang",
+    "journal": "Proceedings of the conference. Association for Computational Linguistics. Meeting",
+    "doi": "10.18653/v1/2020.bionlp-1.18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33746351/",
+    "field": "biomedical discovery methods",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "added_in_edition": 200,
+    "summary": "Benchmarks embeddings against biomedical tasks and discusses how design choices affect performance comparisons.",
+    "concepts": [
+      "knowledge graphs",
+      "link prediction",
+      "model evaluation"
+    ]
+  },
+  {
+    "id": "36304281",
+    "year": 2022,
+    "publication_date": "2022",
+    "title": "Computational Literature-based Discovery for Natural Products Research: Current State and Future Prospects",
+    "author": "Andreas Lardos",
+    "journal": "Frontiers in bioinformatics",
+    "doi": "10.3389/fbinf.2022.827207",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36304281/",
+    "field": "biomedical discovery methods",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "added_in_edition": 200,
+    "summary": "Reviews computational literature discovery in natural products research and describes evidence available for evaluating leads.",
+    "concepts": [
+      "literature-based discovery",
+      "knowledge graphs",
+      "hypothesis generation"
+    ]
+  },
+  {
+    "id": "39392404",
+    "year": 2024,
+    "publication_date": "2024 Oct 01",
+    "title": "TarKG: a comprehensive biomedical knowledge graph for target discovery",
+    "author": "Cong Zhou",
+    "journal": "Bioinformatics (Oxford, England)",
+    "doi": "10.1093/bioinformatics/btae598",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39392404/",
+    "field": "biomedical discovery methods",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "added_in_edition": 200,
+    "summary": "Integrates biomedical evidence sources into a target-discovery knowledge graph.",
+    "concepts": [
+      "knowledge graphs",
+      "entity normalization",
+      "evidence provenance"
+    ]
+  },
+  {
+    "id": "16442852",
+    "year": 2006,
+    "publication_date": "2006 Dec",
+    "title": "Using statistical and knowledge-based approaches for literature-based discovery",
+    "author": "Meliha Yetisgen-Yildiz",
+    "journal": "Journal of biomedical informatics",
+    "doi": "10.1016/j.jbi.2005.11.010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16442852/",
+    "field": "biomedical discovery methods",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "added_in_edition": 200,
+    "summary": "Compares statistical and knowledge-based strategies for finding indirect links between biomedical topics.",
+    "concepts": [
+      "literature-based discovery",
+      "hypothesis ranking",
+      "knowledge graphs"
+    ]
+  },
+  {
+    "id": "37146741",
+    "year": 2023,
+    "publication_date": "2023 Jul",
+    "title": "Exploring a deep learning neural architecture for closed Literature-based discovery",
+    "author": "Clint Cuffy",
+    "journal": "Journal of biomedical informatics",
+    "doi": "10.1016/j.jbi.2023.104362",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37146741/",
+    "field": "biomedical discovery methods",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "added_in_edition": 200,
+    "summary": "Evaluates a neural approach to closed-form biomedical literature discovery.",
+    "concepts": [
+      "literature-based discovery",
+      "link prediction",
+      "model evaluation"
+    ]
+  },
+  {
+    "id": "43098328",
+    "year": 2026,
+    "publication_date": "2026 Nov 26",
+    "title": "Biomedical knowledge graph and large language model integration strategies for clinical applications: A scoping review",
+    "author": "Heloisa Oss Boll",
+    "journal": "Journal of biomedical informatics",
+    "doi": "10.1016/j.jbi.2026.105122",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43098328/",
+    "field": "biomedical discovery methods",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "added_in_edition": 200,
+    "summary": "Reviews integration patterns for biomedical graphs and language models in clinical applications.",
+    "concepts": [
+      "knowledge graphs",
+      "large language models",
+      "systematic review"
+    ]
+  },
+  {
+    "id": "16212775",
+    "year": 2005,
+    "publication_date": "2005 Sep",
+    "title": "Online tools to support literature-based discovery in the life sciences",
+    "author": "Marc Weeber",
+    "journal": "Briefings in bioinformatics",
+    "doi": "10.1093/bib/6.3.277",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16212775/",
+    "field": "biomedical discovery methods",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "added_in_edition": 200,
+    "summary": "Describes early online tools that help bridge separate life sciences literatures.",
+    "concepts": [
+      "literature-based discovery",
+      "literature retrieval",
+      "hypothesis generation"
+    ]
+  },
+  {
+    "id": "32339214",
+    "year": 2020,
+    "publication_date": "2020 Jul 01",
+    "title": "OpenBioLink: a benchmarking framework for large-scale biomedical link prediction",
+    "author": "Anna Breit",
+    "journal": "Bioinformatics (Oxford, England)",
+    "doi": "10.1093/bioinformatics/btaa274",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32339214/",
+    "field": "biomedical discovery methods",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "added_in_edition": 200,
+    "summary": "Provides a benchmark and comparable tasks for large-scale biomedical link-prediction methods.",
+    "concepts": [
+      "knowledge graphs",
+      "link prediction",
+      "model evaluation"
+    ]
+  },
+  {
+    "id": "34250435",
+    "year": 2021,
+    "publication_date": "2021",
+    "title": "Using Literature Based Discovery to Gain Insights Into the Metabolomic Processes of Cardiac Arrest",
+    "author": "Sam Henry",
+    "journal": "Frontiers in research metrics and analytics",
+    "doi": "10.3389/frma.2021.644728",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34250435/",
+    "field": "biomedical discovery methods",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "added_in_edition": 200,
+    "summary": "Case study starting from metabolomics observations and using literature connections to suggest a follow-up research target.",
+    "concepts": [
+      "literature-based discovery",
+      "metabolomics",
+      "hypothesis generation"
+    ]
+  },
+  {
+    "id": "28838802",
+    "year": 2017,
+    "publication_date": "2017 Oct",
+    "title": "Literature Based Discovery: Models, methods, and trends",
+    "author": "Sam Henry",
+    "journal": "Journal of biomedical informatics",
+    "doi": "10.1016/j.jbi.2017.08.011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28838802/",
+    "field": "biomedical discovery methods",
+    "scope": "discovery",
+    "selection_group": "discovery",
+    "added_in_edition": 200,
+    "summary": "Reviews historical and current biomedical discovery models, system components and methods for evaluating leads.",
+    "concepts": [
+      "literature-based discovery",
+      "systematic review",
+      "novelty evaluation"
+    ]
+  }
+]

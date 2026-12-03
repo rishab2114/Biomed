@@ -1,0 +1,272 @@
+{
+  "model": "Xenova/bge-small-en-v1.5, quantized ONNX",
+  "previous_documents": 200,
+  "new_documents": 50,
+  "documents": 250,
+  "abstract_passage_count": 2229,
+  "catalog_sha256": "b67b01e852d9bc816aacfa3612b82759f82e1c10920991b5e37a0fc0cfb3602f",
+  "new_source_xml_sha256": "a70db3f54828c8b72db8caa9752f1b8c55a964ef78cebdf94b5adf5ba6452978",
+  "added": {
+    "39137667": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39137667/",
+      "field": "Human sequencing evaluation",
+      "abstract_sha256": "d1520b96093b0b73dd594bcf989b71bec7878f6dd2a81a1e8fe59d9d6a1020f7"
+    },
+    "39062704": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39062704/",
+      "field": "Human sequencing evaluation",
+      "abstract_sha256": "6318b2b68a82fcd68b8880649f6745a3e78c32a8692638732e38de7ac3be7058"
+    },
+    "39910139": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39910139/",
+      "field": "Human sequencing evaluation",
+      "abstract_sha256": "e5409e2fa017ab6fc74f6053f8c5d86860ce9f2409676af8ee4bf4b7b96510e1"
+    },
+    "39721951": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39721951/",
+      "field": "Human sequencing evaluation",
+      "abstract_sha256": "8a974c65a4dfb3607580f5d3c34c66096fe08b8fa7a04b90964e156108e6f31f"
+    },
+    "40296507": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40296507/",
+      "field": "Human sequencing evaluation",
+      "abstract_sha256": "67372207feec98ac50177283bd121d9bba8c84c5549e12343f9ef0946327d045"
+    },
+    "39152475": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39152475/",
+      "field": "Human sequencing evaluation",
+      "abstract_sha256": "70c4c6de4251524f7aae179fc10199e08151832734a50b7ce93e5d583db09338"
+    },
+    "39368093": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39368093/",
+      "field": "Human sequencing evaluation",
+      "abstract_sha256": "edfee7b292c7b43f1c47b1d3426427775c2d9ba9d77136512ec2e95666197ae9"
+    },
+    "40221599": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40221599/",
+      "field": "Human sequencing evaluation",
+      "abstract_sha256": "c007ce651624ee4471748a1900b8c28c5ed0b690194ced419fb84018ae7f6755"
+    },
+    "39929273": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39929273/",
+      "field": "Human sequencing evaluation",
+      "abstract_sha256": "9525106c5a32e7e418c89ab6e304b2cded2c74c753d6e2d7f03b55e1f4137885"
+    },
+    "40482883": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40482883/",
+      "field": "Human sequencing evaluation",
+      "abstract_sha256": "2150305c0cf88d0c0b9ea397a502cadb37a81f25f320ee33707addd966d4049f"
+    },
+    "42358041": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42358041/",
+      "field": "Human diagnostics and reproducibility",
+      "abstract_sha256": "010c0e18b31fa22ac539ffb3b89fc7dca9efccefd485c8da78d937079fe4a17b"
+    },
+    "42635548": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42635548/",
+      "field": "Human diagnostics and reproducibility",
+      "abstract_sha256": "65852c527c719808858fe5c3c5d2b2b285850a1e5e4d25cb49ccad6a8c2eef7f"
+    },
+    "42370501": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42370501/",
+      "field": "Human diagnostics and reproducibility",
+      "abstract_sha256": "392b5a98576fbfa9e471949993ca0e4a6463767b234ec66a987de2d20dc87c07"
+    },
+    "42554121": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42554121/",
+      "field": "Human diagnostics and reproducibility",
+      "abstract_sha256": "e067a61b671dc441a8fa215da4f7a29eb05d7fba09edd98a5e4cac18ffba06a3"
+    },
+    "42728931": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42728931/",
+      "field": "Human diagnostics and reproducibility",
+      "abstract_sha256": "504858eef334a58f996fe9ad20725866cd87c8ab9333fc0669ce0542a6f9090b"
+    },
+    "42837749": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42837749/",
+      "field": "Human diagnostics and reproducibility",
+      "abstract_sha256": "03f433e5f608de2ac7346e834bbf29cd4a4330f087226ec806e463a5f73cd26d"
+    },
+    "42730489": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42730489/",
+      "field": "Human diagnostics and reproducibility",
+      "abstract_sha256": "13bdccf2119fc5283b0bb625f9f5b74aaf33565cc214c93606763c6c1e07af20"
+    },
+    "42379126": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42379126/",
+      "field": "Human diagnostics and reproducibility",
+      "abstract_sha256": "f8cb9dba320623b48b0b3923240c0def6a7e0c7c4a548c5e2b1736c3ecd970cb"
+    },
+    "42503542": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42503542/",
+      "field": "Human diagnostics and reproducibility",
+      "abstract_sha256": "53fee0979d57376757d8519fbd09e80ea79ba1186670ae9ea36c2444689dd52e"
+    },
+    "42838079": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42838079/",
+      "field": "Human diagnostics and reproducibility",
+      "abstract_sha256": "9246d3814e7f84f4594e99283103c592cf4f7cf0b241129efbe975cb04894f0c"
+    },
+    "42230282": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42230282/",
+      "field": "Measurement and study design",
+      "abstract_sha256": "44acdb767ab1cad79097e36c11c904364ff6b54edc13d21cba33e8f716d900de"
+    },
+    "42152147": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42152147/",
+      "field": "Measurement and study design",
+      "abstract_sha256": "597d050468e28592c78e05dc52b7c0452af8a7c0b6a48fd46aee774c2318d198"
+    },
+    "42190449": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42190449/",
+      "field": "Measurement and study design",
+      "abstract_sha256": "f35e3b45df484e871e61241b7c08ccc2d5f35d75bdce2a7d4bbdc559fe7440c8"
+    },
+    "42202753": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42202753/",
+      "field": "Measurement and study design",
+      "abstract_sha256": "ab6aa2dc7cb51b8231e2da982d994e11d6498634514bf3be688ed3f8c3352525"
+    },
+    "42179678": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42179678/",
+      "field": "Measurement and study design",
+      "abstract_sha256": "16854972c4fef84743d3bb43cd5d0adc69daec417bc860eb5cf5a3bb3d90a571"
+    },
+    "42015741": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42015741/",
+      "field": "Measurement and study design",
+      "abstract_sha256": "9cae04c949a055cfcc2184eeb910c94e630c2a3e10e6f1b8fd12ea93080e59fe"
+    },
+    "42166753": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42166753/",
+      "field": "Measurement and study design",
+      "abstract_sha256": "3c4a79555cf4673192a7d8d2b69fedeee4a6eb145c11d285f38891cc26f542fa"
+    },
+    "42191295": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42191295/",
+      "field": "Measurement and study design",
+      "abstract_sha256": "ac92e251bc3d22b3bc02f939b730ab88791c37ba3fb2ff8989d2840bd050ce92"
+    },
+    "42134677": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42134677/",
+      "field": "Measurement and study design",
+      "abstract_sha256": "757b50c097f87a72330be9a8b0429acf131018c93d95f55a4d8f59ec34bb76e8"
+    },
+    "42204811": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42204811/",
+      "field": "Measurement and study design",
+      "abstract_sha256": "c1f19208104a2dc26cdcb8e499336fd1e32d90077bbd6c9bde9bcd774ded507e"
+    },
+    "42926821": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42926821/",
+      "field": "Evidence search and research synthesis",
+      "abstract_sha256": "4fe52771ba312a95eed109050d367ccc8947345c1a1f64e0da22f0c05f23907a"
+    },
+    "42956420": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42956420/",
+      "field": "Evidence search and research synthesis",
+      "abstract_sha256": "a1884b2d0fff6f80b1931a54aebaf100a6f5b505b284dda81e934bd8a767441f"
+    },
+    "42915446": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42915446/",
+      "field": "Evidence search and research synthesis",
+      "abstract_sha256": "9d2a2cd9e875f6748fd5b26cbd1b59009d5a7d2f4384ce5c3d9ef3eb1ad64c03"
+    },
+    "42944590": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42944590/",
+      "field": "Evidence search and research synthesis",
+      "abstract_sha256": "26020f251a1ea29036f45e50486fb83af66c94840358ba4c089fa30bd27c4f49"
+    },
+    "42949115": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42949115/",
+      "field": "Evidence search and research synthesis",
+      "abstract_sha256": "3768fd5d9a162b71fd7a501f5a079e0e6ef90f12cef19f7d392fa5a2ef4282ae"
+    },
+    "42913205": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42913205/",
+      "field": "Evidence search and research synthesis",
+      "abstract_sha256": "29ed96790ab2434800b4ae5cddc8f611d4a31595d8d72ae6c5f4c900528db411"
+    },
+    "42907720": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42907720/",
+      "field": "Evidence search and research synthesis",
+      "abstract_sha256": "1a0e2e658f828e6eb10091c0638819d9101091e4b74b776c8558c13cd7285ee0"
+    },
+    "42921727": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42921727/",
+      "field": "Evidence search and research synthesis",
+      "abstract_sha256": "0b461a0cb1d7d710e64e77fd4e186c2d09093abf3a921ce7a70ff67e08834fa4"
+    },
+    "42934819": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42934819/",
+      "field": "Evidence search and research synthesis",
+      "abstract_sha256": "a984037fce2fa111b452ae479edbfb5f192eccfe7648d39db12eb8a2cffe942d"
+    },
+    "42874290": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42874290/",
+      "field": "Evidence search and research synthesis",
+      "abstract_sha256": "fe57902df4a9f77f99dbc4589b8dbd0f3181ba907f595db0a022d9e77d12b042"
+    },
+    "42875692": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42875692/",
+      "field": "Biomedical methods and machine learning",
+      "abstract_sha256": "4bd467575355bd98feac329acd87c768e316749224a66b645914839ec03899d5"
+    },
+    "42882338": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42882338/",
+      "field": "Biomedical methods and machine learning",
+      "abstract_sha256": "4845d7e3da41f5971e2bd809a97a87aa294f7d7e68e7d724f00b0071b85fd006"
+    },
+    "42877245": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42877245/",
+      "field": "Biomedical methods and machine learning",
+      "abstract_sha256": "8f40364d8a0a676c9d10262de9ae46d62289fc1544bdd10665bf8cb3ef133bfc"
+    },
+    "42881733": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42881733/",
+      "field": "Biomedical methods and machine learning",
+      "abstract_sha256": "dc72dfb2a0a9abbc0429b0906947ec5b54332fd5592e2634a6aa5d24ef7dc649"
+    },
+    "42895452": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42895452/",
+      "field": "Biomedical methods and machine learning",
+      "abstract_sha256": "d4c90baa77e06c72dbbc235ac611e627ec7bebae30b50ee547addd1d72076fe7"
+    },
+    "42938161": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42938161/",
+      "field": "Biomedical methods and machine learning",
+      "abstract_sha256": "fa92134242a51fc0d41b8fe7f0edf5b801d5145e8fc90cccd3989febd4096d0d"
+    },
+    "42893616": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42893616/",
+      "field": "Biomedical methods and machine learning",
+      "abstract_sha256": "53dfa94985278eb9f17a1828249e8aa6d63ceaca3f76a7593f64583efcf92912"
+    },
+    "42891512": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42891512/",
+      "field": "Biomedical methods and machine learning",
+      "abstract_sha256": "aeb397d180b661135aa5689b267214e2cd6627355dbc7bf66787d1aebcd6623e"
+    },
+    "43116040": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43116040/",
+      "field": "Biomedical methods and machine learning",
+      "abstract_sha256": "df9d36f747ee78c4d9d2a7defd4bd23fe880f007eb494c3c1ef45501eab99ffb"
+    },
+    "43116121": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43116121/",
+      "field": "Biomedical methods and machine learning",
+      "abstract_sha256": "c4d5aeaa0430d9e7e27eab96676664763e2ed70299229e8eeb597155e6466978"
+    }
+  },
+  "candidate_relationship_counts": {
+    "shares_assessment_scope": 7,
+    "uses_a_benchmark": 18,
+    "defines_a_reference": 18,
+    "reports_a_metric": 18,
+    "stratifies_a_result": 18,
+    "compares_measurement_conditions": 18,
+    "quantifies_uncertainty": 18,
+    "documents_an_exclusion": 18
+  },
+  "evaluation_status": "Extended passage graph construction check. Edge reviews and retrieval evaluation are separate."
+}

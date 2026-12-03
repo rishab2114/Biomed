@@ -1,0 +1,173 @@
+{
+  "archive_sha256": "8f4dc238b2eff422bab5c7918fcbddb6996b29d37cb887942ef6ee1a16fb3415",
+  "original_archive_sha256": "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be",
+  "candidate_corpus": "SciFact-Open's released pooled candidate subset",
+  "corpus_documents": 12236,
+  "release_claims": 279,
+  "evaluable_claims": 206,
+  "claims_without_in_pool_judgments": 73,
+  "missing_gold_documents": 0,
+  "judged_pairs": 460,
+  "training_pairs": 361,
+  "budgets": {
+    "candidate_pool": 200,
+    "final": 100
+  },
+  "shuffled_swaps": 1215013,
+  "retrieval": {
+    "bm25": {
+      "hit": 0.970873786407767,
+      "recall": 0.9443129281721515,
+      "matched": 2.0776699029126213,
+      "ndcg": 0.6206626378301131
+    },
+    "graph": {
+      "hit": 0.9902912621359223,
+      "recall": 0.9724856050098769,
+      "matched": 2.1359223300970873,
+      "ndcg": 0.6218382237130248
+    },
+    "shuffled_graph": {
+      "hit": 0.970873786407767,
+      "recall": 0.9467401126381709,
+      "matched": 2.0825242718446604,
+      "ndcg": 0.5831748708452839
+    },
+    "bm25_verifier": {
+      "hit": 0.9611650485436893,
+      "recall": 0.9337951288194006,
+      "matched": 2.063106796116505,
+      "ndcg": 0.6154488558177259
+    },
+    "graph_verifier": {
+      "hit": 0.9854368932038835,
+      "recall": 0.9638170890598075,
+      "matched": 2.1116504854368934,
+      "ndcg": 0.6281873789005927
+    },
+    "bm25_pool": {
+      "hit": 0.9854368932038835,
+      "recall": 0.9630484806455679,
+      "matched": 2.1116504854368934,
+      "ndcg": 0.6237206408245716
+    },
+    "graph_pool": {
+      "hit": 0.9902912621359223,
+      "recall": 0.9841092968520153,
+      "matched": 2.1844660194174756,
+      "ndcg": 0.6281065730060802
+    }
+  },
+  "paired": {
+    "graph_minus_bm25": {
+      "mean_difference": 0.028172676837725383,
+      "bootstrap_95": [
+        0.009708737864077669,
+        0.050157478039759576
+      ],
+      "wins": 10,
+      "losses": 0,
+      "ties": 196
+    },
+    "graph_minus_shuffled_graph": {
+      "mean_difference": 0.025745492371705966,
+      "bootstrap_95": [
+        0.008282766990291263,
+        0.04742834026814606
+      ],
+      "wins": 9,
+      "losses": 0,
+      "ties": 197
+    },
+    "graph_verifier_minus_graph": {
+      "mean_difference": -0.008668515950069348,
+      "bootstrap_95": [
+        -0.021064493758668514,
+        -0.0013869625520110955
+      ],
+      "wins": 0,
+      "losses": 4,
+      "ties": 202
+    }
+  },
+  "provenance_slices": {
+    "citation": {
+      "claims": 190,
+      "retrieval": {
+        "bm25": {
+          "hit": 0.9315789473684211,
+          "recall": 0.9189473684210526,
+          "matched": 1.0,
+          "ndcg": 0.5847340703611701
+        },
+        "graph": {
+          "hit": 0.9631578947368421,
+          "recall": 0.9531578947368421,
+          "matched": 1.0368421052631578,
+          "ndcg": 0.574976322033747
+        },
+        "shuffled_graph": {
+          "hit": 0.9315789473684211,
+          "recall": 0.9189473684210526,
+          "matched": 1.0,
+          "ndcg": 0.5561396553293335
+        },
+        "bm25_verifier": {
+          "hit": 0.9210526315789473,
+          "recall": 0.9084210526315789,
+          "matched": 0.9894736842105263,
+          "ndcg": 0.5847357929567187
+        },
+        "graph_verifier": {
+          "hit": 0.9473684210526315,
+          "recall": 0.9373684210526315,
+          "matched": 1.0210526315789474,
+          "ndcg": 0.5854092317019496
+        }
+      }
+    },
+    "pooling": {
+      "claims": 81,
+      "retrieval": {
+        "bm25": {
+          "hit": 0.9876543209876543,
+          "recall": 0.9620063533318894,
+          "matched": 2.9382716049382718,
+          "ndcg": 0.4753910312676595
+        },
+        "graph": {
+          "hit": 1.0,
+          "recall": 0.9822034510143672,
+          "matched": 3.0,
+          "ndcg": 0.48190629807085494
+        },
+        "shuffled_graph": {
+          "hit": 1.0,
+          "recall": 0.9743520323442352,
+          "matched": 2.950617283950617,
+          "ndcg": 0.41647351579308933
+        },
+        "bm25_verifier": {
+          "hit": 0.9876543209876543,
+          "recall": 0.9599487401631651,
+          "matched": 2.925925925925926,
+          "ndcg": 0.4652014588051605
+        },
+        "graph_verifier": {
+          "hit": 1.0,
+          "recall": 0.9770594180925566,
+          "matched": 2.9753086419753085,
+          "ndcg": 0.4781216961869411
+        }
+      }
+    }
+  },
+  "verifier": {
+    "predicted_supported": 296,
+    "contradictions_predicted_supported": 124,
+    "at_0.85": {
+      "accepted": 0,
+      "false_support_within_annotated_pairs": 0
+    }
+  }
+}

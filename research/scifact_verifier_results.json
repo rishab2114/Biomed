@@ -1,0 +1,208 @@
+{
+  "source": "https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz",
+  "source_sha256": "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be",
+  "encoder": "Xenova/bge-small-en-v1.5, quantized ONNX",
+  "encoder_sha256": {
+    "model.onnx": "6c9c6101a956d62dfb5e7190c538226c0c5bb9cb27b651234b6df063ee7dbfe4",
+    "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+  },
+  "labels": [
+    "contradicted",
+    "insufficient",
+    "supported"
+  ],
+  "evaluation_scope": "Cited-pair classification using SciFact public development labels. Up to three lexical-selected sentences per abstract. Gold evidence labels are document-level.",
+  "training_claims_before_filter": 809,
+  "training_claims_after_filter": 537,
+  "training_pairs": {
+    "insufficient": 238,
+    "supported": 244,
+    "contradicted": 112
+  },
+  "test_pairs": {
+    "insufficient": 113,
+    "supported": 138,
+    "contradicted": 71
+  },
+  "test_claims": 300,
+  "gold_rationale_covered": 129,
+  "gold_rationale_pairs": 209,
+  "exact_shared_documents": 0,
+  "split_limits": "Exact doc/claim disjointness, with near-duplicate and research-family disjointness unverified.",
+  "results": {
+    "tfidf_pair": {
+      "report": {
+        "contradicted": {
+          "precision": 0.24324324324324326,
+          "recall": 0.2535211267605634,
+          "f1-score": 0.2482758620689655,
+          "support": 71.0
+        },
+        "insufficient": {
+          "precision": 0.42857142857142855,
+          "recall": 0.39823008849557523,
+          "f1-score": 0.41284403669724773,
+          "support": 113.0
+        },
+        "supported": {
+          "precision": 0.4195804195804196,
+          "recall": 0.43478260869565216,
+          "f1-score": 0.42704626334519574,
+          "support": 138.0
+        },
+        "accuracy": 0.38198757763975155,
+        "macro avg": {
+          "precision": 0.3637983637983638,
+          "recall": 0.3621779413172636,
+          "f1-score": 0.3627220540371363,
+          "support": 322.0
+        },
+        "weighted avg": {
+          "precision": 0.383853849692359,
+          "recall": 0.38198757763975155,
+          "f1-score": 0.3826439338364055,
+          "support": 322.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          18,
+          21,
+          32
+        ],
+        [
+          17,
+          45,
+          51
+        ],
+        [
+          39,
+          39,
+          60
+        ]
+      ],
+      "high_confidence_support": {
+        "threshold": 0.85,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null
+      }
+    },
+    "frozen_claim_only": {
+      "report": {
+        "contradicted": {
+          "precision": 0.29213483146067415,
+          "recall": 0.36619718309859156,
+          "f1-score": 0.325,
+          "support": 71.0
+        },
+        "insufficient": {
+          "precision": 0.423728813559322,
+          "recall": 0.4424778761061947,
+          "f1-score": 0.4329004329004329,
+          "support": 113.0
+        },
+        "supported": {
+          "precision": 0.46956521739130436,
+          "recall": 0.391304347826087,
+          "f1-score": 0.4268774703557312,
+          "support": 138.0
+        },
+        "accuracy": 0.40372670807453415,
+        "macro avg": {
+          "precision": 0.39514295413710016,
+          "recall": 0.3999931356769577,
+          "f1-score": 0.3949259677520547,
+          "support": 322.0
+        },
+        "weighted avg": {
+          "precision": 0.41435692225438275,
+          "recall": 0.40372670807453415,
+          "f1-score": 0.40652745287838454,
+          "support": 322.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          26,
+          20,
+          25
+        ],
+        [
+          27,
+          50,
+          36
+        ],
+        [
+          36,
+          48,
+          54
+        ]
+      ],
+      "high_confidence_support": {
+        "threshold": 0.85,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null
+      }
+    },
+    "frozen_claim_passage": {
+      "report": {
+        "contradicted": {
+          "precision": 0.3287671232876712,
+          "recall": 0.3380281690140845,
+          "f1-score": 0.3333333333333333,
+          "support": 71.0
+        },
+        "insufficient": {
+          "precision": 0.5970149253731343,
+          "recall": 0.7079646017699115,
+          "f1-score": 0.6477732793522267,
+          "support": 113.0
+        },
+        "supported": {
+          "precision": 0.6173913043478261,
+          "recall": 0.5144927536231884,
+          "f1-score": 0.5612648221343873,
+          "support": 138.0
+        },
+        "accuracy": 0.5434782608695652,
+        "macro avg": {
+          "precision": 0.5143911176695438,
+          "recall": 0.5201618414690614,
+          "f1-score": 0.5141238116066491,
+          "support": 322.0
+        },
+        "weighted avg": {
+          "precision": 0.5465998519272944,
+          "recall": 0.5434782608695652,
+          "f1-score": 0.5413651946832725,
+          "support": 322.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          24,
+          22,
+          25
+        ],
+        [
+          14,
+          80,
+          19
+        ],
+        [
+          35,
+          32,
+          71
+        ]
+      ],
+      "high_confidence_support": {
+        "threshold": 0.85,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null
+      }
+    }
+  }
+}

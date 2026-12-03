@@ -1,0 +1,5 @@
+[
+  {"id":"H01","year_cap":2021,"excluded_pmids":["37165242"],"question":"How could we test whether representing human reference diversity changes the accuracy of short-read small-variant calling compared with a standard linear reference?"},
+  {"id":"H02","year_cap":2022,"excluded_pmids":["38071244"],"question":"How could we check whether two equivalent descriptions of a diploid small variant receive different scores in a human variant-calling benchmark?"},
+  {"id":"H03","year_cap":2020,"excluded_pmids":["35132260"],"question":"How could we assess variants in clinically important human autosomal loci where existing truth sets are sparse and the reference may contain duplicated sequence?"}
+]

@@ -1,0 +1,51 @@
+{
+  "R01": {
+    "family": "representation",
+    "method": "edit_alignment",
+    "date": "2023-12-09",
+    "url": "https://doi.org/10.1038/s41467-023-43876-x",
+    "rationale": "Alignment-based partial credit rewards closer representation of the same local change."
+  },
+  "R02": {
+    "family": "representation",
+    "method": "phase_comparison",
+    "date": "2024-10-02",
+    "url": "https://doi.org/10.1186/s13059-024-03394-5",
+    "rationale": "The later study extends local alignment-based evaluation across small and structural variant classes."
+  },
+  "R03": {
+    "family": "error_model",
+    "method": "additive_error_model",
+    "date": "2024-10-13",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39397114/",
+    "rationale": "StratoMod uses interpretable machine learning to predict variant-calling errors."
+  },
+  "R04": {
+    "family": "stratification",
+    "method": "stratified_scoring",
+    "date": "2024-10-19",
+    "url": "https://doi.org/10.1038/s41467-024-53260-y",
+    "rationale": "Later GIAB stratifications define difficult contexts for GRCh references and for T2T-CHM13."
+  },
+  "R05": {
+    "family": "benchmark_coverage",
+    "method": "assembly_reference",
+    "date": "2025-01-10",
+    "url": "https://doi.org/10.1038/s41467-024-55710-z",
+    "rationale": "The later study makes and actively evaluates an HG002 X/Y assembly-derived benchmark."
+  },
+  "R06": {
+    "family": "stratification",
+    "method": "stratified_scoring",
+    "date": "2020-05-01",
+    "url": "https://precision.fda.gov/challenges/10/view",
+    "rationale": "The published challenge design made difficult regions a designated comparison target."
+  },
+  "R07": {
+    "family": "matching",
+    "method": "sequence_resolved_matching",
+    "date": "2022-12-27",
+    "url": "https://doi.org/10.1186/s13059-022-02840-6",
+    "rationale": "Truvari evaluates refined, sequence-aware structural-variant comparison and reports less over-merging."
+  }
+}

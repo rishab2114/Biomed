@@ -1,0 +1,114 @@
+[
+  {
+    "id": "30247488", "year": 2018, "field": "variant calling",
+    "title": "A universal SNP and small-indel variant caller using deep neural networks",
+    "author": "Poplin, Ryan", "journal": "Nature Biotechnology", "doi": "10.1038/nbt.4235",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30247488/",
+    "summary": "DeepVariant learns to call human small variants from images of aligned reads. The original work provides a short-read machine-learning comparator; newer models and platforms require separate evaluation.",
+    "concepts": ["machine learning", "short reads", "small variants", "read alignment"]
+  },
+  {
+    "id": "30858580", "year": 2019, "field": "benchmarking",
+    "title": "Best practices for benchmarking germline small-variant calls in human genomes",
+    "author": "Krusche, Peter", "journal": "Nature Biotechnology", "doi": "10.1038/s41587-019-0054-x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30858580/",
+    "summary": "GA4GH recommends representation-aware comparison, explicit benchmark regions and accuracy metrics by variant type and genomic context. Benchmark confidence and coverage limit interpretation.",
+    "concepts": ["small variants", "truth sets", "stratification", "variant representation", "benchmark coverage"]
+  },
+  {
+    "id": "30936564", "year": 2019, "field": "benchmarking",
+    "title": "An open resource for accurately benchmarking small variant and reference calls",
+    "author": "Zook, Justin M.", "journal": "Nature Biotechnology", "doi": "10.1038/s41587-019-0074-6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30936564/",
+    "summary": "GIAB integrated short- and linked-read datasets to expand human small-variant truth sets. Confident regions and calls were still incomplete; expanded coverage changes what can be evaluated.",
+    "concepts": ["small variants", "truth sets", "benchmark coverage", "short reads", "stratification"]
+  },
+  {
+    "id": "31406327", "year": 2019, "field": "sequencing",
+    "title": "Accurate circular consensus long-read sequencing improves variant detection and assembly of a human genome",
+    "author": "Wenger, Aaron M.", "journal": "Nature Biotechnology", "doi": "10.1038/s41587-019-0217-9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31406327/",
+    "summary": "High-fidelity long reads supported human genome assembly and variant calling in HG002. Discordance analysis also identified possible errors in the earlier GIAB reference labels.",
+    "concepts": ["long reads", "small variants", "structural variants", "genome assembly", "truth sets"]
+  },
+  {
+    "id": "33526886", "year": 2021, "field": "genome assembly",
+    "title": "Haplotype-resolved de novo assembly using phased assembly graphs with hifiasm",
+    "author": "Cheng, Haoyu", "journal": "Nature Methods", "doi": "10.1038/s41592-020-01056-5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33526886/",
+    "summary": "Hifiasm represents haplotypes in a phased assembly graph built from long, high-fidelity reads. Assembly performance addresses a different endpoint from variant-call accuracy.",
+    "concepts": ["genome assembly", "long reads", "phased haplotypes", "assembly graphs"]
+  },
+  {
+    "id": "35132260", "year": 2022, "field": "benchmarking",
+    "title": "Curated variation benchmarks for challenging medically relevant autosomal genes",
+    "author": "Wagner, Justin", "journal": "Nature Biotechnology", "doi": "10.1038/s41587-021-01158-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35132260/",
+    "summary": "An assembly-based HG002 benchmark covered difficult genes missed by standard benchmarks. Some false duplications in linear references led to missed calls. The benchmark targeted a selected set of genes.",
+    "concepts": ["genome assembly", "small variants", "structural variants", "truth sets", "benchmark coverage", "segmental duplications", "reference errors"]
+  },
+  {
+    "id": "35357935", "year": 2022, "field": "reference genomes",
+    "title": "A complete reference genome improves analysis of human genetic variation",
+    "author": "Aganezov, Sergey", "journal": "Science", "doi": "10.1126/science.abl3533",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35357935/",
+    "summary": "The study compared mapping and variant discovery using T2T-CHM13 and prior human references. Correcting deficiencies in the reference can change the types and locations of errors.",
+    "concepts": ["reference errors", "read alignment", "short reads", "long reads", "small variants"]
+  },
+  {
+    "id": "35720974", "year": 2022, "field": "benchmarking",
+    "title": "PrecisionFDA Truth Challenge V2: Calling variants from short and long reads in difficult-to-map regions",
+    "author": "Olson, Nathan D.", "journal": "Cell Genomics", "doi": "10.1016/j.xgen.2022.100129",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35720974/",
+    "summary": "A community challenge assessed submitted human variant calls across read technologies and difficult regions. Its rankings are specific to the submitted workflows, samples, benchmark version and strata.",
+    "concepts": ["short reads", "long reads", "small variants", "truth sets", "low mappability", "stratification", "machine learning", "graph mapping"]
+  },
+  {
+    "id": "36452119", "year": 2022, "field": "benchmarking",
+    "title": "Benchmarking challenging small variants with linked and long reads",
+    "author": "Wagner, Justin", "journal": "Cell Genomics", "doi": "10.1016/j.xgen.2022.100128",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36452119/",
+    "summary": "Linked and long reads expanded GIAB benchmark coverage across difficult regions, including some segmental duplications. The small-variant release still excludes some settings where comparisons are unreliable.",
+    "concepts": ["long reads", "small variants", "truth sets", "benchmark coverage", "segmental duplications", "low mappability"]
+  },
+  {
+    "id": "37165242", "year": 2023, "field": "reference genomes",
+    "title": "A draft human pangenome reference",
+    "author": "Liao, Wen-Wei", "journal": "Nature", "doi": "10.1038/s41586-023-05896-x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37165242/",
+    "summary": "A human pangenome graph built from phased assemblies reduced small-variant discovery errors in the tested short-read workflows. Benchmark results depend on the tested samples and workflows.",
+    "concepts": ["graph mapping", "genome assembly", "phased haplotypes", "structural variants", "small variants", "short reads"]
+  },
+  {
+    "id": "38663087", "year": 2024, "field": "reference genomes",
+    "title": "Beyond the Human Genome Project: The Age of Complete Human Genome Sequences and Pangenome References",
+    "author": "Taylor, Dylan J.", "journal": "Annual Review of Genomics and Human Genetics", "doi": "10.1146/annurev-genom-021623-081639",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38663087/",
+    "summary": "This review connects advances in long-read assembly and pangenome reference design with improved representation of difficult contexts. Use it for context and references; its discussion is not an independent benchmark experiment.",
+    "concepts": ["long reads", "genome assembly", "segmental duplications", "graph mapping", "reference errors"]
+  },
+  {
+    "id": "39003441", "year": 2024, "field": "read alignment",
+    "title": "Enhancing SNV identification in whole-genome sequencing data through the incorporation of known genetic variants into the minimap2 index",
+    "author": "Guguchkin, Egor", "journal": "BMC Bioinformatics", "doi": "10.1186/s12859-024-05862-y",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39003441/",
+    "summary": "A variant-aware linear alignment index used prior human variant data to improve small-variant identification in the studied workflows. Population-dependent priors should be evaluated on independent samples.",
+    "concepts": ["read alignment", "small variants", "short reads", "graph mapping", "truth sets"]
+  },
+  {
+    "id": "39424793", "year": 2024, "field": "benchmarking",
+    "title": "The GIAB genomic stratifications resource for human reference genomes",
+    "author": "Dwarshuis, Nathan", "journal": "Nature Communications", "doi": "10.1038/s41467-024-53260-y",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39424793/",
+    "summary": "The authors defined genome-context intervals and used them to compare sequencing performance. Context definitions and intervals are tied to an assembly; strata can overlap.",
+    "concepts": ["stratification", "reference errors", "segmental duplications", "low mappability", "long reads", "small variants", "benchmark coverage"]
+  },
+  {
+    "id": "41709342", "year": 2026, "field": "variant calling",
+    "title": "A universal indel filtering workflow for both long-read and short-read NGS data",
+    "author": "Bhuyan, Md Shariful Islam", "journal": "BMC Research Notes", "doi": "10.1186/s13104-025-07445-3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41709342/",
+    "summary": "A gradient-boosting filter used genome annotations to improve indel precision in the studied callsets. The paper reuses GIAB and precisionFDA material, so its results do not provide an independent test of gains on new samples.",
+    "concepts": ["machine learning", "short reads", "long reads", "small variants", "low mappability", "truth sets"]
+  }
+]

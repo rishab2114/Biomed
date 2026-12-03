@@ -1,0 +1,24 @@
+{
+  "target": 10000,
+  "papers": 10000,
+  "prior_papers": 145,
+  "search_candidate_pmcids": 14032,
+  "excluded": {
+    "outside_scope_or_no_sections": 743,
+    "duplicate": 1
+  },
+  "groups": {
+    "citation_benchmark": 145,
+    "association_statistics": 2106,
+    "population_genomics": 2269,
+    "reference_cohorts": 2263,
+    "sequencing_measurement": 1331,
+    "variant_analysis": 1886
+  },
+  "papers_by_section": {
+    "results": 9248,
+    "discussion": 9769,
+    "methods": 7655
+  },
+  "papers_with_methods_and_results": 7409
+}

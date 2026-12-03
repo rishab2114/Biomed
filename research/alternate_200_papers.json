@@ -1,0 +1,2202 @@
+[
+  {
+    "id": "40670386",
+    "doi": "10.1038/s41597-025-05438-2",
+    "title": "Development and extensive sequencing of a broadly-consented Genome in a Bottle matched tumor-normal pair.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40670386/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "19451168",
+    "doi": "10.1093/bioinformatics/btp324",
+    "title": "Fast and accurate short read alignment with Burrows-Wheeler transform.",
+    "year": 2009,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19451168/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "33106175",
+    "doi": "10.1186/s13073-020-00791-w",
+    "title": "Best practices for variant calling in clinical sequencing.",
+    "year": 2020,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33106175/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "41642910",
+    "doi": "10.1371/journal.pone.0339891",
+    "title": "Variant calling in genomics: A comparative performance analysis and decision guide.",
+    "year": 2026,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41642910/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "37291142",
+    "doi": "10.1038/s41597-023-02249-1",
+    "title": "A Bos taurus sequencing methods benchmark for assembly, haplotyping, and variant calling.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37291142/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "34965940",
+    "doi": "10.1101/gr.275579.121",
+    "title": "Benchmarking small-variant genotyping in polyploids.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34965940/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "35974382",
+    "doi": "10.1186/s13059-022-02737-4",
+    "title": "PerSVade: personalized structural variant detection in any species of interest.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35974382/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "34897437",
+    "doi": "10.1093/genetics/iyab227",
+    "title": "A reference-quality, fully annotated genome from a Puerto Rican individual.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34897437/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "38632951",
+    "doi": "10.1093/bib/bbae159",
+    "title": "TMBstable: a variant caller controls performance variation across heterogeneous sequencing samples.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38632951/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "38159844",
+    "doi": "10.1016/j.jare.2023.12.018",
+    "title": "Complete genomic profiles of 1496 Taiwanese reveal curated medical insights.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38159844/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "35104333",
+    "doi": "10.1093/bioinformatics/btac058",
+    "title": "LongPhase: an ultra-fast chromosome-scale phasing algorithm for small and large variants.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35104333/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "39358801",
+    "doi": "10.1186/s13059-024-03394-5",
+    "title": "Jointly benchmarking small and structural variant calls with vcfdist.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39358801/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "40043707",
+    "doi": "10.1016/j.ajhg.2025.02.006",
+    "title": "Clinical validation of RNA sequencing for Mendelian disorder diagnostics.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40043707/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "41052160",
+    "doi": "10.1109/TCBBIO.2025.3617798",
+    "title": "Germline Variation Calling from Long Reads' Alignment Data through Spatiotemporal Attention.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41052160/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "29040360",
+    "doi": "10.1093/bib/bbx129",
+    "title": "Elucidating the editome: bioinformatics approaches for RNA editing detection.",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29040360/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "38271481",
+    "doi": "10.1093/bib/bbad508",
+    "title": "Bioinformatics of germline variant discovery for rare disease diagnostics: current approaches and remaining challenges.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38271481/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "39547585",
+    "doi": "10.1016/j.ygeno.2024.110962",
+    "title": "A systematic benchmark of copy number variation detection tools for high density SNP genotyping arrays.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39547585/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "39622819",
+    "doi": "10.1038/s41467-024-53087-7",
+    "title": "SurVIndel2: improving copy number variant calling from next-generation sequencing using hidden split reads.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39622819/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "37418425",
+    "doi": "10.1021/acs.jproteome.3c00005",
+    "title": "Integrative Proteogenomics Using ProteomeGenerator2.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37418425/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "41421359",
+    "doi": "10.1016/j.xgen.2025.101104",
+    "title": "Characterization of subclonal variants in HG002 Genome in a Bottle reference material as a resource for benchmarking variant callers.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41421359/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "40630502",
+    "doi": "10.1093/bioadv/vbaf151",
+    "title": "Blackbird: structural variant detection using synthetic and low-coverage long-reads.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40630502/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "36536253",
+    "doi": "10.1038/s41551-022-00980-5",
+    "title": "Ultrafast prediction of somatic structural variations by filtering out reads matched to pan-genome k-mer sets.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36536253/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "32612885",
+    "doi": "10.7717/peerj.9338",
+    "title": "URMAP, an ultra-fast read mapper.",
+    "year": 2020,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32612885/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "38851388",
+    "doi": "10.1016/j.jmoldx.2024.05.005",
+    "title": "Open-Source Bioinformatic Pipeline to Improve PMS2 Genetic Testing Using Short-Read NGS Data.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38851388/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "36514120",
+    "doi": "10.1186/s13059-022-02816-6",
+    "title": "Structural variant analysis of a cancer reference cell line sample using multiple sequencing technologies.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36514120/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "36323370",
+    "doi": "10.1016/j.jare.2022.10.012",
+    "title": "Improvement of large copy number variant detection by whole genome nanopore sequencing.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36323370/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "37828153",
+    "doi": "10.1038/s41592-023-02043-2",
+    "title": "Comprehensive benchmarking and guidelines of mosaic variant calling strategies.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37828153/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "36038049",
+    "doi": "10.1016/j.ymeth.2022.08.001",
+    "title": "Automated filtering of genome-wide large deletions through an ensemble deep learning framework.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36038049/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "32127024",
+    "doi": "10.1186/s13059-020-01968-7",
+    "title": "NanoVar: accurate characterization of patients' genomic structural variants using low-depth nanopore sequencing.",
+    "year": 2020,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32127024/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "40456605",
+    "doi": "10.1101/gr.279542.124",
+    "title": "Overcoming limitations to customize DeepVariant for domesticated animals with TrioTrain.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40456605/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "33911078",
+    "doi": "10.1038/s41467-020-20536-y",
+    "title": "Extended haplotype-phasing of long-read de novo genome assemblies using Hi-C.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33911078/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "40102722",
+    "doi": "10.1186/s12864-025-11398-z",
+    "title": "Large indel detection in region-based phased diploid assemblies from linked-reads.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40102722/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "34561697",
+    "doi": "10.1093/gigascience/giab063",
+    "title": "Vulcan: Improved long-read mapping and structural variant calling via dual-mode alignment.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34561697/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "37088140",
+    "doi": "10.1016/j.jmoldx.2023.04.001",
+    "title": "Clinical Validation of Tagmentation-Based Genome Sequencing for Germline Disorders.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37088140/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "38026945",
+    "doi": "10.3389/fphar.2023.1286764",
+    "title": "Targeted haplotyping in pharmacogenomics using Oxford Nanopore Technologies' adaptive sampling.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38026945/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "35361932",
+    "doi": "10.1038/s41592-022-01445-y",
+    "title": "Merfin: improved variant filtering, assembly evaluation and polishing via k-mer validation.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35361932/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "35869060",
+    "doi": "10.1038/s41467-022-31765-8",
+    "title": "Accurate somatic variant detection using weakly supervised deep learning.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35869060/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "35637238",
+    "doi": "10.1038/s41598-022-12346-7",
+    "title": "Using generative adversarial networks for genome variant calling from low depth ONT sequencing data.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35637238/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "39472988",
+    "doi": "10.1186/s44342-024-00012-5",
+    "title": "Fast and accurate short-read alignment with hybrid hash-tree data structure.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39472988/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "39130747",
+    "doi": "10.3389/fgene.2024.1421565",
+    "title": "AsmMix: an efficient haplotype-resolved hybrid de novo genome assembling pipeline.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39130747/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "35899080",
+    "doi": "10.1093/nargab/lqac053",
+    "title": "iCOMIC: a graphical interface-driven bioinformatics pipeline for analyzing cancer omics data.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35899080/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "33419473",
+    "doi": "10.1186/s13059-020-02244-4",
+    "title": "Ratatosk: hybrid error correction of long reads enables accurate variant calling and assembly.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33419473/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "38869148",
+    "doi": "10.1093/gigascience/giae028",
+    "title": "LRTK: a platform agnostic toolkit for linked-read analysis of both human genome and metagenome.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38869148/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "39080331",
+    "doi": "10.1038/s41598-024-66021-0",
+    "title": "Investigating copy number variants in schizophrenia pedigrees using a new consensus pipeline called PECAN.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39080331/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "35758771",
+    "doi": "10.1093/bioinformatics/btac254",
+    "title": "Phylovar: toward scalable phylogeny-aware inference of single-nucleotide variations from single-cell DNA sequencing data.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35758771/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "34868242",
+    "doi": "10.3389/fgene.2021.761791",
+    "title": "Evaluation of Germline Structural Variant Calling Methods for Nanopore Sequencing Data.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34868242/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "31836783",
+    "doi": "10.1038/s41598-019-55636-3",
+    "title": "Deep whole-genome sequencing of 3 cancer cell lines on 2 sequencing platforms.",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31836783/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "41354791",
+    "doi": "10.1186/s12859-025-06342-7",
+    "title": "SVhet: towards accurate detection of germline heterozygous deletions using short reads.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41354791/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "40702707",
+    "doi": "10.1093/bib/bbaf371",
+    "title": "Benchmarking of computational demultiplexing methods for single-nucleus RNA sequencing data.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40702707/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "29959024",
+    "doi": "10.1016/j.jmoldx.2018.04.005",
+    "title": "Determining Performance Metrics for Targeted Next-Generation Sequencing Panels Using Reference Materials.",
+    "year": 2018,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29959024/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "33742045",
+    "doi": "10.1038/s41598-021-85354-8",
+    "title": "Short and long-read genome sequencing methodologies for somatic variant detection; genomic analysis of a patient with diffuse large B-cell lymphoma.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33742045/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "32541955",
+    "doi": "10.1038/s41587-020-0538-8",
+    "title": "A robust benchmark for detection of germline large deletions and insertions.",
+    "year": 2020,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32541955/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "42135508",
+    "doi": "10.1038/s41431-026-02125-7",
+    "title": "Rare disease genomics in an era of human pangenomics and telomere-to-telomere genome references.",
+    "year": 2026,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42135508/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "30909888",
+    "doi": "10.1186/s12859-019-2751-3",
+    "title": "A new massively parallel nanoball sequencing platform for whole exome research.",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30909888/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "39293347",
+    "doi": "10.1016/j.ejca.2024.114306",
+    "title": "Benchmarking whole exome sequencing in the German network for personalized medicine.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39293347/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "40316539",
+    "doi": "10.1038/s41598-025-00491-8",
+    "title": "A benchmark study of compression software for human short-read sequence data.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40316539/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "40228901",
+    "doi": "10.1101/gr.279975.124",
+    "title": "A Hitchhiker's Guide to long-read genomic analysis.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40228901/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "34962257",
+    "doi": "10.1093/bib/bbab541",
+    "title": "Detection of minor variants in Mycobacterium tuberculosis whole genome sequencing data.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34962257/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "34462542",
+    "doi": "10.1038/s42003-021-02556-6",
+    "title": "Building a Chinese pan-genome of 486 individuals.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34462542/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "31613886",
+    "doi": "10.1371/journal.pcbi.1007453",
+    "title": "TAPES: A tool for assessment and prioritisation in exome studies.",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31613886/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "35789587",
+    "doi": "10.1016/j.xhgg.2022.100123",
+    "title": "Quality control of large genome datasets.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35789587/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "35020793",
+    "doi": "10.1093/bioinformatics/btac023",
+    "title": "Benchmarking the empirical accuracy of short-read sequencing across the M. tuberculosis genome.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35020793/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "42696744",
+    "doi": "10.1158/2767-9764.CRC-25-0769",
+    "title": "Improving Long-Read Somatic Structural Variant Calling with Pangenome and De Novo Personal Genome Assembly.",
+    "year": 2026,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42696744/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "39518990",
+    "doi": "10.3390/ijms252111439",
+    "title": "Evaluating Bioinformatics Processing of Somatic Variant Detection in cfDNA Using Targeted Sequencing with UMIs.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39518990/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "38988195",
+    "doi": "10.1002/bimj.202300278",
+    "title": "Biostatistical Aspects of Whole Genome Sequencing Studies: Preprocessing and Quality Control.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38988195/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "31711268",
+    "doi": "10.1111/ahg.12364",
+    "title": "Improved assembly and variant detection of a haploid human genome using single-molecule, high-fidelity long reads.",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31711268/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "26772178",
+    "doi": "10.1186/s12864-016-2366-2",
+    "title": "svclassify: a method to establish benchmark structural variant calls.",
+    "year": 2016,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26772178/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "27590916",
+    "doi": "10.1186/s12864-016-3045-z",
+    "title": "An analytical workflow for accurate variant discovery in highly divergent regions.",
+    "year": 2016,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27590916/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "38097928",
+    "doi": "10.1186/s12859-023-05596-3",
+    "title": "Performance analysis of conventional and AI-based variant callers using short and long reads.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38097928/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "40672393",
+    "doi": "10.3389/fgene.2025.1610026",
+    "title": "Get ready for short tandem repeats analysis using long reads-the challenges and the state of the art.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40672393/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "39462538",
+    "doi": "10.1266/ggs.24-00112",
+    "title": "Next-generation sequencing analysis with a population-specific human reference genome.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39462538/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "35713566",
+    "doi": "10.1093/nar/gkac511",
+    "title": "DeNovoCNN: a deep learning approach to de novo variant calling in next generation sequencing data.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35713566/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "40669457",
+    "doi": "10.1016/j.crmeth.2025.101107",
+    "title": "Joint processing of long- and short-read sequencing data with deep learning improves variant calling.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40669457/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "36140751",
+    "doi": "10.3390/genes13091583",
+    "title": "Evaluation of the Available Variant Calling Tools for Oxford Nanopore Sequencing in Breast Cancer.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36140751/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "42510812",
+    "doi": "10.3390/genes17070772",
+    "title": "Targeted Genomic Region Masking Supports Accurate Variant Calling While Suppressing Low-Complexity Sequencing Artifacts.",
+    "year": 2026,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42510812/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "37169596",
+    "doi": "10.1101/gr.277585.122",
+    "title": "Efficient and accurate KIR and HLA genotyping with massively parallel sequencing data.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37169596/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "31604920",
+    "doi": "10.1038/s41467-019-12493-y",
+    "title": "Longshot enables accurate variant calling in diploid genomes from single-molecule long read sequencing.",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31604920/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "35018888",
+    "doi": "10.7554/eLife.73577",
+    "title": "The Mutationathon highlights the importance of reaching standardization in estimates of pedigree-based germline mutation rates.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35018888/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "31856811",
+    "doi": "10.1186/s12911-019-0960-3",
+    "title": "Fast read alignment with incorporation of known genomic variants.",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31856811/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "38519906",
+    "doi": "10.1186/s12859-024-05742-5",
+    "title": "Improving somatic exome sequencing performance by biological replicates.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38519906/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "40857351",
+    "doi": "10.1371/journal.pone.0330827",
+    "title": "Modular and cloud-based bioinformatics pipelines for high-confidence biomarker detection in cancer immunotherapy clinical trials.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40857351/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "34026589",
+    "doi": "10.4103/jmss.JMSS_7_20",
+    "title": "Selection of Optimal Bioinformatic Tools and Proper Reference for Reducing the Alignment Error in Targeted Sequencing Data.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34026589/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "40919911",
+    "doi": "10.1093/bib/bbaf455",
+    "title": "TMBquant: an explainable AI-powered caller advancing tumor mutation burden quantification across heterogeneous samples.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40919911/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "27079541",
+    "doi": "10.1038/ncomms11307",
+    "title": "Fast and sensitive mapping of nanopore sequencing reads with GraphMap.",
+    "year": 2016,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27079541/",
+    "scope": "genomics",
+    "concepts": [
+      "genomics"
+    ]
+  },
+  {
+    "id": "37852721",
+    "doi": "10.1016/bs.acc.2023.06.001",
+    "title": "Measurement uncertainty.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37852721/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "38028015",
+    "doi": "10.1016/j.heliyon.2023.e22475",
+    "title": "Development and validation of a versatile analytical method for absolute quantification of seven oligosaccharides in human, bovine, and goat milk.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38028015/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "38979946",
+    "doi": "10.1021/acs.analchem.4c01614",
+    "title": "Calibration by Proxy.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38979946/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "29602949",
+    "doi": "10.1007/s00128-018-2317-5",
+    "title": "Matrix Effect Evaluation and Method Validation of Azoxystrobin and Difenoconazole Residues in Red Flesh Dragon Fruit (Hylocereus polyrhizus) Matrices Using QuEChERS Sample Preparation Methods Followed by LC-MS/MS Determination.",
+    "year": 2018,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29602949/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "39372425",
+    "doi": "10.1007/s10765-024-03422-3",
+    "title": "Expansivity of Fused Quartz Glass Measured Within 6 × 10-10 K-1.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39372425/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "37194676",
+    "doi": "10.1080/10408363.2023.2209174",
+    "title": "Advances in internal quality control.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37194676/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "35622682",
+    "doi": "10.3390/toxics10050269",
+    "title": "Development, Optimization, and Validation of Forensic Analytical Method for Quantification of Anticholinesterase Pesticides in Biological Matrices from Suspected Cases of Animal Poisoning.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35622682/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "38002237",
+    "doi": "10.3390/foods12224177",
+    "title": "Simultaneous Screening and Quantification of 479 Pesticides in Green Tea by LC-QTOF-MS.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38002237/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "35513038",
+    "doi": "10.1016/j.cca.2022.04.1003",
+    "title": "Measurement uncertainty for practical use.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35513038/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "31104081",
+    "doi": "10.1007/s00128-019-02631-z",
+    "title": "Development and Validation of an Analytical Method for the Detection and Quantification of Bromazepam, Clonazepam and Diazepam by UPLC-MS/MS in Surface Water.",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31104081/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "36917706",
+    "doi": "10.1021/acs.analchem.2c03575",
+    "title": "International Interlaboratory Comparison of Thermogravimetric Analysis of Graphene-Related Two-Dimensional Materials.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36917706/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "31667564",
+    "doi": "10.1007/s00216-019-02153-x",
+    "title": "Enhancing the accuracy of measurement of small molecule organic biomarkers.",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31667564/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "35436467",
+    "doi": "10.1016/j.clinbiochem.2022.04.006",
+    "title": "A novel and robust analytical method for the quantification of perospirone in human plasma using an LC-MS/MS system with self-internal standard calibration.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35436467/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "38434072",
+    "doi": "10.1016/j.heliyon.2024.e26418",
+    "title": "Progress report on the single transducer ultrasonic thermometer using electrostatic actuator.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38434072/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "37614121",
+    "doi": "10.1515/cclm-2023-0553",
+    "title": "Validation of metrological traceability of the new generation of Abbott Alinity alkaline phosphatase assay.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37614121/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "40771264",
+    "doi": "10.1039/d5ja00171d",
+    "title": "Quantification of laser-induced aerosols by microdroplet calibration and investigation of matrix effects using LA-ICP-TOFMS.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40771264/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "39049510",
+    "doi": "10.1080/10256016.2024.2379414",
+    "title": "New chloromethane preparation line for the stable chlorine isotope composition analysis.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39049510/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "35561511",
+    "doi": "10.1016/j.foodchem.2022.133006",
+    "title": "Development of certified reference materials for four polyunsaturated fatty acid esters.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35561511/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "26606514",
+    "doi": "10.1021/acs.analchem.5b03004",
+    "title": "Impact of Sample Matrix on Accuracy of Peptide Quantification: Assessment of Calibrator and Internal Standard Selection and Method Validation.",
+    "year": 2015,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26606514/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "30876570",
+    "doi": "10.1016/j.talanta.2019.02.033",
+    "title": "A special case of medicine in disguise: Tattoo inks containing anaesthetics.",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30876570/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "32799874",
+    "doi": "10.1186/s12958-020-00641-9",
+    "title": "Establishment of a WHO Reference Reagent for anti-Mullerian hormone.",
+    "year": 2020,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32799874/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "42467091",
+    "doi": "10.1007/s00216-026-06664-2",
+    "title": "Development and validation of a multi-matrix LC-MS/MS method for quantification of 20 drugs in human postmortem and porcine surrogate matrices.",
+    "year": 2026,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42467091/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "34577358",
+    "doi": "10.3390/s21186151",
+    "title": "Thermal Imaging Metrology Using High Dynamic Range Near-Infrared Photovoltaic-Mode Camera.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34577358/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "40750205",
+    "doi": "10.1016/j.aca.2025.344386",
+    "title": "Multi-wavelength internal standardization using inductively coupled plasma optical emission spectrometry.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40750205/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "42918466",
+    "doi": "10.1016/j.ymeth.2026.10.008",
+    "title": "Alcian Blue-based quantification of soluble extracellular polymeric substances in microalgal and cyanobacterial cultures: optimisation, validation, and matrix-effect assessment.",
+    "year": 2026,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42918466/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "38568232",
+    "doi": "10.1007/s00216-024-05265-1",
+    "title": "Development of a corn flour certified reference material for the accurate determination of zearalenone.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38568232/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "34539570",
+    "doi": "10.3389/fendo.2021.719029",
+    "title": "Variation in the Measurement of Anti-Müllerian Hormone - What Are the Laboratory Issues?",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34539570/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "37834137",
+    "doi": "10.3390/ijms241914691",
+    "title": "Quantification of Oligonucleotides Using Tandem Mass Spectrometry with Isobaric Internal Standards.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37834137/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "34894144",
+    "doi": "10.1093/labmed/lmab095",
+    "title": "Validation of an In-House-Developed GC-MS Method for 5α-Cholestanol According to ISO 15189:2012 Requirements.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34894144/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "35622611",
+    "doi": "10.1002/jcla.24521",
+    "title": "Measurement comparability of insulin assays using conventional immunoassay kits.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35622611/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "26025813",
+    "doi": "10.1016/j.jpba.2015.04.026",
+    "title": "Development and validation of UHPLC-MS/MS method for determination of eight naturally occurring catechin derivatives in various tea samples and the role of matrix effects.",
+    "year": 2015,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26025813/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "26367284",
+    "doi": "10.1364/JOSAA.32.001403",
+    "title": "Vectorial ray-based diffraction integral.",
+    "year": 2015,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26367284/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "34762913",
+    "doi": "10.1016/j.jim.2021.113181",
+    "title": "The commutability of enzyme linked immunosorbent assays for the quantification of serum eosinophil-derived neurotoxin (EDN).",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34762913/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "20084372",
+    "doi": "10.1007/s00216-009-3428-y",
+    "title": "Development and validation of an analytical method by LC-MS/MS for the quantification of estrogens in sewage sludge.",
+    "year": 2010,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20084372/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "39140468",
+    "doi": "10.1039/d4ay00859f",
+    "title": "Measurement bias in spICP-TOFMS: insights from Monte Carlo simulations.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39140468/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "31248473",
+    "doi": "10.5740/jaoacint.19-0125",
+    "title": "Certified Reference Materials and Metrological Traceability for Mycotoxin Analysis.",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31248473/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "25217887",
+    "doi": "10.1016/j.forsciint.2014.08.022",
+    "title": "Method development and validation for simultaneous quantification of 15 drugs of abuse and prescription drugs and 7 of their metabolites in whole blood relevant in the context of driving under the influence of drugs--usefulness of multi-analyte calibration.",
+    "year": 2014,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25217887/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "36464634",
+    "doi": "10.1002/pca.3191",
+    "title": "Geographical and seasonal phytochemical variation of Artemisia afra Jacq. ex Willd.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36464634/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "39910868",
+    "doi": "10.1177/00037028251315753",
+    "title": "Multichannel Dilution Analysis Using a Single Peristaltic Pump Tube.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39910868/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "41455596",
+    "doi": "10.1016/j.cca.2025.120808",
+    "title": "Rapid, robust LC-MS/MS quantification of cefazolin in whole blood microsamples, plasma, and plasma ultrafiltrate: Analytical method validation and preliminary clinical application in pediatric population.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41455596/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "38186202",
+    "doi": "10.1093/rpd/ncad311",
+    "title": "Gamma irradiation system's performance tests.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38186202/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "40886653",
+    "doi": "10.1016/j.talanta.2025.128733",
+    "title": "Standard in the rinse.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40886653/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "27644967",
+    "doi": "10.1098/rsta.2015.0370",
+    "title": "Mass spectrometry as a quantitative tool in plant metabolomics.",
+    "year": 2016,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27644967/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "28383921",
+    "doi": "10.1021/acs.jproteome.7b00055",
+    "title": "ICP-MS/MS-Based Ionomics: A Validated Methodology to Investigate the Biological Variability of the Human Ionome.",
+    "year": 2017,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28383921/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "27216941",
+    "doi": "10.1016/j.cca.2016.05.014",
+    "title": "CSF Aβ1-42 - an excellent but complicated Alzheimer's biomarker - a route to standardisation.",
+    "year": 2016,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27216941/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "42931537",
+    "doi": "10.3390/toxins18100446",
+    "title": "Validation of a HILIC-LC-MS/MS Method for Simultaneous Determination of Paralytic Shellfish Toxins and Tetrodotoxins in Multiple Marine Matrices: The Critical Role of Matrix Effects.",
+    "year": 2026,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42931537/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "31552626",
+    "doi": "10.1007/978-1-4939-9744-2_4",
+    "title": "Retention Time Prediction and Protein Identification.",
+    "year": 2020,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31552626/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "32185339",
+    "doi": "10.31138/mjr.30.1.26",
+    "title": "Certified Reference Materials and their need for the diagnosis of autoimmune diseases.",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32185339/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "34959006",
+    "doi": "10.1016/j.jpba.2021.114548",
+    "title": "Quantitative Quadrupolar NMR (qQNMR) via nitrogen-14 for the accurate control of L-carnitine in food supplements.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34959006/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "36991697",
+    "doi": "10.3390/s23062984",
+    "title": "Application of Multi-Criteria Optimization Methods in the Calibration Process of Digital Measuring Instruments.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36991697/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "35311368",
+    "doi": "10.1177/00037028221090988",
+    "title": "Review of Existing Standards, Guides, and Practices for Raman Spectroscopy.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35311368/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "43072190",
+    "doi": "10.1016/j.jhazmat.2026.144282",
+    "title": "Trace xanthates in mining-impacted soils: Dispersive solid-phase extraction (DSPE)-LC-MS/MS method validation, matrix effects, and field evidence.",
+    "year": 2026,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43072190/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "38125475",
+    "doi": "10.1016/j.heliyon.2023.e22992",
+    "title": "Data reconciliation connected to guard bands to set specification limits related to risk assessment for radiopharmaceutical activity.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38125475/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "12482616",
+    "doi": "10.1016/s0009-8981(02)00370-4",
+    "title": "Specimen materials, target values and commutability for external quality assessment (proficiency testing) schemes.",
+    "year": 2003,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12482616/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "27344632",
+    "doi": "10.1016/j.jpba.2016.06.017",
+    "title": "Quantitative analysis of endogenous compounds.",
+    "year": 2016,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27344632/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "35067199",
+    "doi": "10.1080/19393210.2022.2028311",
+    "title": "Monitoring and dietary exposure assessment of pesticide residues in strawberry in Beijing, China.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35067199/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "41322544",
+    "doi": "10.1021/acsomega.5c07066",
+    "title": "Multi-Isotope Internal Standardization for Inductively Coupled Plasma Mass Spectrometry.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322544/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "18191623",
+    "doi": "10.1016/j.jchromb.2007.12.011",
+    "title": "Development and validation of a liquid chromatographic-tandem mass spectrometric method for determination of piperaquine in plasma stable isotope labeled internal standard does not always compensate for matrix effects.",
+    "year": 2007,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18191623/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "34656934",
+    "doi": "10.1016/j.jpba.2021.114401",
+    "title": "Mass balance method for SI-traceable purity assignment of synthetic oxytocin.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34656934/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "37395487",
+    "doi": "10.1002/jcla.24936",
+    "title": "Accurate method for value assignment of carcinoembryonic antigen reference materials.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37395487/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "38957926",
+    "doi": "10.1080/17576180.2024.2365545",
+    "title": "Solving selectivity issues in LBAs: case study using Gyrolab to quantify CB307, a bispecific Humabody in human serum.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38957926/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "39481819",
+    "doi": "10.1016/j.ymeth.2024.10.011",
+    "title": "Development of novel digital PCR assays for the rapid quantification of Gram-negative bacteria biomarkers using RUCS algorithm.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39481819/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "38525783",
+    "doi": "10.3390/mps7020025",
+    "title": "Development and Validation of Micro-Azocasein Assay for Quantifying Bromelain.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38525783/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "42240791",
+    "doi": "10.3758/s13428-026-03042-9",
+    "title": "Experiment-based calibration: Inference and decision-making.",
+    "year": 2026,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42240791/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "24508625",
+    "doi": "10.1016/j.cca.2014.01.008",
+    "title": "Harmonization of growth hormone measurement results: the empirical approach.",
+    "year": 2014,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24508625/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "40421780",
+    "doi": "10.1021/acs.analchem.5c00549",
+    "title": "Standard Addition as a Method for Quantitative Mass Spectrometry Imaging.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40421780/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "38610591",
+    "doi": "10.3390/s24072380",
+    "title": "A Novel Methodology for Measuring Ambient Thermal Effects on Machine Tools.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38610591/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "28605192",
+    "doi": "10.1021/acs.analchem.7b00858",
+    "title": "Absolute Protein Quantification by Mass Spectrometry: Not as Simple as Advertised.",
+    "year": 2017,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28605192/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "35483670",
+    "doi": "10.1021/jasms.2c00022",
+    "title": "Postcolumn Infusion as a Quality Control Tool for LC-MS-Based Analysis.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35483670/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "35327290",
+    "doi": "10.3390/foods11060869",
+    "title": "Assignment of a Reference Value of Total Cow's Milk Protein Content in Baked Cookies Used in an Interlaboratory Comparison.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35327290/",
+    "scope": "chemistry",
+    "concepts": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "36933632",
+    "doi": "10.1016/j.jbi.2023.104341",
+    "title": "Developing a Knowledge Graph for Pharmacokinetic Natural Product-Drug Interactions.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36933632/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "40959983",
+    "doi": "10.1021/acs.chemrev.5c00461",
+    "title": "Graph Neural Networks in Modern AI-Aided Drug Discovery.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40959983/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "28649365",
+    "doi": "10.12688/f1000research.10892.1",
+    "title": "The impact factor of an open access journal does not contribute to an article's citations.",
+    "year": 2017,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28649365/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "39842860",
+    "doi": "10.1093/bioinformatics/btaf031",
+    "title": "ESCARGOT: an AI agent leveraging large language models, dynamic graph of thoughts, and biomedical knowledge graphs for enhanced reasoning.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39842860/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "39949509",
+    "doi": "10.3389/frai.2025.1518049",
+    "title": "Benefits, limits, and risks of ChatGPT in medicine.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39949509/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "37759668",
+    "doi": "10.3390/biology12091269",
+    "title": "Literature-Based Discovery to Elucidate the Biological Links between Resistant Hypertension and COVID-19.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37759668/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "35182735",
+    "doi": "10.1016/j.drudis.2022.02.008",
+    "title": "Defining clinical outcome pathways.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35182735/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "39426695",
+    "doi": "10.1016/j.jbi.2024.104738",
+    "title": "PLRTE: Progressive learning for biomedical relation triplet extraction using large language models.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39426695/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "38662559",
+    "doi": "10.1109/JBHI.2024.3393719",
+    "title": "Evaluating Explanations From AI Algorithms for Clinical Decision-Making: A Social Science-Based Approach.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38662559/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "38674089",
+    "doi": "10.3390/ijms25084503",
+    "title": "Cross-Domain Text Mining of Pathophysiological Processes Associated with Diabetic Kidney Disease.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38674089/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "37188766",
+    "doi": "10.1038/s41598-023-34981-4",
+    "title": "From language models to large-scale food and biomedical knowledge graphs.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37188766/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "34393789",
+    "doi": "10.3389/fphar.2021.709856",
+    "title": "Expert-Augmented Computational Drug Repurposing Identified Baricitinib as a Treatment for COVID-19.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34393789/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "35847767",
+    "doi": "10.3390/bdcc6020066",
+    "title": "CompositeView: A Network-Based Visualization Tool.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35847767/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "40997587",
+    "doi": "10.1016/j.artmed.2025.103275",
+    "title": "A novel memory interaction neural network for multi-label drug-drug interaction prediction with neighbor importance sampling.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40997587/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "40208796",
+    "doi": "10.1093/gigascience/giaf025",
+    "title": "GeneSetCart: assembling, augmenting, combining, visualizing, and analyzing gene sets.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40208796/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "33928210",
+    "doi": "10.3389/frma.2021.644614",
+    "title": "PubMed-Scale Chemical Concept Embeddings Reconstruct Physical Protein Interaction Networks.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33928210/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "39797502",
+    "doi": "10.1111/cts.70124",
+    "title": "Integrating Model-Informed Drug Development With AI: A Synergistic Approach to Accelerating Pharmaceutical Innovation.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39797502/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "37569714",
+    "doi": "10.3390/ijms241512339",
+    "title": "Literature-Based Discovery Predicts Antihistamines Are a Promising Repurposed Adjuvant Therapy for Parkinson's Disease.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37569714/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "40659716",
+    "doi": "10.1038/s41746-025-01859-w",
+    "title": "Will AI become our Co-PI?",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40659716/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "37572825",
+    "doi": "10.1016/j.jbi.2023.104474",
+    "title": "Associating biological context with protein-protein interactions through text mining at PubMed scale.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37572825/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "37166973",
+    "doi": "10.1093/nar/gkad393",
+    "title": "Enrichr-KG: bridging enrichment analysis across multiple libraries.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37166973/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "39670407",
+    "doi": "10.1142/9789819807024_0051",
+    "title": "Leveraging Foundational Models in Computational Biology: Validation, Understanding, and Innovation.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39670407/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "35713862",
+    "doi": "10.1007/978-1-0716-2305-3_7",
+    "title": "Combining Literature Mining and Machine Learning for Predicting Biomedical Discoveries.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35713862/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "36440369",
+    "doi": "10.1007/s41060-022-00371-8",
+    "title": "Learning to discover medicines.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36440369/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "39475661",
+    "doi": "10.1200/PO-24-00478",
+    "title": "Expert-Guided Large Language Models for Clinical Decision Support in Precision Oncology.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39475661/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "40127852",
+    "doi": "10.1016/j.jbi.2025.104810",
+    "title": "Integrating Mendelian randomization and literature-mined evidence for breast cancer risk factors.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40127852/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "35817308",
+    "doi": "10.1093/bib/bbac268",
+    "title": "Contexts and contradictions: a roadmap for computational drug repurposing with knowledge inference.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35817308/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "38542012",
+    "doi": "10.3390/jcm13061788",
+    "title": "An Interpretable Machine Learning Framework for Rare Disease: A Case Study to Stratify Infection Risk in Pediatric Leukemia.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38542012/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "38886846",
+    "doi": "10.1111/acps.13717",
+    "title": "Knowledge graphs in psychiatric research: Potential applications and future perspectives.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38886846/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "20625487",
+    "doi": "10.1155/2010/426479",
+    "title": "Literature-based discovery of IFN-gamma and vaccine-mediated gene interaction networks.",
+    "year": 2010,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20625487/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "37020958",
+    "doi": "10.1016/j.isci.2023.106460",
+    "title": "Biomedical discovery through the integrative biomedical knowledge hub (iBKH).",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37020958/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "42529462",
+    "doi": "10.1056/aics2501343",
+    "title": "LLM-Assisted Reanalysis of Unsolved Rare Disease Genomes Increases Diagnostic Yield.",
+    "year": 2026,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42529462/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "39211055",
+    "doi": "10.18103/mra.v12i2.5132",
+    "title": "Data-Driven Hypothesis Generation in Clinical Research: What We Learned from a Human Subject Study?",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39211055/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "35453147",
+    "doi": "10.1093/bib/bbac140",
+    "title": "Attention-based Knowledge Graph Representation Learning for Predicting Drug-drug Interactions.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35453147/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "36266295",
+    "doi": "10.1038/s41598-022-20752-0",
+    "title": "An automatic hypothesis generation for plausible linkage between xanthium and diabetes.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36266295/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "38689287",
+    "doi": "10.1186/s12911-024-02496-1",
+    "title": "Using word evolution to predict drug repurposing.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38689287/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "37290540",
+    "doi": "10.1016/j.jbi.2023.104418",
+    "title": "Integrating domain knowledge for biomedical text analysis into deep learning: A survey.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37290540/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "26836166",
+    "doi": "10.3233/JAD-150769",
+    "title": "Discovering New Genes in the Pathways of Common Sporadic Neurodegenerative Diseases: A Bioinformatics Approach.",
+    "year": 2016,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26836166/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "42683463",
+    "doi": "10.1002/ggn2.70045",
+    "title": "From Cluster to Claim: Calibrating Interpretation in Single-Cell Transcriptomics.",
+    "year": 2026,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42683463/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "25295575",
+    "doi": "10.1038/psp.2014.37",
+    "title": "Predicting high-throughput screening results with scalable literature-based discovery methods.",
+    "year": 2014,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25295575/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "40490472",
+    "doi": "10.1038/s41597-025-05200-8",
+    "title": "CS-KG 2.0: A Large-scale Knowledge Graph of Computer Science.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40490472/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "37883224",
+    "doi": "10.1016/j.xpro.2023.102666",
+    "title": "Protocol to implement a computational pipeline for biomedical discovery based on a biomedical knowledge graph.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37883224/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "32324731",
+    "doi": "10.1371/journal.pcbi.1007617",
+    "title": "BioConceptVec: Creating and evaluating literature-based biomedical concept embeddings on a large scale.",
+    "year": 2020,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32324731/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "40680165",
+    "doi": "10.1093/bioinformatics/btaf408",
+    "title": "BioGraphFusion: graph knowledge embedding for biological completion and reasoning.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40680165/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "39465713",
+    "doi": "10.1097/MD.0000000000039757",
+    "title": "A thorough examination of ChatGPT-3.5 potential applications in medical writing: A preliminary study.",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39465713/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  },
+  {
+    "id": "35880623",
+    "doi": "10.1093/bib/bbac279",
+    "title": "Implications of topological imbalance for representation learning on biomedical knowledge graphs.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35880623/",
+    "scope": "discovery",
+    "concepts": [
+      "discovery"
+    ]
+  }
+]
