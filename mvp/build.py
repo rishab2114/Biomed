@@ -11,6 +11,7 @@ MVP = Path(__file__).resolve().parent
 RESEARCH = MVP.parent / "research"
 sys.path.insert(0, str(MVP.parent))
 
+from biomed import upstream
 from biomed.evidence_expander import build_graph
 from biomed.context_review import bind_reviews
 from research.build_mvp_catalog import identifiers
@@ -231,15 +232,16 @@ def load_expanded_context():
     return None
 
 
-# Working-archive inputs that the public checkout does not redistribute (see ARCHIVE.md).
-REQUIRED_INPUTS = (
-    "mvp_open_catalog.json", "graph_supplement_packets.json", "graph_supplement_tasks.json",
-    "graph_supplement_key.json", "contextual_graph.json", "contextual_edge_review_examples.json",
-)
+# Inputs each build reads beyond the benchmark receipts. The full build also needs working-archive
+# files that the public checkout does not redistribute (see ARCHIVE.md).
+PUBLIC_INPUTS = ("fulltext_corpus_10000.jsonl.gz", "contextual_graph.json", "contextual_edge_review_examples.json")
+WORKING_INPUTS = ("mvp_open_catalog.json", "graph_supplement_packets.json", "graph_supplement_tasks.json",
+                  "graph_supplement_key.json")
 
 
-def missing_inputs():
-    return [name for name in REQUIRED_INPUTS if not (RESEARCH / name).is_file()]
+def missing_inputs(public=False):
+    needed = PUBLIC_INPUTS if public else (*PUBLIC_INPUTS[1:], *WORKING_INPUTS)
+    return [name for name in needed if not (RESEARCH / name).is_file()]
 
 
 def main():
@@ -247,13 +249,19 @@ def main():
     cli.add_argument("--public", action="store_true", help="Build from the public repository artifacts")
     cli.add_argument("--output", type=Path, default=MVP / "biomed-mvp.html")
     args = cli.parse_args()
-    missing = missing_inputs()
+    missing = missing_inputs(args.public)
     if missing:
         sys.exit(
-            "The full demonstrator needs working-archive files that this public checkout does not include:\n  "
+            "The demonstrator build is missing these inputs:\n  "
             + "\n  ".join(f"research/{name}" for name in missing)
-            + "\nSee 'Access to working materials' in ARCHIVE.md. The public review page is docs/index.html."
+            + ("" if args.public else
+               "\nThe full build needs working-archive files; run `python3 mvp/build.py --public` instead,"
+               " or see 'Access to working materials' in ARCHIVE.md.")
         )
+    try:
+        upstream.require()
+    except upstream.UpstreamMissing as missing_upstream:
+        sys.exit(f"The graph expander needs the pinned Cross Engine import. {missing_upstream}")
     cases, papers = load_cases(), load_papers()
     catalog = load_public_catalog(papers) if args.public else load_catalog()
     data = json.dumps({"cases": cases, "papers": papers + catalog, "curatedCount": len(papers),

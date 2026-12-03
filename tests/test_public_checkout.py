@@ -129,6 +129,20 @@ class DemoGraph(unittest.TestCase):
         self.assertEqual(len(scores), 36)
         self.assertLessEqual(scores, seen)
 
+    def test_public_demo_builds_from_the_checkout(self):
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as temp:
+            output = Path(temp) / "demo.html"
+            subprocess.run([sys.executable, "mvp/build.py", "--public", "--output", str(output)], cwd=ROOT,
+                           capture_output=True, text=True, check=True)
+            html = output.read_text(encoding="utf-8")
+        self.assertNotIn("<!-- DATA -->", html)
+        start = html.index('id="demo-data"')
+        data = json.loads(html[html.index(">", start) + 1:html.index("</script>", start)])
+        self.assertEqual([case["id"] for case in data["cases"]], ["HG002", "HG003", "HG005", "HG007"])
+        self.assertEqual((len(data["papers"]), data["curatedCount"], data["related"]), (10159, 200, []))
+
 
 class CommandLine(unittest.TestCase):
     def run_cli(self, *args):
