@@ -2,6 +2,14 @@
 
 Use this file for technical decisions, open questions, and the next work. The [archive index](ARCHIVE.md) links setup, code, methods, the manuscript, and benchmark records. The [project log](research/PROJECT_LOG.md) preserves the earlier experiment history.
 
+## Methodology
+
+- **Dataset expansion.** Grow the literature corpus in versioned, deduplicated snapshots. The contextual abstract pilot grew from 200 to 250 papers, the full-text audit used 10,000 papers, and the exact-passage pilot used a bounded 179-paper panel. Freeze corpus, questions and scoring within each evaluation round so corpus growth and method changes can be measured independently. [Research program](research/BIOMED_RESEARCH_PROGRAM.md) · [Full-text audit](research/FULLTEXT_GRAPH_10000_AUDIT.md) · [Pilot protocol](PROTOCOL.md)
+- **Encoders.** BioMed combines BM25 with frozen BGE-small embeddings for hybrid retrieval. BGE also suggests passage-level evidence roles. A DeBERTa claim–passage cross-encoder has been evaluated in a separate comparison and is a candidate for comparison on the same specialist splits. [Contextual experiment](research/CONTEXTUAL_GRAPH_AND_EXPERIMENT_DESIGN.md) · [Evidence feedback](research/BIOMED_EVIDENCE_FEEDBACK.md)
+- **Nodes, edges and context.** Paper, section and passage nodes preserve source structure. Containment edges record parentage, and semantic edges connect related papers or passages. Typed evidence-role suggestions carry source passage provenance and review status. Benchmark assertions track qualifiers such as comparator, region, release and endpoint so a passage with similar wording can be checked against the actual claim. [Full-text audit](research/FULLTEXT_GRAPH_10000_AUDIT.md) · [Research program](research/BIOMED_RESEARCH_PROGRAM.md) · [Evidence feedback](research/BIOMED_EVIDENCE_FEEDBACK.md)
+- **Iterative feedback learning.** Independent reviewers label claim–passage pairs. Reviewed misses and false matches can feed a later training round. The planned loop fits a candidate classifier on frozen embeddings, calibrates it separately, and compares it with the incumbent on a fresh holdout. Independent labels and the promotion gate are still pending. [Evidence feedback](research/BIOMED_EVIDENCE_FEEDBACK.md)
+- **Evaluation.** Compare against strong hybrid and direct passage baselines and a degree-preserving rewired graph control. Report paper inclusion and exact passage recovery separately, use paired uncertainty grouped by source paper, and keep independent human-authored questions separate from internally paraphrased and masked-result pilots. [Pilot protocol](PROTOCOL.md)
+
 ## Current decisions
 
 | Decision | Evidence and limits |
@@ -20,6 +28,10 @@ Use this file for technical decisions, open questions, and the next work. The [a
 | 3 | Finish blinded review of proposed connections and assess scoped rediscovery on independent examples. | Capture source fidelity, testability, prior-art coverage, and comparative results before making a discovery claim. [Research program](research/BIOMED_RESEARCH_PROGRAM.md) |
 
 ## Updates
+
+### 2026-12-03 UTC · Methodology overview
+
+- Consolidated the dataset, encoder, graph, feedback and evaluation workflow above. The next action remains freezing the independent passage evaluation and collecting independent evidence judgments. [Research program](research/BIOMED_RESEARCH_PROGRAM.md) · [Evidence feedback](research/BIOMED_EVIDENCE_FEEDBACK.md)
 
 ### 2026-12-03 UTC · Passage ranking, graph routing, and novelty checks
 
