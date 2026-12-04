@@ -3,9 +3,11 @@ import subprocess
 import sys
 import unittest
 
+from biomed import upstream
 from biomed.engine import ROOT, EvidenceIndex, evaluate, load_papers
 
 
+@unittest.skipUnless(upstream.available(), upstream.SETUP_HINT)
 class EvidenceTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

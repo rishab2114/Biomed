@@ -1,7 +1,6 @@
 """Extract recurring terms from PubMed text and compare upstream graph rankers."""
 
 import re
-import sys
 import time
 import xml.etree.ElementTree as ET
 from collections import Counter
@@ -9,7 +8,7 @@ from itertools import combinations
 from urllib.parse import urlencode
 from urllib.request import urlopen
 
-from .engine import ROOT
+from . import upstream
 
 PUBMED_FETCH = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
 MAX_TERMS_PER_PAPER = 24
@@ -85,7 +84,7 @@ def discover(papers, xml_paths=None, top=10, minimum_edge_papers=1, all_field_pa
     if not papers:
         raise ValueError("No papers are available at this cutoff.")
     # Import original library functions from the two pinned repository copies.
-    sys.path[:0] = [str(ROOT / "upstream" / name / "src") for name in ("cross-engine", "graph")]
+    upstream.add_to_path()
     from discovery.graph import ConceptGraph
     from gffs.graph import build_graph
 

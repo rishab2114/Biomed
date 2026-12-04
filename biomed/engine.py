@@ -7,7 +7,9 @@ import re
 from collections import Counter
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+from . import upstream
+from .upstream import ROOT
+
 CORPUS = ROOT / "research" / "papers.json"
 METHODS = ("graph", "lexical", "popularity")
 TOKEN = re.compile(r"[a-z0-9]+")
@@ -37,7 +39,8 @@ def concept_graph(papers):
     if not papers:
         raise ValueError("No papers are available at this cutoff.")
     # Load the stdlib-only graph module directly from the pinned Cross Engine import.
-    source = ROOT / "upstream" / "cross-engine" / "src" / "discovery" / "graph.py"
+    source = upstream.CONCEPT_GRAPH_SOURCE
+    upstream.require(source)
     spec = importlib.util.spec_from_file_location("cross_engine_concept_graph", source)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)

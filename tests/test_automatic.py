@@ -3,6 +3,7 @@ from pathlib import Path
 import unittest
 from importlib.util import find_spec
 
+from biomed import upstream
 from biomed.automatic import _read_pubmed, discover
 
 
@@ -19,7 +20,8 @@ class AutomaticTests(unittest.TestCase):
         self.assertEqual(_read_pubmed(xml), {"1": "Matched measurements Paired values."})
 
     @unittest.skipUnless(
-        all(find_spec(name) for name in ("networkx", "pandas", "sklearn")), "Optional discovery dependencies"
+        upstream.available() and all(find_spec(name) for name in ("networkx", "pandas", "sklearn")),
+        "Needs the pinned upstream projects and optional discovery dependencies",
     )
     def test_source_text_connects_papers_without_concept_tags(self):
         texts = ["Fluorescence absorbance repeatability", "Fluorescence absorbance",

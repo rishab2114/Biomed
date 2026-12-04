@@ -26,3 +26,16 @@ Run `python3 verify.py` with Python 3.11 or later. Open `docs/index.html` to bro
 The review includes source locators, computed ranks, aggregate metrics, and an offline replay of the summary. The retrieval experiment was run against 20,022 sentences from 179 PubMed Central articles. The replay checks the exported ranking receipt. Reproducing retrieval requires the full XML snapshot, model files, and research pipeline.
 
 The three paper-shortlist methods use the same paper and passage output budgets. The rewired graph preserves incoming and outgoing degree. The direct passage comparison has access to the full panel. The two question groups are reported separately because masking values in source sentences preserves more of the answer's wording.
+
+## Checking and developing the code
+
+```sh
+python3 verify.py                              # data checksums + published counts (standard library only)
+python3 -m unittest discover -s tests -v       # tests that need the upstream projects skip cleanly
+python3 -m pip install -e ".[discovery,dev]"   # optional: `biomed` command, discovery dependencies, lint and coverage
+python3 -m pip install -e ".[research]"        # optional: numpy, ONNX Runtime, tokenizers, pyarrow, SciPy, torch for full-text experiments
+```
+
+`verify.py` first checks every committed receipt and data file in `benchmarks/` and `research/` against [MANIFEST.sha256](MANIFEST.sha256). The file also works with `sha256sum -c MANIFEST.sha256`. After an intentional data change, run `python3 verify.py --write-manifest` and commit the updated manifest with the change.
+
+To run the full suite, clone the two pinned upstream projects as described in [ARCHIVE.md](ARCHIVE.md#running-the-public-checkout). The [CI workflow](.github/workflows/ci.yml) runs the public checkout on Python 3.11 and 3.13. It also runs the full setup with lint and a coverage floor.

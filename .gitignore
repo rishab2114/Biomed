@@ -8,3 +8,6 @@ __pycache__/
 /mvp/validation/coordinator_key.json
 
 /upstream/
+.coverage
+/research/fulltext_corpus_10000.jsonl
+/research/fulltext_graph_nodes.jsonl

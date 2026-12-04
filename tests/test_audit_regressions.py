@@ -3,6 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from biomed import upstream
 from biomed.benchmark import read_roc
 from biomed.engine import concept_graph
 from research.run_phase2 import checked_result, validate_hashes
@@ -10,6 +11,7 @@ from research.summarize_phase2_proposals import summarize
 
 
 class AuditRegressions(unittest.TestCase):
+    @unittest.skipUnless(upstream.available(), upstream.SETUP_HINT)
     def test_tied_graph_paths_have_stable_lexical_order(self):
         rows = []
         for i, term in enumerate(("zebra", "delta", "beta", "alpha")):
