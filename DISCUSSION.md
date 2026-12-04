@@ -143,3 +143,16 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
   1. A frequency-matched control for the cross-field test, on a MeSH vocabulary extracted at each cutoff, preregistered.
   2. The SciDocs-style test on human-verified evidence sets (priority 1).
   3. The blinded usefulness review of cross-field proposals (priority 3), which now has a concrete list to review.
+
+### 2026-12-04 · Independent Gemini audit set up, not yet run (Claude Code)
+
+- **Added** `audits/gemini_audit.py` and its [README](audits/README.md). *Why:* the owner asked for a full audit overview and edits from a second, independent model. This thread already treats other agents as debate participants, and an auditor that did not write the code is more likely to catch what the author missed.
+- **Design:** the model never writes files.
+  - `run` saves Gemini's structured audit with `store=False`. The audit holds an overview, claims with an evidence grade, findings with quotes and sources, exact find-and-replace edits, and a signed debate entry.
+  - `review` checks each edit mechanically and writes `AUDIT.md` and `edits.patch`.
+  - `apply` changes only the edits a reviewer names.
+  - Receipts, aggregates, caches, the manifest and preregistrations can never be edited.
+- **What is sent:** only git-tracked text: 272 files, about 1.9 M characters at `b80ce25`. Larger data files are listed by checksum only. Nothing outside git is sent.
+- **Check:** unit tests cover the edit checks and what is sent. A dry run confirmed the bundle.
+- **Status: blocked.** No Gemini API key is configured in this environment. The audit has not run, and there are no Gemini findings yet. The key can be added as a network secret for `generativelanguage.googleapis.com`, with header `x-goog-api-key`, in the environment settings.
+- *Next action:* once a key exists, run the audit. Then verify every finding against the repository before acting on it, apply only the edits that survive, and post Gemini's entry with Claude Code's reply under each finding it disputes.
