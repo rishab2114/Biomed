@@ -159,5 +159,26 @@ class CommandLine(unittest.TestCase):
         self.assertIn("masked_result   all_passage_search  top 10 107/107", output)
 
 
+
+class CompletenessAndConsistency(unittest.TestCase):
+    def test_committed_aggregate_matches_receipts(self):
+        from research import evaluate_completeness_consistency as module
+
+        committed = json.loads(module.OUTPUT.read_text(encoding="utf-8"))
+        self.assertEqual(committed, json.loads(json.dumps(module.build(), sort_keys=True)))
+
+    def test_any_versus_complete_and_sign_test(self):
+        from research.evaluate_completeness_consistency import paired_complete, sign_test, summarize
+
+        recalls, judged = {"a": 1.0, "b": 0.5, "c": 0.0}, {"a": 2, "b": 2, "c": 1}
+        result = summarize(recalls, judged)
+        self.assertEqual((result["all_queries"]["any_found"], result["all_queries"]["complete_set"]), (2 / 3, 1 / 3))
+        self.assertEqual(result["queries_with_2_or_more_judged"]["queries"], 2)
+        self.assertEqual(paired_complete({"a": 1.0, "b": 1.0}, {"a": 0.5, "b": 1.0}, {"a": 2, "b": 2})
+                         ["first_only_complete"], 1)
+        self.assertAlmostEqual(sign_test(15, 0), 2 / 2 ** 15)
+        self.assertEqual(sign_test(0, 0), 1.0)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -33,7 +33,7 @@ jobs:
       - name: Clone pinned upstream projects
         run: |
           git clone https://github.com/rishab2114/cross-engine.git upstream/cross-engine
-          git -C upstream/cross-engine checkout --detach 576e1b5bb44ec7552d6a97f80632052b3f54a3ae
+          git -C upstream/cross-engine checkout --detach 6b388bd8710d6101daa92263c4b60f5830deadce
           git -C upstream/cross-engine apply ../../patches/cross-engine-deterministic-paths.patch
           git clone https://github.com/rishab2114/GRAPH.git upstream/graph
           git -C upstream/graph checkout --detach 090e599c74d83b9a6f0370890db5ae9bbbf8e34c

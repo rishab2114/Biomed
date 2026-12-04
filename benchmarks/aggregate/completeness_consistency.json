@@ -1,0 +1,484 @@
+{
+  "complete_evidence_sets": {
+    "litsearch": {
+      "arms": {
+        "dense@100": {
+          "all_queries": {
+            "any_found": 0.7788944723618091,
+            "complete_set": 0.7571189279731994,
+            "macro_recall": 0.7687883863763261,
+            "queries": 597
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.8529411764705882,
+            "complete_set": 0.47058823529411764,
+            "macro_recall": 0.6754901960784313,
+            "queries": 34
+          }
+        },
+        "dense@20": {
+          "all_queries": {
+            "any_found": 0.661641541038526,
+            "complete_set": 0.6298157453936348,
+            "macro_recall": 0.6455611390284757,
+            "queries": 597
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.7352941176470589,
+            "complete_set": 0.17647058823529413,
+            "macro_recall": 0.45294117647058824,
+            "queries": 34
+          }
+        },
+        "graph@100": {
+          "all_queries": {
+            "any_found": 0.7889447236180904,
+            "complete_set": 0.7738693467336684,
+            "macro_recall": 0.7821887213847012,
+            "queries": 597
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.8529411764705882,
+            "complete_set": 0.5882352941176471,
+            "macro_recall": 0.734313725490196,
+            "queries": 34
+          }
+        },
+        "graph@20": {
+          "all_queries": {
+            "any_found": 0.6398659966499163,
+            "complete_set": 0.6130653266331658,
+            "macro_recall": 0.6262981574539364,
+            "queries": 597
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.7058823529411765,
+            "complete_set": 0.23529411764705882,
+            "macro_recall": 0.4676470588235294,
+            "queries": 34
+          }
+        },
+        "hybrid@100": {
+          "all_queries": {
+            "any_found": 0.8207705192629816,
+            "complete_set": 0.8023450586264657,
+            "macro_recall": 0.8123394751535454,
+            "queries": 597
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.8529411764705882,
+            "complete_set": 0.5294117647058824,
+            "macro_recall": 0.7049019607843137,
+            "queries": 34
+          }
+        },
+        "hybrid@20": {
+          "all_queries": {
+            "any_found": 0.7102177554438861,
+            "complete_set": 0.6867671691792295,
+            "macro_recall": 0.6992183137911782,
+            "queries": 597
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.6764705882352942,
+            "complete_set": 0.2647058823529412,
+            "macro_recall": 0.48333333333333334,
+            "queries": 34
+          }
+        },
+        "shuffled@100": {
+          "all_queries": {
+            "any_found": 0.5393634840871022,
+            "complete_set": 0.5209380234505863,
+            "macro_recall": 0.5293411501954215,
+            "queries": 597
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.47058823529411764,
+            "complete_set": 0.14705882352941177,
+            "macro_recall": 0.29460784313725485,
+            "queries": 34
+          }
+        },
+        "shuffled@20": {
+          "all_queries": {
+            "any_found": 0.4991624790619765,
+            "complete_set": 0.4824120603015075,
+            "macro_recall": 0.49006141820212173,
+            "queries": 597
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.4411764705882353,
+            "complete_set": 0.14705882352941177,
+            "macro_recall": 0.28137254901960784,
+            "queries": 34
+          }
+        }
+      },
+      "paired_complete_set_2_or_more_judged": {
+        "graph_vs_dense@100": {
+          "first_only_complete": 5,
+          "queries": 34,
+          "second_only_complete": 1,
+          "sign_test_p": 0.21875
+        },
+        "graph_vs_dense@20": {
+          "first_only_complete": 2,
+          "queries": 34,
+          "second_only_complete": 0,
+          "sign_test_p": 0.5
+        },
+        "graph_vs_hybrid@100": {
+          "first_only_complete": 3,
+          "queries": 34,
+          "second_only_complete": 1,
+          "sign_test_p": 0.625
+        },
+        "graph_vs_hybrid@20": {
+          "first_only_complete": 3,
+          "queries": 34,
+          "second_only_complete": 4,
+          "sign_test_p": 1.0
+        },
+        "graph_vs_shuffled@100": {
+          "first_only_complete": 15,
+          "queries": 34,
+          "second_only_complete": 0,
+          "sign_test_p": 6.103515625e-05
+        },
+        "graph_vs_shuffled@20": {
+          "first_only_complete": 3,
+          "queries": 34,
+          "second_only_complete": 0,
+          "sign_test_p": 0.25
+        }
+      },
+      "source": "benchmarks/receipts/litsearch_confirmation.json.gz"
+    },
+    "nfcorpus_holdout": {
+      "arms": {
+        "bm25@100": {
+          "all_queries": {
+            "any_found": 0.7399103139013453,
+            "complete_set": 0.04484304932735426,
+            "macro_recall": 0.21698423293153596,
+            "queries": 223
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.7766990291262136,
+            "complete_set": 0.024271844660194174,
+            "macro_recall": 0.21061885409578893,
+            "queries": 206
+          }
+        },
+        "bm25@20": {
+          "all_queries": {
+            "any_found": 0.6816143497757847,
+            "complete_set": 0.04035874439461883,
+            "macro_recall": 0.16074289703677683,
+            "queries": 223
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.7184466019417476,
+            "complete_set": 0.024271844660194174,
+            "macro_recall": 0.15459061184078268,
+            "queries": 206
+          }
+        },
+        "dense@100": {
+          "all_queries": {
+            "any_found": 0.8609865470852018,
+            "complete_set": 0.07174887892376682,
+            "macro_recall": 0.3114803037697122,
+            "queries": 223
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.8883495145631068,
+            "complete_set": 0.03398058252427184,
+            "macro_recall": 0.2934956686439118,
+            "queries": 206
+          }
+        },
+        "dense@20": {
+          "all_queries": {
+            "any_found": 0.7668161434977578,
+            "complete_set": 0.04484304932735426,
+            "macro_recall": 0.19922206671623313,
+            "queries": 223
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.7961165048543689,
+            "complete_set": 0.014563106796116505,
+            "macro_recall": 0.18168214018310674,
+            "queries": 206
+          }
+        },
+        "hybrid@100": {
+          "all_queries": {
+            "any_found": 0.8699551569506726,
+            "complete_set": 0.06726457399103139,
+            "macro_recall": 0.31142409632518453,
+            "queries": 223
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.9029126213592233,
+            "complete_set": 0.03398058252427184,
+            "macro_recall": 0.29828919165299106,
+            "queries": 206
+          }
+        },
+        "hybrid@20": {
+          "all_queries": {
+            "any_found": 0.7713004484304933,
+            "complete_set": 0.053811659192825115,
+            "macro_recall": 0.20503392464781972,
+            "queries": 223
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.8009708737864077,
+            "complete_set": 0.024271844660194174,
+            "macro_recall": 0.18797361745856211,
+            "queries": 206
+          }
+        }
+      },
+      "source": "benchmarks/receipts/nfcorpus_holdout_results.json.gz"
+    },
+    "scifact_open_graph_round": {
+      "arms": {
+        "bm25@100": {
+          "all_queries": {
+            "any_found": 0.970873786407767,
+            "complete_set": 0.8932038834951457,
+            "macro_recall": 0.9443129281721514,
+            "queries": 206
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 1.0,
+            "complete_set": 0.8024691358024691,
+            "macro_recall": 0.9324501630057186,
+            "queries": 81
+          }
+        },
+        "graph@100": {
+          "all_queries": {
+            "any_found": 0.9902912621359223,
+            "complete_set": 0.9271844660194175,
+            "macro_recall": 0.9724856050098769,
+            "queries": 206
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 1.0,
+            "complete_set": 0.8395061728395061,
+            "macro_recall": 0.9547164769386992,
+            "queries": 81
+          }
+        },
+        "shuffled_graph@100": {
+          "all_queries": {
+            "any_found": 0.970873786407767,
+            "complete_set": 0.8980582524271845,
+            "macro_recall": 0.9467401126381708,
+            "queries": 206
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 1.0,
+            "complete_set": 0.8148148148148148,
+            "macro_recall": 0.9386230025118915,
+            "queries": 81
+          }
+        }
+      },
+      "judged_counts_from": "benchmarks/receipts/scifact_hybrid_retrieval.json.gz",
+      "paired_complete_set_2_or_more_judged": {
+        "graph_vs_bm25": {
+          "first_only_complete": 3,
+          "queries": 81,
+          "second_only_complete": 0,
+          "sign_test_p": 0.25
+        },
+        "graph_vs_shuffled_graph": {
+          "first_only_complete": 2,
+          "queries": 81,
+          "second_only_complete": 0,
+          "sign_test_p": 0.5
+        }
+      },
+      "source": "benchmarks/receipts/scifact_open_external_round.json.gz"
+    },
+    "scifact_open_hybrid_retrieval": {
+      "arms": {
+        "bm25@100": {
+          "all_queries": {
+            "any_found": 0.9660194174757282,
+            "complete_set": 0.8980582524271845,
+            "macro_recall": 0.9426948051948052,
+            "queries": 206
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 1.0,
+            "complete_set": 0.8271604938271605,
+            "macro_recall": 0.9406806156806158,
+            "queries": 81
+          }
+        },
+        "bm25@20": {
+          "all_queries": {
+            "any_found": 0.8592233009708737,
+            "complete_set": 0.6359223300970874,
+            "macro_recall": 0.7474293909973522,
+            "queries": 206
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.9259259259259259,
+            "complete_set": 0.35802469135802467,
+            "macro_recall": 0.6416105499438832,
+            "queries": 81
+          }
+        },
+        "dense@100": {
+          "all_queries": {
+            "any_found": 0.9902912621359223,
+            "complete_set": 0.941747572815534,
+            "macro_recall": 0.9791298911444541,
+            "queries": 206
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.9876543209876543,
+            "complete_set": 0.8641975308641975,
+            "macro_recall": 0.9592686120463898,
+            "queries": 81
+          }
+        },
+        "dense@20": {
+          "all_queries": {
+            "any_found": 0.9514563106796117,
+            "complete_set": 0.7669902912621359,
+            "macro_recall": 0.8736431583518962,
+            "queries": 206
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.9753086419753086,
+            "complete_set": 0.5061728395061729,
+            "macro_recall": 0.7774134644505015,
+            "queries": 81
+          }
+        },
+        "hybrid@100": {
+          "all_queries": {
+            "any_found": 0.9951456310679612,
+            "complete_set": 0.9805825242718447,
+            "macro_recall": 0.9924150485436893,
+            "queries": 206
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.9876543209876543,
+            "complete_set": 0.9506172839506173,
+            "macro_recall": 0.9807098765432098,
+            "queries": 81
+          }
+        },
+        "hybrid@20": {
+          "all_queries": {
+            "any_found": 0.9611650485436893,
+            "complete_set": 0.7864077669902912,
+            "macro_recall": 0.8841177902464311,
+            "queries": 206
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.9753086419753086,
+            "complete_set": 0.5308641975308642,
+            "macro_recall": 0.7793612937131456,
+            "queries": 81
+          }
+        },
+        "hybrid_plus_hyde@100": {
+          "all_queries": {
+            "any_found": 0.9951456310679612,
+            "complete_set": 0.9805825242718447,
+            "macro_recall": 0.9924150485436893,
+            "queries": 206
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.9876543209876543,
+            "complete_set": 0.9506172839506173,
+            "macro_recall": 0.9807098765432098,
+            "queries": 81
+          }
+        },
+        "hybrid_plus_hyde@20": {
+          "all_queries": {
+            "any_found": 0.9611650485436893,
+            "complete_set": 0.7961165048543689,
+            "macro_recall": 0.8899160642485885,
+            "queries": 206
+          },
+          "queries_with_2_or_more_judged": {
+            "any_found": 0.9753086419753086,
+            "complete_set": 0.5555555555555556,
+            "macro_recall": 0.7941075214223362,
+            "queries": 81
+          }
+        }
+      },
+      "judged_pairs": 460,
+      "source": "benchmarks/receipts/scifact_hybrid_retrieval.json.gz"
+    }
+  },
+  "consistency_across_question_variants": {
+    "arms": {
+      "all_passage_search": {
+        "mean_within_paper_hit_rate": 0.9326984126984127,
+        "papers": 15,
+        "papers_all_questions_hit_pass_all": 0.4666666666666667,
+        "papers_any_question_hit": 1.0,
+        "question_hit_at_10": 0.9344262295081968,
+        "questions": 122
+      },
+      "hybrid": {
+        "mean_within_paper_hit_rate": 0.686031746031746,
+        "papers": 15,
+        "papers_all_questions_hit_pass_all": 0.06666666666666667,
+        "papers_any_question_hit": 1.0,
+        "question_hit_at_10": 0.6885245901639344,
+        "questions": 122
+      },
+      "nested": {
+        "mean_within_paper_hit_rate": 0.6925132275132275,
+        "papers": 15,
+        "papers_all_questions_hit_pass_all": 0.06666666666666667,
+        "papers_any_question_hit": 1.0,
+        "question_hit_at_10": 0.680327868852459,
+        "questions": 122
+      },
+      "rewired": {
+        "mean_within_paper_hit_rate": 0.6643650793650794,
+        "papers": 15,
+        "papers_all_questions_hit_pass_all": 0.06666666666666667,
+        "papers_any_question_hit": 1.0,
+        "question_hit_at_10": 0.6721311475409836,
+        "questions": 122
+      }
+    },
+    "note": "Variants mix one paraphrase with masked-result questions about other sentences of the same paper.",
+    "questions_per_paper": [
+      3,
+      5,
+      7,
+      8,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ],
+    "source": "benchmarks/results.json"
+  },
+  "description": "Recompute two reliability views from committed receipts: complete evidence sets and consistency across variants."
+}

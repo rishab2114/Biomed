@@ -8,7 +8,7 @@ The working snapshot for these records is `a8a2da8b0ff4a2a0ff92fb7d01798efb096f4
 | BioMed source, offline demo, research scripts and tests | [Package](biomed), [MVP source and instructions](mvp), [research directory](research), [test suite](tests) |
 | Project discussion, history and decisions | [Current discussion and next work](DISCUSSION.md), [project log](research/PROJECT_LOG.md), [research program](research/BIOMED_RESEARCH_PROGRAM.md), [Phase 2 plan](research/PHASE_2_PLAN.md), [release audit](research/BIOMED_RELEASE_AUDIT.md) |
 | Nested graph and citation benchmarks | [10,000-paper audit](research/FULLTEXT_GRAPH_10000_AUDIT.md), [graph counts](research/fulltext_graph_inventory.json), [137-query citation receipt](research/section_citation_results.json) |
-| Evidence retrieval, reviewed baselines and ablations | [Exact-passage comparison](research/BIOMED_MATCHED_EVIDENCE_RETRIEVAL.md), [122-query receipt](benchmarks/results.json), [aggregate benchmark exports](benchmarks/aggregate), [protocol](PROTOCOL.md) |
+| Evidence retrieval, reviewed baselines and ablations | [Exact-passage comparison](research/BIOMED_MATCHED_EVIDENCE_RETRIEVAL.md), [122-query receipt](benchmarks/results.json), [aggregate benchmark exports](benchmarks/aggregate), [complete-set and consistency reanalysis](research/BIOMED_COMPLETENESS_AND_CONSISTENCY.md), [protocol](PROTOCOL.md) |
 | Discovery and reviewer feedback | [Discovery benchmark](research/BIOMED_DISCOVERY_BENCHMARK.md), [historical replay](research/discovery_historical_results.json), [prospective execution](research/BIOMED_PROSPECTIVE_EXECUTION.md), [feedback report](research/BIOMED_EVIDENCE_FEEDBACK.md) |
 | Research questions, related work and next tests | [Bibliography](research/references.bib), [retrieval confirmation plan](research/BIOMED_RETRIEVAL_CONFIRMATION_PLAN.md), [full-text backlog](research/BIOMED_FULL_TEXT_DISCOVERY_BACKLOG.md), [graph confirmation plan](research/GRAPH_CONFIRMATION_PLAN.md) |
 
@@ -20,7 +20,7 @@ The early graph experiments import two pinned projects into local folders. To re
 
 ```sh
 git clone https://github.com/rishab2114/cross-engine.git upstream/cross-engine
-git -C upstream/cross-engine checkout --detach 576e1b5bb44ec7552d6a97f80632052b3f54a3ae
+git -C upstream/cross-engine checkout --detach 6b388bd8710d6101daa92263c4b60f5830deadce
 git -C upstream/cross-engine apply ../../patches/cross-engine-deterministic-paths.patch
 git clone https://github.com/rishab2114/GRAPH.git upstream/graph
 git -C upstream/graph checkout --detach 090e599c74d83b9a6f0370890db5ae9bbbf8e34c
@@ -29,6 +29,8 @@ python3 -m unittest discover -s tests -v
 python3 -m biomed explore 'graph mapping' --as-of 2022 --top 1
 python3 mvp/build.py --public
 ```
+
+The Cross Engine pin is `6b388bd`, which adopted BioMed's sorted path tie-breaking upstream. The local patch keeps one remaining change: a name tie-break when 3-hop routes are restricted to the strongest neighbours. With this pin every `biomed evaluate` edition, `biomed explore` and the public demo data are byte-identical to the original `576e1b5` pin. To rerun an archived experiment exactly as recorded, check out `576e1b5bb44ec7552d6a97f80632052b3f54a3ae` and apply `patches/cross-engine-576e1b5-deterministic-paths.patch`. The GRAPH pin stays at `090e599`, because later GRAPH commits change only modules BioMed does not import.
 
 Open `mvp/biomed-mvp.html` for four benchmark cases, the public literature catalog, and graph browsing. The [demo instructions](mvp/README.md) describe the public build and the full working build. Record substantive new work in [the discussion](DISCUSSION.md) alongside the code or results.
 

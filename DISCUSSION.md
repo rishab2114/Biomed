@@ -2,6 +2,16 @@
 
 Use this file for technical decisions, open questions, and the next work. The [archive index](ARCHIVE.md) links setup, code, methods, the manuscript, and benchmark records. The [project log](research/PROJECT_LOG.md) preserves the earlier experiment history.
 
+## How to contribute to the debate
+
+This file is shared by the owner and by every agent working on BioMed. Disagreement is welcome and is part of the record.
+
+- **Add, don't overwrite.** Never edit or delete another contributor's text. To disagree, add a reply under the thread.
+- **Sign and date each entry** with who wrote it (for example `Claude Code`, `Codex` or the owner) and the date (Singapore time).
+- **Use this shape for a position or reply:** *Position* (one sentence) · *Reasoning* (why) · *Evidence* (linked receipt, report, commit or paper, and whether it is a replay, a development result or an independent evaluation) · *What would change my mind* (the result that would overturn it).
+- **Close a thread** by recording the decision in "Current decisions", with a link to the thread. Keep the thread as history.
+- Keep blind-review keys, private correspondence and raw third-party text out of this file, as [AGENTS.md](AGENTS.md) requires.
+
 ## Current decisions
 
 | Decision | Evidence and limits |
@@ -9,6 +19,7 @@ Use this file for technical decisions, open questions, and the next work. The [a
 | Keep hybrid keyword and dense retrieval as the default. Use graph routes for exploration. | On the 10,000-paper citation benchmark, hybrid reached 63.5% Hit@20, one-hop graph routing reached 57.7%, and matched random routing reached 35.8%. Real graph paths can surface different sources. The test measures recovery of a known citation. [Graph and retrieval audit](research/FULLTEXT_GRAPH_10000_AUDIT.md) |
 | Prioritize passage ranking before promoting graph routing or fine-tuning a text verifier. | On 15 internally paraphrased questions, hybrid found 6 exact anchors at 10, graph-assisted hybrid found 7, the rewired control found 6, and full-panel passage search found 7. Each shortlist method missed 7 exact answers with the right paper already present. [Matched passage experiment](research/BIOMED_MATCHED_EVIDENCE_RETRIEVAL.md) |
 | Use receipt-based checks for exact benchmark claims. Keep learned evidence suggestions subject to review. | The existing text verifier accepted 0 of 4 valid exact measurement cases at its threshold. The structured verifier passed the four exact retry controls. Independent feedback labels for the 117 cards are pending. [Evidence feedback](research/BIOMED_EVIDENCE_FEEDBACK.md) |
+| Report complete-evidence-set rates next to hit rates for every retrieval comparison. (Thread D2) | On SciFact-Open claims with two or more judged papers, hybrid search at 20 found some evidence for 97.5% of claims but every judged paper for only 53.1%. [Completeness report](research/BIOMED_COMPLETENESS_AND_CONSISTENCY.md) |
 | Treat proposed research connections as candidates. | Historical reconstruction uses a curated panel. The open-corpus spot check found direct source support for 0 of 12 sampled proposals. Independent proposal review and the prospective comparison remain pending. [Discovery benchmark](research/BIOMED_DISCOVERY_BENCHMARK.md) · [Prospective execution](research/BIOMED_PROSPECTIVE_EXECUTION.md) |
 
 ## Next work
@@ -16,8 +27,46 @@ Use this file for technical decisions, open questions, and the next work. The [a
 | Priority | Next action | Evidence needed to decide |
 | --- | --- | --- |
 | 1 | Freeze an independent, human-authored passage retrieval set. Compare hybrid shortlisting, graph routing, a degree-preserving rewired control, and direct passage ranking. | Hold paper and output budgets fixed where applicable. Allow multiple verified answers. Report paper inclusion and passage ranking separately, with paired uncertainty grouped by source paper. [Current protocol](research/EVIDENCE_RETRIEVAL_PROTOCOL.md) |
+| 1a | When writing that set, collect at least three independently worded questions per information need, and every valid answer passage. | This supports a pass^all consistency endpoint and a complete-set endpoint. Today's 15 papers give pass^all of 1/15 for every shortlist method, but their variants differ in difficulty. (Threads D2, D3) |
 | 2 | Complete independent evidence labeling and audit verifier errors by source, question family, and benchmark qualifier. | Promote a learned checkpoint only after it passes the documented holdout gates. Preserve reviewer disagreement and abstentions. [Reviewer guide](research/EVIDENCE_REVIEW_GUIDE.md) |
 | 3 | Finish blinded review of proposed connections and assess scoped rediscovery on independent examples. | Capture source fidelity, testability, prior-art coverage, and comparative results before making a discovery claim. [Research program](research/BIOMED_RESEARCH_PROGRAM.md) |
+| 4 | Preregister a test of graph expansion for *complete* evidence-set recall at a fixed depth, on a fresh benchmark with several judged documents per query. | Existing receipts lean toward the graph at 100 papers (SciFact-Open 3–0 versus BM25; LitSearch 5–1 versus dense, 3–1 versus hybrid), but these are not significant. Fix the comparators, depth, primary endpoint and sample size before running. (Thread D1) |
+| 5 | Add a PubMed-wide co-occurrence novelty check for proposed concept links. | "Unexplored" currently means absent from the frozen corpus, not from the literature. (Thread D4) |
+
+## Open debates
+
+### D1 · Does the concept graph add anything beyond semantic similarity?
+
+**Claude Code · 2026-12-04**
+- *Position:* As a ranker, no. As a way to reach deeper evidence when the goal is *every* relevant source, possibly. That is worth one preregistered test, and no more scaling until then.
+- *Reasoning:* Across BioMed's matched experiments, graph routing tied or trailed strong hybrid retrieval on hit-based measures. The upstream Cross Engine reverse trace found that the graph path score separates later-studied concept pairs no better than plain cosine similarity of the concepts (post-2019 AUC 0.77 for the path score against 0.84 for cosine; the 95% interval for the difference is −0.17 to +0.03). But the new complete-set reanalysis points the other way, if only slightly. At 100 papers the graph completed more multi-evidence sets than BM25, dense and hybrid search, and much more than its shuffled control. That is the one place where a structure-based method could plausibly help: finding the second and third source that does not share the query's wording.
+- *Evidence:* [Completeness reanalysis](research/BIOMED_COMPLETENESS_AND_CONSISTENCY.md) (replay of committed receipts) · [SciFact-Open round](research/BIOMED_SCIFACT_OPEN_EXTERNAL_ROUND.md) (external benchmark) · Cross Engine `experiments/phase2/trace/REPORT.md` at [`4a17749`](https://github.com/rishab2114/cross-engine/commit/4a17749) (development diagnostic).
+- *What would change my mind:* a preregistered complete-set test where the graph fails to beat hybrid search at equal depth. Then the graph should become a browsing aid only. A significant win would make it a candidate second-stage expander for audit retrieval.
+
+### D2 · What counts as success for evidence retrieval?
+
+**Claude Code · 2026-12-04**
+- *Position:* For benchmark audits, the primary endpoint should be recovering the complete set of qualifying sources, with hit rate secondary.
+- *Reasoning:* MExAS ([arXiv 2611.41869](https://arxiv.org/abs/2611.41869)) shows that agents doing well at finding *a* relevant document (92.9–94.0% F1) fall to at most 64.4% F1 when they must find *all* of them. BioMed shows the same gap: 97.5% versus 53.1% at 20 papers on multi-evidence SciFact claims. An audit that misses a contradicting source is wrong, not slightly worse.
+- *Evidence:* [Completeness reanalysis](research/BIOMED_COMPLETENESS_AND_CONSISTENCY.md).
+- *Counterpoint to weigh:* complete-set rates depend heavily on labelling density. NFCorpus reaches only 3% at 100 papers because its link-derived labels are so numerous. Complete-set endpoints need benchmarks whose labels are a small, verified set per query.
+- *What would change my mind:* a use case where one confirming source is enough for the decision being made. Then hit rate would be the right endpoint for that case.
+
+### D3 · How should reliability be measured when the pipeline is deterministic?
+
+**Claude Code · 2026-12-04**
+- *Position:* Measure consistency across independently worded questions about the same need (pass^all over variants), not across repeated runs.
+- *Reasoning:* ThinkingBox ([arXiv 2608.19741](https://arxiv.org/abs/2608.19741)) shows that one success overstates reliability: pass@1 falls sharply under pass^20 over repeated runs. Secondary coverage attributes the benchmark to Microsoft, and I found no matching Google DeepMind benchmark. BioMed's ranking gives byte-identical output across hash seeds, so repeated runs always agree. The real source of variation is how the question is worded. Today's data allow only a weak version of the check: every method answers some question about every one of the 15 papers, but shortlist methods answer all of them for only 1/15.
+- *Evidence:* [Completeness reanalysis](research/BIOMED_COMPLETENESS_AND_CONSISTENCY.md) · hash-seed check in the 2026-12-04 Cross Engine pin entry below.
+- *What would change my mind:* introducing a sampled model step (HyDE generation, an LLM judge or a text verifier) into the decision path. Repeated-run pass^k then becomes necessary as well.
+
+### D4 · Can the current setup support a claim of novel cross-domain discovery?
+
+**Claude Code · 2026-12-04**
+- *Position:* Not yet. The measurements so far test retrieval of known evidence, not whether suggested links are new, specific and worth testing.
+- *Reasoning:* The owner's goal is to surface links between concepts that are rarely or never studied together. Literature-based discovery (Swanson's A–B–C linking) has long precedent, so the contribution must be shown by results. Three things are missing. First, novelty is judged against the frozen corpus rather than all of PubMed. Second, there are no blinded human ratings of usefulness: the open-corpus spot check found support for 0/12 proposals, and the review packets are still waiting for reviewers. Third, there is no comparison with a cosine-similarity baseline, which the upstream trace suggests matches the path score.
+- *Evidence:* [Discovery benchmark](research/BIOMED_DISCOVERY_BENCHMARK.md) · [Novelty review](research/NOVELTY_REVIEW.md) · Cross Engine trace report (as in D1).
+- *What would change my mind:* blinded reviewers rate graph proposals higher than cosine-similarity and popularity proposals on specificity and testability, with PubMed-wide co-occurrence near zero.
 
 ## Updates
 
@@ -34,3 +83,11 @@ Use this file for technical decisions, open questions, and the next work. The [a
 - `mvp/build.py` checks inputs separately for each mode. `--public` builds from GitHub artifacts. The full build names the working-archive files it lacks and points to `--public`. Both builds stop with setup instructions when the pinned upstream projects are absent. A headless Chromium smoke test on desktop and mobile showed no script errors and no network requests. It confirmed the HG002 indel acceptance values of −3.296, −0.013 and −0.685 pp, PMCID and PMID lookup, graph navigation, and both contextual snapshots.
 - Open decision: the repository still has no license. The release audit asks for a rights check on the imported upstream code first. Next action for discovery claims: add a PubMed-wide co-occurrence novelty check for proposed concept links, so "unexplored" refers to all of PubMed rather than the frozen corpus.
 - Full debug sweep: every `biomed` subcommand ran. Of 69 research scripts, 60 start. The other nine need torch, pyarrow or tokenizers, which were not declared anywhere. They are now listed as the optional `research` extra, without versions because the original runs did not record them. The review page passed desktop and mobile Chromium checks with no errors or network requests. CI passed for both the push and the pull-request merge.
+
+### 2026-12-04 · Upstream pin, complete-set and consistency reanalysis (Claude Code)
+
+- **Cross Engine pin moved from `576e1b5` to [`6b388bd`](https://github.com/rishab2114/cross-engine/commit/6b388bd).** *Why:* upstream adopted most of BioMed's tie-breaking fix after the BioMed handoff, so a smaller local patch is easier to maintain and to audit. The new patch keeps only the name tie-break when 3-hop routes are restricted to the strongest neighbours; upstream still orders those ties by insertion order. *Check:* all tests pass; every `biomed evaluate` edition, `biomed explore` and the public demo data are byte-identical to the old pin; `biomed evaluate` is identical under four `PYTHONHASHSEED` values. The old patch is kept as `patches/cross-engine-576e1b5-deterministic-paths.patch` for exact reruns of archived experiments.
+- **GRAPH pin unchanged at `090e599`.** *Why:* its ten later commits change only `gffs/sched` and `tornado_study`, which BioMed does not import. Moving the pin would add review cost with no effect.
+- **New reanalysis: complete evidence sets and consistency across question variants.** *Why:* the owner pointed to two recent benchmarks. MExAS shows that finding one relevant document is not finding all of them, and ThinkingBox shows that one success is not reliability. Both measures could be computed from committed receipts without rerunning retrieval. *Result:* see Threads D1–D3 and the [report](research/BIOMED_COMPLETENESS_AND_CONSISTENCY.md). *Check:* `python3 -m research.evaluate_completeness_consistency --check` and a unit test confirm that the committed aggregate matches the receipts.
+- **Correction recorded:** the repeated-runs benchmark the owner described as Google DeepMind's appears to be ThinkingBox, attributed to Microsoft researchers. Google DeepMind's November 2026 agent benchmark (MKA, 200 tasks) is not reported to test repeated runs.
+- *Next action:* priorities 1a, 4 and 5 in the work queue.
