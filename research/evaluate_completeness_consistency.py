@@ -154,8 +154,19 @@ def variant_consistency():
             "arms": out}
 
 
+def rounded(value):
+    """Round floats so the output is identical across Python versions (3.12 changed float sum())."""
+    if isinstance(value, float):
+        return round(value, 10)
+    if isinstance(value, dict):
+        return {key: rounded(item) for key, item in value.items()}
+    if isinstance(value, list):
+        return [rounded(item) for item in value]
+    return value
+
+
 def build():
-    return {
+    return rounded({
         "description": __doc__.strip().splitlines()[0],
         "complete_evidence_sets": {
             "scifact_open_hybrid_retrieval": scifact_hybrid(),
@@ -164,7 +175,7 @@ def build():
             "litsearch": litsearch(),
         },
         "consistency_across_question_variants": variant_consistency(),
-    }
+    })
 
 
 def main():
