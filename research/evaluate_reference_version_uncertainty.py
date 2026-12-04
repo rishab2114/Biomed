@@ -30,7 +30,9 @@ OUTPUT = ROOT / "benchmarks" / "aggregate" / "reference_version_uncertainty.json
 CLASSES = ("snp", "indel")
 
 
-HAPPY_V421_RECALL = {"snp": 0.993756, "indel": 0.994238}  # Google's published hap.py summary for the same callset
+# Google's published hap.py summary for the same callset, METRIC.Recall rows (ALL filter), from
+# https://storage.googleapis.com/deepvariant/case-study-outputs/1.10.0/wgs/wgs_HG003.happy.summary.csv
+HAPPY_V421_RECALL = {"snp": 0.993756, "indel": 0.994238}
 
 
 def load():

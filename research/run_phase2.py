@@ -32,6 +32,7 @@ def fetch_inputs(manifest, data):
             path = data / item["path"]
             if path.exists() and digest(path) == item["sha256"]:
                 continue
+            path.parent.mkdir(parents=True, exist_ok=True)
             partial = staging / path.name
             with urlopen(item["url"], timeout=90) as response, partial.open("wb") as stream:
                 shutil.copyfileobj(response, stream, 1024 * 1024)

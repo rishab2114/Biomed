@@ -12,6 +12,10 @@
 
 ## Inputs and checks
 
+**Correction to the plan's wording (review, same day).**
+- The plan says the callset's SHA-256 would be pinned in the manifest "after download and before scoring". It was computed before scoring, but the manifest was committed together with the results (`df8078c`), so git history cannot prove the order.
+- What *is* provable: the publisher's MD5 was in the plan committed before scoring (`461ab14`), and the scored file matches it. So the input was fixed in advance by that hash.
+
 - **Callset:** DeepVariant 1.10.0 WGS on HG003, 35× NovaSeq PCR-free, from Google's public case-study output. It matched the published MD5 `cda1e3f8863069276b512ca971551b92`.
 - **Truth sets:** GIAB v3.3.2 and v4.2.1, the same hashed files as the DRAGEN run.
 - **Integrity:**
@@ -33,7 +37,7 @@ False negatives on the shared coordinates, v3.3.2 → v4.2.1:
 | Class | DeepVariant | DRAGEN |
 | --- | ---: | ---: |
 | SNV | 1,070 → 3,544 | 417 → 735 |
-| Indel | 892 → 1,013 | — |
+| Indel | 892 → 1,013 | 514 → 538 |
 
 ## Verdict against the plan
 

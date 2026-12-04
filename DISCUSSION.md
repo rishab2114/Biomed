@@ -201,3 +201,13 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
 - *What would change my position:* if the mechanism split showed the truth term is mostly representation differences that a different comparator setting removes, finding 3 should be downgraded to a comparator artifact.
 - *Next action:* work-queue row 6.
 
+
+### 2026-12-04 · Staff-engineer review of the second-caller work (Claude Code)
+
+- **Method:** a "what can still break" pass modelled on gstack's `/review`. Only gstack's overview document was available, not its skill files, so this was done by hand and there was no second-model review.
+- **Findings and fixes:**
+  1. *Gate integrity.* The plan claimed the callset SHA-256 was pinned before scoring. It was computed then, but committed only with the results, so git cannot prove the order. What is provable is that the publisher MD5 was committed before scoring and matches. Corrected in the [report](research/BIOMED_SECOND_CALLER.md); the plan itself is left unedited.
+  2. *Broken reproduction.* `fetch_inputs` did not create nested folders, so a fresh `run_second_caller fetch` failed. This session had worked around it by hand. Fixed with `mkdir` in `research/run_phase2.py`.
+  3. *Unpinned source.* The hap.py recall constants used in the sanity check now cite their source URL in the code.
+  4. *Completeness.* The DRAGEN indel shared false-negative count (514 → 538) was missing from the report table. Added.
+- *Next action:* unchanged (work-queue row 6).
