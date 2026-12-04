@@ -180,5 +180,26 @@ class CompletenessAndConsistency(unittest.TestCase):
         self.assertEqual(sign_test(0, 0), 1.0)
 
 
+
+
+class ReferenceVersionDecomposition(unittest.TestCase):
+    def test_terms_sum_and_committed_output_matches(self):
+        import json
+
+        from research import evaluate_reference_version_uncertainty as ref
+
+        built = ref.build()
+        committed = json.loads(ref.OUTPUT.read_text(encoding="utf-8"))
+        self.assertEqual(committed, json.loads(json.dumps(built)))
+        hg002 = built["samples"]["HG002"]["classes"]["indel"]["recall_pp"]
+        self.assertAlmostEqual(hg002["headline_change"], -3.296, places=3)
+        self.assertAlmostEqual(hg002["truth_change_on_shared"], -0.013, places=3)
+        for row in built["samples"].values():
+            for block in row["classes"].values():
+                r = block["recall_pp"]
+                self.assertAlmostEqual(r["headline_change"], r["old_scope_restriction"]
+                                       + r["truth_change_on_shared"] + r["new_scope_expansion"], places=8)
+                self.assertLess(r["truth_change_on_shared"], 0)
+
 if __name__ == "__main__":
     unittest.main()

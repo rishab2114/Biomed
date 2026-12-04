@@ -56,13 +56,15 @@ All of these were proposed by the graph at the 2022 cutoff. All had zero shared 
 | Pair | Fields | Shared records 2023–2025 |
 | --- | --- | ---: |
 | Genome assembly + liquid chromatography mass spectrometry | Genomics × chemistry | 3 |
-| Reference materials + short reads | Chemistry × genomics | 2 |
+| Reference materials + short reads (withdrawn as a novelty example; see note) | Chemistry × genomics | 2 |
 | Metabolomics + segmental duplications | Chemistry × genomics | 2 |
 | Analytical validation + small variants | Chemistry × genomics | 1 |
 | Analytical validation + short reads | Chemistry × genomics | 1 |
 | Batch effects + population diversity | Chemistry × genomics | 1 |
 | Batch effects + hypothesis generation | Chemistry × discovery | 3 |
 | Data curation + entity normalization | Chemistry × discovery | 1 |
+
+**Correction (4 December 2026).** "Reference materials + short reads" is not a genuinely unexplored link. GIAB is itself a NIST reference-material program for sequencing, and the zero count before 2022 comes from exact-phrase matching. The other examples have not yet been checked the same way, so treat every "unexplored" label as provisional until it passes a synonym-aware prior-art check.
 
 Several pairs carry a known idea from clinical chemistry into sequencing quality, such as analytical validation, reference materials and batch effects. That is the kind of transfer BioMed was meant to surface. Whether the transfer was useful is a question for the blinded review, not for co-mention counts.
 

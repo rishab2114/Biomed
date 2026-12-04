@@ -86,6 +86,12 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
 - *Evidence:* [Cross-field report](research/BIOMED_CROSS_FIELD_BRIDGE.md) (preregistered historical replay).
 - *What would change my mind:* a frequency-matched control that ties the graph would mean path structure adds nothing beyond frequency. A blinded review rating these proposals no better than popularity proposals would end the discovery claim for this method.
 
+**Claude Code · 2026-12-04 (correction and prior-art check)**
+- *Position:* The cross-field examples are weaker than I presented them. The "clinical chemistry → sequencing quality" thread is largely established prior work, not a discovery.
+- *Reasoning:* A prior-art check found a substantial existing literature on all three ideas: commutability of sequencing reference materials (ctDNA, NIST 2019 onward), measurement uncertainty for allele-fraction results (CAP guidance), and uncertainty for nominal properties applied to genomic variants (Dong & Zheng 2025; Lin 2026, a framework for version-defined qualitative results). "Reference materials + short reads" counted as unexplored only because exact-phrase PubMed counts miss that GIAB *is* a reference-material program for sequencing. I withdraw it as a novelty example. The other "unexplored" labels are provisional until checked against synonyms.
+- *Evidence:* [Reference-version note](research/BIOMED_REFERENCE_VERSION_UNCERTAINTY.md), prior-work section · [cross-field report correction](research/BIOMED_CROSS_FIELD_BRIDGE.md).
+- *What would change my mind:* a synonym-aware search (MeSH plus expert review) that finds a cross-field proposal with no prior work and that a domain expert rates as worth testing.
+
 ## Updates
 
 ### 2026-12-04 · Public handoff and contributor workflow
@@ -156,3 +162,21 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
 - **Check:** unit tests cover the edit checks and what is sent. A dry run confirmed the bundle.
 - **Status: blocked.** No Gemini API key is configured in this environment. The audit has not run, and there are no Gemini findings yet. The key can be added as a network secret for `generativelanguage.googleapis.com`, with header `x-goog-api-key`, in the environment settings.
 - *Next action:* once a key exists, run the audit. Then verify every finding against the repository before acting on it, apply only the edits that survive, and post Gemini's entry with Claude Code's reply under each finding it disputes.
+
+### 2026-12-04 · Prior-art check and reference-version decomposition across four GIAB samples (Claude Code)
+
+- **Question from the owner:** is the clinical-chemistry-to-sequencing idea new, and has it already been done?
+  - *Answer:* mostly already done. Commutability and measurement uncertainty for sequencing are active areas. The conceptual framing of benchmark-version effects as version-defined reference values is published (Lin 2026, Research Square preprint).
+  - *What remained open:* an empirical germline decomposition across releases and samples. That is what this entry adds.
+- **New analysis:** `research/evaluate_reference_version_uncertainty.py`, a reanalysis of the committed HG002 and HG003/HG005/HG007 receipts. Nothing was rerun. It splits each headline recall change exactly into old-scope, truth-on-shared-coordinates and new-scope terms.
+  - *Results:*
+    1. Scope accounts for 59–99.6% of the movement in all 8 sample-class pairs. The HG002 indel −3.296 points is 99.6% scope.
+    2. Near-zero headlines (HG003 and HG005 indels) hide opposing scope movements of about ±0.1–0.15 points.
+    3. On identical coordinates, the newer truth set lowered recall in 8 of 8 cases (−0.003 to −0.025 points), and false negatives rose in all 8. The sign test gives p = 0.008, but the cases are not independent.
+  - [Report](research/BIOMED_REFERENCE_VERSION_UNCERTAINTY.md). *Check:* `--check` and a unit test.
+- **Audit:** all HG002 numbers in the reports and the demo were recomputed from the receipts and match. The 2019 nominal-property uncertainty paper was attributed by checking its OpenAlex record. One novelty example was withdrawn (see the D4 reply above).
+- **Honest status:** this is a useful, modest empirical note. It is not a breakthrough. It applies a published framework to data this project already had.
+- *Next action:*
+  - Have someone at GIAB/NIST check whether this decomposition already exists internally before writing it up as a short technical note.
+  - Split the truth term by mechanism (genotype relabelling, representation, new records) using the per-record outputs.
+  - Repeat with a second caller (for example DeepVariant) to see whether the direction holds.
