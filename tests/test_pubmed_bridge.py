@@ -32,5 +32,20 @@ class Bridge(unittest.TestCase):
         self.assertEqual(bridge.pair_query("b", "a", 1800, 2022), bridge.pair_query("a", "b", 1800, 2022))
 
 
+
+class CommittedBridge(unittest.TestCase):
+    def test_committed_results_rerun_offline(self):
+        import json
+
+        fields = json.loads(bridge.FIELDS.read_text(encoding="utf-8"))["fields"]
+        counts = PubMedCounts(bridge.CACHE, offline=True)
+        for cutoff, through in ((2022, 2025), (2020, 2023)):
+            with self.subTest(cutoff=cutoff):
+                path = bridge.ROOT / "benchmarks" / "aggregate" / f"pubmed_bridge_{cutoff}.json"
+                committed = json.loads(path.read_text(encoding="utf-8"))
+                rerun = bridge.rounded(bridge.run(counts, fields, cutoff, through))
+                self.assertEqual(committed, json.loads(json.dumps(rerun)))
+
+
 if __name__ == "__main__":
     unittest.main()

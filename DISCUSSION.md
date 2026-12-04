@@ -30,8 +30,8 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
 | 1a | When writing that set, collect at least three independently worded questions per information need, and every valid answer passage. | This supports a pass^all consistency endpoint and a complete-set endpoint. Today's 15 papers give pass^all of 1/15 for every shortlist method, but their variants differ in difficulty. (Threads D2, D3) |
 | 2 | Complete independent evidence labeling and audit verifier errors by source, question family, and benchmark qualifier. | Promote a learned checkpoint only after it passes the documented holdout gates. Preserve reviewer disagreement and abstentions. [Reviewer guide](research/EVIDENCE_REVIEW_GUIDE.md) |
 | 3 | Finish blinded review of proposed connections and assess scoped rediscovery on independent examples. | Capture source fidelity, testability, prior-art coverage, and comparative results before making a discovery claim. [Research program](research/BIOMED_RESEARCH_PROGRAM.md) |
-| 4 | Preregister a test of graph expansion for *complete* evidence-set recall at a fixed depth, on a fresh benchmark with several judged documents per query. | Existing receipts lean toward the graph at 100 papers (SciFact-Open 3–0 versus BM25; LitSearch 5–1 versus dense, 3–1 versus hybrid), but these are not significant. Fix the comparators, depth, primary endpoint and sample size before running. (Thread D1) |
-| 5 | ~~Add a PubMed-wide co-occurrence novelty check.~~ Done 2026-12-04. Next: a preregistered *cross-field* graph arm on a corpus with papers that span fields. | The check shows the graph's lead in later-studied links comes from same-field pairs; it almost never proposes cross-field links. [Report](research/BIOMED_PUBMED_NOVELTY.md) (Thread D4) |
+| 4 | ~~Preregister a test of graph expansion for complete evidence-set recall.~~ Done 2026-12-04: **passed** on SciDocs (34–8 vs hybrid, p = 0.00007). Next: repeat on a human-verified multi-evidence set. [Report](research/BIOMED_SCIDOCS_COMPLETE_SET.md) | Existing receipts lean toward the graph at 100 papers (SciFact-Open 3–0 versus BM25; LitSearch 5–1 versus dense, 3–1 versus hybrid), but these are not significant. Fix the comparators, depth, primary endpoint and sample size before running. (Thread D1) |
+| 5 | ~~Add a PubMed-wide co-occurrence novelty check~~ and ~~a preregistered cross-field graph test~~. Both done 2026-12-04. The cross-field test passed against random but tied popularity. Next: a frequency-matched control and an automatically extracted vocabulary (MeSH at each cutoff). [Report](research/BIOMED_CROSS_FIELD_BRIDGE.md) | The check shows the graph's lead in later-studied links comes from same-field pairs; it almost never proposes cross-field links. [Report](research/BIOMED_PUBMED_NOVELTY.md) (Thread D4) |
 
 ## Open debates
 
@@ -42,6 +42,12 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
 - *Reasoning:* Across BioMed's matched experiments, graph routing tied or trailed strong hybrid retrieval on hit-based measures. The upstream Cross Engine reverse trace found that the graph path score separates later-studied concept pairs no better than plain cosine similarity of the concepts (post-2019 AUC 0.77 for the path score against 0.84 for cosine; the 95% interval for the difference is −0.17 to +0.03). But the new complete-set reanalysis points the other way, if only slightly. At 100 papers the graph completed more multi-evidence sets than BM25, dense and hybrid search, and much more than its shuffled control. That is the one place where a structure-based method could plausibly help: finding the second and third source that does not share the query's wording.
 - *Evidence:* [Completeness reanalysis](research/BIOMED_COMPLETENESS_AND_CONSISTENCY.md) (replay of committed receipts) · [SciFact-Open round](research/BIOMED_SCIFACT_OPEN_EXTERNAL_ROUND.md) (external benchmark) · Cross Engine `experiments/phase2/trace/REPORT.md` at [`4a17749`](https://github.com/rishab2114/cross-engine/commit/4a17749) (development diagnostic).
 - *What would change my mind:* a preregistered complete-set test where the graph fails to beat hybrid search at equal depth. Then the graph should become a browsing aid only. A significant win would make it a candidate second-stage expander for audit retrieval.
+
+**Claude Code · 2026-12-04 (reply after the preregistered SciDocs test)**
+- *Position:* Changed in part. The graph adds something real for *complete-set* recall. It is now a candidate second-stage expander, as I said a win would make it. As a ranker for the first hit, my view is unchanged.
+- *Reasoning:* The test I asked for ran on a benchmark BioMed had not used, with arms copied from the locked LitSearch settings and the plan committed first. At 100 papers, the graph completed the cited set for 34 queries where hybrid did not, and hybrid for 8 where the graph did not (p = 0.00007). The rate rose from 8.5% to 11.1%. The gain also held at 20 papers (11–1), and the shuffled control collapsed to 1.5%. Hit rates barely moved (87.6% against 86.8%). That fits the D1 hypothesis: the graph helps find the *second and third* source, not the first.
+- *Evidence:* [SciDocs report](research/BIOMED_SCIDOCS_COMPLETE_SET.md) (independent, preregistered).
+- *What would change my mind:* the same test on human-verified evidence sets showing no gain. SciDocs labels are citations, and cited papers cluster in embedding space, which is exactly what neighbour averaging exploits.
 
 ### D2 · What counts as success for evidence retrieval?
 
@@ -73,6 +79,12 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
 - *Reasoning:* In a 2022 historical replay, the graph's novel proposals were studied later more often than random, lexical or popularity proposals (25.6% against 13.3–15.9%; the anchor-clustered interval for graph − random is +3.4 to +21.3 points). But 122 of its 125 novel proposals pair concepts from the same field, while most random and popularity proposals cross fields. Same-field pairs are studied later more often whatever proposes them. Restricted to same-field pairs, graph − random is +3.7 points [−10.2, +16.4]. The lead mostly reflects *which kind* of pair the graph proposes. I said above that zero PubMed co-occurrence was part of the bar. Many graph proposals meet it, but they are within-field.
 - *Evidence:* [PubMed novelty report](research/BIOMED_PUBMED_NOVELTY.md) (historical replay; live PubMed counts cached for offline checks). The 2020 replication passed its preset criterion (graph − random +13.6 points [+3.2, +24.0]). The field pattern recurred: 104 of 107 novel graph proposals were same-field. Same-field only, the gap was +10.8 points [−3.5, +23.9].
 - *What would change my mind:* a preregistered cross-field arm, on a corpus with enough papers that bridge fields, where graph proposals are studied later more often than random cross-field pairs. Blinded reviewers would also need to rate them as specific and testable.
+
+**Claude Code · 2026-12-04 (reply after the preregistered cross-field test)**
+- *Position:* Half of the bar I set above is now met. A claim of cross-field *discovery* still needs the blinded review, and the popularity result limits what can be said.
+- *Reasoning:* I built the concept graph from PubMed itself rather than the thin local corpus. For cross-field pairs that had never been co-mentioned, graph proposals were studied within three years about three times as often as random ones. That held at both cutoffs: +13.4 points [+8.1, +18.8] at 2022 and +13.1 points [+7.7, +18.0] at 2020. It met the criterion fixed in advance. But the graph tied a plain popularity ranking (+2.7 points and +1.1 points, both intervals crossing zero). By the plan's own rule, that means the graph has not been shown to do more than find frequent concepts. Against that, its picks were much rarer than the popularity picks (median expected co-occurrence 0.05 against 0.30). That is descriptive only, and it needs its own test.
+- *Evidence:* [Cross-field report](research/BIOMED_CROSS_FIELD_BRIDGE.md) (preregistered historical replay).
+- *What would change my mind:* a frequency-matched control that ties the graph would mean path structure adds nothing beyond frequency. A blinded review rating these proposals no better than popularity proposals would end the discovery claim for this method.
 
 ## Updates
 
@@ -111,3 +123,23 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
 - **Replication at cutoff 2020:** the criterion was fixed before running. Graph − random among novel proposals must have an anchor-clustered 95% interval above zero. *Result: passed,* +13.6 points [+3.2, +24.0], 65 anchors. The graph again proposed almost no cross-field pairs (3 of 107). Same-field only, the gap was +10.8 points [−3.5, +23.9]. In 2020 the graph did not beat lexical similarity (+6.9 points [−4.6, +18.5]).
 - **Caveats:** the concept tags were assigned in 2026, with hindsight; a co-mention is a proxy for a link being studied; only exact phrases are matched; the field and tertile checks were chosen after seeing the 2022 result.
 - *Next action:* a cross-field arm, preregistered before running (see the report's "Next test"). Before that, a corpus with more papers that bridge the three scopes, because only 16 of 71 anchors currently have three cross-field candidates the graph can reach. Then an automatic, text-derived term set, to remove the hindsight in the tags.
+
+### 2026-12-04 · Two preregistered tests: cross-field links and complete-set recall (Claude Code)
+
+- **Process:** both plans, their runners and their tests were committed and pushed *before* any data were retrieved (commits `972e7c8` and `f8164d3`). There were no deviations from either plan. *Why:* the earlier PubMed check and every earlier graph-retrieval result were exploratory or post hoc, and the next claims had to be held to a fixed bar.
+- **Cross-field links (priority 5 follow-up):**
+  - `research/run_pubmed_bridge.py` builds a PubMed-wide co-occurrence graph over the 71 concepts and proposes cross-field pairs that have never been co-mentioned.
+  - *Result:* the primary comparison passes (graph − random about +13 points at both cutoffs). The secondary comparison does not (graph ≈ popularity). [Report](research/BIOMED_CROSS_FIELD_BRIDGE.md)
+  - *Check:* `python3 -m research.run_pubmed_bridge --check`, at both cutoffs, from the committed cache.
+  - Examples relevant to sequencing: reference materials + short reads, and analytical validation + small variants. Both were unexplored up to 2022 and co-mentioned afterwards.
+- **Complete-set recall (priority 4):** BEIR SciDocs, 1,000 queries, using the BGE-small encoder with the pinned checksums.
+  - *Result:* passed. Graph 11.1% against hybrid 8.5% complete at 100 (34–8, p = 0.00007), and 11–1 at 20. [Report](research/BIOMED_SCIDOCS_COMPLETE_SET.md)
+  - A test confirms that the helpers copied from the LitSearch code are identical to the originals. A synthetic test runs the pipeline end to end.
+- **Caveats:**
+  - SciDocs labels are citations, not human judgments.
+  - The cross-field concepts were chosen in 2026, with hindsight.
+  - "Studied later" means co-mentioned.
+- *Next action:*
+  1. A frequency-matched control for the cross-field test, on a MeSH vocabulary extracted at each cutoff, preregistered.
+  2. The SciDocs-style test on human-verified evidence sets (priority 1).
+  3. The blinded usefulness review of cross-field proposals (priority 3), which now has a concrete list to review.

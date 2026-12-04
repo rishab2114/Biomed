@@ -1,0 +1,7275 @@
+{
+ "anchors": 61,
+ "arms": {
+  "graph": {
+   "median_expected_together": 0.0433392493,
+   "proposals": 183,
+   "studied_later": 38,
+   "studied_later_rate": 0.2076502732
+  },
+  "popularity": {
+   "median_expected_together": 0.2328293005,
+   "proposals": 183,
+   "studied_later": 36,
+   "studied_later_rate": 0.1967213115
+  },
+  "random": {
+   "median_expected_together": 0.0081645003,
+   "proposals": 183,
+   "studied_later": 14,
+   "studied_later_rate": 0.0765027322
+  }
+ },
+ "concepts_mapped": 61,
+ "cutoff_year": 2020,
+ "description": "Cross-field link proposals from a PubMed-wide concept graph, checked against later PubMed co-mention.",
+ "minimum_concept_records": 5,
+ "pairs_checked": 1830,
+ "pairs_with_shared_records_before": 484,
+ "preregistration": "research/PREREG_CROSS_FIELD_BRIDGE.md",
+ "primary_graph_minus_random": {
+  "anchor_bootstrap_95": [
+   0.076503,
+   0.180328
+  ],
+  "difference": 0.131148
+ },
+ "proposals": {
+  "graph": {
+   "accuracy profiles": [
+    "simulation",
+    "false negatives",
+    "structural variants"
+   ],
+   "algorithm design": [
+    "relation extraction",
+    "knowledge graphs",
+    "model evaluation"
+   ],
+   "analytical validation": [
+    "long reads",
+    "short reads",
+    "genome assembly"
+   ],
+   "assembly graphs": [
+    "ontology",
+    "data curation",
+    "hypothesis generation"
+   ],
+   "batch effects": [
+    "short reads",
+    "long reads",
+    "genome assembly"
+   ],
+   "calibration curves": [
+    "hypothesis generation",
+    "relation extraction",
+    "structural variants"
+   ],
+   "calibration traceability": [
+    "simulation",
+    "false negatives",
+    "stratification"
+   ],
+   "commutability": [
+    "false negatives",
+    "machine learning",
+    "sequencing platforms"
+   ],
+   "data curation": [
+    "long reads",
+    "knowledge graphs",
+    "entity normalization"
+   ],
+   "entity normalization": [
+    "data curation",
+    "false discovery rate",
+    "simulation"
+   ],
+   "false discovery rate": [
+    "knowledge graphs",
+    "read alignment",
+    "relation extraction"
+   ],
+   "false negatives": [
+    "relation extraction",
+    "commutability",
+    "lipidomics"
+   ],
+   "fit for purpose": [
+    "stratification",
+    "structural variants",
+    "sequencing platforms"
+   ],
+   "genome assembly": [
+    "batch effects",
+    "analytical validation",
+    "reference materials"
+   ],
+   "graph mapping": [
+    "relation extraction",
+    "model evaluation",
+    "knowledge graphs"
+   ],
+   "homopolymers": [
+    "false discovery rate",
+    "model evaluation",
+    "ontology"
+   ],
+   "hypothesis generation": [
+    "short reads",
+    "long reads",
+    "data curation"
+   ],
+   "interlaboratory comparisons": [
+    "machine learning",
+    "systematic review",
+    "stratification"
+   ],
+   "knowledge graphs": [
+    "false discovery rate",
+    "data curation",
+    "simulation"
+   ],
+   "link prediction": [
+    "metabolomics",
+    "data curation",
+    "quality assurance"
+   ],
+   "lipidomics": [
+    "model evaluation",
+    "false negatives",
+    "short reads"
+   ],
+   "liquid chromatography mass spectrometry": [
+    "genome assembly",
+    "relation extraction",
+    "knowledge graphs"
+   ],
+   "literature retrieval": [
+    "false discovery rate",
+    "metabolomics",
+    "false negatives"
+   ],
+   "literature-based discovery": [
+    "metabolomics",
+    "false discovery rate",
+    "stratification"
+   ],
+   "long reads": [
+    "data curation",
+    "analytical validation",
+    "hypothesis generation"
+   ],
+   "low mappability": [
+    "ontology",
+    "metabolomics",
+    "batch effects"
+   ],
+   "machine learning": [
+    "commutability",
+    "paired comparisons",
+    "method agreement"
+   ],
+   "matrix effects": [
+    "hypothesis generation",
+    "structural variants",
+    "sequencing platforms"
+   ],
+   "measurement bias": [
+    "model evaluation",
+    "literature retrieval",
+    "algorithm design"
+   ],
+   "measurement interference": [
+    "simulation",
+    "false negatives",
+    "machine learning"
+   ],
+   "measurement range": [
+    "model evaluation",
+    "false negatives",
+    "algorithm design"
+   ],
+   "measurement repeatability": [
+    "false negatives",
+    "algorithm design",
+    "model evaluation"
+   ],
+   "measurement uncertainty": [
+    "stratification",
+    "model evaluation",
+    "sequencing platforms"
+   ],
+   "metabolomics": [
+    "relation extraction",
+    "knowledge graphs",
+    "literature-based discovery"
+   ],
+   "method agreement": [
+    "machine learning",
+    "model evaluation",
+    "short reads"
+   ],
+   "method ranking": [
+    "machine learning",
+    "stratification",
+    "false negatives"
+   ],
+   "model evaluation": [
+    "false discovery rate",
+    "lipidomics",
+    "algorithm design"
+   ],
+   "ontology": [
+    "low mappability",
+    "assembly graphs",
+    "small variants"
+   ],
+   "paired comparisons": [
+    "machine learning",
+    "model evaluation",
+    "short reads"
+   ],
+   "phased haplotypes": [
+    "ontology",
+    "analytical validation",
+    "false discovery rate"
+   ],
+   "pooled quality control": [
+    "stratification",
+    "hypothesis generation",
+    "sequencing platforms"
+   ],
+   "population diversity": [
+    "ontology",
+    "false discovery rate",
+    "metabolomics"
+   ],
+   "quality assurance": [
+    "relation extraction",
+    "short reads",
+    "long reads"
+   ],
+   "read alignment": [
+    "false discovery rate",
+    "data curation",
+    "batch effects"
+   ],
+   "reference errors": [
+    "analytical validation",
+    "batch effects",
+    "ontology"
+   ],
+   "reference materials": [
+    "short reads",
+    "genome assembly",
+    "algorithm design"
+   ],
+   "relation extraction": [
+    "false discovery rate",
+    "simulation",
+    "stratification"
+   ],
+   "response linearity": [
+    "false negatives",
+    "stratification",
+    "systematic review"
+   ],
+   "segmental duplications": [
+    "analytical validation",
+    "data curation",
+    "metabolomics"
+   ],
+   "sequencing platforms": [
+    "fit for purpose",
+    "commutability",
+    "liquid chromatography mass spectrometry"
+   ],
+   "short reads": [
+    "hypothesis generation",
+    "batch effects",
+    "analytical validation"
+   ],
+   "simulation": [
+    "relation extraction",
+    "knowledge graphs",
+    "accuracy profiles"
+   ],
+   "small variants": [
+    "ontology",
+    "false discovery rate",
+    "analytical validation"
+   ],
+   "stratification": [
+    "relation extraction",
+    "pooled quality control",
+    "fit for purpose"
+   ],
+   "structural variants": [
+    "data curation",
+    "fit for purpose",
+    "matrix effects"
+   ],
+   "systematic review": [
+    "batch effects",
+    "commutability",
+    "pooled quality control"
+   ],
+   "tandem repeats": [
+    "metabolomics",
+    "batch effects",
+    "analytical validation"
+   ],
+   "temporal evaluation": [
+    "metabolomics",
+    "lipidomics",
+    "matrix effects"
+   ],
+   "total analytical error": [
+    "structural variants",
+    "sequencing platforms",
+    "false negatives"
+   ],
+   "truth sets": [
+    "relation extraction",
+    "analytical validation",
+    "false discovery rate"
+   ],
+   "variant representation": [
+    "false discovery rate",
+    "knowledge graphs",
+    "relation extraction"
+   ]
+  },
+  "popularity": {
+   "accuracy profiles": [
+    "simulation",
+    "machine learning",
+    "tandem repeats"
+   ],
+   "algorithm design": [
+    "systematic review",
+    "quality assurance",
+    "metabolomics"
+   ],
+   "analytical validation": [
+    "tandem repeats",
+    "genome assembly",
+    "homopolymers"
+   ],
+   "assembly graphs": [
+    "systematic review",
+    "quality assurance",
+    "ontology"
+   ],
+   "batch effects": [
+    "systematic review",
+    "tandem repeats",
+    "genome assembly"
+   ],
+   "calibration curves": [
+    "tandem repeats",
+    "genome assembly",
+    "structural variants"
+   ],
+   "calibration traceability": [
+    "simulation",
+    "systematic review",
+    "stratification"
+   ],
+   "commutability": [
+    "systematic review",
+    "machine learning",
+    "tandem repeats"
+   ],
+   "data curation": [
+    "homopolymers",
+    "structural variants",
+    "population diversity"
+   ],
+   "entity normalization": [
+    "simulation",
+    "stratification",
+    "quality assurance"
+   ],
+   "false discovery rate": [
+    "homopolymers",
+    "population diversity",
+    "model evaluation"
+   ],
+   "false negatives": [
+    "lipidomics",
+    "measurement range",
+    "paired comparisons"
+   ],
+   "fit for purpose": [
+    "stratification",
+    "tandem repeats",
+    "genome assembly"
+   ],
+   "genome assembly": [
+    "systematic review",
+    "liquid chromatography mass spectrometry",
+    "calibration curves"
+   ],
+   "graph mapping": [
+    "systematic review",
+    "quality assurance",
+    "ontology"
+   ],
+   "homopolymers": [
+    "systematic review",
+    "quality assurance",
+    "ontology"
+   ],
+   "hypothesis generation": [
+    "calibration curves",
+    "tandem repeats",
+    "matrix effects"
+   ],
+   "interlaboratory comparisons": [
+    "systematic review",
+    "stratification",
+    "machine learning"
+   ],
+   "knowledge graphs": [
+    "simulation",
+    "metabolomics",
+    "liquid chromatography mass spectrometry"
+   ],
+   "link prediction": [
+    "quality assurance",
+    "metabolomics",
+    "liquid chromatography mass spectrometry"
+   ],
+   "lipidomics": [
+    "tandem repeats",
+    "false negatives",
+    "homopolymers"
+   ],
+   "liquid chromatography mass spectrometry": [
+    "genome assembly",
+    "homopolymers",
+    "sequencing platforms"
+   ],
+   "literature retrieval": [
+    "metabolomics",
+    "liquid chromatography mass spectrometry",
+    "calibration curves"
+   ],
+   "literature-based discovery": [
+    "stratification",
+    "quality assurance",
+    "metabolomics"
+   ],
+   "long reads": [
+    "systematic review",
+    "quality assurance",
+    "liquid chromatography mass spectrometry"
+   ],
+   "low mappability": [
+    "systematic review",
+    "quality assurance",
+    "ontology"
+   ],
+   "machine learning": [
+    "paired comparisons",
+    "commutability",
+    "method agreement"
+   ],
+   "matrix effects": [
+    "tandem repeats",
+    "genome assembly",
+    "homopolymers"
+   ],
+   "measurement bias": [
+    "tandem repeats",
+    "genome assembly",
+    "homopolymers"
+   ],
+   "measurement interference": [
+    "simulation",
+    "systematic review",
+    "stratification"
+   ],
+   "measurement range": [
+    "tandem repeats",
+    "false negatives",
+    "genome assembly"
+   ],
+   "measurement repeatability": [
+    "tandem repeats",
+    "false negatives",
+    "genome assembly"
+   ],
+   "measurement uncertainty": [
+    "stratification",
+    "tandem repeats",
+    "genome assembly"
+   ],
+   "metabolomics": [
+    "tandem repeats",
+    "population diversity",
+    "segmental duplications"
+   ],
+   "method agreement": [
+    "machine learning",
+    "tandem repeats",
+    "genome assembly"
+   ],
+   "method ranking": [
+    "stratification",
+    "machine learning",
+    "tandem repeats"
+   ],
+   "model evaluation": [
+    "tandem repeats",
+    "false discovery rate",
+    "reference materials"
+   ],
+   "ontology": [
+    "homopolymers",
+    "population diversity",
+    "temporal evaluation"
+   ],
+   "paired comparisons": [
+    "machine learning",
+    "false negatives",
+    "genome assembly"
+   ],
+   "phased haplotypes": [
+    "systematic review",
+    "quality assurance",
+    "ontology"
+   ],
+   "pooled quality control": [
+    "systematic review",
+    "stratification",
+    "tandem repeats"
+   ],
+   "population diversity": [
+    "ontology",
+    "metabolomics",
+    "calibration curves"
+   ],
+   "quality assurance": [
+    "homopolymers",
+    "short reads",
+    "segmental duplications"
+   ],
+   "read alignment": [
+    "systematic review",
+    "metabolomics",
+    "liquid chromatography mass spectrometry"
+   ],
+   "reference errors": [
+    "systematic review",
+    "quality assurance",
+    "ontology"
+   ],
+   "reference materials": [
+    "genome assembly",
+    "homopolymers",
+    "population diversity"
+   ],
+   "relation extraction": [
+    "simulation",
+    "stratification",
+    "quality assurance"
+   ],
+   "response linearity": [
+    "systematic review",
+    "stratification",
+    "tandem repeats"
+   ],
+   "segmental duplications": [
+    "quality assurance",
+    "metabolomics",
+    "liquid chromatography mass spectrometry"
+   ],
+   "sequencing platforms": [
+    "liquid chromatography mass spectrometry",
+    "calibration curves",
+    "matrix effects"
+   ],
+   "short reads": [
+    "systematic review",
+    "quality assurance",
+    "liquid chromatography mass spectrometry"
+   ],
+   "simulation": [
+    "relation extraction",
+    "accuracy profiles",
+    "knowledge graphs"
+   ],
+   "small variants": [
+    "systematic review",
+    "quality assurance",
+    "ontology"
+   ],
+   "stratification": [
+    "fit for purpose",
+    "measurement uncertainty",
+    "relation extraction"
+   ],
+   "structural variants": [
+    "systematic review",
+    "calibration curves",
+    "matrix effects"
+   ],
+   "systematic review": [
+    "genome assembly",
+    "homopolymers",
+    "structural variants"
+   ],
+   "tandem repeats": [
+    "metabolomics",
+    "calibration curves",
+    "matrix effects"
+   ],
+   "temporal evaluation": [
+    "stratification",
+    "machine learning",
+    "quality assurance"
+   ],
+   "total analytical error": [
+    "systematic review",
+    "stratification",
+    "machine learning"
+   ],
+   "truth sets": [
+    "systematic review",
+    "quality assurance",
+    "ontology"
+   ],
+   "variant representation": [
+    "systematic review",
+    "quality assurance",
+    "metabolomics"
+   ]
+  },
+  "random": {
+   "accuracy profiles": [
+    "structural variants",
+    "machine learning",
+    "assembly graphs"
+   ],
+   "algorithm design": [
+    "quality assurance",
+    "metabolomics",
+    "batch effects"
+   ],
+   "analytical validation": [
+    "reference errors",
+    "genome assembly",
+    "tandem repeats"
+   ],
+   "assembly graphs": [
+    "literature retrieval",
+    "link prediction",
+    "literature-based discovery"
+   ],
+   "batch effects": [
+    "graph mapping",
+    "systematic review",
+    "phased haplotypes"
+   ],
+   "calibration curves": [
+    "literature retrieval",
+    "literature-based discovery",
+    "truth sets"
+   ],
+   "calibration traceability": [
+    "simulation",
+    "long reads",
+    "small variants"
+   ],
+   "commutability": [
+    "short reads",
+    "segmental duplications",
+    "small variants"
+   ],
+   "data curation": [
+    "entity normalization",
+    "variant representation",
+    "small variants"
+   ],
+   "entity normalization": [
+    "sequencing platforms",
+    "metabolomics",
+    "reference errors"
+   ],
+   "false discovery rate": [
+    "small variants",
+    "knowledge graphs",
+    "graph mapping"
+   ],
+   "false negatives": [
+    "literature retrieval",
+    "total analytical error",
+    "measurement repeatability"
+   ],
+   "fit for purpose": [
+    "structural variants",
+    "link prediction",
+    "low mappability"
+   ],
+   "genome assembly": [
+    "fit for purpose",
+    "analytical validation",
+    "measurement repeatability"
+   ],
+   "graph mapping": [
+    "calibration curves",
+    "fit for purpose",
+    "pooled quality control"
+   ],
+   "homopolymers": [
+    "link prediction",
+    "model evaluation",
+    "knowledge graphs"
+   ],
+   "hypothesis generation": [
+    "data curation",
+    "population diversity",
+    "homopolymers"
+   ],
+   "interlaboratory comparisons": [
+    "segmental duplications",
+    "systematic review",
+    "tandem repeats"
+   ],
+   "knowledge graphs": [
+    "liquid chromatography mass spectrometry",
+    "commutability",
+    "batch effects"
+   ],
+   "link prediction": [
+    "commutability",
+    "truth sets",
+    "measurement repeatability"
+   ],
+   "lipidomics": [
+    "long reads",
+    "entity normalization",
+    "assembly graphs"
+   ],
+   "liquid chromatography mass spectrometry": [
+    "genome assembly",
+    "assembly graphs",
+    "truth sets"
+   ],
+   "literature retrieval": [
+    "genome assembly",
+    "tandem repeats",
+    "short reads"
+   ],
+   "literature-based discovery": [
+    "stratification",
+    "short reads",
+    "accuracy profiles"
+   ],
+   "long reads": [
+    "measurement range",
+    "interlaboratory comparisons",
+    "paired comparisons"
+   ],
+   "low mappability": [
+    "pooled quality control",
+    "entity normalization",
+    "metabolomics"
+   ],
+   "machine learning": [
+    "commutability",
+    "calibration traceability",
+    "method ranking"
+   ],
+   "matrix effects": [
+    "segmental duplications",
+    "relation extraction",
+    "tandem repeats"
+   ],
+   "measurement bias": [
+    "literature retrieval",
+    "short reads",
+    "low mappability"
+   ],
+   "measurement interference": [
+    "knowledge graphs",
+    "short reads",
+    "literature retrieval"
+   ],
+   "measurement range": [
+    "graph mapping",
+    "model evaluation",
+    "read alignment"
+   ],
+   "measurement repeatability": [
+    "small variants",
+    "tandem repeats",
+    "truth sets"
+   ],
+   "measurement uncertainty": [
+    "tandem repeats",
+    "low mappability",
+    "stratification"
+   ],
+   "metabolomics": [
+    "knowledge graphs",
+    "phased haplotypes",
+    "small variants"
+   ],
+   "method agreement": [
+    "homopolymers",
+    "temporal evaluation",
+    "long reads"
+   ],
+   "method ranking": [
+    "assembly graphs",
+    "entity normalization",
+    "variant representation"
+   ],
+   "model evaluation": [
+    "reference materials",
+    "batch effects",
+    "truth sets"
+   ],
+   "ontology": [
+    "low mappability",
+    "graph mapping",
+    "reference errors"
+   ],
+   "paired comparisons": [
+    "literature retrieval",
+    "reference errors",
+    "false negatives"
+   ],
+   "phased haplotypes": [
+    "systematic review",
+    "knowledge graphs",
+    "link prediction"
+   ],
+   "pooled quality control": [
+    "relation extraction",
+    "short reads",
+    "systematic review"
+   ],
+   "population diversity": [
+    "interlaboratory comparisons",
+    "method agreement",
+    "false discovery rate"
+   ],
+   "quality assurance": [
+    "temporal evaluation",
+    "graph mapping",
+    "variant representation"
+   ],
+   "read alignment": [
+    "measurement interference",
+    "model evaluation",
+    "total analytical error"
+   ],
+   "reference errors": [
+    "temporal evaluation",
+    "literature retrieval",
+    "interlaboratory comparisons"
+   ],
+   "reference materials": [
+    "graph mapping",
+    "algorithm design",
+    "knowledge graphs"
+   ],
+   "relation extraction": [
+    "false negatives",
+    "paired comparisons",
+    "phased haplotypes"
+   ],
+   "response linearity": [
+    "homopolymers",
+    "truth sets",
+    "false negatives"
+   ],
+   "segmental duplications": [
+    "relation extraction",
+    "entity normalization",
+    "calibration curves"
+   ],
+   "sequencing platforms": [
+    "calibration curves",
+    "link prediction",
+    "relation extraction"
+   ],
+   "short reads": [
+    "batch effects",
+    "measurement bias",
+    "hypothesis generation"
+   ],
+   "simulation": [
+    "accuracy profiles",
+    "relation extraction",
+    "measurement interference"
+   ],
+   "small variants": [
+    "relation extraction",
+    "link prediction",
+    "interlaboratory comparisons"
+   ],
+   "stratification": [
+    "fit for purpose",
+    "pooled quality control",
+    "entity normalization"
+   ],
+   "structural variants": [
+    "accuracy profiles",
+    "relation extraction",
+    "systematic review"
+   ],
+   "systematic review": [
+    "genome assembly",
+    "response linearity",
+    "total analytical error"
+   ],
+   "tandem repeats": [
+    "matrix effects",
+    "accuracy profiles",
+    "temporal evaluation"
+   ],
+   "temporal evaluation": [
+    "accuracy profiles",
+    "measurement uncertainty",
+    "variant representation"
+   ],
+   "total analytical error": [
+    "hypothesis generation",
+    "genome assembly",
+    "stratification"
+   ],
+   "truth sets": [
+    "response linearity",
+    "link prediction",
+    "liquid chromatography mass spectrometry"
+   ],
+   "variant representation": [
+    "calibration traceability",
+    "hypothesis generation",
+    "entity normalization"
+   ]
+  }
+ },
+ "proposed_pairs": [
+  {
+   "expected_together_if_independent": 0.0001062287,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "accuracy profiles",
+    "assembly graphs"
+   ],
+   "path_score": 0,
+   "records_before": [
+    110,
+    31
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0217597477,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "accuracy profiles",
+    "false negatives"
+   ],
+   "path_score": 5.12869e-05,
+   "records_before": [
+    110,
+    6350
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0003426732,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "accuracy profiles",
+    "literature-based discovery"
+   ],
+   "path_score": 2.17e-07,
+   "records_before": [
+    110,
+    100
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1298525795,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "accuracy profiles",
+    "machine learning"
+   ],
+   "path_score": 3.29803e-05,
+   "records_before": [
+    110,
+    37894
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.7170470817,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "accuracy profiles",
+    "simulation"
+   ],
+   "path_score": 0.0001137843,
+   "records_before": [
+    110,
+    209251
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.0070350806,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "accuracy profiles",
+    "structural variants"
+   ],
+   "path_score": 3.45961e-05,
+   "records_before": [
+    110,
+    2053
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.029439054,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "accuracy profiles",
+    "tandem repeats"
+   ],
+   "path_score": 2.2177e-06,
+   "records_before": [
+    110,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0003358197,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "accuracy profiles",
+    "temporal evaluation"
+   ],
+   "path_score": 1.175e-06,
+   "records_before": [
+    110,
+    98
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0031937142,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "algorithm design",
+    "batch effects"
+   ],
+   "path_score": 3.76672e-05,
+   "records_before": [
+    220,
+    466
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0005345702,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "algorithm design",
+    "knowledge graphs"
+   ],
+   "path_score": 9.10376e-05,
+   "records_before": [
+    220,
+    78
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0044753119,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "algorithm design",
+    "measurement bias"
+   ],
+   "path_score": 1.98703e-05,
+   "records_before": [
+    220,
+    653
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0080665269,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "algorithm design",
+    "measurement range"
+   ],
+   "path_score": 2.88183e-05,
+   "records_before": [
+    220,
+    1177
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.0020217718,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "algorithm design",
+    "measurement repeatability"
+   ],
+   "path_score": 2.56574e-05,
+   "records_before": [
+    220,
+    295
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.163886881,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "algorithm design",
+    "metabolomics"
+   ],
+   "path_score": 7.78472e-05,
+   "records_before": [
+    220,
+    23913
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0081007943,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "algorithm design",
+    "model evaluation"
+   ],
+   "path_score": 9.06296e-05,
+   "records_before": [
+    220,
+    1182
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1831862352,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "algorithm design",
+    "quality assurance"
+   ],
+   "path_score": 5.41892e-05,
+   "records_before": [
+    220,
+    26729
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0382903025,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "algorithm design",
+    "reference materials"
+   ],
+   "path_score": 4.86959e-05,
+   "records_before": [
+    220,
+    5587
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0019121164,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "algorithm design",
+    "relation extraction"
+   ],
+   "path_score": 0.0001529937,
+   "records_before": [
+    220,
+    279
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 1.2047704096,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "algorithm design",
+    "systematic review"
+   ],
+   "path_score": 4.75671e-05,
+   "records_before": [
+    220,
+    175790
+   ],
+   "studied_later": true,
+   "together_after": 2
+  },
+  {
+   "expected_together_if_independent": 0.0704283128,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "analytical validation",
+    "genome assembly"
+   ],
+   "path_score": 0.0002292666,
+   "records_before": [
+    643,
+    3516
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0431864171,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "analytical validation",
+    "homopolymers"
+   ],
+   "path_score": 8.9684e-06,
+   "records_before": [
+    643,
+    2156
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0137811943,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "analytical validation",
+    "long reads"
+   ],
+   "path_score": 0.0002875529,
+   "records_before": [
+    643,
+    688
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0010416019,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "analytical validation",
+    "phased haplotypes"
+   ],
+   "path_score": 4.11252e-05,
+   "records_before": [
+    643,
+    52
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0007611706,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "analytical validation",
+    "reference errors"
+   ],
+   "path_score": 3.13248e-05,
+   "records_before": [
+    643,
+    38
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0167858152,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "analytical validation",
+    "segmental duplications"
+   ],
+   "path_score": 8.12318e-05,
+   "records_before": [
+    643,
+    838
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0228551493,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "analytical validation",
+    "short reads"
+   ],
+   "path_score": 0.0002798841,
+   "records_before": [
+    643,
+    1141
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.0010015403,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "analytical validation",
+    "small variants"
+   ],
+   "path_score": 0.0001228297,
+   "records_before": [
+    643,
+    50
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1720846517,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "analytical validation",
+    "tandem repeats"
+   ],
+   "path_score": 2.76171e-05,
+   "records_before": [
+    643,
+    8591
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.0002203389,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "analytical validation",
+    "truth sets"
+   ],
+   "path_score": 3.01842e-05,
+   "records_before": [
+    643,
+    11
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0003080632,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "assembly graphs",
+    "data curation"
+   ],
+   "path_score": 7.08824e-05,
+   "records_before": [
+    31,
+    319
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0009850297,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "assembly graphs",
+    "hypothesis generation"
+   ],
+   "path_score": 6.67427e-05,
+   "records_before": [
+    31,
+    1020
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0002076288,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "assembly graphs",
+    "link prediction"
+   ],
+   "path_score": 7.4346e-06,
+   "records_before": [
+    31,
+    215
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0038435471,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "assembly graphs",
+    "lipidomics"
+   ],
+   "path_score": 1.1386e-05,
+   "records_before": [
+    31,
+    3980
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0158319376,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "assembly graphs",
+    "liquid chromatography mass spectrometry"
+   ],
+   "path_score": 1.4807e-06,
+   "records_before": [
+    31,
+    16394
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0004113947,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "assembly graphs",
+    "literature retrieval"
+   ],
+   "path_score": 6.889e-07,
+   "records_before": [
+    31,
+    426
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 9.65715e-05,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "assembly graphs",
+    "literature-based discovery"
+   ],
+   "path_score": 2.8438e-06,
+   "records_before": [
+    31,
+    100
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 1.25543e-05,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "assembly graphs",
+    "method ranking"
+   ],
+   "path_score": 0,
+   "records_before": [
+    31,
+    13
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0244799187,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "assembly graphs",
+    "ontology"
+   ],
+   "path_score": 0.000185971,
+   "records_before": [
+    31,
+    25349
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0258126059,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "assembly graphs",
+    "quality assurance"
+   ],
+   "path_score": 1.15435e-05,
+   "records_before": [
+    31,
+    26729
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1697631032,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "assembly graphs",
+    "systematic review"
+   ],
+   "path_score": 4.2279e-06,
+   "records_before": [
+    31,
+    175790
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0510413589,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "batch effects",
+    "genome assembly"
+   ],
+   "path_score": 0.0002476692,
+   "records_before": [
+    466,
+    3516
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 8.71013e-05,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "batch effects",
+    "graph mapping"
+   ],
+   "path_score": 1.3958e-05,
+   "records_before": [
+    466,
+    6
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0011323168,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "batch effects",
+    "knowledge graphs"
+   ],
+   "path_score": 0.0001033847,
+   "records_before": [
+    466,
+    78
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0099876152,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "batch effects",
+    "long reads"
+   ],
+   "path_score": 0.000250962,
+   "records_before": [
+    466,
+    688
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0001161351,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "batch effects",
+    "low mappability"
+   ],
+   "path_score": 2.82137e-05,
+   "records_before": [
+    466,
+    8
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0171589551,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "batch effects",
+    "model evaluation"
+   ],
+   "path_score": 7.77652e-05,
+   "records_before": [
+    466,
+    1182
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.0007548779,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "batch effects",
+    "phased haplotypes"
+   ],
+   "path_score": 1.0625e-05,
+   "records_before": [
+    466,
+    52
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0031501635,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "batch effects",
+    "read alignment"
+   ],
+   "path_score": 0.0001078888,
+   "records_before": [
+    466,
+    217
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0005516415,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "batch effects",
+    "reference errors"
+   ],
+   "path_score": 2.83192e-05,
+   "records_before": [
+    466,
+    38
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0165637629,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "batch effects",
+    "short reads"
+   ],
+   "path_score": 0.0003352963,
+   "records_before": [
+    466,
+    1141
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 2.5519227767,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "batch effects",
+    "systematic review"
+   ],
+   "path_score": 7.07497e-05,
+   "records_before": [
+    466,
+    175790
+   ],
+   "studied_later": true,
+   "together_after": 4
+  },
+  {
+   "expected_together_if_independent": 0.1247145377,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "batch effects",
+    "tandem repeats"
+   ],
+   "path_score": 3.30696e-05,
+   "records_before": [
+    466,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 1.0762497696,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "calibration curves",
+    "genome assembly"
+   ],
+   "path_score": 6.61e-06,
+   "records_before": [
+    9826,
+    3516
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0018366037,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "calibration curves",
+    "graph mapping"
+   ],
+   "path_score": 4.4286e-06,
+   "records_before": [
+    9826,
+    6
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.3122226294,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "calibration curves",
+    "hypothesis generation"
+   ],
+   "path_score": 4.00341e-05,
+   "records_before": [
+    9826,
+    1020
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1303988629,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "calibration curves",
+    "literature retrieval"
+   ],
+   "path_score": 3.57e-06,
+   "records_before": [
+    9826,
+    426
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0306100617,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "calibration curves",
+    "literature-based discovery"
+   ],
+   "path_score": 5.1129e-06,
+   "records_before": [
+    9826,
+    100
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.3694634448,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "calibration curves",
+    "population diversity"
+   ],
+   "path_score": 8.4557e-06,
+   "records_before": [
+    9826,
+    1207
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0854020722,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "calibration curves",
+    "relation extraction"
+   ],
+   "path_score": 3.10084e-05,
+   "records_before": [
+    9826,
+    279
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2565123171,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "calibration curves",
+    "segmental duplications"
+   ],
+   "path_score": 2.2269e-06,
+   "records_before": [
+    9826,
+    838
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.3731366522,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "calibration curves",
+    "sequencing platforms"
+   ],
+   "path_score": 2.60611e-05,
+   "records_before": [
+    9826,
+    1219
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.6284245669,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "calibration curves",
+    "structural variants"
+   ],
+   "path_score": 2.9972e-05,
+   "records_before": [
+    9826,
+    2053
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 2.6297104013,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "calibration curves",
+    "tandem repeats"
+   ],
+   "path_score": 1.56967e-05,
+   "records_before": [
+    9826,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0033671068,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "calibration curves",
+    "truth sets"
+   ],
+   "path_score": 2.5584e-06,
+   "records_before": [
+    9826,
+    11
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0043519495,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "calibration traceability",
+    "false negatives"
+   ],
+   "path_score": 6.51602e-05,
+   "records_before": [
+    22,
+    6350
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0004715183,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "calibration traceability",
+    "long reads"
+   ],
+   "path_score": 4.3645e-06,
+   "records_before": [
+    22,
+    688
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0259705159,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "calibration traceability",
+    "machine learning"
+   ],
+   "path_score": 1.66159e-05,
+   "records_before": [
+    22,
+    37894
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1434094163,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "calibration traceability",
+    "simulation"
+   ],
+   "path_score": 9.78229e-05,
+   "records_before": [
+    22,
+    209251
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 3.42673e-05,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "calibration traceability",
+    "small variants"
+   ],
+   "path_score": 0,
+   "records_before": [
+    22,
+    50
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0469722705,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "calibration traceability",
+    "stratification"
+   ],
+   "path_score": 2.89693e-05,
+   "records_before": [
+    22,
+    68538
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.120477041,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "calibration traceability",
+    "systematic review"
+   ],
+   "path_score": 2.87765e-05,
+   "records_before": [
+    22,
+    175790
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 8.9095e-06,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "calibration traceability",
+    "variant representation"
+   ],
+   "path_score": 0,
+   "records_before": [
+    22,
+    13
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0569709758,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "commutability",
+    "false negatives"
+   ],
+   "path_score": 0.0001252235,
+   "records_before": [
+    288,
+    6350
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.000699801,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "commutability",
+    "knowledge graphs"
+   ],
+   "path_score": 5.6863e-06,
+   "records_before": [
+    288,
+    78
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0019289386,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "commutability",
+    "link prediction"
+   ],
+   "path_score": 3.114e-07,
+   "records_before": [
+    288,
+    215
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.3399776627,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "commutability",
+    "machine learning"
+   ],
+   "path_score": 7.17992e-05,
+   "records_before": [
+    288,
+    37894
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0075183744,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "commutability",
+    "segmental duplications"
+   ],
+   "path_score": 2.862e-07,
+   "records_before": [
+    288,
+    838
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.010936633,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "commutability",
+    "sequencing platforms"
+   ],
+   "path_score": 6.88074e-05,
+   "records_before": [
+    288,
+    1219
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.010236832,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "commutability",
+    "short reads"
+   ],
+   "path_score": 2.918e-07,
+   "records_before": [
+    288,
+    1141
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0004485904,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "commutability",
+    "small variants"
+   ],
+   "path_score": 0,
+   "records_before": [
+    288,
+    50
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 1.5771539907,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "commutability",
+    "systematic review"
+   ],
+   "path_score": 6.53518e-05,
+   "records_before": [
+    288,
+    175790
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0770767958,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "commutability",
+    "tandem repeats"
+   ],
+   "path_score": 2.44284e-05,
+   "records_before": [
+    288,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0002583756,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "data curation",
+    "entity normalization"
+   ],
+   "path_score": 0.000258157,
+   "records_before": [
+    319,
+    26
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0214252987,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "data curation",
+    "homopolymers"
+   ],
+   "path_score": 1.22065e-05,
+   "records_before": [
+    319,
+    2156
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.010136273,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "data curation",
+    "hypothesis generation"
+   ],
+   "path_score": 0.0001260804,
+   "records_before": [
+    319,
+    1020
+   ],
+   "studied_later": true,
+   "together_after": 3
+  },
+  {
+   "expected_together_if_independent": 0.0007751268,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "data curation",
+    "knowledge graphs"
+   ],
+   "path_score": 0.0003212105,
+   "records_before": [
+    319,
+    78
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.0021365674,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "data curation",
+    "link prediction"
+   ],
+   "path_score": 8.07816e-05,
+   "records_before": [
+    319,
+    215
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0068370155,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "data curation",
+    "long reads"
+   ],
+   "path_score": 0.0007155625,
+   "records_before": [
+    319,
+    688
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0119945898,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "data curation",
+    "population diversity"
+   ],
+   "path_score": 2.20377e-05,
+   "records_before": [
+    319,
+    1207
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0021564424,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "data curation",
+    "read alignment"
+   ],
+   "path_score": 0.000193108,
+   "records_before": [
+    319,
+    217
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0083276439,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "data curation",
+    "segmental duplications"
+   ],
+   "path_score": 6.14937e-05,
+   "records_before": [
+    319,
+    838
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0004968761,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "data curation",
+    "small variants"
+   ],
+   "path_score": 4.7095e-05,
+   "records_before": [
+    319,
+    50
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0204017339,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "data curation",
+    "structural variants"
+   ],
+   "path_score": 0.0001339536,
+   "records_before": [
+    319,
+    2053
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0001291878,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "data curation",
+    "variant representation"
+   ],
+   "path_score": 1.10267e-05,
+   "records_before": [
+    319,
+    13
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0056421453,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "entity normalization",
+    "false discovery rate"
+   ],
+   "path_score": 0.0001966371,
+   "records_before": [
+    26,
+    6966
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0032236202,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "entity normalization",
+    "lipidomics"
+   ],
+   "path_score": 2.95059e-05,
+   "records_before": [
+    26,
+    3980
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 6.4796e-06,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "entity normalization",
+    "low mappability"
+   ],
+   "path_score": 0,
+   "records_before": [
+    26,
+    8
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0193684496,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "entity normalization",
+    "metabolomics"
+   ],
+   "path_score": 9.83362e-05,
+   "records_before": [
+    26,
+    23913
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 1.05294e-05,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "entity normalization",
+    "method ranking"
+   ],
+   "path_score": 0,
+   "records_before": [
+    26,
+    13
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0216492823,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "entity normalization",
+    "quality assurance"
+   ],
+   "path_score": 4.02194e-05,
+   "records_before": [
+    26,
+    26729
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 3.07783e-05,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "entity normalization",
+    "reference errors"
+   ],
+   "path_score": 0,
+   "records_before": [
+    26,
+    38
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0006787421,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "entity normalization",
+    "segmental duplications"
+   ],
+   "path_score": 6.4142e-06,
+   "records_before": [
+    26,
+    838
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0009873349,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "entity normalization",
+    "sequencing platforms"
+   ],
+   "path_score": 1.65777e-05,
+   "records_before": [
+    26,
+    1219
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1694838557,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "entity normalization",
+    "simulation"
+   ],
+   "path_score": 0.0001107223,
+   "records_before": [
+    26,
+    209251
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0555126833,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "entity normalization",
+    "stratification"
+   ],
+   "path_score": 0.0001063206,
+   "records_before": [
+    26,
+    68538
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 1.05294e-05,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "entity normalization",
+    "variant representation"
+   ],
+   "path_score": 8.583e-06,
+   "records_before": [
+    26,
+    13
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0013020335,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "false discovery rate",
+    "graph mapping"
+   ],
+   "path_score": 2.50023e-05,
+   "records_before": [
+    6966,
+    6
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.4678640457,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "false discovery rate",
+    "homopolymers"
+   ],
+   "path_score": 4.78962e-05,
+   "records_before": [
+    6966,
+    2156
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0169264358,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "false discovery rate",
+    "knowledge graphs"
+   ],
+   "path_score": 0.0005156859,
+   "records_before": [
+    6966,
+    78
+   ],
+   "studied_later": true,
+   "together_after": 2
+  },
+  {
+   "expected_together_if_independent": 0.0924443801,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "false discovery rate",
+    "literature retrieval"
+   ],
+   "path_score": 9.69556e-05,
+   "records_before": [
+    6966,
+    426
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0217005587,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "false discovery rate",
+    "literature-based discovery"
+   ],
+   "path_score": 0.0001313849,
+   "records_before": [
+    6966,
+    100
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2565006039,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "false discovery rate",
+    "model evaluation"
+   ],
+   "path_score": 0.0001665413,
+   "records_before": [
+    6966,
+    1182
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.0112842905,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "false discovery rate",
+    "phased haplotypes"
+   ],
+   "path_score": 3.48437e-05,
+   "records_before": [
+    6966,
+    52
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.2619257436,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "false discovery rate",
+    "population diversity"
+   ],
+   "path_score": 4.47994e-05,
+   "records_before": [
+    6966,
+    1207
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.0470902124,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "false discovery rate",
+    "read alignment"
+   ],
+   "path_score": 0.0004073695,
+   "records_before": [
+    6966,
+    217
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0605445588,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "false discovery rate",
+    "relation extraction"
+   ],
+   "path_score": 0.0003759148,
+   "records_before": [
+    6966,
+    279
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0108502794,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "false discovery rate",
+    "small variants"
+   ],
+   "path_score": 0.0001249656,
+   "records_before": [
+    6966,
+    50
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0023870615,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "false discovery rate",
+    "truth sets"
+   ],
+   "path_score": 2.85014e-05,
+   "records_before": [
+    6966,
+    11
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0028210726,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "false discovery rate",
+    "variant representation"
+   ],
+   "path_score": 5.68939e-05,
+   "records_before": [
+    6966,
+    13
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.7873072354,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "false negatives",
+    "lipidomics"
+   ],
+   "path_score": 0.0001210099,
+   "records_before": [
+    6350,
+    3980
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0842695684,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "false negatives",
+    "literature retrieval"
+   ],
+   "path_score": 3.125e-05,
+   "records_before": [
+    6350,
+    426
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0031650542,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "false negatives",
+    "measurement interference"
+   ],
+   "path_score": 5.8687e-06,
+   "records_before": [
+    6350,
+    16
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2328293005,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "false negatives",
+    "measurement range"
+   ],
+   "path_score": 4.11644e-05,
+   "records_before": [
+    6350,
+    1177
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.058355687,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "false negatives",
+    "measurement repeatability"
+   ],
+   "path_score": 2.59497e-05,
+   "records_before": [
+    6350,
+    295
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0025716065,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "false negatives",
+    "method ranking"
+   ],
+   "path_score": 1.43518e-05,
+   "records_before": [
+    6350,
+    13
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.230257694,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "false negatives",
+    "paired comparisons"
+   ],
+   "path_score": 8.6203e-06,
+   "records_before": [
+    6350,
+    1164
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0551906328,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "false negatives",
+    "relation extraction"
+   ],
+   "path_score": 0.0001284678,
+   "records_before": [
+    6350,
+    279
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0332330692,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "false negatives",
+    "response linearity"
+   ],
+   "path_score": 3.51826e-05,
+   "records_before": [
+    6350,
+    168
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0079126355,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "false negatives",
+    "total analytical error"
+   ],
+   "path_score": 4.67637e-05,
+   "records_before": [
+    6350,
+    40
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.188721591,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "fit for purpose",
+    "genome assembly"
+   ],
+   "path_score": 1.13585e-05,
+   "records_before": [
+    1723,
+    3516
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0003220505,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "fit for purpose",
+    "graph mapping"
+   ],
+   "path_score": 4.3774e-06,
+   "records_before": [
+    1723,
+    6
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0115401428,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "fit for purpose",
+    "link prediction"
+   ],
+   "path_score": 8.4578e-06,
+   "records_before": [
+    1723,
+    215
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0004294007,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "fit for purpose",
+    "low mappability"
+   ],
+   "path_score": 1.2227e-06,
+   "records_before": [
+    1723,
+    8
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0654299259,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "fit for purpose",
+    "sequencing platforms"
+   ],
+   "path_score": 7.22465e-05,
+   "records_before": [
+    1723,
+    1219
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 3.6787828223,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "fit for purpose",
+    "stratification"
+   ],
+   "path_score": 0.0001185162,
+   "records_before": [
+    1723,
+    68538
+   ],
+   "studied_later": true,
+   "together_after": 5
+  },
+  {
+   "expected_together_if_independent": 0.1101949449,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "fit for purpose",
+    "structural variants"
+   ],
+   "path_score": 7.41793e-05,
+   "records_before": [
+    1723,
+    2053
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.461122636,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "fit for purpose",
+    "tandem repeats"
+   ],
+   "path_score": 1.21724e-05,
+   "records_before": [
+    1723,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 1.7956481501,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "genome assembly",
+    "liquid chromatography mass spectrometry"
+   ],
+   "path_score": 0.0001026398,
+   "records_before": [
+    3516,
+    16394
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.0466601264,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "genome assembly",
+    "literature retrieval"
+   ],
+   "path_score": 1.36778e-05,
+   "records_before": [
+    3516,
+    426
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.5051561101,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "genome assembly",
+    "matrix effects"
+   ],
+   "path_score": 7.4802e-06,
+   "records_before": [
+    3516,
+    4612
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.071523621,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "genome assembly",
+    "measurement bias"
+   ],
+   "path_score": 1.7763e-06,
+   "records_before": [
+    3516,
+    653
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.128917767,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "genome assembly",
+    "measurement range"
+   ],
+   "path_score": 1.9185e-06,
+   "records_before": [
+    3516,
+    1177
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0323115899,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "genome assembly",
+    "measurement repeatability"
+   ],
+   "path_score": 7.939e-07,
+   "records_before": [
+    3516,
+    295
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1816020881,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "genome assembly",
+    "measurement uncertainty"
+   ],
+   "path_score": 5.217e-06,
+   "records_before": [
+    3516,
+    1658
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0273827033,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "genome assembly",
+    "method agreement"
+   ],
+   "path_score": 1.3188e-06,
+   "records_before": [
+    3516,
+    250
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1274938665,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "genome assembly",
+    "paired comparisons"
+   ],
+   "path_score": 8.7154e-06,
+   "records_before": [
+    3516,
+    1164
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.6119486529,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "genome assembly",
+    "reference materials"
+   ],
+   "path_score": 0.0001164768,
+   "records_before": [
+    3516,
+    5587
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 19.2544216368,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "genome assembly",
+    "systematic review"
+   ],
+   "path_score": 2.95411e-05,
+   "records_before": [
+    3516,
+    175790
+   ],
+   "studied_later": true,
+   "together_after": 2
+  },
+  {
+   "expected_together_if_independent": 0.0043812325,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "genome assembly",
+    "total analytical error"
+   ],
+   "path_score": 5.585e-07,
+   "records_before": [
+    3516,
+    40
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 1.45792e-05,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "graph mapping",
+    "knowledge graphs"
+   ],
+   "path_score": 3.04963e-05,
+   "records_before": [
+    6,
+    78
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0002199962,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "graph mapping",
+    "measurement range"
+   ],
+   "path_score": 6.9107e-06,
+   "records_before": [
+    6,
+    1177
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0002209308,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "graph mapping",
+    "model evaluation"
+   ],
+   "path_score": 3.73285e-05,
+   "records_before": [
+    6,
+    1182
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0047380488,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "graph mapping",
+    "ontology"
+   ],
+   "path_score": 2.79908e-05,
+   "records_before": [
+    6,
+    25349
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 3.7383e-06,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "graph mapping",
+    "pooled quality control"
+   ],
+   "path_score": 5.6905e-06,
+   "records_before": [
+    6,
+    20
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0049959882,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "graph mapping",
+    "quality assurance"
+   ],
+   "path_score": 1.78263e-05,
+   "records_before": [
+    6,
+    26729
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.001044281,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "graph mapping",
+    "reference materials"
+   ],
+   "path_score": 2.1948e-06,
+   "records_before": [
+    6,
+    5587
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 5.21486e-05,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "graph mapping",
+    "relation extraction"
+   ],
+   "path_score": 4.90191e-05,
+   "records_before": [
+    6,
+    279
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0328573748,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "graph mapping",
+    "systematic review"
+   ],
+   "path_score": 1.84514e-05,
+   "records_before": [
+    6,
+    175790
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0685072246,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "homopolymers",
+    "hypothesis generation"
+   ],
+   "path_score": 1.08096e-05,
+   "records_before": [
+    2156,
+    1020
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0052387878,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "homopolymers",
+    "knowledge graphs"
+   ],
+   "path_score": 4.8264e-06,
+   "records_before": [
+    2156,
+    78
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0144402483,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "homopolymers",
+    "link prediction"
+   ],
+   "path_score": 4.9768e-06,
+   "records_before": [
+    2156,
+    215
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2673125039,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "homopolymers",
+    "lipidomics"
+   ],
+   "path_score": 1.4778e-05,
+   "records_before": [
+    2156,
+    3980
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 1.1010857257,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "homopolymers",
+    "liquid chromatography mass spectrometry"
+   ],
+   "path_score": 1.93995e-05,
+   "records_before": [
+    2156,
+    16394
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.3097601176,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "homopolymers",
+    "matrix effects"
+   ],
+   "path_score": 1.41271e-05,
+   "records_before": [
+    2156,
+    4612
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0438580565,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "homopolymers",
+    "measurement bias"
+   ],
+   "path_score": 8.8062e-06,
+   "records_before": [
+    2156,
+    653
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0167909864,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "homopolymers",
+    "method agreement"
+   ],
+   "path_score": 4.2701e-06,
+   "records_before": [
+    2156,
+    250
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0793877838,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "homopolymers",
+    "model evaluation"
+   ],
+   "path_score": 4.40221e-05,
+   "records_before": [
+    2156,
+    1182
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 1.7025388595,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "homopolymers",
+    "ontology"
+   ],
+   "path_score": 2.9193e-05,
+   "records_before": [
+    2156,
+    25349
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 1.7952251045,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "homopolymers",
+    "quality assurance"
+   ],
+   "path_score": 2.68306e-05,
+   "records_before": [
+    2156,
+    26729
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.3752449646,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "homopolymers",
+    "reference materials"
+   ],
+   "path_score": 8.8975e-06,
+   "records_before": [
+    2156,
+    5587
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.0112835429,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "homopolymers",
+    "response linearity"
+   ],
+   "path_score": 3.0441e-06,
+   "records_before": [
+    2156,
+    168
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 11.8067500139,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "homopolymers",
+    "systematic review"
+   ],
+   "path_score": 2.18224e-05,
+   "records_before": [
+    2156,
+    175790
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0218613036,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "hypothesis generation",
+    "long reads"
+   ],
+   "path_score": 0.000283217,
+   "records_before": [
+    1020,
+    688
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1465469944,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "hypothesis generation",
+    "matrix effects"
+   ],
+   "path_score": 7.3565e-05,
+   "records_before": [
+    1020,
+    4612
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.000635503,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "hypothesis generation",
+    "pooled quality control"
+   ],
+   "path_score": 9.14711e-05,
+   "records_before": [
+    1020,
+    20
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0383526067,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "hypothesis generation",
+    "population diversity"
+   ],
+   "path_score": 1.1519e-05,
+   "records_before": [
+    1020,
+    1207
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0362554468,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "hypothesis generation",
+    "short reads"
+   ],
+   "path_score": 0.0003720239,
+   "records_before": [
+    1020,
+    1141
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2729803185,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "hypothesis generation",
+    "tandem repeats"
+   ],
+   "path_score": 2.74221e-05,
+   "records_before": [
+    1020,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.001271006,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "hypothesis generation",
+    "total analytical error"
+   ],
+   "path_score": 2.19034e-05,
+   "records_before": [
+    1020,
+    40
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.000413077,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "hypothesis generation",
+    "variant representation"
+   ],
+   "path_score": 1.02775e-05,
+   "records_before": [
+    1020,
+    13
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0041793669,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "interlaboratory comparisons",
+    "long reads"
+   ],
+   "path_score": 6.744e-06,
+   "records_before": [
+    195,
+    688
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2301932091,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "interlaboratory comparisons",
+    "machine learning"
+   ],
+   "path_score": 3.43735e-05,
+   "records_before": [
+    195,
+    37894
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.007332116,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "interlaboratory comparisons",
+    "population diversity"
+   ],
+   "path_score": 1.7348e-06,
+   "records_before": [
+    195,
+    1207
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0002308371,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "interlaboratory comparisons",
+    "reference errors"
+   ],
+   "path_score": 0,
+   "records_before": [
+    195,
+    38
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.005090566,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "interlaboratory comparisons",
+    "segmental duplications"
+   ],
+   "path_score": 1.773e-07,
+   "records_before": [
+    195,
+    838
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0003037331,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "interlaboratory comparisons",
+    "small variants"
+   ],
+   "path_score": 0,
+   "records_before": [
+    195,
+    50
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.416345125,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "interlaboratory comparisons",
+    "stratification"
+   ],
+   "path_score": 2.21726e-05,
+   "records_before": [
+    195,
+    68538
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 1.0678646812,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "interlaboratory comparisons",
+    "systematic review"
+   ],
+   "path_score": 2.34543e-05,
+   "records_before": [
+    195,
+    175790
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0521874138,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "interlaboratory comparisons",
+    "tandem repeats"
+   ],
+   "path_score": 5.7971e-06,
+   "records_before": [
+    195,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0398351979,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "knowledge graphs",
+    "liquid chromatography mass spectrometry"
+   ],
+   "path_score": 8.07143e-05,
+   "records_before": [
+    78,
+    16394
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 3.88778e-05,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "knowledge graphs",
+    "measurement interference"
+   ],
+   "path_score": 1.059e-06,
+   "records_before": [
+    78,
+    16
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0581053487,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "knowledge graphs",
+    "metabolomics"
+   ],
+   "path_score": 0.0001947182,
+   "records_before": [
+    78,
+    23913
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.000126353,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "knowledge graphs",
+    "phased haplotypes"
+   ],
+   "path_score": 2.291e-07,
+   "records_before": [
+    78,
+    52
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0135756527,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "knowledge graphs",
+    "reference materials"
+   ],
+   "path_score": 1.57952e-05,
+   "records_before": [
+    78,
+    5587
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.508451567,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "knowledge graphs",
+    "simulation"
+   ],
+   "path_score": 0.0002449191,
+   "records_before": [
+    78,
+    209251
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 3.15882e-05,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "knowledge graphs",
+    "variant representation"
+   ],
+   "path_score": 2.22994e-05,
+   "records_before": [
+    78,
+    13
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.109802148,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "link prediction",
+    "liquid chromatography mass spectrometry"
+   ],
+   "path_score": 2.54697e-05,
+   "records_before": [
+    215,
+    16394
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0019758225,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "link prediction",
+    "measurement repeatability"
+   ],
+   "path_score": 2.9813e-06,
+   "records_before": [
+    215,
+    295
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1601621791,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "link prediction",
+    "metabolomics"
+   ],
+   "path_score": 0.000105353,
+   "records_before": [
+    215,
+    23913
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.0003482806,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "link prediction",
+    "phased haplotypes"
+   ],
+   "path_score": 4.568e-07,
+   "records_before": [
+    215,
+    52
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1790229116,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "link prediction",
+    "quality assurance"
+   ],
+   "path_score": 6.2925e-05,
+   "records_before": [
+    215,
+    26729
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0081645003,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "link prediction",
+    "sequencing platforms"
+   ],
+   "path_score": 1.42737e-05,
+   "records_before": [
+    215,
+    1219
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0003348852,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "link prediction",
+    "small variants"
+   ],
+   "path_score": 5.854e-06,
+   "records_before": [
+    215,
+    50
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 7.36747e-05,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "link prediction",
+    "truth sets"
+   ],
+   "path_score": 1.28739e-05,
+   "records_before": [
+    215,
+    11
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0853019493,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "lipidomics",
+    "long reads"
+   ],
+   "path_score": 9.07853e-05,
+   "records_before": [
+    3980,
+    688
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1465507326,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "lipidomics",
+    "model evaluation"
+   ],
+   "path_score": 0.0001235867,
+   "records_before": [
+    3980,
+    1182
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1414673316,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "lipidomics",
+    "short reads"
+   ],
+   "path_score": 9.25447e-05,
+   "records_before": [
+    3980,
+    1141
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 1.0651584976,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "lipidomics",
+    "tandem repeats"
+   ],
+   "path_score": 2.18211e-05,
+   "records_before": [
+    3980,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0121505684,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "lipidomics",
+    "temporal evaluation"
+   ],
+   "path_score": 2.57196e-05,
+   "records_before": [
+    3980,
+    98
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2175614653,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "liquid chromatography mass spectrometry",
+    "literature retrieval"
+   ],
+   "path_score": 1.55897e-05,
+   "records_before": [
+    16394,
+    426
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.3513668735,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "liquid chromatography mass spectrometry",
+    "long reads"
+   ],
+   "path_score": 3.82798e-05,
+   "records_before": [
+    16394,
+    688
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1108235633,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "liquid chromatography mass spectrometry",
+    "read alignment"
+   ],
+   "path_score": 1.22743e-05,
+   "records_before": [
+    16394,
+    217
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1424874385,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "liquid chromatography mass spectrometry",
+    "relation extraction"
+   ],
+   "path_score": 8.08925e-05,
+   "records_before": [
+    16394,
+    279
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.4279730233,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "liquid chromatography mass spectrometry",
+    "segmental duplications"
+   ],
+   "path_score": 1.52873e-05,
+   "records_before": [
+    16394,
+    838
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.6225526436,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "liquid chromatography mass spectrometry",
+    "sequencing platforms"
+   ],
+   "path_score": 6.55555e-05,
+   "records_before": [
+    16394,
+    1219
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.5827174458,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "liquid chromatography mass spectrometry",
+    "short reads"
+   ],
+   "path_score": 7.53481e-05,
+   "records_before": [
+    16394,
+    1141
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0056177843,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "liquid chromatography mass spectrometry",
+    "truth sets"
+   ],
+   "path_score": 4.3642e-06,
+   "records_before": [
+    16394,
+    11
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0086658312,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "literature retrieval",
+    "measurement bias"
+   ],
+   "path_score": 2.50596e-05,
+   "records_before": [
+    426,
+    653
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0002123328,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "literature retrieval",
+    "measurement interference"
+   ],
+   "path_score": 4.532e-07,
+   "records_before": [
+    426,
+    16
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.3173445968,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "literature retrieval",
+    "metabolomics"
+   ],
+   "path_score": 3.31457e-05,
+   "records_before": [
+    426,
+    23913
+   ],
+   "studied_later": true,
+   "together_after": 2
+  },
+  {
+   "expected_together_if_independent": 0.0154472091,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "literature retrieval",
+    "paired comparisons"
+   ],
+   "path_score": 5.6203e-06,
+   "records_before": [
+    426,
+    1164
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0005042903,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "literature retrieval",
+    "reference errors"
+   ],
+   "path_score": 0,
+   "records_before": [
+    426,
+    38
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0151419807,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "literature retrieval",
+    "short reads"
+   ],
+   "path_score": 1.9595e-05,
+   "records_before": [
+    426,
+    1141
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1140094271,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "literature retrieval",
+    "tandem repeats"
+   ],
+   "path_score": 6.5383e-06,
+   "records_before": [
+    426,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0744940368,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "literature-based discovery",
+    "metabolomics"
+   ],
+   "path_score": 0.0001529192,
+   "records_before": [
+    100,
+    23913
+   ],
+   "studied_later": true,
+   "together_after": 2
+  },
+  {
+   "expected_together_if_independent": 0.0832664705,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "literature-based discovery",
+    "quality assurance"
+   ],
+   "path_score": 3.84929e-05,
+   "records_before": [
+    100,
+    26729
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0035544556,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "literature-based discovery",
+    "short reads"
+   ],
+   "path_score": 2.20265e-05,
+   "records_before": [
+    100,
+    1141
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2135103205,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "literature-based discovery",
+    "stratification"
+   ],
+   "path_score": 9.25359e-05,
+   "records_before": [
+    100,
+    68538
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0252262297,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "long reads",
+    "measurement range"
+   ],
+   "path_score": 4.6516e-06,
+   "records_before": [
+    688,
+    1177
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0053581626,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "long reads",
+    "method agreement"
+   ],
+   "path_score": 1.8554e-06,
+   "records_before": [
+    688,
+    250
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0249476053,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "long reads",
+    "paired comparisons"
+   ],
+   "path_score": 5.2101e-06,
+   "records_before": [
+    688,
+    1164
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.5728733172,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "long reads",
+    "quality assurance"
+   ],
+   "path_score": 7.39817e-05,
+   "records_before": [
+    688,
+    26729
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 3.7676456445,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "long reads",
+    "systematic review"
+   ],
+   "path_score": 2.35584e-05,
+   "records_before": [
+    688,
+    175790
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0001627386,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "low mappability",
+    "measurement bias"
+   ],
+   "path_score": 0,
+   "records_before": [
+    8,
+    653
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0004132016,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "low mappability",
+    "measurement uncertainty"
+   ],
+   "path_score": 0,
+   "records_before": [
+    8,
+    1658
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0059595229,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "low mappability",
+    "metabolomics"
+   ],
+   "path_score": 7.8149e-05,
+   "records_before": [
+    8,
+    23913
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0063173984,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "low mappability",
+    "ontology"
+   ],
+   "path_score": 0.000208414,
+   "records_before": [
+    8,
+    25349
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 4.9843e-06,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "low mappability",
+    "pooled quality control"
+   ],
+   "path_score": 0,
+   "records_before": [
+    8,
+    20
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0066613176,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "low mappability",
+    "quality assurance"
+   ],
+   "path_score": 3.104e-07,
+   "records_before": [
+    8,
+    26729
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0438098331,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "low mappability",
+    "systematic review"
+   ],
+   "path_score": 1.2105e-06,
+   "records_before": [
+    8,
+    175790
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0188876479,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "machine learning",
+    "measurement interference"
+   ],
+   "path_score": 5.045e-06,
+   "records_before": [
+    37894,
+    16
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2951194989,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "machine learning",
+    "method agreement"
+   ],
+   "path_score": 3.75714e-05,
+   "records_before": [
+    37894,
+    250
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0153462139,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "machine learning",
+    "method ranking"
+   ],
+   "path_score": 2.52064e-05,
+   "records_before": [
+    37894,
+    13
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 1.3740763867,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "machine learning",
+    "paired comparisons"
+   ],
+   "path_score": 4.21452e-05,
+   "records_before": [
+    37894,
+    1164
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.1156868436,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "machine learning",
+    "temporal evaluation"
+   ],
+   "path_score": 3.9791e-06,
+   "records_before": [
+    37894,
+    98
+   ],
+   "studied_later": true,
+   "together_after": 3
+  },
+  {
+   "expected_together_if_independent": 0.0472191198,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "machine learning",
+    "total analytical error"
+   ],
+   "path_score": 3.30003e-05,
+   "records_before": [
+    37894,
+    40
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0400849132,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "matrix effects",
+    "relation extraction"
+   ],
+   "path_score": 4.3112e-06,
+   "records_before": [
+    4612,
+    279
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.120398413,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "matrix effects",
+    "segmental duplications"
+   ],
+   "path_score": 4.273e-07,
+   "records_before": [
+    4612,
+    838
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1751380256,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "matrix effects",
+    "sequencing platforms"
+   ],
+   "path_score": 5.58207e-05,
+   "records_before": [
+    4612,
+    1219
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2949617446,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "matrix effects",
+    "structural variants"
+   ],
+   "path_score": 6.92184e-05,
+   "records_before": [
+    4612,
+    2053
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 1.2342992439,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "matrix effects",
+    "tandem repeats"
+   ],
+   "path_score": 1.52809e-05,
+   "records_before": [
+    4612,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0140800053,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "matrix effects",
+    "temporal evaluation"
+   ],
+   "path_score": 2.03397e-05,
+   "records_before": [
+    4612,
+    98
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.0240446303,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "measurement bias",
+    "model evaluation"
+   ],
+   "path_score": 3.14216e-05,
+   "records_before": [
+    653,
+    1182
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0232105949,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "measurement bias",
+    "short reads"
+   ],
+   "path_score": 6.3183e-06,
+   "records_before": [
+    653,
+    1141
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1747609294,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "measurement bias",
+    "tandem repeats"
+   ],
+   "path_score": 5.2811e-06,
+   "records_before": [
+    653,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0001081601,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "measurement interference",
+    "read alignment"
+   ],
+   "path_score": 6.349e-07,
+   "records_before": [
+    16,
+    217
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0005687129,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "measurement interference",
+    "short reads"
+   ],
+   "path_score": 0,
+   "records_before": [
+    16,
+    1141
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1042977573,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "measurement interference",
+    "simulation"
+   ],
+   "path_score": 9.3441e-06,
+   "records_before": [
+    16,
+    209251
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.0341616513,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "measurement interference",
+    "stratification"
+   ],
+   "path_score": 3.394e-06,
+   "records_before": [
+    16,
+    68538
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0876196662,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "measurement interference",
+    "systematic review"
+   ],
+   "path_score": 4.0601e-06,
+   "records_before": [
+    16,
+    175790
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0433392493,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "measurement range",
+    "model evaluation"
+   ],
+   "path_score": 4.23943e-05,
+   "records_before": [
+    1177,
+    1182
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0079565289,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "measurement range",
+    "read alignment"
+   ],
+   "path_score": 5.5673e-06,
+   "records_before": [
+    1177,
+    217
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.3149978773,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "measurement range",
+    "tandem repeats"
+   ],
+   "path_score": 4.9139e-06,
+   "records_before": [
+    1177,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0108624287,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "measurement repeatability",
+    "model evaluation"
+   ],
+   "path_score": 1.16831e-05,
+   "records_before": [
+    295,
+    1182
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0004594936,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "measurement repeatability",
+    "small variants"
+   ],
+   "path_score": 2.173e-07,
+   "records_before": [
+    295,
+    50
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0789501901,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "measurement repeatability",
+    "tandem repeats"
+   ],
+   "path_score": 2.072e-06,
+   "records_before": [
+    295,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0001010886,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "measurement repeatability",
+    "truth sets"
+   ],
+   "path_score": 9.666e-07,
+   "records_before": [
+    295,
+    11
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0610505313,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "measurement uncertainty",
+    "model evaluation"
+   ],
+   "path_score": 6.36159e-05,
+   "records_before": [
+    1658,
+    1182
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.0629615886,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "measurement uncertainty",
+    "sequencing platforms"
+   ],
+   "path_score": 5.20207e-05,
+   "records_before": [
+    1658,
+    1219
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 3.540001114,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "measurement uncertainty",
+    "stratification"
+   ],
+   "path_score": 0.0001080184,
+   "records_before": [
+    1658,
+    68538
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.4437268314,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "measurement uncertainty",
+    "tandem repeats"
+   ],
+   "path_score": 1.4418e-05,
+   "records_before": [
+    1658,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0050617192,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "measurement uncertainty",
+    "temporal evaluation"
+   ],
+   "path_score": 2.4289e-06,
+   "records_before": [
+    1658,
+    98
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0387368991,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "metabolomics",
+    "phased haplotypes"
+   ],
+   "path_score": 1.36893e-05,
+   "records_before": [
+    23913,
+    52
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.8991430242,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "metabolomics",
+    "population diversity"
+   ],
+   "path_score": 3.09089e-05,
+   "records_before": [
+    23913,
+    1207
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.1616520599,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "metabolomics",
+    "read alignment"
+   ],
+   "path_score": 7.22399e-05,
+   "records_before": [
+    23913,
+    217
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2078383627,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "metabolomics",
+    "relation extraction"
+   ],
+   "path_score": 0.0002967259,
+   "records_before": [
+    23913,
+    279
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.6242600284,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "metabolomics",
+    "segmental duplications"
+   ],
+   "path_score": 4.70004e-05,
+   "records_before": [
+    23913,
+    838
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0372470184,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "metabolomics",
+    "small variants"
+   ],
+   "path_score": 3.15135e-05,
+   "records_before": [
+    23913,
+    50
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 6.3997827016,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "metabolomics",
+    "tandem repeats"
+   ],
+   "path_score": 6.17948e-05,
+   "records_before": [
+    23913,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0730041561,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "metabolomics",
+    "temporal evaluation"
+   ],
+   "path_score": 5.66559e-05,
+   "records_before": [
+    23913,
+    98
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0096842248,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "metabolomics",
+    "variant representation"
+   ],
+   "path_score": 6.0848e-06,
+   "records_before": [
+    23913,
+    13
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.009205448,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "method agreement",
+    "model evaluation"
+   ],
+   "path_score": 1.39893e-05,
+   "records_before": [
+    250,
+    1182
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0094001487,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "method agreement",
+    "population diversity"
+   ],
+   "path_score": 2.5923e-06,
+   "records_before": [
+    250,
+    1207
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0088861389,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "method agreement",
+    "short reads"
+   ],
+   "path_score": 7.2231e-06,
+   "records_before": [
+    250,
+    1141
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0669069408,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "method agreement",
+    "tandem repeats"
+   ],
+   "path_score": 3.3102e-06,
+   "records_before": [
+    250,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0007632267,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "method agreement",
+    "temporal evaluation"
+   ],
+   "path_score": 6.34e-07,
+   "records_before": [
+    250,
+    98
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0277563417,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "method ranking",
+    "stratification"
+   ],
+   "path_score": 2.1811e-05,
+   "records_before": [
+    13,
+    68538
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0034791609,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "method ranking",
+    "tandem repeats"
+   ],
+   "path_score": 2.5115e-06,
+   "records_before": [
+    13,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 5.2647e-06,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "method ranking",
+    "variant representation"
+   ],
+   "path_score": 0,
+   "records_before": [
+    13,
+    13
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.042860566,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "model evaluation",
+    "paired comparisons"
+   ],
+   "path_score": 1.58264e-05,
+   "records_before": [
+    1182,
+    1164
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.0079903289,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "model evaluation",
+    "read alignment"
+   ],
+   "path_score": 3.65938e-05,
+   "records_before": [
+    1182,
+    217
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2057233526,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "model evaluation",
+    "reference materials"
+   ],
+   "path_score": 3.41929e-05,
+   "records_before": [
+    1182,
+    5587
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.3163360161,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "model evaluation",
+    "tandem repeats"
+   ],
+   "path_score": 1.99795e-05,
+   "records_before": [
+    1182,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0004050397,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "model evaluation",
+    "truth sets"
+   ],
+   "path_score": 2.06117e-05,
+   "records_before": [
+    1182,
+    11
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0410630894,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "ontology",
+    "phased haplotypes"
+   ],
+   "path_score": 4.46948e-05,
+   "records_before": [
+    25349,
+    52
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.9531374784,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "ontology",
+    "population diversity"
+   ],
+   "path_score": 5.03364e-05,
+   "records_before": [
+    25349,
+    1207
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.0300076422,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "ontology",
+    "reference errors"
+   ],
+   "path_score": 2.34077e-05,
+   "records_before": [
+    25349,
+    38
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0394837398,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "ontology",
+    "small variants"
+   ],
+   "path_score": 0.0001794169,
+   "records_before": [
+    25349,
+    50
+   ],
+   "studied_later": true,
+   "together_after": 2
+  },
+  {
+   "expected_together_if_independent": 0.07738813,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "ontology",
+    "temporal evaluation"
+   ],
+   "path_score": 3.9689e-06,
+   "records_before": [
+    25349,
+    98
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0086864228,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "ontology",
+    "truth sets"
+   ],
+   "path_score": 2.64864e-05,
+   "records_before": [
+    25349,
+    11
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0013779201,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "paired comparisons",
+    "reference errors"
+   ],
+   "path_score": 0,
+   "records_before": [
+    1164,
+    38
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0101168341,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "paired comparisons",
+    "relation extraction"
+   ],
+   "path_score": 4.6287e-06,
+   "records_before": [
+    1164,
+    279
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0413738628,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "paired comparisons",
+    "short reads"
+   ],
+   "path_score": 1.13387e-05,
+   "records_before": [
+    1164,
+    1141
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0432985647,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "phased haplotypes",
+    "quality assurance"
+   ],
+   "path_score": 4.9914e-06,
+   "records_before": [
+    52,
+    26729
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0004519548,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "phased haplotypes",
+    "relation extraction"
+   ],
+   "path_score": 0,
+   "records_before": [
+    52,
+    279
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.284763915,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "phased haplotypes",
+    "systematic review"
+   ],
+   "path_score": 7.2347e-06,
+   "records_before": [
+    52,
+    175790
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0001738288,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "pooled quality control",
+    "relation extraction"
+   ],
+   "path_score": 5.36977e-05,
+   "records_before": [
+    20,
+    279
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0007594884,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "pooled quality control",
+    "sequencing platforms"
+   ],
+   "path_score": 6.15118e-05,
+   "records_before": [
+    20,
+    1219
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0007108911,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "pooled quality control",
+    "short reads"
+   ],
+   "path_score": 7.2968e-06,
+   "records_before": [
+    20,
+    1141
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0427020641,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "pooled quality control",
+    "stratification"
+   ],
+   "path_score": 0.0001232635,
+   "records_before": [
+    20,
+    68538
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1095245827,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "pooled quality control",
+    "systematic review"
+   ],
+   "path_score": 5.03522e-05,
+   "records_before": [
+    20,
+    175790
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0053525553,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "pooled quality control",
+    "tandem repeats"
+   ],
+   "path_score": 3.373e-06,
+   "records_before": [
+    20,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2100745233,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "population diversity",
+    "reference materials"
+   ],
+   "path_score": 1.02943e-05,
+   "records_before": [
+    1207,
+    5587
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0316412588,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "quality assurance",
+    "reference errors"
+   ],
+   "path_score": 3.2075e-06,
+   "records_before": [
+    26729,
+    38
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2323134528,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "quality assurance",
+    "relation extraction"
+   ],
+   "path_score": 0.0001294481,
+   "records_before": [
+    26729,
+    279
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.697773023,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "quality assurance",
+    "segmental duplications"
+   ],
+   "path_score": 1.51071e-05,
+   "records_before": [
+    26729,
+    838
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.9500704287,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "quality assurance",
+    "short reads"
+   ],
+   "path_score": 0.0001147338,
+   "records_before": [
+    26729,
+    1141
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0416332353,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "quality assurance",
+    "small variants"
+   ],
+   "path_score": 1.6607e-05,
+   "records_before": [
+    26729,
+    50
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0816011411,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "quality assurance",
+    "temporal evaluation"
+   ],
+   "path_score": 2.5931e-06,
+   "records_before": [
+    26729,
+    98
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0091593118,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "quality assurance",
+    "truth sets"
+   ],
+   "path_score": 1.00362e-05,
+   "records_before": [
+    26729,
+    11
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0108246412,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "quality assurance",
+    "variant representation"
+   ],
+   "path_score": 4.8185e-06,
+   "records_before": [
+    26729,
+    13
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 1.1883417222,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "read alignment",
+    "systematic review"
+   ],
+   "path_score": 2.36166e-05,
+   "records_before": [
+    217,
+    175790
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0002704003,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "read alignment",
+    "total analytical error"
+   ],
+   "path_score": 1.7865e-06,
+   "records_before": [
+    217,
+    40
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2080967071,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "reference errors",
+    "systematic review"
+   ],
+   "path_score": 9.522e-07,
+   "records_before": [
+    38,
+    175790
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0001160105,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "reference errors",
+    "temporal evaluation"
+   ],
+   "path_score": 0,
+   "records_before": [
+    38,
+    98
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.1985874326,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "reference materials",
+    "short reads"
+   ],
+   "path_score": 0.0001741155,
+   "records_before": [
+    5587,
+    1141
+   ],
+   "studied_later": true,
+   "together_after": 1
+  },
+  {
+   "expected_together_if_independent": 0.0072834252,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "relation extraction",
+    "segmental duplications"
+   ],
+   "path_score": 1.07811e-05,
+   "records_before": [
+    279,
+    838
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0105948632,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "relation extraction",
+    "sequencing platforms"
+   ],
+   "path_score": 4.98659e-05,
+   "records_before": [
+    279,
+    1219
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 1.8186921435,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "relation extraction",
+    "simulation"
+   ],
+   "path_score": 0.0003224019,
+   "records_before": [
+    279,
+    209251
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0004345719,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "relation extraction",
+    "small variants"
+   ],
+   "path_score": 1.69807e-05,
+   "records_before": [
+    279,
+    50
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.5956937942,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "relation extraction",
+    "stratification"
+   ],
+   "path_score": 0.0003196596,
+   "records_before": [
+    279,
+    68538
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0178435227,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "relation extraction",
+    "structural variants"
+   ],
+   "path_score": 3.95602e-05,
+   "records_before": [
+    279,
+    2053
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 9.56058e-05,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "relation extraction",
+    "truth sets"
+   ],
+   "path_score": 3.6203e-05,
+   "records_before": [
+    279,
+    11
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0001129887,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "relation extraction",
+    "variant representation"
+   ],
+   "path_score": 1.44108e-05,
+   "records_before": [
+    279,
+    13
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.3586973385,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "response linearity",
+    "stratification"
+   ],
+   "path_score": 3.11702e-05,
+   "records_before": [
+    168,
+    68538
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.9200064946,
+   "fields": [
+    "chemistry",
+    "discovery"
+   ],
+   "pair": [
+    "response linearity",
+    "systematic review"
+   ],
+   "path_score": 1.81546e-05,
+   "records_before": [
+    168,
+    175790
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0449614642,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "response linearity",
+    "tandem repeats"
+   ],
+   "path_score": 2.1353e-06,
+   "records_before": [
+    168,
+    8591
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 5.75691e-05,
+   "fields": [
+    "chemistry",
+    "genomics"
+   ],
+   "pair": [
+    "response linearity",
+    "truth sets"
+   ],
+   "path_score": 1.0585e-06,
+   "records_before": [
+    168,
+    11
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0015189768,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "sequencing platforms",
+    "total analytical error"
+   ],
+   "path_score": 5.27548e-05,
+   "records_before": [
+    1219,
+    40
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 6.2483774424,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "short reads",
+    "systematic review"
+   ],
+   "path_score": 3.98724e-05,
+   "records_before": [
+    1141,
+    175790
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2738114567,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "small variants",
+    "systematic review"
+   ],
+   "path_score": 4.1592e-06,
+   "records_before": [
+    50,
+    175790
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2092401141,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "stratification",
+    "temporal evaluation"
+   ],
+   "path_score": 1.8175e-06,
+   "records_before": [
+    68538,
+    98
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0854041282,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "stratification",
+    "total analytical error"
+   ],
+   "path_score": 4.37159e-05,
+   "records_before": [
+    68538,
+    40
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 11.2426984131,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "structural variants",
+    "systematic review"
+   ],
+   "path_score": 3.46842e-05,
+   "records_before": [
+    2053,
+    175790
+   ],
+   "studied_later": true,
+   "together_after": 5
+  },
+  {
+   "expected_together_if_independent": 0.0025582111,
+   "fields": [
+    "genomics",
+    "chemistry"
+   ],
+   "pair": [
+    "structural variants",
+    "total analytical error"
+   ],
+   "path_score": 6.17477e-05,
+   "records_before": [
+    2053,
+    40
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.2190491654,
+   "fields": [
+    "discovery",
+    "chemistry"
+   ],
+   "pair": [
+    "systematic review",
+    "total analytical error"
+   ],
+   "path_score": 1.26369e-05,
+   "records_before": [
+    175790,
+    40
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0602385205,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "systematic review",
+    "truth sets"
+   ],
+   "path_score": 1.03624e-05,
+   "records_before": [
+    175790,
+    11
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0711909787,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "systematic review",
+    "variant representation"
+   ],
+   "path_score": 1.2787e-06,
+   "records_before": [
+    175790,
+    13
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 0.0262275208,
+   "fields": [
+    "genomics",
+    "discovery"
+   ],
+   "pair": [
+    "tandem repeats",
+    "temporal evaluation"
+   ],
+   "path_score": 4.078e-07,
+   "records_before": [
+    8591,
+    98
+   ],
+   "studied_later": false,
+   "together_after": 0
+  },
+  {
+   "expected_together_if_independent": 3.96878e-05,
+   "fields": [
+    "discovery",
+    "genomics"
+   ],
+   "pair": [
+    "temporal evaluation",
+    "variant representation"
+   ],
+   "path_score": 0,
+   "records_before": [
+    98,
+    13
+   ],
+   "studied_later": false,
+   "together_after": 0
+  }
+ ],
+ "random_seed": 20261204,
+ "secondary_graph_minus_popularity": {
+  "anchor_bootstrap_95": [
+   -0.038251,
+   0.060109
+  ],
+  "difference": 0.010929
+ },
+ "studied_later_window": [
+  2021,
+  2023
+ ],
+ "top_k_per_anchor": 3
+}

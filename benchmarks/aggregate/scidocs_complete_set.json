@@ -1,0 +1,115 @@
+{
+ "arms": {
+  "dense@100": {
+   "any_found": 0.867,
+   "complete_set": 0.081,
+   "macro_recall": 0.4563166667,
+   "queries": 1000
+  },
+  "dense@20": {
+   "any_found": 0.69,
+   "complete_set": 0.025,
+   "macro_recall": 0.28135,
+   "queries": 1000
+  },
+  "graph@100": {
+   "any_found": 0.876,
+   "complete_set": 0.111,
+   "macro_recall": 0.4883,
+   "queries": 1000
+  },
+  "graph@20": {
+   "any_found": 0.698,
+   "complete_set": 0.034,
+   "macro_recall": 0.2982,
+   "queries": 1000
+  },
+  "hybrid@100": {
+   "any_found": 0.868,
+   "complete_set": 0.085,
+   "macro_recall": 0.4642166667,
+   "queries": 1000
+  },
+  "hybrid@20": {
+   "any_found": 0.701,
+   "complete_set": 0.024,
+   "macro_recall": 0.2854166667,
+   "queries": 1000
+  },
+  "shuffled_graph@100": {
+   "any_found": 0.646,
+   "complete_set": 0.015,
+   "macro_recall": 0.2418333333,
+   "queries": 1000
+  },
+  "shuffled_graph@20": {
+   "any_found": 0.377,
+   "complete_set": 0.003,
+   "macro_recall": 0.1103833333,
+   "queries": 1000
+  }
+ },
+ "budget": 100,
+ "corpus_papers": 25657,
+ "description": "Preregistered complete-set test of embedding-graph expansion on BEIR SciDocs (priority 4).",
+ "inputs_sha256": {
+  "corpus.parquet": "e1855cbf47a19e4ff1fc870674c3c441bc5a32a76ecc151851d4452a9aa43a28",
+  "queries.parquet": "f9ad7adff7d396e652789de371f69b5a3adfa8f39e1f37fff728c231e7db3202",
+  "test.tsv": "dcd3d7f77417294bb6f338537f3c28d8a5ea72b30fe6633f407fa85528767e35"
+ },
+ "model": "Xenova/bge-small-en-v1.5, quantized ONNX",
+ "model_sha256": {
+  "model.onnx": "6c9c6101a956d62dfb5e7190c538226c0c5bb9cb27b651234b6df063ee7dbfe4",
+  "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+ },
+ "paired_complete_set": {
+  "graph_vs_dense@100": {
+   "first_only_complete": 35,
+   "queries": 1000,
+   "second_only_complete": 5,
+   "sign_test_p": 1.3826e-06
+  },
+  "graph_vs_dense@20": {
+   "first_only_complete": 10,
+   "queries": 1000,
+   "second_only_complete": 1,
+   "sign_test_p": 0.01171875
+  },
+  "graph_vs_hybrid@100": {
+   "first_only_complete": 34,
+   "queries": 1000,
+   "second_only_complete": 8,
+   "sign_test_p": 6.87711e-05
+  },
+  "graph_vs_hybrid@20": {
+   "first_only_complete": 11,
+   "queries": 1000,
+   "second_only_complete": 1,
+   "sign_test_p": 0.0063476562
+  },
+  "graph_vs_shuffled_graph@100": {
+   "first_only_complete": 96,
+   "queries": 1000,
+   "second_only_complete": 0,
+   "sign_test_p": 0.0
+  },
+  "graph_vs_shuffled_graph@20": {
+   "first_only_complete": 31,
+   "queries": 1000,
+   "second_only_complete": 0,
+   "sign_test_p": 9e-10
+  }
+ },
+ "preregistration": "research/PREREG_SCIDOCS_COMPLETE_SET.md",
+ "primary": {
+  "comparison": "graph_vs_hybrid@100 complete set",
+  "first_only_complete": 34,
+  "passed": true,
+  "queries": 1000,
+  "second_only_complete": 8,
+  "sign_test_p": 6.87711e-05
+ },
+ "queries": 1000,
+ "receipt": "benchmarks/receipts/scidocs_complete_set.json.gz",
+ "seconds": 1762
+}
