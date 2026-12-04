@@ -2,6 +2,7 @@
 
 import argparse
 import json
+from datetime import date
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
@@ -60,14 +61,35 @@ def main():
     explore.add_argument("--as-of", type=int, default=9999)
     explore.add_argument("--method", choices=METHODS, default="graph")
     explore.add_argument("--top", type=positive_integer, default=3)
+    explore.add_argument("--novelty", action="store_true",
+                         help="Label each candidate link by its PubMed-wide co-occurrence up to --as-of.")
+    novelty = commands.add_parser("novelty", help="Check whether two concepts already appear together in PubMed.")
+    novelty.add_argument("concept_a")
+    novelty.add_argument("concept_b")
+    novelty.add_argument("--as-of", type=int, help="Count records published up to this year (default: this year).")
+    novelty.add_argument("--through", type=int, help="Also count records together in (as-of, through].")
+    for command in (explore, novelty):
+        command.add_argument("--novelty-cache", type=Path, help="Read and update this JSON cache of PubMed counts.")
+        command.add_argument("--offline", action="store_true", help="Use only the cache; never call PubMed.")
+        command.add_argument("--rare-max", type=int, default=5, help="Most shared records still labelled rare.")
     replay = commands.add_parser("evaluate", help="Replay the chronological literature comparison.")
     replay.add_argument("--cutoff", type=int, default=2022)
     replay.add_argument("--through", type=int, default=2024)
     replay.add_argument("--top", type=positive_integer, default=3)
     args = parser.parse_args()
+    counts = None
     try:
+        if args.command in ("explore", "novelty") and (args.command == "novelty" or args.novelty):
+            from .novelty import PubMedCounts
+
+            counts = PubMedCounts(args.novelty_cache, offline=args.offline)
         if args.command == "datasets":
             result = json.loads((ROOT / "research" / "datasets.json").read_text(encoding="utf-8"))
+        elif args.command == "novelty":
+            from .novelty import assess
+
+            as_of = args.as_of or date.today().year
+            result = assess(counts, args.concept_a, args.concept_b, as_of, args.through, rare_max=args.rare_max)
         elif args.command == "challenge":
             result = summarize(args.results_tsv)
         elif args.command == "challenge-stability":
@@ -111,8 +133,18 @@ def main():
                 else:
                     result = {"anchor": args.concept, "as_of": args.as_of, "method": args.method,
                               "candidates": index.rank(args.concept, args.method)[:args.top]}
+                    if args.novelty:
+                        from .novelty import assess
+
+                        as_of = min(args.as_of, date.today().year)
+                        for candidate in result["candidates"]:
+                            candidate["pubmed_novelty"] = assess(
+                                counts, args.concept, candidate["concept"], as_of, rare_max=args.rare_max)
     except (OSError, ValueError, KeyError, TypeError, InvalidOperation, ImportError) as error:
         parser.exit(2, f"biomed: {error}\n")
+    finally:
+        if counts is not None:
+            counts.save()
     print(json.dumps(result, indent=2, ensure_ascii=False))
 
 

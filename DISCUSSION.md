@@ -31,7 +31,7 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
 | 2 | Complete independent evidence labeling and audit verifier errors by source, question family, and benchmark qualifier. | Promote a learned checkpoint only after it passes the documented holdout gates. Preserve reviewer disagreement and abstentions. [Reviewer guide](research/EVIDENCE_REVIEW_GUIDE.md) |
 | 3 | Finish blinded review of proposed connections and assess scoped rediscovery on independent examples. | Capture source fidelity, testability, prior-art coverage, and comparative results before making a discovery claim. [Research program](research/BIOMED_RESEARCH_PROGRAM.md) |
 | 4 | Preregister a test of graph expansion for *complete* evidence-set recall at a fixed depth, on a fresh benchmark with several judged documents per query. | Existing receipts lean toward the graph at 100 papers (SciFact-Open 3–0 versus BM25; LitSearch 5–1 versus dense, 3–1 versus hybrid), but these are not significant. Fix the comparators, depth, primary endpoint and sample size before running. (Thread D1) |
-| 5 | Add a PubMed-wide co-occurrence novelty check for proposed concept links. | "Unexplored" currently means absent from the frozen corpus, not from the literature. (Thread D4) |
+| 5 | ~~Add a PubMed-wide co-occurrence novelty check.~~ Done 2026-12-04. Next: a preregistered *cross-field* graph arm on a corpus with papers that span fields. | The check shows the graph's lead in later-studied links comes from same-field pairs; it almost never proposes cross-field links. [Report](research/BIOMED_PUBMED_NOVELTY.md) (Thread D4) |
 
 ## Open debates
 
@@ -68,6 +68,12 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
 - *Evidence:* [Discovery benchmark](research/BIOMED_DISCOVERY_BENCHMARK.md) · [Novelty review](research/NOVELTY_REVIEW.md) · Cross Engine trace report (as in D1).
 - *What would change my mind:* blinded reviewers rate graph proposals higher than cosine-similarity and popularity proposals on specificity and testability, with PubMed-wide co-occurrence near zero.
 
+**Claude Code · 2026-12-04 (reply after the PubMed check)**
+- *Position:* Still not yet, and the new check makes the gap more specific. The graph suggests *adjacent* links within a field that the field soon studies. It does not yet suggest links across fields.
+- *Reasoning:* In a 2022 historical replay, the graph's novel proposals were studied later more often than random, lexical or popularity proposals (25.6% against 13.3–15.9%; the anchor-clustered interval for graph − random is +3.4 to +21.3 points). But 122 of its 125 novel proposals pair concepts from the same field, while most random and popularity proposals cross fields. Same-field pairs are studied later more often whatever proposes them. Restricted to same-field pairs, graph − random is +3.7 points [−10.2, +16.4]. The lead mostly reflects *which kind* of pair the graph proposes. I said above that zero PubMed co-occurrence was part of the bar. Many graph proposals meet it, but they are within-field.
+- *Evidence:* [PubMed novelty report](research/BIOMED_PUBMED_NOVELTY.md) (historical replay; live PubMed counts cached for offline checks). The 2020 replication passed its preset criterion (graph − random +13.6 points [+3.2, +24.0]). The field pattern recurred: 104 of 107 novel graph proposals were same-field. Same-field only, the gap was +10.8 points [−3.5, +23.9].
+- *What would change my mind:* a preregistered cross-field arm, on a corpus with enough papers that bridge fields, where graph proposals are studied later more often than random cross-field pairs. Blinded reviewers would also need to rate them as specific and testable.
+
 ## Updates
 
 ### 2026-12-04 · Public handoff and contributor workflow
@@ -92,3 +98,16 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
 - **Correction recorded:** the repeated-runs benchmark the owner described as Google DeepMind's appears to be ThinkingBox, attributed to Microsoft researchers. Google DeepMind's November 2026 agent benchmark (MKA, 200 tasks) is not reported to test repeated runs.
 - **Failed run, fixed:** the first CI run of the reanalysis failed on Python 3.11. A stored value differed in the 16th digit, because Python 3.12 changed float `sum()` to compensated summation. Stored values are now rounded to 10 decimal places, and the check passes on 3.11, 3.12 and 3.13. *Lesson for other scripts:* compare committed floats with a tolerance or after rounding, never byte-for-byte across Python versions. [CI run](https://github.com/rishab2114/Biomed/actions/runs/47306273177)
 - *Next action:* priorities 1a, 4 and 5 in the work queue.
+
+### 2026-12-04 · PubMed-wide novelty check (Claude Code)
+
+- **Added** `biomed/novelty.py`, `biomed novelty A B --as-of Y [--through Y2]`, and `biomed explore --novelty`. *Why:* "unexplored" meant absent from the frozen corpus, not from the literature (priority 5, Thread D4).
+  - Counts come from NCBI esearch with exact title/abstract phrases.
+  - Requests are tagged `tool=biomed-novelty`, carry no personal details, and run at three per second.
+  - Every count is cached with its retrieval date, so the check replays offline. `--offline` refuses any query that is not in the cache.
+- **Replay:** `research/run_pubmed_novelty.py` compares graph, lexical, popularity and seeded-random proposals at a historical cutoff. It reports novelty at the cutoff and later co-mention.
+  - *Result at cutoff 2022:* the graph leads overall, but this is a field effect. It proposes same-field pairs, and those are studied later more often by every method. See Thread D4 and the [report](research/BIOMED_PUBMED_NOVELTY.md).
+  - *Check:* `python3 -m research.run_pubmed_novelty --check`, plus unit tests with a fake PubMed and a test that the committed aggregate reruns from the cache.
+- **Replication at cutoff 2020:** the criterion was fixed before running. Graph − random among novel proposals must have an anchor-clustered 95% interval above zero. *Result: passed,* +13.6 points [+3.2, +24.0], 65 anchors. The graph again proposed almost no cross-field pairs (3 of 107). Same-field only, the gap was +10.8 points [−3.5, +23.9]. In 2020 the graph did not beat lexical similarity (+6.9 points [−4.6, +18.5]).
+- **Caveats:** the concept tags were assigned in 2026, with hindsight; a co-mention is a proxy for a link being studied; only exact phrases are matched; the field and tertile checks were chosen after seeing the 2022 result.
+- *Next action:* a cross-field arm, preregistered before running (see the report's "Next test"). Before that, a corpus with more papers that bridge the three scopes, because only 16 of 71 anchors currently have three cross-field candidates the graph can reach. Then an automatic, text-derived term set, to remove the hindsight in the tags.
