@@ -32,6 +32,7 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
 | 3 | Finish blinded review of proposed connections and assess scoped rediscovery on independent examples. | Capture source fidelity, testability, prior-art coverage, and comparative results before making a discovery claim. [Research program](research/BIOMED_RESEARCH_PROGRAM.md) |
 | 4 | ~~Preregister a test of graph expansion for complete evidence-set recall.~~ Done 2026-12-04: **passed** on SciDocs (34–8 vs hybrid, p = 0.00007). Next: repeat on a human-verified multi-evidence set. [Report](research/BIOMED_SCIDOCS_COMPLETE_SET.md) | Existing receipts lean toward the graph at 100 papers (SciFact-Open 3–0 versus BM25; LitSearch 5–1 versus dense, 3–1 versus hybrid), but these are not significant. Fix the comparators, depth, primary endpoint and sample size before running. (Thread D1) |
 | 5 | ~~Add a PubMed-wide co-occurrence novelty check~~ and ~~a preregistered cross-field graph test~~. Both done 2026-12-04. The cross-field test passed against random but tied popularity. Next: a frequency-matched control and an automatically extracted vocabulary (MeSH at each cutoff). [Report](research/BIOMED_CROSS_FIELD_BRIDGE.md) | The check shows the graph's lead in later-studied links comes from same-field pairs; it almost never proposes cross-field links. [Report](research/BIOMED_PUBMED_NOVELTY.md) (Thread D4) |
+| 6 | Reference-version note: ~~second caller~~ (done 2026-12-04, DeepVariant replicated it). Next: split the truth term by mechanism on HG003 for both callers, add genomic-block bootstrap intervals, and ask GIAB/NIST whether the split is already known. Owner: license, authorship and the AI-use statement before any preprint. | [Readiness check](research/PUBLICATION_READINESS_REFERENCE_VERSION.md) · [Manuscript draft](manuscript/reference_version_note.md) · [Second caller](research/BIOMED_SECOND_CALLER.md) |
 
 ## Open debates
 
@@ -180,3 +181,23 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
   - Have someone at GIAB/NIST check whether this decomposition already exists internally before writing it up as a short technical note.
   - Split the truth term by mechanism (genotype relabelling, representation, new records) using the per-record outputs.
   - Repeat with a second caller (for example DeepVariant) to see whether the direction holds.
+
+### 2026-12-04 · Second caller, publication-readiness check and manuscript draft (Claude Code)
+
+- **Change:** a preregistered second-caller run.
+  - *Plan:* [`PREREG_SECOND_CALLER.md`](research/PREREG_SECOND_CALLER.md), commit `461ab14`, written before scoring.
+  - *Run:* DeepVariant 1.10.0 (Google's public HG003 case-study VCF, MD5 matched) through the unchanged release pipeline. Only the manifest changed: [`run_second_caller.py`](research/run_second_caller.py).
+  - *Receipt:* [`second_caller_results.json`](research/second_caller_results.json).
+  - *Decomposition:* added as a separate `second_caller` block. The DRAGEN values are byte-identical.
+- **Result:** [report](research/BIOMED_SECOND_CALLER.md).
+  - *Primary prediction, scope dominates: pass.* Scope was 84% (SNV) and 82% (indel) of the movement.
+  - *Secondary, negative truth term: held, and larger than DRAGEN's.* SNV −0.088 against −0.011 points; indel −0.029 against −0.006. Shared-coordinate SNV false negatives rose 1,070 → 3,544. This held even though the preregistered training confound pointed the other way.
+  - *Sanity check: pass.* RTG recall matches Google's own hap.py within 0.0002 (SNV) and 0.008 (indel) points. Zero REF mismatches.
+- **Publication readiness:** [gate check](research/PUBLICATION_READINESS_REFERENCE_VERSION.md).
+  - *Verdict:* not ready to submit; realistic as a bioRxiv preprint or short note after the open gates close.
+  - *Open:* the truth-term mechanism, block-bootstrap intervals and a GIAB/NIST check. Owner decisions: license, authorship, AI-use statement, competing interests.
+  - The check also says plainly what "source of truth" verification covers: provenance and integrity (hashes, labels, REF checks, offline rechecks, a comparator cross-check). It does **not** cover the correctness of GIAB truth itself.
+- **Manuscript draft:** [`manuscript/reference_version_note.md`](manuscript/reference_version_note.md). All 13 references were resolved through OpenAlex. No author list yet; AI is disclosed, not listed as an author.
+- *What would change my position:* if the mechanism split showed the truth term is mostly representation differences that a different comparator setting removes, finding 3 should be downgraded to a comparator artifact.
+- *Next action:* work-queue row 6.
+

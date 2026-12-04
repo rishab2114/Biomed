@@ -1,0 +1,74 @@
+{
+  "status": "Inputs frozen before scoring; see research/PREREG_SECOND_CALLER.md",
+  "comparator": "RTG Tools 3.12.1",
+  "reference": "GRCh38 autosomes",
+  "query": "Public DeepVariant 1.10.0 WGS case-study callset (35x NovaSeq PCR-free)",
+  "common_files": {
+    "reference": {
+      "path": "grch38.fa.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/001/405/GCA_000001405.15_GRCh38/seqs_for_alignment_pipelines.ucsc_ids/GCA_000001405.15_GRCh38_no_alt_analysis_set.fna.gz",
+      "sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02"
+    },
+    "difficult": {
+      "path": "difficult.bed.gz",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/genome-stratifications/v3.6/GRCh38@all/Union/GRCh38_alllowmapandsegdupregions.bed.gz",
+      "sha256": "dfcfbbe52e10daa94522087f0e7c4d183da5595379c47845e2c38e594bcb9252"
+    },
+    "comparator": {
+      "path": "rtg-tools.tar.bz2",
+      "url": "https://conda.anaconda.org/bioconda/noarch/rtg-tools-3.12.1-hdfd78af_0.tar.bz2",
+      "sha256": "5742960e4a41ab50d468fbd154ba6a6561b97a019631289ed92e4e21b38f7ad1"
+    }
+  },
+  "samples": {
+    "HG003": {
+      "query": {
+        "path": "HG003/HG003.deepvariant.vcf.gz",
+        "url": "https://storage.googleapis.com/deepvariant/case-study-outputs/1.10.0/wgs/wgs_HG003.deepvariant.vcf.gz",
+        "sha256": "0d788df3ee51f29af55a3d5f0e7f3d1c14952ca462e93ad542499893d716c4be",
+        "published_md5": "cda1e3f8863069276b512ca971551b92"
+      },
+      "releases": {
+        "3.3.2": {
+          "truth": {
+            "path": "HG003/3.3.2/HG003_GRCh38_GIAB_highconf_CG-Illfb-IllsentieonHC-Ion-10XsentieonHC_CHROM1-22_v.3.3.2_highconf.vcf.gz",
+            "url": "https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/AshkenazimTrio/HG003_NA24149_father/NISTv3.3.2/GRCh38/HG003_GRCh38_GIAB_highconf_CG-Illfb-IllsentieonHC-Ion-10XsentieonHC_CHROM1-22_v.3.3.2_highconf.vcf.gz",
+            "sha256": "e1d2d7d5f14ebf6be566d2c73da0e773d4b582a9042f39d5318fec2674e5f910"
+          },
+          "index": {
+            "path": "HG003/3.3.2/HG003_GRCh38_GIAB_highconf_CG-Illfb-IllsentieonHC-Ion-10XsentieonHC_CHROM1-22_v.3.3.2_highconf.vcf.gz.tbi",
+            "url": "https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/AshkenazimTrio/HG003_NA24149_father/NISTv3.3.2/GRCh38/HG003_GRCh38_GIAB_highconf_CG-Illfb-IllsentieonHC-Ion-10XsentieonHC_CHROM1-22_v.3.3.2_highconf.vcf.gz.tbi",
+            "sha256": "8e2c23dbb7310baab15594fc56c86b513ee00f7d8c6b32928f9b97efae854fcf"
+          },
+          "bed": {
+            "path": "HG003/3.3.2/HG003_GRCh38_GIAB_highconf_CG-Illfb-IllsentieonHC-Ion-10XsentieonHC_CHROM1-22_v.3.3.2_highconf_noinconsistent.bed",
+            "url": "https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/AshkenazimTrio/HG003_NA24149_father/NISTv3.3.2/GRCh38/HG003_GRCh38_GIAB_highconf_CG-Illfb-IllsentieonHC-Ion-10XsentieonHC_CHROM1-22_v.3.3.2_highconf_noinconsistent.bed",
+            "sha256": "2a5bdac32280f86af00287876c59907ae5c17986119f3781e0d2f5baf923a84a"
+          }
+        },
+        "4.2.1": {
+          "truth": {
+            "path": "HG003/4.2.1/HG003_GRCh38_1_22_v4.2.1_benchmark.vcf.gz",
+            "url": "https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/AshkenazimTrio/HG003_NA24149_father/NISTv4.2.1/GRCh38/HG003_GRCh38_1_22_v4.2.1_benchmark.vcf.gz",
+            "sha256": "a4f8fefa826f8d2c9457eacf6f4b2f6bfa29daef429d570ce04254c5e7b1121e"
+          },
+          "index": {
+            "path": "HG003/4.2.1/HG003_GRCh38_1_22_v4.2.1_benchmark.vcf.gz.tbi",
+            "url": "https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/AshkenazimTrio/HG003_NA24149_father/NISTv4.2.1/GRCh38/HG003_GRCh38_1_22_v4.2.1_benchmark.vcf.gz.tbi",
+            "sha256": "989305947e5af2e81ca8ad1087262a12cc87499b36163c49a7878dc9e18fcaa5"
+          },
+          "bed": {
+            "path": "HG003/4.2.1/HG003_GRCh38_1_22_v4.2.1_benchmark_noinconsistent.bed",
+            "url": "https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/AshkenazimTrio/HG003_NA24149_father/NISTv4.2.1/GRCh38/HG003_GRCh38_1_22_v4.2.1_benchmark_noinconsistent.bed",
+            "sha256": "652afd3046705af3200f9c87c255fef11bb212dd76c75a19999c9b2df8a3180c"
+          }
+        }
+      },
+      "query_label": "HG003",
+      "truth_labels": {
+        "3.3.2": "HG003",
+        "4.2.1": "HG003"
+      }
+    }
+  }
+}

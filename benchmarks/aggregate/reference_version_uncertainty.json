@@ -351,5 +351,106 @@
    "new_release": "4.2.1",
    "old_release": "3.3.2"
   }
+ },
+ "second_caller": {
+  "HG003": {
+   "caller": "DeepVariant 1.10.0 WGS (Google case-study output)",
+   "classes": {
+    "indel": {
+     "precision_pp": {
+      "headline_change": 0.0831131032,
+      "new_all": 99.7685802408,
+      "new_scope_expansion": -0.095926203,
+      "new_shared": 99.8645064437,
+      "old_all": 99.6854671376,
+      "old_scope_restriction": 0.1723245812,
+      "old_shared": 99.8577917188,
+      "scope_total": 0.0763983783,
+      "truth_change_on_shared": 0.0067147249
+     },
+     "recall_pp": {
+      "headline_change": -0.1612973874,
+      "new_all": 99.4153658275,
+      "new_scope_expansion": -0.3419889806,
+      "new_shared": 99.7573548081,
+      "old_all": 99.5766632149,
+      "old_scope_restriction": 0.2095944979,
+      "old_shared": 99.7862577128,
+      "scope_total": -0.1323944826,
+      "share_of_absolute_movement_from_scope": 0.8208098397,
+      "truth_change_on_shared": -0.0289029047
+     },
+     "shared_false_negatives": {
+      "new": 1013.0,
+      "old": 892.0
+     },
+     "shared_recall_binomial_halfwidth_pp": {
+      "new": 0.0149310308,
+      "old": 0.014019149
+     },
+     "truth_counts": {
+      "new_all_truth": 504418.0,
+      "new_shared_truth": 417482.0,
+      "old_all_truth": 471256.0,
+      "old_shared_truth": 417325.0
+     },
+     "truth_growth_from_scope": 0.0703693958
+    },
+    "snp": {
+     "precision_pp": {
+      "headline_change": -0.0528327242,
+      "new_all": 99.8532695529,
+      "new_scope_expansion": -0.1226196099,
+      "new_shared": 99.9758891628,
+      "old_all": 99.9061022771,
+      "old_scope_restriction": 0.0578561169,
+      "old_shared": 99.963958394,
+      "scope_total": -0.064763493,
+      "truth_change_on_shared": 0.0119307688
+     },
+     "recall_pp": {
+      "headline_change": -0.5547421164,
+      "new_all": 99.3757738589,
+      "new_scope_expansion": -0.4981227363,
+      "new_shared": 99.8738965952,
+      "old_all": 99.9305159753,
+      "old_scope_restriction": 0.0313726398,
+      "old_shared": 99.961888615,
+      "scope_total": -0.4667500965,
+      "share_of_absolute_movement_from_scope": 0.8413821175,
+      "truth_change_on_shared": -0.0879920198
+     },
+     "shared_false_negatives": {
+      "new": 3544.0,
+      "old": 1070.0
+     },
+     "shared_recall_binomial_halfwidth_pp": {
+      "new": 0.0041496585,
+      "old": 0.0022841386
+     },
+     "truth_counts": {
+      "new_all_truth": 3327480.0,
+      "new_shared_truth": 2810392.0,
+      "old_all_truth": 2882677.0,
+      "old_shared_truth": 2807560.0
+     },
+     "truth_growth_from_scope": 0.1543020602
+    }
+   },
+   "new_release": "4.2.1",
+   "old_release": "3.3.2",
+   "sanity_check_vs_published_happy": {
+    "indel": {
+     "difference_pp": -0.0084341725,
+     "happy_recall": 0.994238,
+     "rtg_recall": 0.9941536583
+    },
+    "snp": {
+     "difference_pp": 0.0001738589,
+     "happy_recall": 0.993756,
+     "rtg_recall": 0.9937577386
+    }
+   }
+  }
  }
 }

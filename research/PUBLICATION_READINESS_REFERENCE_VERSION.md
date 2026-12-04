@@ -1,0 +1,62 @@
+# Publication readiness: reference-version decomposition note
+
+4 December 2026. An honest gate check for [the decomposition note](BIOMED_REFERENCE_VERSION_UNCERTAINTY.md) and its [manuscript draft](../manuscript/reference_version_note.md). Each gate is **pass**, **partial** or **open**, with the evidence behind it.
+
+## Verdict
+
+**Not ready to submit. It could be ready as a bioRxiv preprint or short application note once the open gates are closed.** The analysis is correct and reproducible. Novelty is narrow, and two owner decisions are open (license, authorship). A preprint is realistic. A high-impact journal is not.
+
+## Gates
+
+| # | Gate | Status | Evidence and what is missing |
+| --- | --- | --- | --- |
+| 1 | **Novelty against prior work** | Partial | The version-vector framing is Lin (2026); this note only adds an empirical germline decomposition. The search was a short check (OpenAlex, PubMed, web), not a systematic review. **Missing:** a direct question to GIAB/NIST on whether internal release notes already report the scope/truth split; check of GIAB v4.2.1 and v5 release papers' supplementary tables. |
+| 2 | **Correctness of the arithmetic** | Pass | The three terms sum exactly to the headline (checked in code, tolerance 1e-12). `--check` rerun matches the committed output. HG002 values match the earlier independently written report (−3.296, −0.013). Tests: `tests/test_public_checkout.py::ReferenceVersionDecomposition`. |
+| 3 | **Input integrity ("source of truth")** | Pass, for inputs | Every input is pinned by SHA-256 in a committed manifest, and publisher MD5s were matched. REF alleles were checked against one common FASTA, and sample labels against VCF headers. See "How the source of truth is verified" below. This verifies we used the files we claim. It does **not** verify that GIAB's truth is correct. |
+| 4 | **More than one caller** | Pass (narrow) | Preregistered DeepVariant 1.10.0 on HG003 ([result](BIOMED_SECOND_CALLER.md)). Scope dominated (84%, 82%) and the truth term was negative again, and larger. The RTG figures matched Google's hap.py within 0.008 points. Still only one sample for the second caller. |
+| 5 | **Mechanism of the truth term** | Open | The truth term is not yet split into genotype relabels, representation changes and newly asserted records. The only per-record audit is an ordered sample of 20 records. A reviewer will ask for this. |
+| 6 | **Statistics and independence** | Partial | The 8 sample-class cases are not independent: two release pairs, one caller family, and SNV/indel from the same callsets. The sign-test p-value is reported only with that warning. Bootstrap over genomic blocks would give honest intervals and is not done. |
+| 7 | **Draft release** | Partial | HG002 uses v5.0q, a *draft* release. Its numbers can change. The HG003/5/7 pair (v3.3.2 → v4.2.1) uses final releases and carries the main claim on its own. |
+| 8 | **Data and code availability** | Pass, with one blocker | All inputs are public, with URLs and hashes. Code and receipts are in the repository and rerun offline. **Blocker:** the repository has no license, so others cannot legally reuse the code. Owner decision. |
+| 9 | **Authorship, AI disclosure, competing interests** | Open | AI tools cannot be authors under ICMJE, COPE and Nature policy. The manuscript must name a human author who takes responsibility, and must disclose that Claude Code drafted code and text. Competing interests and funding statements need the owner. |
+| 10 | **Venue fit** | Partial | Fits bioRxiv (Genomics or Bioinformatics), then a short-format venue such as *Bioinformatics* (Application/Discovery note), *BMC Bioinformatics* (Short report) or *GigaScience*. Not a fit for high-impact journals: the effect is modest and the framing is prior work. |
+
+## How the source of truth is verified, and where it stops
+
+**What is verified:**
+
+1. **The files are the published files.**
+   - Each truth VCF, BED, query VCF, reference FASTA and comparator archive is pinned by SHA-256 in a committed manifest before scoring.
+   - Where the publisher posts MD5s (Zenodo, Google Cloud Storage, GIAB FTP), they were matched.
+   - `fetch` refuses any download whose hash differs.
+2. **They are the right samples on the right reference.**
+   - VCF sample columns are checked: for example `HG003` and `PrecisionFDA_v2_HG003_hg38`.
+   - Autosomal contig lengths are compared between query and truth.
+   - REF alleles of every record are checked against one GRCh38 FASTA. Mismatches are allowed only outside the assessed BED, and they are counted.
+3. **The comparator is the stated version.** The RTG 3.12.1 JAR is checked by SHA-256 before every run.
+4. **The outputs are the outputs of those inputs.**
+   - Each score directory carries a provenance file hashing its preparation receipt and ROC outputs.
+   - `MANIFEST.sha256` and `verify.py` pin the committed receipts.
+   - Each analysis has a `--check` mode that recomputes from receipts and fails on any difference. CI runs the tests.
+5. **A second comparator agrees.**
+   - Earlier, on the HG002 shared-difficult indel recall change, RTG gave −0.692 points and hap.py's xcmp engine gave −0.706 points: a 0.014-point difference ([prospective execution report](BIOMED_PROSPECTIVE_EXECUTION.md)).
+   - For DeepVariant, RTG recall against v4.2.1 is compared with Google's own hap.py summary (see the second-caller report).
+
+**What is not verified, and cannot be by us:**
+
+- **Whether GIAB's truth is right.**
+  - GIAB truth is a multi-technology consensus, and it has its own errors. The truth term between releases is direct evidence of that: on the same coordinates, the two releases disagree.
+  - Nothing in this repository independently genotypes HG002–HG007.
+  - Settling an individual disagreement needs orthogonal evidence: long-read or trio-consistency review of discordant sites, or GIAB's own curation. Only 20 discordant records have been looked at.
+- **Whether the public callsets were produced as described.** We rely on Illumina's and Google's deposits for the pipeline details.
+
+So "source of truth" here means **provenance and integrity**, not **ground truth**. The note's whole point is that the reference itself moves, so it should not claim more.
+
+## Before submission, in order
+
+1. Owner: choose a license (for example MIT or Apache-2.0 for the code, and CC-BY-4.0 for text), after the rights check on imported upstream code.
+2. Owner: decide authorship and the AI-use statement; fill in funding and competing interests.
+3. Email GIAB/NIST (via the GIAB contact listed on their site) with the two-paragraph summary, and ask whether this split is already known or published.
+4. Split the truth term by mechanism (gate 5) on HG003 for both callers.
+5. Add block-bootstrap intervals for the three terms (gate 6).
+6. Post to bioRxiv only after 1–3.

@@ -77,7 +77,7 @@ The last column is |scope| / (|scope| + |truth|).
 
 - **Truth term versus sampling noise.** The truth term for HG002 indels, −0.013 points, is about the same size as a binomial half-width for one recall value (±0.012 points). Such an interval does not fit a paired comparison of one fixed callset. But it shows the term is too small to matter for most decisions. The false-negative counts are exact, not estimates.
 - **Mechanism.** Per-record classification switches on shared coordinates were audited only on a small ordered sample ([discordance audit](HG002_RELEASE_COMPARISON.md#discordant-query-records-on-shared-coordinates)). So the split of the truth term into relabelled genotypes, representation changes and new records is not estimated.
-- **Scope of the evidence.** There is one caller (DRAGEN) and two release pairs, and HG002's pair includes a draft release. The direction of finding 3 could differ for other callers.
+- **Scope of the evidence.** There are two release pairs, and HG002's pair includes a draft release. *Update, same day:* a [preregistered second caller](BIOMED_SECOND_CALLER.md) (DeepVariant, HG003) replicated findings 1 and 3. Scope was 84% and 82% of the movement; the truth term was −0.088 (SNV) and −0.029 (indel) points, larger than DRAGEN's.
 
 ## Recommendation for anyone reporting variant-calling accuracy
 

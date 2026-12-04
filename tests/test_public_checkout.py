@@ -201,5 +201,18 @@ class ReferenceVersionDecomposition(unittest.TestCase):
                                        + r["truth_change_on_shared"] + r["new_scope_expansion"], places=8)
                 self.assertLess(r["truth_change_on_shared"], 0)
 
+    def test_second_caller_matches_preregistered_reading(self):
+        from research import evaluate_reference_version_uncertainty as ref
+
+        row = ref.build()["second_caller"]["HG003"]
+        for variant, block in row["classes"].items():
+            r = block["recall_pp"]
+            self.assertAlmostEqual(r["headline_change"], r["old_scope_restriction"]
+                                   + r["truth_change_on_shared"] + r["new_scope_expansion"], places=8)
+            self.assertGreater(abs(r["scope_total"]), abs(r["truth_change_on_shared"]))
+            self.assertLess(abs(row["sanity_check_vs_published_happy"][variant]["difference_pp"]), 0.2)
+        self.assertAlmostEqual(row["classes"]["snp"]["recall_pp"]["truth_change_on_shared"], -0.088, places=3)
+
+
 if __name__ == "__main__":
     unittest.main()

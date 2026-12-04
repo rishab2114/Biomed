@@ -16,7 +16,8 @@ The headline change, new release on its own BED minus old release on its own BED
 The three terms sum to the headline change. The middle term is the only one in which the same coordinates are compared,
 so it is the closest available estimate of how much the truth assertions themselves moved.
 
-Reads only committed receipts: research/hg002_release_results.json and research/replication_results.json.
+Reads only committed receipts: research/hg002_release_results.json and research/replication_results.json (DRAGEN), and
+research/second_caller_results.json (DeepVariant 1.10.0 on HG003, preregistered in research/PREREG_SECOND_CALLER.md).
 """
 
 import argparse
@@ -27,6 +28,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "benchmarks" / "aggregate" / "reference_version_uncertainty.json"
 CLASSES = ("snp", "indel")
+
+
+HAPPY_V421_RECALL = {"snp": 0.993756, "indel": 0.994238}  # Google's published hap.py summary for the same callset
 
 
 def load():
@@ -65,35 +69,45 @@ def decompose(old, new, variant, metric):
     }
 
 
+def sample_row(old_label, new_label, releases):
+    old, new = releases[old_label], releases[new_label]
+    row = {"old_release": old_label, "new_release": new_label, "classes": {}}
+    for variant in CLASSES:
+        counts = {f"{r}_{s}_truth": blocks[s]["metrics"][variant]["truth_total"]
+                  for r, blocks in (("old", old), ("new", new)) for s in ("all", "shared")}
+        shared_old = old["shared"]["metrics"][variant]
+        shared_new = new["shared"]["metrics"][variant]
+        row["classes"][variant] = {
+            "recall_pp": {k: v * 100 for k, v in decompose(old, new, variant, "recall").items()
+                          if isinstance(v, float) and k != "share_of_absolute_movement_from_scope"}
+            | {"share_of_absolute_movement_from_scope":
+               decompose(old, new, variant, "recall")["share_of_absolute_movement_from_scope"]},
+            "precision_pp": {k: v * 100 for k, v in decompose(old, new, variant, "precision").items()
+                             if isinstance(v, float) and k != "share_of_absolute_movement_from_scope"},
+            "truth_counts": counts,
+            "truth_growth_from_scope": counts["new_all_truth"] / counts["old_all_truth"] - 1,
+            "shared_false_negatives": {"old": shared_old["FN"], "new": shared_new["FN"]},
+            "shared_recall_binomial_halfwidth_pp": {
+                "old": 100 * wilson_halfwidth(shared_old["TPBaseline"], shared_old["truth_total"]),
+                "new": 100 * wilson_halfwidth(shared_new["TPBaseline"], shared_new["truth_total"]),
+            },
+        }
+    return row
+
+
 def build():
     out = {"description": __doc__.strip().splitlines()[0],
            "framework": "Lin 2026, specification-anchored framework for version-defined qualitative properties",
            "fixed_within_sample": ["query VCF", "RTG Tools 3.12.1 and scoring policy", "reference FASTA"],
-           "samples": {}}
-    for sample, (old_label, new_label, releases) in load().items():
-        old, new = releases[old_label], releases[new_label]
-        row = {"old_release": old_label, "new_release": new_label, "classes": {}}
-        for variant in CLASSES:
-            counts = {f"{r}_{s}_truth": blocks[s]["metrics"][variant]["truth_total"]
-                      for r, blocks in (("old", old), ("new", new)) for s in ("all", "shared")}
-            shared_old = old["shared"]["metrics"][variant]
-            shared_new = new["shared"]["metrics"][variant]
-            row["classes"][variant] = {
-                "recall_pp": {k: v * 100 for k, v in decompose(old, new, variant, "recall").items()
-                              if isinstance(v, float) and k != "share_of_absolute_movement_from_scope"}
-                | {"share_of_absolute_movement_from_scope":
-                   decompose(old, new, variant, "recall")["share_of_absolute_movement_from_scope"]},
-                "precision_pp": {k: v * 100 for k, v in decompose(old, new, variant, "precision").items()
-                                 if isinstance(v, float) and k != "share_of_absolute_movement_from_scope"},
-                "truth_counts": counts,
-                "truth_growth_from_scope": counts["new_all_truth"] / counts["old_all_truth"] - 1,
-                "shared_false_negatives": {"old": shared_old["FN"], "new": shared_new["FN"]},
-                "shared_recall_binomial_halfwidth_pp": {
-                    "old": 100 * wilson_halfwidth(shared_old["TPBaseline"], shared_old["truth_total"]),
-                    "new": 100 * wilson_halfwidth(shared_new["TPBaseline"], shared_new["truth_total"]),
-                },
-            }
-        out["samples"][sample] = row
+           "samples": {sample: sample_row(*pair) for sample, pair in load().items()}}
+    second = json.loads((ROOT / "research" / "second_caller_results.json").read_text(encoding="utf-8"))["samples"]
+    row = sample_row("3.3.2", "4.2.1", second["HG003"])
+    row["caller"] = "DeepVariant 1.10.0 WGS (Google case-study output)"
+    row["sanity_check_vs_published_happy"] = {
+        v: {"rtg_recall": second["HG003"]["4.2.1"]["all"]["metrics"][v]["recall"], "happy_recall": HAPPY_V421_RECALL[v],
+            "difference_pp": 100 * (second["HG003"]["4.2.1"]["all"]["metrics"][v]["recall"] - HAPPY_V421_RECALL[v])}
+        for v in CLASSES}
+    out["second_caller"] = {"HG003": row}
     return rounded(out)
 
 
@@ -120,7 +134,8 @@ def main():
     OUTPUT.write_text(text, encoding="utf-8")
     data = json.loads(text)
     print(f"{'sample':7} {'class':5} {'headline':>9} {'old scope':>9} {'truth':>8} {'new scope':>9} {'scope %':>7}")
-    for sample, row in data["samples"].items():
+    rows = list(data["samples"].items()) + [(f"{k}-DV", v) for k, v in data["second_caller"].items()]
+    for sample, row in rows:
         for variant, block in row["classes"].items():
             r = block["recall_pp"]
             print(f"{sample:7} {variant:5} {r['headline_change']:9.3f} {r['old_scope_restriction']:9.3f} "

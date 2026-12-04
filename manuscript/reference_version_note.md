@@ -1,0 +1,194 @@
+# Most of the change in variant-calling accuracy between GIAB releases is a change in what is scored: a scope–truth decomposition across four samples and two callers
+
+**Draft, not submitted.** 4 December 2026. Author list, affiliations, funding and competing interests are to be supplied by the repository owner (see [publication readiness](../research/PUBLICATION_READINESS_REFERENCE_VERSION.md)).
+
+## Abstract
+
+**Background.** Germline small-variant callers are scored against Genome in a Bottle (GIAB) benchmarks, and those benchmarks are revised. A revision changes two things at once. It changes the assessable regions (*scope*), and it changes the variants asserted within them (*truth*). Reported accuracy changes across releases mix the two.
+
+**Methods.** We held the callset, reference FASTA, comparator (RTG Tools 3.12.1 vcfeval) and scoring policy fixed, and changed only the benchmark release. For each sample and variant class, the change in recall splits exactly into three terms:
+
+1. restriction of the old release to the coordinates both releases assess;
+2. the change in truth on those shared coordinates;
+3. expansion from the shared coordinates to the new release's scope.
+
+We applied this to public DRAGEN callsets for HG002 (v4.2.1 → v5.0q draft) and for HG003, HG005 and HG007 (v3.3.2 → v4.2.1). We then applied it to a public DeepVariant callset for HG003, preregistered before scoring.
+
+**Results.**
+- **Scope accounted for 59–99.6% of the absolute movement in all eight DRAGEN sample-class cases.**
+  - HG002's 3.3-point indel recall drop was almost entirely new scope.
+  - In two cases a near-zero headline (+0.003 and +0.017 points) hid opposing scope movements of about 0.1–0.15 points each.
+- **On identical coordinates, the newer truth set lowered DRAGEN recall in all eight cases**, by 0.003–0.025 points.
+- **A preregistered replication with DeepVariant on HG003 agreed.**
+  - Scope was 84% (SNV) and 82% (indel) of the movement.
+  - The truth term was again negative, and larger: −0.088 and −0.029 points. Shared-coordinate SNV false negatives rose from 1,070 to 3,544.
+
+**Conclusion.** An accuracy change reported across benchmark releases is mostly a statement about the benchmark. Reports should state the full benchmark version (truth VCF, BED, comparator, reference, policy), and cross-release comparisons should report the scope and truth terms separately. This applies an existing version-vector framework (Lin 2026) to germline benchmarks; it does not propose a new one.
+
+## 1. Introduction
+
+GIAB benchmark sets are the reference standard for germline small-variant accuracy. Each release extends the assessable genome and corrects earlier truth records.
+
+- **v3.3.2** (Zook et al. 2019) excluded most difficult regions.
+- **v4.2.1** (Wagner et al. 2022) used linked and long reads to add segmental duplications and other difficult regions.
+- **The draft v5.0q** extends scope further.
+
+Benchmarking practice is codified by the GA4GH Benchmarking Team (Krusche et al. 2019) and implemented in comparators such as RTG vcfeval (Cleary et al. 2015) and hap.py. Callers are routinely compared across releases, and precisionFDA Truth Challenge V2 results (Olson et al. 2022) are often quoted against a later release.
+
+From a metrology view, a variant benchmark is a reference for a *nominal* property. The uncertainty of such a reference is the subject of IFCC–IUPAC terminology (Nordin et al. 2018) and of work on uncertainty for nominal properties (Mari et al. 2019; Dong and Zheng 2025).
+
+Lin (2026) argues that a molecular examination's performance claim must carry a joint version vector, including reference data, with the denominator defined at the result layer. Hasan (2026) reports benchmark-context dependence for somatic calling.
+
+We found no study that measures, for germline benchmarks across releases and samples, how much of an apparent accuracy change comes from scope and how much from truth. This note provides that measurement. It is a short empirical complement to existing frameworks, not a new framework.
+
+## 2. Methods
+
+### 2.1 Inputs
+
+All inputs are public and pinned by SHA-256 before scoring. Publisher MD5 checksums were matched where available.
+
+| Sample | Callset | Old → new release |
+| --- | --- | --- |
+| HG002 | DRAGEN 4.2.4, 35×, public deposit (Zenodo 8350256; Behera et al. 2024) | v4.2.1 → v5.0q (draft) |
+| HG003, HG005, HG007 | DRAGEN 35× hard-filtered, same deposit | v3.3.2 → v4.2.1 |
+| HG003 | DeepVariant 1.10.0 WGS model, 35× NovaSeq PCR-free, Google case-study output (Poplin et al. 2018) | v3.3.2 → v4.2.1 |
+
+- **Reference:** the GRCh38 no-alt analysis set.
+- **Difficult regions:** GIAB v3.6 stratifications (Dwarshuis et al. 2024).
+- **Integrity checks:**
+  - sample labels against VCF headers;
+  - autosomal contig lengths;
+  - every REF allele against the common FASTA. Mismatches were allowed only outside the assessed BED, and were counted.
+
+### 2.2 Scoring
+
+- RTG Tools 3.12.1 `vcfeval` with genotype matching, `--ref-overlap` and QUAL ordering.
+- RTG SNP and indel subsets; autosomes only; final ROC row.
+- Each run is bounded by one BED: either the release's own BED (*all*), or the intersection of both releases' BEDs (*shared*).
+
+### 2.3 Decomposition
+
+Let R(t, s) be recall for truth release t on scope s, with o and n for the old and new release. Then
+
+> R(n, Sₙ) − R(o, Sₒ) = [R(o, S∩) − R(o, Sₒ)] + [R(n, S∩) − R(o, S∩)] + [R(n, Sₙ) − R(n, S∩)]
+
+- The first and third terms are the **scope** effect.
+- The middle term is the **truth** effect: the only term with coordinates held fixed.
+
+The identity is exact. The code checks it to 10⁻¹².
+
+### 2.4 Preregistration
+
+The second-caller analysis was preregistered and committed before scoring:
+
+- **Primary prediction:** scope dominates for both classes.
+- **Secondary:** the truth term is negative.
+- **Sanity check:** RTG recall against v4.2.1 is within 0.2 points of Google's published hap.py summary.
+
+A known confound was stated in advance. DeepVariant's models are trained against v4.2.1 truth on other samples, which may favour v4.2.1.
+
+## 3. Results
+
+### 3.1 Scope dominates
+
+Recall change in percentage points, DRAGEN:
+
+| Sample | Class | Headline | Old-scope restriction | Truth (shared) | New-scope expansion | Scope share |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| HG002 | Indel | −3.296 | +0.056 | −0.013 | −3.338 | 99.6% |
+| HG002 | SNV | −0.431 | +0.118 | −0.025 | −0.524 | 94.2% |
+| HG003 | Indel | +0.017 | +0.130 | −0.006 | −0.106 | 80.2% |
+| HG003 | SNV | −0.160 | +0.029 | −0.011 | −0.177 | 92.9% |
+| HG005 | Indel | +0.003 | +0.152 | −0.006 | −0.144 | 59.3% |
+| HG005 | SNV | −0.143 | +0.018 | −0.003 | −0.158 | 97.9% |
+| HG007 | Indel | −0.094 | +0.109 | −0.013 | −0.190 | 86.7% |
+| HG007 | SNV | −0.171 | +0.025 | −0.006 | −0.191 | 96.6% |
+
+The scope share is |scope| / (|scope| + |truth|).
+
+- **HG002 indels.** The draft v5.0q adds 58% more truth indels (525,394 → 831,515), and recall in the added regions is about 91%. The 3.3-point drop is therefore almost entirely scope.
+
+### 3.2 Stable headlines can hide movement
+
+For HG003 and HG005 indels the headline changed by +0.017 and +0.003 points. Underneath:
+
+- restricting to shared coordinates raised recall by 0.13–0.15 points;
+- the new scope lowered it by 0.11–0.14 points.
+
+A stable headline is not evidence that the benchmark change did not matter.
+
+### 3.3 The truth term
+
+- **DRAGEN.** On identical coordinates, the newer release lowered recall in 8 of 8 cases, by 0.003–0.025 points. False negatives on shared coordinates rose in all 8; for example, HG003 SNVs went from 417 to 735.
+- **Independence.** The cases share two release pairs and one caller family, so they are not independent. We do not report a p-value as confirmatory.
+- **Precision.** The truth term for precision was small and positive throughout.
+
+### 3.4 Second caller (DeepVariant, HG003)
+
+This analysis was preregistered and scored once. It used the same truth files, comparator, runner and decomposition code; only the callset changed.
+
+| Caller | Class | Headline | Old-scope restriction | Truth (shared) | New-scope expansion | Scope share |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| DeepVariant | SNV | −0.555 | +0.031 | −0.088 | −0.498 | 84.1% |
+| DeepVariant | Indel | −0.161 | +0.210 | −0.029 | −0.342 | 82.1% |
+| DRAGEN | SNV | −0.160 | +0.029 | −0.011 | −0.177 | 92.9% |
+| DRAGEN | Indel | +0.017 | +0.130 | −0.006 | −0.106 | 80.2% |
+
+- **Primary prediction (scope dominates): passed** for both classes.
+- **Secondary (negative truth term): also held**, although the preregistered training confound pointed the other way. The term was 3–8 times larger than DRAGEN's on the same sample.
+- **Sanity check: passed.** RTG recall against v4.2.1 matched Google's published hap.py summary within 0.0002 points for SNVs and 0.008 points for indels.
+- **Integrity:** zero REF mismatches in 7.37 million autosomal query records.
+
+## 4. Discussion
+
+**What this adds.** This adds a measurement, not a concept. The version-vector argument (Lin 2026) predicts that undeclared reference changes confound performance claims. Here the size of that confounding is measured for germline small variants: it is mostly scope. In two cases the headline rose slightly while recall on fixed coordinates fell.
+
+**The truth term.**
+- It is small, but it is the part a "same regions" comparison does not remove.
+- It is the closest available estimate of the reference's own examination uncertainty between releases.
+- Its direction was the same for both callers, but its size was not: −0.088 against −0.011 points for HG003 SNVs. So a cross-release comparison *between* callers is not neutral either: the revision penalised one caller more than the other on identical coordinates. The mechanism is untested.
+
+**Recommendations**, an application of existing frameworks:
+1. Report the full benchmark version with every accuracy figure.
+2. Report all three terms when comparing across releases.
+3. Do not interpret a headline change without the scope terms.
+
+**Limitations.**
+- **Callers.** Two caller families; one sample for the second caller. DeepVariant's training data is taken from its documentation, not verified.
+- **Release pairs.** Two release pairs, one of them a draft.
+- **Mechanism.** The truth term is not split by mechanism (genotype relabel, representation, new records). Only 20 discordant records were inspected.
+- **Uncertainty.** No genomic-block bootstrap intervals.
+- **Prior-art search.** Short, not systematic. GIAB's internal analyses may already contain this split.
+- **Ground truth.** GIAB truth was taken as given within each release. We verify input provenance and integrity, not the correctness of the truth sets.
+
+## Data and code availability
+
+- **Inputs:** every input URL and SHA-256 is listed in `research/hg002_release_manifest.json`, `research/replication_manifest.json` and `research/replication_manifest_deepvariant.json`.
+- **Code:**
+  - `research/run_release_replication.py`
+  - `research/run_second_caller.py`
+  - `research/evaluate_reference_version_uncertainty.py`
+- **Receipts and aggregates:** committed in the repository, and recomputable offline with `--check`.
+- **License:** to be added by the owner before submission.
+
+## Use of AI tools
+
+Analysis code, text and the literature check were drafted with Claude Code, an AI assistant, under the direction of the repository owner. AI tools are not authors. The named human author(s) are responsible for the content. All numbers are recomputed from committed receipts by code in the repository.
+
+## References
+
+1. Behera S, et al. Comprehensive genome analysis and variant detection at scale using DRAGEN. *Nat Biotechnol* (2024). doi:10.1038/s41587-024-02382-1
+2. Cleary JG, et al. Comparing variant call files for performance benchmarking of next-generation sequencing variant calling pipelines. *bioRxiv* (2015). doi:10.1101/023754
+3. Dong L, Zheng Y. Challenge and progress in biometrology to improve the reliability of multi-omics in life science. In: *150th anniversary of the Metre Convention — From Units to the Universe* (2025). doi:10.59161/nfzk1459
+4. Dwarshuis NJ, et al. The GIAB genomic stratifications resource for human reference genomes. *Nat Commun* (2024). doi:10.1038/s41467-024-53260-y
+5. Hasan MM. Prospectively frozen external benchmarking reveals benchmark-context dependence in somatic variant calling. *Research Square* preprint (2026). doi:10.21203/rs.3.rs-11210923/v1
+6. Krusche P, et al. Best practices for benchmarking germline small-variant calls in human genomes. *Nat Biotechnol* 37 (2019). doi:10.1038/s41587-019-0054-x
+7. Lin G. From reference materials to examination results: a specification-anchored framework for version-defined qualitative properties. *Research Square* preprint (2026). doi:10.21203/rs.3.rs-10833905/v1
+8. Mari L, Narduzzi C, Nordin G, Trapmann S. Foundations of uncertainty in evaluation of nominal properties. *Measurement* (2019). doi:10.1016/j.measurement.2019.107397
+9. Nordin G, et al. Vocabulary on nominal property, examination, and related concepts for clinical laboratory sciences (IFCC-IUPAC Recommendations 2017). *Pure Appl Chem* (2018). doi:10.1515/pac-2011-0613
+10. Olson ND, et al. PrecisionFDA Truth Challenge V2: calling variants from short and long reads in difficult-to-map regions. *Cell Genomics* (2022). doi:10.1016/j.xgen.2022.100129
+11. Poplin R, et al. A universal SNP and small-indel variant caller using deep neural networks. *Nat Biotechnol* (2018). doi:10.1038/nbt.4235
+12. Wagner J, et al. Benchmarking challenging small variants with linked and long reads. *Cell Genomics* (2022). doi:10.1016/j.xgen.2022.100128
+13. Zook JM, et al. An open resource for accurately benchmarking small variant and reference calls. *Nat Biotechnol* (2019). doi:10.1038/s41587-019-0074-6
+
+All DOIs were resolved through OpenAlex on 4 December 2026.
