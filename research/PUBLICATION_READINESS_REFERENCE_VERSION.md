@@ -49,7 +49,7 @@
   - *Update, 8 December:* for HG003 there is now one independent check. Nanopore reads, which v4.2.1 did not use as a variant source, confirm 98.2% of the 2,850 SNVs where the two releases disagree ([report](BIOMED_ORTHOGONAL_SUPPORT.md)). So at those sites the newer release is right and the older one was wrong.
   - *Update, 8 December (later):* a second preregistered check, with no calling model, counted raw nanopore reads ([report](BIOMED_HG002_READ_SUPPORT.md)). It supports 100% of the 2,508 newly asserted HG002 SNVs and 99.6% of HG003's, giving Reading A on both.
   - Nothing here genotypes HG005 or HG007 independently, and HG002 only at the newly asserted SNVs.
-  - 11 HG003 SNVs lack read support and are not adjudicated. 10 of them were also unsupported by DeepVariant ONT.
+  - 10 HG003 SNVs lack read support and are not adjudicated (9 in one 3-kb chr10 cluster). All 10 were also unsupported by DeepVariant ONT.
 - **Whether the public callsets were produced as described.** We rely on Illumina's and Google's deposits for the pipeline details.
 
 So "source of truth" here means **provenance and integrity**, plus, for the disputed HG002 and HG003 SNVs only, **independent long-read confirmation**. It does not mean ground truth in general. The note's whole point is that the reference itself moves, so it should not claim more.

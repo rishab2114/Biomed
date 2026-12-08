@@ -130,7 +130,7 @@
   "HG003": {
    "agreement_with_deepvariant_ont": {
     "dv_unsupported": 52,
-    "pileup_not_supported": 11,
+    "pileup_not_supported": 10,
     "pileup_not_supported_also_dv_unsupported": 10,
     "pileup_status_of_dv_unsupported": {
      "not_evaluable": 1,
@@ -141,27 +141,27 @@
    "allele_fraction_difficult": {
     "control_sample": {
      "het": {
-      "below_0.35": 0.03915171,
-      "median": 0.5,
-      "q1": 0.43661972,
-      "q3": 0.55,
+      "below_0.35": 0.03045133,
+      "median": 0.49350649,
+      "q1": 0.44117647,
+      "q3": 0.546875,
       "sites": 1839
      },
      "hom_alt": {
       "below_0.35": 0.0,
       "median": 1.0,
-      "q1": 0.98550725,
+      "q1": 0.98507463,
       "q3": 1.0,
-      "sites": 1159
+      "sites": 1160
      }
     },
     "newly_asserted": {
      "het": {
-      "below_0.35": 0.05585392,
+      "below_0.35": 0.041399,
       "median": 0.49152542,
-      "q1": 0.4375,
-      "q3": 0.54385965,
-      "sites": 2793
+      "q1": 0.44,
+      "q3": 0.54098361,
+      "sites": 2802
      },
      "hom_alt": {
       "below_0.35": 0.0,
@@ -175,21 +175,18 @@
    "counts": {
     "control_sample": {
      "difficult": {
-      "not_evaluable": 1,
-      "not_supported": 3,
-      "supported": 2996
+      "not_supported": 1,
+      "supported": 2999
      },
      "not_difficult": {
-      "not_evaluable": 5,
-      "not_supported": 1,
-      "supported": 2994
+      "supported": 3000
      }
     },
     "newly_asserted": {
      "difficult": {
-      "not_evaluable": 10,
-      "not_supported": 11,
-      "supported": 2826
+      "not_evaluable": 1,
+      "not_supported": 10,
+      "supported": 2836
      },
      "not_difficult": {
       "supported": 3
@@ -203,8 +200,8 @@
    },
    "limited": false,
    "median_depth": {
-    "control_sample": 60,
-    "newly_asserted": 61
+    "control_sample": 62,
+    "newly_asserted": 64
    },
    "newly_asserted_not_supported": [
     "chr10:46488932 A>G GT=0/1 depth=18 alt=1",
@@ -216,16 +213,15 @@
     "chr10:46489117 A>G GT=0/1 depth=18 alt=1",
     "chr10:46489121 T>C GT=0/1 depth=18 alt=1",
     "chr10:46491275 G>A GT=0/1 depth=16 alt=2",
-    "chr10:47924427 G>A GT=0/1 depth=11 alt=0",
-    "chr15:82319467 G>A GT=0/1 depth=29 alt=5"
+    "chr10:47924427 G>A GT=0/1 depth=11 alt=0"
    ],
    "not_evaluable_fraction": {
     "control_by_stratum": {
-     "difficult": 0.00033333,
-     "not_difficult": 0.00166667
+     "difficult": 0.0,
+     "not_difficult": 0.0
     },
-    "control_sample": 0.001,
-    "newly_asserted": 0.00350877
+    "control_sample": 0.0,
+    "newly_asserted": 0.00035088
    },
    "preregistered_decision": "A: newly asserted SNVs have nanopore read support about as often as long-standing SNVs",
    "reads": {
@@ -266,16 +262,16 @@
    },
    "support_rate": {
     "control_by_stratum": {
-     "difficult": 0.99899967,
-     "not_difficult": 0.99966611
-    },
-    "control_reweighted": 0.99900037,
-    "newly_asserted": 0.99612676,
-    "newly_asserted_by_stratum": {
-     "difficult": 0.99612266,
+     "difficult": 0.99966667,
      "not_difficult": 1.0
     },
-    "ratio": 0.99712351
+    "control_reweighted": 0.99966702,
+    "newly_asserted": 0.99649,
+    "newly_asserted_by_stratum": {
+     "difficult": 0.9964863,
+     "not_difficult": 1.0
+    },
+    "ratio": 0.99682192
    },
    "zero_depth_sites": {
     "control_sample": 0,

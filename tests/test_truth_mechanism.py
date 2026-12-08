@@ -63,6 +63,23 @@ class CommittedReadSupport(unittest.TestCase):
             # Read-access sanity: ordinary SNVs outside difficult regions are almost all evaluable.
             self.assertLess(row["not_evaluable_fraction"]["control_by_stratum"]["not_difficult"], 0.01)
 
+    def test_receipts_have_no_per_cram_dropout(self):
+        """Audit regression: a CRAM returning zero reads while another CRAM has depth >= 10 at the same site
+        is the silent-dropout signature found on 8 Dec. Depth must also equal the per-CRAM sum."""
+        import gzip
+
+        from research import evaluate_read_support as ev
+
+        for sample, path in ev.RECEIPTS.items():
+            with gzip.open(path, "rt") as stream:
+                receipt = json.load(stream)
+            self.assertIn("depth_by_cram", receipt["columns"])
+            for row in receipt["newly_asserted"] + receipt["long_standing_control"]:
+                per = row[9]
+                self.assertEqual(sum(per), row[6], f"{sample} {row[0]}:{row[1]}")
+                if 0 in per:
+                    self.assertLess(max(per), 10, f"{sample} {row[0]}:{row[1]} {per}")
+
     def test_support_rule(self):
         from research.run_read_support import supported
 
