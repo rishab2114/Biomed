@@ -272,4 +272,10 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
 
   This matches HG003 with DRAGEN (SNV truth term −0.011). Shared-BED false negatives went from 523 to 901 for SNVs and 486 to 524 for indels. The reference audit found 0 REF mismatches in all three VCFs.
 - **Second stop, recorded:** the first HG003 pileup reached the 2-hour limit on background jobs at about 7,500 of 8,850 sites and was stopped before writing a receipt. HG002 was stopped with it. The runner now appends each site's counts to a local checkpoint (`<data>/read_support/<sample>.jsonl`) and resumes from it. Rules and site sets are unchanged, and no counts from the stopped runs were read.
+- **Third problem, a read-access fault, recorded:**
+  - **What happened.** The first complete HG003 pileup finished, but 4,925 of 8,850 sites returned depth 0. They form one contiguous block in processing order, from partway through chr2 to the end, which began right after an htslib network reconnect. In that state open handles return empty coverage without raising an error.
+  - **Check.** Freshly opened handles gave depths of 51–62 at the same regions.
+  - **Disclosure.** I applied the decision rule to the invalid receipt before spotting the fault. The result was Reading A with 59% of sites not evaluable. That receipt was deleted and is not a result.
+  - **Fix.** Zero coverage now reopens the handle and retries, and a resume recounts every cached zero-depth site. The counting rules are unchanged.
+  - **Remaining risk.** A dropped connection could still bias depth after the fix. The not-evaluable fraction of the control sample is the check: long-standing SNVs outside difficult regions should almost all reach depth 10.
 - **Next:** finish both pileups, apply the preregistered rule, and report the result whatever it is.

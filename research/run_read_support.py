@@ -112,14 +112,20 @@ def site_sets(data, sample):
 
 
 _HANDLES = []
+_SOURCE = {}
+
+
+def _handle(url, reference):
+    import pysam
+
+    return pysam.AlignmentFile(url, "rc", index_filename=url + ".crai", reference_filename=reference)
 
 
 def _open(urls, reference):
-    import pysam
-
     _HANDLES.clear()
+    _SOURCE.update(urls=list(urls), reference=reference)
     for url in urls:
-        _HANDLES.append(pysam.AlignmentFile(url, "rc", index_filename=url + ".crai", reference_filename=reference))
+        _HANDLES.append(_handle(url, reference))
 
 
 def _keep(read):
@@ -130,14 +136,19 @@ def _keep(read):
 def _count(site):
     chrom, pos, ref, alts = site[:4]
     totals = [0, 0, 0, 0]
-    for handle in _HANDLES:
+    for index in range(len(_HANDLES)):
+        # A handle can go silently empty after an htslib network reconnect (seen in the first HG003 run: every
+        # site after one reconnect returned depth 0). Zero coverage therefore triggers a fresh handle and a retry.
         for attempt in range(3):
             try:
-                cov = handle.count_coverage(chrom, pos - 1, pos, quality_threshold=MIN_BASEQ, read_callback=_keep)
-                break
+                cov = _HANDLES[index].count_coverage(chrom, pos - 1, pos, quality_threshold=MIN_BASEQ,
+                                                     read_callback=_keep)
+                if sum(c[0] for c in cov) or attempt:
+                    break
             except (OSError, ValueError):
                 if attempt == 2:
                     raise
+            _HANDLES[index] = _handle(_SOURCE["urls"][index], _SOURCE["reference"])
         for i in range(4):
             totals[i] += cov[i][0]
     depth = sum(totals)
@@ -174,7 +185,8 @@ def pileup(data, common, sample, workers):
         for line in cache.read_text().splitlines():
             if line.strip():
                 c = json.loads(line)
-                done[(c[0], c[1], c[2], tuple(c[3]))] = (c[4], c[5])
+                if c[4]:  # zero-depth entries are recounted (see the reconnect note in _count)
+                    done[(c[0], c[1], c[2], tuple(c[3]))] = (c[4], c[5])
     todo = sorted({s[:4] for s in sites} - set(done))
     print(f"{sample}: {len(done)} sites cached, {len(todo)} to count", flush=True)
     if todo:
