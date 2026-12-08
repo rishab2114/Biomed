@@ -300,3 +300,24 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
 - **Limits:** the test has a ceiling (control ≈ 99.9%); SNVs only; one ONT release.
 - **Updated:** manuscript §3.7, abstract, discussion and limits; readiness check; tests (`CommittedReadSupport`).
 - **Next:** priority 6, the author steps (full name, the GIAB email with the HG002 result added, bioRxiv). The work queue is updated.
+
+### 2026-12-08 · Independent audit of the read check: HG003 receipt undercounts, rerun in progress (Claude Code)
+
+- **Why:** the owner asked for every element to be isolated and rechecked. The audit ran in a fresh clone with separately written code and different tools: bcftools, bedtools and samtools. It does not use the pipeline's functions.
+- **Passed:**
+  - **Plan timing.** GitHub logged the push of the plan at 10:18:29 UTC; the first HG002 file was written at 10:18:46. The plan has one commit and was never edited.
+  - **Inputs.** Every HG002 and HG003 truth file, BED, callset and the stratification matches its SHA-256. The 3.3.2 files match GIAB's live `md5sum`. The 4.2.1 files match GIAB's S3 mirror ETags, recomputed for multipart uploads where needed.
+  - **Read files.** All five CRAMs match their recorded ETag, size and `.crai` hash. They are aligned to GRCh38 no-alt (195 contigs). They carry no sample name, so identity was checked from the data: at long-standing homozygous-ALT sites ≤ 0.26% have ALT < 0.8, which rules out a swap with a relative.
+  - **Regions and sites.** The shared and shared-difficult BEDs, rebuilt with bedtools, are byte-identical. The newly asserted sets, control pools and seeded control samples, rebuilt with bcftools and set lookups, are identical for both samples.
+  - **DRAGEN column.** It agrees with RTG's TP and FN files at every site, and the RTG outputs match their recorded hashes.
+  - **Arithmetic and documents.** The decision, recomputed in exact rational arithmetic, matches. The HG002 decomposition terms, recomputed from RTG ROC files, match. All 27 quoted numbers match the aggregate.
+  - **Thresholds.** pysam's base-quality cutoff is ≥, as the plan says; this was tested on a synthetic BAM.
+- **Failed: HG003 read counts.**
+  - **Test.** A samtools mpileup recount used the same filters with BAQ off. It covered every unsupported or not-evaluable site plus 150 random newly asserted and 150 control sites per sample.
+  - **HG002.** All 311 sites match exactly.
+  - **HG003.** 72 of 328 sites are short by a whole CRAM's reads: the receipt equals CRAM 2 alone, or CRAMs 1 + 2. So my earlier fix was incomplete. After a network fault the *reopened* handle can also return nothing, and the code accepted that second zero.
+  - **Direction.** Every class change runs from supported (samtools) to less supported (receipt): 4 not supported and 15 not evaluable. So the error biased *against* Reading A. Among newly asserted HG003 SNVs, 10 of the 11 "unsupported" are confirmed (9 within 3 kb at chr10:46.49 Mb); one was a dropout. 9 of the 10 "not evaluable" sites are supported.
+  - **Status.** The committed HG003 figures (99.6%, 11 unsupported, 0.4% not evaluable, 10-of-11 agreement) are wrong and are being replaced. The decision is not expected to change, but that is not claimed until the rerun is done.
+- **Fix.** The runner now keeps per-CRAM counts in the checkpoint and the receipt (`depth_by_cram`). A zero from any CRAM gets fresh handles and three more tries with backoff. It is then re-verified in two separate fresh-process passes and accepted only if those also give zero. Both samples are being rerun from scratch, and the samtools comparison will be repeated on the new receipts.
+- **What would change my position:** if the rerun's not-evaluable or unsupported counts disagree with samtools again, the pysam route is abandoned and the receipts are rebuilt from samtools.
+- **Next:** finish the reruns, repeat the audit comparison, regenerate the aggregate and documents, and report.

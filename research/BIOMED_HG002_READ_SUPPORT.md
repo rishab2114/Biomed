@@ -1,5 +1,7 @@
 # Are the variants newly asserted by GIAB v4.2.1 real? A model-free nanopore read check on HG002 and HG003 (preregistered)
 
+> **Correction in progress (8 Dec, audit):** the HG003 receipt below undercounts reads at some sites because CRAM handles dropped out silently. The decision is not expected to change, since the bias is against support, but the HG003 numbers in this report are being regenerated. See DISCUSSION.md, "Independent audit of the read check".
+
 8 December 2026. A **preregistered check with a decision rule fixed in advance**. It was run once per sample after the read-access fault described below had been fixed.
 
 | Item | Location |

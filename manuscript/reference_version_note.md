@@ -216,6 +216,8 @@ No interval includes zero, and the two callers' SNV truth-term intervals do not 
 
 ### 3.7 Model-free replication on HG002 and HG003 (preregistered)
 
+> **Draft note (8 Dec audit):** the HG003 column is being regenerated after an audit found silent per-CRAM read dropouts that biased HG003 *against* support. The HG002 column matched an independent samtools recount exactly. Do not cite the HG003 figures until this note is removed.
+
 **Why.** DeepVariant's ONT model is trained on GIAB-era truth, and most ONT callers are trained on HG002 against v4.2.1 labels. So this check counts reads instead of using calls.
 
 **Design.** The plan was committed before any HG002 data were inspected.
