@@ -1,4 +1,4 @@
-# Most of the change in variant-calling accuracy between GIAB releases is a change in what is scored: a scope–truth decomposition across four samples and two callers
+# Most of the change in variant-calling accuracy between GIAB releases is a change in what is scored, and the rest is the older release's own error: a scope–truth decomposition across four samples and two callers
 
 **Draft, not submitted.** Revised 8 December 2026.
 
@@ -28,8 +28,11 @@ We applied this to public DRAGEN callsets for HG002 (v4.2.1 → v5.0q draft) and
   - The truth term was again negative, and larger: −0.088 and −0.029 points. Shared-coordinate SNV false negatives rose from 1,070 to 3,544.
 - **The truth term is newly asserted variants, not representation.** For HG003, under rules fixed in advance, 99–104% of the extra shared-coordinate misses are variants v4.2.1 asserts where v3.3.2 asserted the reference genotype.
   - 1 Mb block-bootstrap 95% intervals exclude zero for every term. The truth term was −0.088 [−0.104, −0.074] for DeepVariant SNVs and −0.011 [−0.015, −0.008] for DRAGEN SNVs.
+- **Independent long reads confirm the newly asserted variants.** In a preregistered check, nanopore (ONT R10.4) calls, which v4.2.1 did not use as a variant source, supported 98.2% of the 2,850 newly asserted HG003 SNVs. Long-standing SNVs had 99.9% support; the preregistered threshold was 90% of that.
+  - 99.9% of these sites lie in low-mappability or segmental-duplication regions.
+  - The short-read callers found 87.1% (DRAGEN) and 12.4% (DeepVariant) of them.
 
-**Conclusion.** An accuracy change reported across benchmark releases is mostly a statement about the benchmark. Reports should state the full benchmark version (truth VCF, BED, comparator, reference, policy), and cross-release comparisons should report the scope and truth terms separately. This applies an existing version-vector framework (Lin 2026) to germline benchmarks; it does not propose a new one.
+**Conclusion.** An accuracy change reported across benchmark releases is mostly a statement about the benchmark. The remainder, measured on identical coordinates, is largely the older release's false reference calls in difficult regions. Such errors can hide real differences between callers. Reports should state the full benchmark version (truth VCF, BED, comparator, reference, policy), and cross-release comparisons should report the scope and truth terms separately. This applies an existing version-vector framework (Lin 2026) to germline benchmarks; it does not propose a new one.
 
 ## 1. Introduction
 
@@ -185,6 +188,31 @@ Block-bootstrap 95% intervals, in points:
 
 No interval includes zero, and the two callers' SNV truth-term intervals do not overlap.
 
+### 3.6 Are the newly asserted variants real? (HG003, preregistered)
+
+**Design.** The plan was committed before the data were downloaded.
+
+- **Independent evidence:** DeepVariant 1.10.0 calls from ONT R10.4 reads. The v4.2.1 README lists ONT only for excluding regions, not as a variant-calling input.
+- **Not independent:** PacBio HiFi calls, which are a v4.2.1 input. They are shown for comparison only.
+- **Sites:** each v4.2.1 record on the shared coordinates was labelled *newly asserted* (no v3.3.2 record within 10 bp) or *long-standing* (identical v3.3.2 record).
+- **Stop rule:** the analysis was required to reproduce the §3.5 counts. It did, except for two deletions whose anchor base lies 1 bp outside the shared BED; these were explained before results were read.
+- **Decision rule, fixed in advance:** the newly asserted SNVs count as real if their ONT support is at least 0.9 times that of long-standing SNVs, reweighted to the same difficult-region mix.
+
+| SNVs | Newly asserted | Long-standing |
+| --- | ---: | ---: |
+| Sites | 2,850 | 2,807,479 |
+| In low-mappability or segmental-duplication regions | 99.9% | 3.7% |
+| Supported by ONT (independent) | 98.2% | 99.9% (reweighted) |
+| Supported by HiFi (not independent) | 98.6% | 99.9% |
+| Found by DRAGEN | 87.1% | 99.9% |
+| Found by DeepVariant (short reads) | 12.4% | 99.3% |
+
+- **SNV decision.** The ratio is 0.982, so the newly asserted SNVs are confirmed.
+- **Indels** (descriptive only, because ONT is weaker in homopolymers):
+  - 160 sites, 87.5% of them in difficult regions.
+  - Support: ONT 93.7% against 98.5% for the control; DRAGEN 79.7%; DeepVariant 20.3%.
+- **For GIAB.** The 64 newly asserted sites without ONT support are listed in the receipt as candidate v4.2.1 errors.
+
 ## 4. Discussion
 
 **What this adds.** This adds a measurement, not a concept. The version-vector argument (Lin 2026) predicts that undeclared reference changes confound performance claims. Here the size of that confounding is measured for germline small variants: it is mostly scope. In two cases the headline rose slightly while recall on fixed coordinates fell.
@@ -192,7 +220,8 @@ No interval includes zero, and the two callers' SNV truth-term intervals do not 
 **The truth term.**
 - It is small, but it is the part a "same regions" comparison does not remove.
 - It is the closest available estimate of the reference's own examination uncertainty between releases.
-- Its direction was the same for both callers, but its size was not: −0.088 against −0.011 points for HG003 SNVs. So a cross-release comparison *between* callers is not neutral either: the revision penalised one caller more than the other on identical coordinates; the block-bootstrap intervals do not overlap. The mechanism is newly asserted variants, which DeepVariant misses about eight times as often as DRAGEN. Which release is correct at those sites, and why the callers differ, were not tested.
+- Its direction was the same for both callers, but its size was not: −0.088 against −0.011 points for HG003 SNVs. So a cross-release comparison *between* callers is not neutral either: the revision penalised one caller more than the other on identical coordinates; the block-bootstrap intervals do not overlap. The mechanism is newly asserted variants. Independent nanopore reads confirm 98% of them, and almost all lie in difficult regions. So the truth term measures the **older release's own false reference calls inside its confident regions**: at least about 2,850 SNVs for HG003.
+- These errors were not neutral between callers. Under v3.3.2 a caller lost nothing by missing these variants and was charged false positives for finding them. DRAGEN finds 87% of them and DeepVariant 12%, so the old benchmark hid a real difference between the callers in difficult regions. Why DRAGEN does better there was not tested.
 
 **Recommendations**, an application of existing frameworks:
 1. Report the full benchmark version with every accuracy figure.
@@ -204,7 +233,7 @@ No interval includes zero, and the two callers' SNV truth-term intervals do not 
 - **Release pairs.** Two release pairs, one of them a draft.
 - **Mechanism and intervals.** These are estimated for HG003 only. Blocks of 1 Mb are not fully independent. "Absent" uses a 10 bp start window, so a long upstream deletion spanning a site would be misclassified; this was not measured.
 - **Prior-art search.** Short, not systematic. GIAB's internal analyses may already contain this split.
-- **Ground truth.** GIAB truth was taken as given within each release. We verify input provenance and integrity, not the correctness of the truth sets.
+- **Ground truth.** Apart from the ONT check (§3.6, one sample, one caller family whose model is trained on v4.2.1-era truth), GIAB truth was taken as given. The 64 unsupported sites were not adjudicated. Because nearly all disputed sites are in segmental duplications, a mapping artifact shared by ONT alignments and v4.2.1's inputs cannot be fully excluded.
 
 ## Data and code availability
 

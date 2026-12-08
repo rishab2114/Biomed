@@ -12,7 +12,7 @@
 | --- | --- | --- | --- |
 | 1 | **Novelty against prior work** | Partial | The version-vector framing is Lin (2026); this note only adds an empirical germline decomposition. The search was a short check (OpenAlex, PubMed, web), not a systematic review. **Missing:** a direct question to GIAB/NIST on whether internal release notes already report the scope/truth split; check of GIAB v4.2.1 and v5 release papers' supplementary tables. |
 | 2 | **Correctness of the arithmetic** | Pass | The three terms sum exactly to the headline (checked in code, tolerance 1e-12). `--check` rerun matches the committed output. HG002 values match the earlier independently written report (−3.296, −0.013). Tests: `tests/test_public_checkout.py::ReferenceVersionDecomposition`. |
-| 3 | **Input integrity ("source of truth")** | Pass, for inputs | Every input is pinned by SHA-256 in a committed manifest, and publisher MD5s were matched. REF alleles were checked against one common FASTA, and sample labels against VCF headers. See "How the source of truth is verified" below. This verifies we used the files we claim. It does **not** verify that GIAB's truth is correct. |
+| 3 | **Input integrity ("source of truth")** | Pass, for inputs; *8 Dec:* partly for truth | *8 Dec:* independent ONT reads confirm 98.2% of the SNVs v4.2.1 newly asserted on HG003 ([report](BIOMED_ORTHOGONAL_SUPPORT.md)). This is the first check here of truth *correctness*, not just integrity. Every input is pinned by SHA-256 in a committed manifest, and publisher MD5s were matched. REF alleles were checked against one common FASTA, and sample labels against VCF headers. See "How the source of truth is verified" below. This verifies we used the files we claim. It does **not** verify that GIAB's truth is correct. |
 | 4 | **More than one caller** | Pass (narrow) | Preregistered DeepVariant 1.10.0 on HG003 ([result](BIOMED_SECOND_CALLER.md)). Scope dominated (84%, 82%) and the truth term was negative again, and larger. The RTG figures matched Google's hap.py within 0.008 points. Still only one sample for the second caller. |
 | 5 | **Mechanism of the truth term** | Pass (HG003) | *8 Dec:* [mechanism split](BIOMED_TRUTH_MECHANISM.md), with rules fixed in advance. 99–104% of the extra shared-coordinate misses are variants newly asserted by v4.2.1 where v3.3.2 asserted the reference genotype. Representation effects are negligible. Which release is right at those sites is not settled. |
 | 6 | **Statistics and independence** | Partial | The 8 sample-class cases are not independent: two release pairs, one caller family, and SNV/indel from the same callsets. The sign-test p-value is reported only with that warning. *8 Dec:* 1 Mb block-bootstrap intervals for HG003 (both callers) exclude zero for every term ([report](BIOMED_TRUTH_MECHANISM.md)). Not yet done for HG002/HG005/HG007. |
@@ -46,11 +46,12 @@
 
 - **Whether GIAB's truth is right.**
   - GIAB truth is a multi-technology consensus, and it has its own errors. The truth term between releases is direct evidence of that: on the same coordinates, the two releases disagree.
-  - Nothing in this repository independently genotypes HG002–HG007.
-  - Settling an individual disagreement needs orthogonal evidence: long-read or trio-consistency review of discordant sites, or GIAB's own curation. Only 20 discordant records have been looked at.
+  - *Update, 8 December:* for HG003 there is now one independent check. Nanopore reads, which v4.2.1 did not use as a variant source, confirm 98.2% of the 2,850 SNVs where the two releases disagree ([report](BIOMED_ORTHOGONAL_SUPPORT.md)). So at those sites the newer release is right and the older one was wrong.
+  - Nothing here genotypes HG002, HG005 or HG007 independently.
+  - 64 HG003 sites lack ONT support and are not adjudicated.
 - **Whether the public callsets were produced as described.** We rely on Illumina's and Google's deposits for the pipeline details.
 
-So "source of truth" here means **provenance and integrity**, not **ground truth**. The note's whole point is that the reference itself moves, so it should not claim more.
+So "source of truth" here means **provenance and integrity**, plus, for the disputed HG003 sites only, **independent long-read confirmation**. It does not mean ground truth in general. The note's whole point is that the reference itself moves, so it should not claim more.
 
 ## Before submission, in order
 

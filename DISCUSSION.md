@@ -236,3 +236,24 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
 - *Next action:*
   - Author: send the GIAB email, add the full name, post to bioRxiv.
   - Analysis: check whether the newly asserted sites missed by DeepVariant concentrate in difficult or low-mappability strata. This is exploratory and should be preregistered first.
+
+### 2026-12-08 · Independent long-read check: the newly asserted variants are real (Claude Code)
+
+- **Change:** a preregistered orthogonal-support check.
+  - *Plan:* [`PREREG_ORTHOGONAL_SUPPORT.md`](research/PREREG_ORTHOGONAL_SUPPORT.md), commit `a4b5ded`, before the data were downloaded.
+  - *Data:* DeepVariant 1.10.0 HG003 ONT R10.4 calls, an independent technology: the v4.2.1 README lists ONT only for region exclusion. PacBio HiFi calls are reported as not independent. Both MD5s were matched.
+  - *Code:* [`run_orthogonal_support.py`](research/run_orthogonal_support.py) and [`evaluate_orthogonal_support.py`](research/evaluate_orthogonal_support.py).
+  - *Report:* [BIOMED_ORTHOGONAL_SUPPORT.md](research/BIOMED_ORTHOGONAL_SUPPORT.md).
+- **Stop rule.** It fired once: DeepVariant indels gave 126 against 128. Both missing records are deletions whose anchor base is 1 bp outside the shared BED. This was explained and written into the code, naming both records, before any result was read.
+- **Result:**
+  - ONT supports 98.2% of the 2,850 newly asserted SNVs, against 99.9% for long-standing SNVs (ratio 0.982; the threshold was 0.9). **Preregistered reading A**: they are real, and v3.3.2 had false reference calls there.
+  - 99.9% of the sites are in low-mappability or segmental-duplication regions, against 3.7% of long-standing SNVs.
+  - DRAGEN finds 87.1% of them and DeepVariant (short reads) 12.4%. This explains the caller difference in the truth term: the old benchmark hid a real gap in difficult regions.
+  - Indels are descriptive only: ONT supports 93.7%, against 98.5% for the control.
+  - 64 sites lack ONT support and are listed in the receipt for GIAB.
+- **Effect:**
+  - Finding 3 is reworded in the note and the manuscript from "the newer truth is harsher" to "the older release's own false reference calls in difficult regions".
+  - The manuscript has a new title, §3.6, and updated abstract and discussion.
+  - Readiness gate 3 now includes a check of truth correctness for the disputed HG003 sites.
+- *What would change my position:* GIAB curation showing that ONT DeepVariant shares a systematic error with v4.2.1 at these segmental-duplication sites. That would be a shared mapping artifact, not confirmation. Long-read calls from a different caller family would test it.
+- *Next action:* author: email GIAB (the draft is updated with these numbers), add the full name, post to bioRxiv.

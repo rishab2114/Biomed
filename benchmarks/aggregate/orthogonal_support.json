@@ -1,0 +1,254 @@
+{
+ "classes": {
+  "indel": {
+   "difficult_fraction": {
+    "long_standing": 0.0100821,
+    "newly_asserted": 0.875
+   },
+   "sites": {
+    "long_standing": 417175,
+    "newly_asserted": 160
+   },
+   "support_rate": {
+    "deepvariant": {
+     "by_stratum": {
+      "difficult": {
+       "long_standing": 0.9881009,
+       "newly_asserted": 0.12230216,
+       "newly_asserted_counts": {
+        "not_evaluated": 1,
+        "not_supported": 122,
+        "supported": 17
+       }
+      },
+      "not_difficult": {
+       "long_standing": 0.99798241,
+       "newly_asserted": 0.78947368,
+       "newly_asserted_counts": {
+        "not_evaluated": 1,
+        "not_supported": 4,
+        "supported": 15
+       }
+      }
+     },
+     "long_standing_reweighted": 0.98933609,
+     "newly_asserted": 0.20253165,
+     "ratio": 0.2047147
+    },
+    "dragen": {
+     "by_stratum": {
+      "difficult": {
+       "long_standing": 0.99904807,
+       "newly_asserted": 0.79136691,
+       "newly_asserted_counts": {
+        "not_evaluated": 1,
+        "not_supported": 29,
+        "supported": 110
+       }
+      },
+      "not_difficult": {
+       "long_standing": 0.99879138,
+       "newly_asserted": 0.84210526,
+       "newly_asserted_counts": {
+        "not_evaluated": 1,
+        "not_supported": 3,
+        "supported": 16
+       }
+      }
+     },
+     "long_standing_reweighted": 0.99901599,
+     "newly_asserted": 0.79746835,
+     "ratio": 0.79825385
+    },
+    "hifi": {
+     "by_stratum": {
+      "difficult": {
+       "long_standing": 0.99928605,
+       "newly_asserted": 0.97841727,
+       "newly_asserted_counts": {
+        "not_evaluated": 1,
+        "not_supported": 3,
+        "supported": 136
+       }
+      },
+      "not_difficult": {
+       "long_standing": 0.99460604,
+       "newly_asserted": 0.89473684,
+       "newly_asserted_counts": {
+        "not_evaluated": 1,
+        "not_supported": 2,
+        "supported": 17
+       }
+      }
+     },
+     "long_standing_reweighted": 0.99870105,
+     "newly_asserted": 0.96835443,
+     "ratio": 0.96961391
+    },
+    "ont": {
+     "by_stratum": {
+      "difficult": {
+       "long_standing": 0.99547834,
+       "newly_asserted": 0.97122302,
+       "newly_asserted_counts": {
+        "not_evaluated": 1,
+        "not_supported": 4,
+        "supported": 135
+       }
+      },
+      "not_difficult": {
+       "long_standing": 0.91306443,
+       "newly_asserted": 0.68421053,
+       "newly_asserted_counts": {
+        "not_evaluated": 1,
+        "not_supported": 6,
+        "supported": 13
+       }
+      }
+     },
+     "long_standing_reweighted": 0.98517661,
+     "newly_asserted": 0.93670886,
+     "ratio": 0.95080299
+    }
+   }
+  },
+  "snp": {
+   "difficult_fraction": {
+    "long_standing": 0.03720348,
+    "newly_asserted": 0.99894737
+   },
+   "preregistered_decision_ont": "A: newly asserted SNVs are supported by ONT about as often as long-standing SNVs",
+   "sites": {
+    "long_standing": 2807479,
+    "newly_asserted": 2850
+   },
+   "support_rate": {
+    "deepvariant": {
+     "by_stratum": {
+      "difficult": {
+       "long_standing": 0.99348001,
+       "newly_asserted": 0.12434141,
+       "newly_asserted_counts": {
+        "not_evaluated": 0,
+        "not_supported": 2493,
+        "supported": 354
+       }
+      },
+      "not_difficult": {
+       "long_standing": 0.99987237,
+       "newly_asserted": 0.0,
+       "newly_asserted_counts": {
+        "not_evaluated": 0,
+        "not_supported": 3,
+        "supported": 0
+       }
+      }
+     },
+     "long_standing_reweighted": 0.99348674,
+     "newly_asserted": 0.12421053,
+     "ratio": 0.12502485
+    },
+    "dragen": {
+     "by_stratum": {
+      "difficult": {
+       "long_standing": 0.99930109,
+       "newly_asserted": 0.87109238,
+       "newly_asserted_counts": {
+        "not_evaluated": 0,
+        "not_supported": 367,
+        "supported": 2480
+       }
+      },
+      "not_difficult": {
+       "long_standing": 0.9998953,
+       "newly_asserted": 0.33333333,
+       "newly_asserted_counts": {
+        "not_evaluated": 0,
+        "not_supported": 2,
+        "supported": 1
+       }
+      }
+     },
+     "long_standing_reweighted": 0.99930171,
+     "newly_asserted": 0.87052632,
+     "ratio": 0.87113462
+    },
+    "hifi": {
+     "by_stratum": {
+      "difficult": {
+       "long_standing": 0.99937768,
+       "newly_asserted": 0.98630137,
+       "newly_asserted_counts": {
+        "not_evaluated": 0,
+        "not_supported": 39,
+        "supported": 2808
+       }
+      },
+      "not_difficult": {
+       "long_standing": 0.99894489,
+       "newly_asserted": 1.0,
+       "newly_asserted_counts": {
+        "not_evaluated": 0,
+        "not_supported": 0,
+        "supported": 3
+       }
+      }
+     },
+     "long_standing_reweighted": 0.99937723,
+     "newly_asserted": 0.98631579,
+     "ratio": 0.98693042
+    },
+    "ont": {
+     "by_stratum": {
+      "difficult": {
+       "long_standing": 0.99932024,
+       "newly_asserted": 0.98173516,
+       "newly_asserted_counts": {
+        "not_evaluated": 0,
+        "not_supported": 52,
+        "supported": 2795
+       }
+      },
+      "not_difficult": {
+       "long_standing": 0.9989053,
+       "newly_asserted": 1.0,
+       "newly_asserted_counts": {
+        "not_evaluated": 0,
+        "not_supported": 0,
+        "supported": 3
+       }
+      }
+     },
+     "long_standing_reweighted": 0.9993198,
+     "newly_asserted": 0.98175439,
+     "ratio": 0.98242263
+    }
+   }
+  }
+ },
+ "description": "Apply the preregistered decision rule to long-read support of variants newly asserted by GIAB v4.2.1 (HG003).",
+ "excluded": {
+  "changed_record": 159
+ },
+ "newly_asserted_not_supported_by_ont": 64,
+ "plan": "research/PREREG_ORTHOGONAL_SUPPORT.md",
+ "sample": "HG003",
+ "stop_rule": {
+  "deepvariant indel": {
+   "mechanism_absent_fn": 128,
+   "newly_asserted_fn": 126
+  },
+  "deepvariant snp": {
+   "mechanism_absent_fn": 2496,
+   "newly_asserted_fn": 2496
+  },
+  "dragen indel": {
+   "mechanism_absent_fn": 32,
+   "newly_asserted_fn": 32
+  },
+  "dragen snp": {
+   "mechanism_absent_fn": 369,
+   "newly_asserted_fn": 369
+  }
+ }
+}
