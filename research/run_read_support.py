@@ -142,7 +142,7 @@ def _count(site):
             totals[i] += cov[i][0]
     depth = sum(totals)
     alt = sum(totals[BASES.index(a)] for a in alts if a in BASES)
-    return depth, alt
+    return [chrom, pos, ref, list(alts), depth, alt]
 
 
 def supported(depth, alt):
@@ -166,12 +166,27 @@ def pileup(data, common, sample, workers):
     new, control, sizes = site_sets(data, sample)
     tp = {r[:4] for r in records(dragen_dir(data, sample) / "tp-baseline.vcf.gz")}
     sites = new + control
-    with Pool(workers, initializer=_open, initargs=(CRAMS[sample], str(common / "grch38.fa"))) as pool:
-        counts = []
-        for i, count in enumerate(pool.imap(_count, [s[:4] for s in sites], chunksize=8), 1):
-            counts.append(count)
-            if i % 500 == 0:
-                print(f"{sample}: {i}/{len(sites)} sites", flush=True)
+    # Checkpoint: each site's counts are appended as they arrive, so a stopped run resumes where it left off.
+    cache = data / "read_support" / f"{sample}.jsonl"
+    cache.parent.mkdir(parents=True, exist_ok=True)
+    done = {}
+    if cache.exists():
+        for line in cache.read_text().splitlines():
+            if line.strip():
+                c = json.loads(line)
+                done[(c[0], c[1], c[2], tuple(c[3]))] = (c[4], c[5])
+    todo = sorted({s[:4] for s in sites} - set(done))
+    print(f"{sample}: {len(done)} sites cached, {len(todo)} to count", flush=True)
+    if todo:
+        with open(cache, "a") as out, \
+                Pool(workers, initializer=_open, initargs=(CRAMS[sample], str(common / "grch38.fa"))) as pool:
+            for i, c in enumerate(pool.imap_unordered(_count, todo, chunksize=8), 1):
+                out.write(json.dumps(c) + "\n")
+                out.flush()
+                done[(c[0], c[1], c[2], tuple(c[3]))] = (c[4], c[5])
+                if i % 500 == 0:
+                    print(f"{sample}: {i}/{len(todo)} sites", flush=True)
+    counts = [done[s[:4]] for s in sites]
     rows = []
     for site, (depth, alt) in zip(sites, counts):
         chrom, pos, ref, alts, gt, stratum = site

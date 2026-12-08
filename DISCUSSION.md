@@ -271,4 +271,5 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
   | Indel | −0.064 | +0.078 | −0.009 | −0.134 | 86% |
 
   This matches HG003 with DRAGEN (SNV truth term −0.011). Shared-BED false negatives went from 523 to 901 for SNVs and 486 to 524 for indels. The reference audit found 0 REF mismatches in all three VCFs.
+- **Second stop, recorded:** the first HG003 pileup reached the 2-hour limit on background jobs at about 7,500 of 8,850 sites and was stopped before writing a receipt. HG002 was stopped with it. The runner now appends each site's counts to a local checkpoint (`<data>/read_support/<sample>.jsonl`) and resumes from it. Rules and site sets are unchanged, and no counts from the stopped runs were read.
 - **Next:** finish both pileups, apply the preregistered rule, and report the result whatever it is.
