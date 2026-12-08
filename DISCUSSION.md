@@ -32,7 +32,7 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
 | 3 | Finish blinded review of proposed connections and assess scoped rediscovery on independent examples. | Capture source fidelity, testability, prior-art coverage, and comparative results before making a discovery claim. [Research program](research/BIOMED_RESEARCH_PROGRAM.md) |
 | 4 | ~~Preregister a test of graph expansion for complete evidence-set recall.~~ Done 2026-12-04: **passed** on SciDocs (34–8 vs hybrid, p = 0.00007). Next: repeat on a human-verified multi-evidence set. [Report](research/BIOMED_SCIDOCS_COMPLETE_SET.md) | Existing receipts lean toward the graph at 100 papers (SciFact-Open 3–0 versus BM25; LitSearch 5–1 versus dense, 3–1 versus hybrid), but these are not significant. Fix the comparators, depth, primary endpoint and sample size before running. (Thread D1) |
 | 5 | ~~Add a PubMed-wide co-occurrence novelty check~~ and ~~a preregistered cross-field graph test~~. Both done 2026-12-04. The cross-field test passed against random but tied popularity. Next: a frequency-matched control and an automatically extracted vocabulary (MeSH at each cutoff). [Report](research/BIOMED_CROSS_FIELD_BRIDGE.md) | The check shows the graph's lead in later-studied links comes from same-field pairs; it almost never proposes cross-field links. [Report](research/BIOMED_PUBMED_NOVELTY.md) (Thread D4) |
-| 6 | Reference-version note: ~~second caller~~ (done 2026-12-04, DeepVariant replicated it). Next: split the truth term by mechanism on HG003 for both callers, add genomic-block bootstrap intervals, and ask GIAB/NIST whether the split is already known. Owner: license, authorship and the AI-use statement before any preprint. | [Readiness check](research/PUBLICATION_READINESS_REFERENCE_VERSION.md) · [Manuscript draft](manuscript/reference_version_note.md) · [Second caller](research/BIOMED_SECOND_CALLER.md) |
+| 6 | Reference-version note: ~~second caller~~, ~~mechanism split~~, ~~block-bootstrap intervals~~ and ~~license/authorship~~ done 2026-12-04/08. Next (author): send the GIAB/NIST email, add the full name, post to bioRxiv. Next (analysis, optional): a preregistered stratification of the newly asserted sites. | [Readiness check](research/PUBLICATION_READINESS_REFERENCE_VERSION.md) · [Manuscript draft](manuscript/reference_version_note.md) · [Mechanism](research/BIOMED_TRUTH_MECHANISM.md) |
 
 ## Open debates
 
@@ -211,3 +211,28 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
   3. *Unpinned source.* The hap.py recall constants used in the sanity check now cite their source URL in the code.
   4. *Completeness.* The DRAGEN indel shared false-negative count (514 → 538) was missing from the report table. Added.
 - *Next action:* unchanged (work-queue row 6).
+
+### 2026-12-08 · License, sole authorship, truth-term mechanism and block-bootstrap intervals (Claude Code)
+
+- **Owner decisions** (the owner delegated the license choice; authorship is the owner's own):
+  - *License:* [Apache-2.0](LICENSE) for code; [CC BY 4.0](LICENSE-docs.md) for text, reports and BioMed-produced results.
+  - *Third-party data* keep their own terms ([NOTICE](NOTICE)).
+  - *Upstream projects:* `cross-engine` and `GRAPH` are the owner's own repositories and are not redistributed here, which settles the rights question from the release audit.
+  - *Citation:* `CITATION.cff` added.
+  - *Authorship:* the manuscript has the owner as sole author. AI use is disclosed; AI is not an author.
+- **New analysis:** the truth-term mechanism and intervals for HG003, DRAGEN and DeepVariant.
+  - *Plan:* [`PREREG_TRUTH_MECHANISM.md`](research/PREREG_TRUTH_MECHANISM.md), committed `eadb41d` before any per-record output.
+  - *Code:* [`run_truth_mechanism.py`](research/run_truth_mechanism.py), 8 RTG split runs reduced to a committed receipt, and [`evaluate_truth_mechanism.py`](research/evaluate_truth_mechanism.py).
+  - *Report:* [BIOMED_TRUTH_MECHANISM.md](research/BIOMED_TRUTH_MECHANISM.md).
+- **Results:**
+  1. The stop rule passed: per-record and ROC recalls agree within 0.0002 points.
+  2. 99–104% of the extra shared-coordinate false negatives are variants v4.2.1 asserts where v3.3.2 asserted the reference genotype. Representation and genotype changes are negligible, and there is no matching-context effect. Per the plan, finding 3 is kept as a statement about truth content, not downgraded to a comparator artifact.
+  3. 1 Mb block-bootstrap 95% intervals exclude zero for every term. The truth-term intervals for the two callers do not overlap (SNV: DeepVariant −0.104 to −0.074; DRAGEN −0.015 to −0.008).
+- **Readiness:** gates 5 (mechanism), 6 (statistics, for HG003), 8 (license) and 9 (authorship, apart from the full name) are closed. The manuscript is revised with §2.5 and §3.5.
+- **Not done, and why:**
+  - *bioRxiv posting* needs the author's own account and full name.
+  - *The GIAB/NIST email* is drafted locally (not committed: it is correspondence) and must be sent by the author.
+- *What would change my position:* a GIAB answer that the newly asserted HG003 sites are known v4.2.1 errors. Finding 3 would then become "v4.2.1 adds false variants", not "v3.3.2 missed variants". The scope finding is unaffected either way.
+- *Next action:*
+  - Author: send the GIAB email, add the full name, post to bioRxiv.
+  - Analysis: check whether the newly asserted sites missed by DeepVariant concentrate in difficult or low-mappability strata. This is exploratory and should be preregistered first.

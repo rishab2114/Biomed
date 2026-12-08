@@ -1,0 +1,363 @@
+{
+ "block_bp": 1000000,
+ "callers": {
+  "deepvariant": {
+   "indel": {
+    "blocks": 2738,
+    "bootstrap_95_interval_pp": {
+     "headline": [
+      -0.19784068,
+      -0.12366583
+     ],
+     "new_scope_expansion": [
+      -0.37647196,
+      -0.30919103
+     ],
+     "old_scope_restriction": [
+      0.19360949,
+      0.22525535
+     ],
+     "scope_total": [
+      -0.16927618,
+      -0.09548714
+     ],
+     "truth_change_on_shared": [
+      -0.03546055,
+      -0.02258836
+     ]
+    },
+    "shared_fn_by_mechanism": {
+     "3.3.2": {
+      "absent_in_other_release": 7,
+      "allele_or_representation_differs": 2,
+      "identical": 883
+     },
+     "4.2.1": {
+      "absent_in_other_release": 128,
+      "allele_or_representation_differs": 1,
+      "genotype_differs": 1,
+      "identical": 883
+     }
+    },
+    "shared_fn_change": {
+     "by_mechanism": {
+      "absent_in_other_release": 121,
+      "allele_or_representation_differs": -1,
+      "genotype_differs": 1,
+      "identical": 0
+     },
+     "change": 121,
+     "new": 1013,
+     "old": 892
+    },
+    "split_counts_tp_fn": {
+     "3.3.2 all": [
+      469261,
+      1995
+     ],
+     "3.3.2 shared": [
+      416433,
+      892
+     ],
+     "4.2.1 all": [
+      501472,
+      2949
+     ],
+     "4.2.1 shared": [
+      416469,
+      1013
+     ]
+    },
+    "split_minus_roc_recall_pp": {
+     "3.3.2 all": 0.0,
+     "3.3.2 shared": 0.0,
+     "4.2.1 all": 3.48e-06,
+     "4.2.1 shared": 0.0
+    },
+    "terms_pp_from_roc": {
+     "headline": -0.16129739,
+     "new_scope_expansion": -0.34198898,
+     "old_scope_restriction": 0.2095945,
+     "scope_total": -0.13239448,
+     "truth_change_on_shared": -0.0289029
+    },
+    "terms_pp_from_split": {
+     "headline": -0.16129391,
+     "new_scope_expansion": -0.3419855,
+     "old_scope_restriction": 0.2095945,
+     "scope_total": -0.13239101,
+     "truth_change_on_shared": -0.0289029
+    }
+   },
+   "snp": {
+    "blocks": 2738,
+    "bootstrap_95_interval_pp": {
+     "headline": [
+      -0.62233553,
+      -0.49070899
+     ],
+     "new_scope_expansion": [
+      -0.56373309,
+      -0.43583082
+     ],
+     "old_scope_restriction": [
+      0.02317635,
+      0.04190855
+     ],
+     "scope_total": [
+      -0.53240884,
+      -0.40456884
+     ],
+     "truth_change_on_shared": [
+      -0.10426788,
+      -0.07392001
+     ]
+    },
+    "shared_fn_by_mechanism": {
+     "3.3.2": {
+      "absent_in_other_release": 39,
+      "genotype_differs": 5,
+      "identical": 1026
+     },
+     "4.2.1": {
+      "absent_in_other_release": 2496,
+      "allele_or_representation_differs": 15,
+      "genotype_differs": 7,
+      "identical": 1026
+     }
+    },
+    "shared_fn_change": {
+     "by_mechanism": {
+      "absent_in_other_release": 2457,
+      "allele_or_representation_differs": 15,
+      "genotype_differs": 2,
+      "identical": 0
+     },
+     "change": 2474,
+     "new": 3544,
+     "old": 1070
+    },
+    "split_counts_tp_fn": {
+     "3.3.2 all": [
+      2880674,
+      2003
+     ],
+     "3.3.2 shared": [
+      2806490,
+      1070
+     ],
+     "4.2.1 all": [
+      3306717,
+      20777
+     ],
+     "4.2.1 shared": [
+      2806848,
+      3544
+     ]
+    },
+    "split_minus_roc_recall_pp": {
+     "3.3.2 all": 0.0,
+     "3.3.2 shared": 0.0,
+     "4.2.1 all": -0.00017769,
+     "4.2.1 shared": 0.0
+    },
+    "terms_pp_from_roc": {
+     "headline": -0.55474212,
+     "new_scope_expansion": -0.49812274,
+     "old_scope_restriction": 0.03137264,
+     "scope_total": -0.4667501,
+     "truth_change_on_shared": -0.08799202
+    },
+    "terms_pp_from_split": {
+     "headline": -0.55491981,
+     "new_scope_expansion": -0.49830043,
+     "old_scope_restriction": 0.03137264,
+     "scope_total": -0.46692779,
+     "truth_change_on_shared": -0.08799202
+    }
+   }
+  },
+  "dragen": {
+   "indel": {
+    "blocks": 2738,
+    "bootstrap_95_interval_pp": {
+     "headline": [
+      -0.00397619,
+      0.03825384
+     ],
+     "new_scope_expansion": [
+      -0.12318841,
+      -0.09121019
+     ],
+     "old_scope_restriction": [
+      0.1174048,
+      0.14303956
+     ],
+     "scope_total": [
+      0.00203002,
+      0.04365494
+     ],
+     "truth_change_on_shared": [
+      -0.00880465,
+      -0.00258619
+     ]
+    },
+    "shared_fn_by_mechanism": {
+     "3.3.2": {
+      "absent_in_other_release": 7,
+      "allele_or_representation_differs": 4,
+      "identical": 503
+     },
+     "4.2.1": {
+      "absent_in_other_release": 32,
+      "allele_or_representation_differs": 2,
+      "genotype_differs": 1,
+      "identical": 503
+     }
+    },
+    "shared_fn_change": {
+     "by_mechanism": {
+      "absent_in_other_release": 25,
+      "allele_or_representation_differs": -2,
+      "genotype_differs": 1,
+      "identical": 0
+     },
+     "change": 24,
+     "new": 538,
+     "old": 514
+    },
+    "split_counts_tp_fn": {
+     "3.3.2 all": [
+      470065,
+      1191
+     ],
+     "3.3.2 shared": [
+      416811,
+      514
+     ],
+     "4.2.1 all": [
+      503234,
+      1187
+     ],
+     "4.2.1 shared": [
+      416944,
+      538
+     ]
+    },
+    "split_minus_roc_recall_pp": {
+     "3.3.2 all": 0.0,
+     "3.3.2 shared": 0.0,
+     "4.2.1 all": 1.4e-06,
+     "4.2.1 shared": 0.0
+    },
+    "terms_pp_from_roc": {
+     "headline": 0.01740817,
+     "new_scope_expansion": -0.10645287,
+     "old_scope_restriction": 0.12956348,
+     "scope_total": 0.0231106,
+     "truth_change_on_shared": -0.00570243
+    },
+    "terms_pp_from_split": {
+     "headline": 0.01740957,
+     "new_scope_expansion": -0.10645148,
+     "old_scope_restriction": 0.12956348,
+     "scope_total": 0.023112,
+     "truth_change_on_shared": -0.00570243
+    }
+   },
+   "snp": {
+    "blocks": 2738,
+    "bootstrap_95_interval_pp": {
+     "headline": [
+      -0.20088603,
+      -0.12073271
+     ],
+     "new_scope_expansion": [
+      -0.21745708,
+      -0.14134487
+     ],
+     "old_scope_restriction": [
+      0.01776172,
+      0.04507803
+     ],
+     "scope_total": [
+      -0.18989921,
+      -0.10929637
+     ],
+     "truth_change_on_shared": [
+      -0.01490194,
+      -0.0081342
+     ]
+    },
+    "shared_fn_by_mechanism": {
+     "3.3.2": {
+      "absent_in_other_release": 50,
+      "allele_or_representation_differs": 1,
+      "genotype_differs": 10,
+      "identical": 356
+     },
+     "4.2.1": {
+      "absent_in_other_release": 369,
+      "allele_or_representation_differs": 9,
+      "genotype_differs": 1,
+      "identical": 356
+     }
+    },
+    "shared_fn_change": {
+     "by_mechanism": {
+      "absent_in_other_release": 319,
+      "allele_or_representation_differs": 8,
+      "genotype_differs": -9,
+      "identical": 0
+     },
+     "change": 318,
+     "new": 735,
+     "old": 417
+    },
+    "split_counts_tp_fn": {
+     "3.3.2 all": [
+      2881422,
+      1255
+     ],
+     "3.3.2 shared": [
+      2807143,
+      417
+     ],
+     "4.2.1 all": [
+      3320729,
+      6765
+     ],
+     "4.2.1 shared": [
+      2809657,
+      735
+     ]
+    },
+    "split_minus_roc_recall_pp": {
+     "3.3.2 all": 0.0,
+     "3.3.2 shared": 0.0,
+     "4.2.1 all": -0.00011936,
+     "4.2.1 shared": 0.0
+    },
+    "terms_pp_from_roc": {
+     "headline": -0.15965087,
+     "new_scope_expansion": -0.17703386,
+     "old_scope_restriction": 0.02868317,
+     "scope_total": -0.14835069,
+     "truth_change_on_shared": -0.01130018
+    },
+    "terms_pp_from_split": {
+     "headline": -0.15977023,
+     "new_scope_expansion": -0.17715322,
+     "old_scope_restriction": 0.02868317,
+     "scope_total": -0.14847005,
+     "truth_change_on_shared": -0.01130018
+    }
+   }
+  }
+ },
+ "description": "Mechanism split of the truth term and block-bootstrap intervals for the three decomposition terms (HG003).",
+ "plan": "research/PREREG_TRUTH_MECHANISM.md",
+ "resamples": 2000,
+ "sample": "HG003",
+ "seed": 20261208
+}

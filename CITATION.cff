@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "BioMed: benchmark-version decomposition and literature-graph experiments for germline variant benchmarking"
+authors:
+  - alias: rishab2114
+license: Apache-2.0
+repository-code: "https://github.com/rishab2114/Biomed"
+version: "0.1.0"
+date-released: "2026-12-08"

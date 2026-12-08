@@ -1,0 +1,16 @@
+BioMed
+Copyright 2026 rishab2114
+
+Code (Python modules, scripts, tests, configuration): Apache License 2.0, see LICENSE.
+
+Text, reports, figures, the manuscript and BioMed-produced result files (Markdown files, benchmarks/aggregate,
+benchmarks/receipts and the research/*.json result receipts): Creative Commons Attribution 4.0 International
+(CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ , see LICENSE-docs.md.
+
+Third-party material keeps its own terms and is not relicensed here. This includes, among others:
+- Genome in a Bottle (GIAB/NIST) benchmark files and the public DRAGEN and DeepVariant callsets, which are
+  referenced by URL and checksum and are not redistributed;
+- bibliographic metadata, titles and abstracts from PubMed, Europe PMC, OpenAlex and benchmark datasets
+  (SciFact, SciFact-Open, SciDocs/BEIR, LitSearch, NFCorpus), under their providers' terms;
+- the upstream projects cross-engine and GRAPH (github.com/rishab2114), cloned at pinned commits and not
+  included in this repository.

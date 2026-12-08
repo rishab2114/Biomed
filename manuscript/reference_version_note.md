@@ -1,6 +1,10 @@
 # Most of the change in variant-calling accuracy between GIAB releases is a change in what is scored: a scope–truth decomposition across four samples and two callers
 
-**Draft, not submitted.** 4 December 2026. Author list, affiliations, funding and competing interests are to be supplied by the repository owner (see [publication readiness](../research/PUBLICATION_READINESS_REFERENCE_VERSION.md)).
+**Draft, not submitted.** Revised 8 December 2026.
+
+**Author:** [Full name] (GitHub: rishab2114), sole author. Affiliation: [independent researcher, or affiliation].
+**Funding:** none declared. **Competing interests:** none declared. The author must confirm both statements before submission.
+**License:** this text is CC BY 4.0; the code is Apache-2.0.
 
 ## Abstract
 
@@ -22,6 +26,8 @@ We applied this to public DRAGEN callsets for HG002 (v4.2.1 → v5.0q draft) and
 - **A preregistered replication with DeepVariant on HG003 agreed.**
   - Scope was 84% (SNV) and 82% (indel) of the movement.
   - The truth term was again negative, and larger: −0.088 and −0.029 points. Shared-coordinate SNV false negatives rose from 1,070 to 3,544.
+- **The truth term is newly asserted variants, not representation.** For HG003, under rules fixed in advance, 99–104% of the extra shared-coordinate misses are variants v4.2.1 asserts where v3.3.2 asserted the reference genotype.
+  - 1 Mb block-bootstrap 95% intervals exclude zero for every term. The truth term was −0.088 [−0.104, −0.074] for DeepVariant SNVs and −0.011 [−0.015, −0.008] for DRAGEN SNVs.
 
 **Conclusion.** An accuracy change reported across benchmark releases is mostly a statement about the benchmark. Reports should state the full benchmark version (truth VCF, BED, comparator, reference, policy), and cross-release comparisons should report the scope and truth terms separately. This applies an existing version-vector framework (Lin 2026) to germline benchmarks; it does not propose a new one.
 
@@ -87,6 +93,19 @@ The second-caller analysis was preregistered and committed before scoring:
 
 A known confound was stated in advance. DeepVariant's models are trained against v4.2.1 truth on other samples, which may favour v4.2.1.
 
+### 2.5 Mechanism and intervals (HG003)
+
+The rules were committed before any per-record output was produced.
+
+- **Runs.** RTG was rerun with `--output-mode split` (8 runs: 2 callers × 2 releases × 2 scopes).
+- **Stop rule.** Per-record recall had to match the ROC recall within 0.05 points.
+- **Mechanism classes.** Each false-negative truth record on the shared coordinates was compared with the other release's truth on the same coordinates:
+  - *identical:* same position, alleles and genotype;
+  - *genotype differs;*
+  - *allele or representation differs:* another record starting within 10 bp;
+  - *absent:* no record within 10 bp.
+- **Intervals.** 95% intervals come from 2,000 bootstrap resamples of 1 Mb autosomal blocks, using the same blocks for all runs of a caller.
+
 ## 3. Results
 
 ### 3.1 Scope dominates
@@ -139,6 +158,33 @@ This analysis was preregistered and scored once. It used the same truth files, c
 - **Sanity check: passed.** RTG recall against v4.2.1 matched Google's published hap.py summary within 0.0002 points for SNVs and 0.008 points for indels.
 - **Integrity:** zero REF mismatches in 7.37 million autosomal query records.
 
+### 3.5 What the truth term is made of (HG003)
+
+Change in shared-coordinate false negatives, v3.3.2 → v4.2.1, by mechanism:
+
+| Caller | Class | FN change | Identical | Genotype differs | Allele/representation | Absent in v3.3.2 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| DeepVariant | SNV | +2,474 | 0 | +2 | +15 | +2,457 |
+| DeepVariant | Indel | +121 | 0 | +1 | −1 | +121 |
+| DRAGEN | SNV | +318 | 0 | −9 | +8 | +319 |
+| DRAGEN | Indel | +24 | 0 | +1 | −2 | +25 |
+
+- **Newly asserted variants.** Almost all of the truth term comes from variants that v4.2.1 asserts inside coordinates v3.3.2 also called confident, with no v3.3.2 record nearby. So v3.3.2 asserted the reference genotype there.
+- **Representation.** Representation changes are negligible.
+- **Matching context.** Records identical in both releases were missed equally often under both, so there is no matching-context effect.
+- **Stop rule.** Per-record and ROC recalls agreed within 0.0002 points.
+
+Block-bootstrap 95% intervals, in points:
+
+| Caller | Class | Truth term | Scope total |
+| --- | --- | --- | --- |
+| DeepVariant | SNV | −0.088 [−0.104, −0.074] | −0.467 [−0.532, −0.405] |
+| DeepVariant | Indel | −0.029 [−0.035, −0.023] | −0.132 [−0.169, −0.095] |
+| DRAGEN | SNV | −0.011 [−0.015, −0.008] | −0.148 [−0.190, −0.109] |
+| DRAGEN | Indel | −0.006 [−0.009, −0.003] | +0.023 [+0.002, +0.044] |
+
+No interval includes zero, and the two callers' SNV truth-term intervals do not overlap.
+
 ## 4. Discussion
 
 **What this adds.** This adds a measurement, not a concept. The version-vector argument (Lin 2026) predicts that undeclared reference changes confound performance claims. Here the size of that confounding is measured for germline small variants: it is mostly scope. In two cases the headline rose slightly while recall on fixed coordinates fell.
@@ -146,7 +192,7 @@ This analysis was preregistered and scored once. It used the same truth files, c
 **The truth term.**
 - It is small, but it is the part a "same regions" comparison does not remove.
 - It is the closest available estimate of the reference's own examination uncertainty between releases.
-- Its direction was the same for both callers, but its size was not: −0.088 against −0.011 points for HG003 SNVs. So a cross-release comparison *between* callers is not neutral either: the revision penalised one caller more than the other on identical coordinates. The mechanism is untested.
+- Its direction was the same for both callers, but its size was not: −0.088 against −0.011 points for HG003 SNVs. So a cross-release comparison *between* callers is not neutral either: the revision penalised one caller more than the other on identical coordinates; the block-bootstrap intervals do not overlap. The mechanism is newly asserted variants, which DeepVariant misses about eight times as often as DRAGEN. Which release is correct at those sites, and why the callers differ, were not tested.
 
 **Recommendations**, an application of existing frameworks:
 1. Report the full benchmark version with every accuracy figure.
@@ -156,8 +202,7 @@ This analysis was preregistered and scored once. It used the same truth files, c
 **Limitations.**
 - **Callers.** Two caller families; one sample for the second caller. DeepVariant's training data is taken from its documentation, not verified.
 - **Release pairs.** Two release pairs, one of them a draft.
-- **Mechanism.** The truth term is not split by mechanism (genotype relabel, representation, new records). Only 20 discordant records were inspected.
-- **Uncertainty.** No genomic-block bootstrap intervals.
+- **Mechanism and intervals.** These are estimated for HG003 only. Blocks of 1 Mb are not fully independent. "Absent" uses a 10 bp start window, so a long upstream deletion spanning a site would be misclassified; this was not measured.
 - **Prior-art search.** Short, not systematic. GIAB's internal analyses may already contain this split.
 - **Ground truth.** GIAB truth was taken as given within each release. We verify input provenance and integrity, not the correctness of the truth sets.
 
@@ -169,11 +214,11 @@ This analysis was preregistered and scored once. It used the same truth files, c
   - `research/run_second_caller.py`
   - `research/evaluate_reference_version_uncertainty.py`
 - **Receipts and aggregates:** committed in the repository, and recomputable offline with `--check`.
-- **License:** to be added by the owner before submission.
+- **License:** code under Apache-2.0 (`LICENSE`); text and results under CC BY 4.0 (`LICENSE-docs.md`); third-party data keep their own terms (`NOTICE`).
 
 ## Use of AI tools
 
-Analysis code, text and the literature check were drafted with Claude Code, an AI assistant, under the direction of the repository owner. AI tools are not authors. The named human author(s) are responsible for the content. All numbers are recomputed from committed receipts by code in the repository.
+Analysis code, text and the literature check were drafted with Claude Code, an AI assistant (Anthropic), under the direction of the author. AI tools are not authors. The author is solely responsible for the content. All numbers are recomputed from committed receipts by code in the repository.
 
 ## References
 
