@@ -257,3 +257,10 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
   - Readiness gate 3 now includes a check of truth correctness for the disputed HG003 sites.
 - *What would change my position:* GIAB curation showing that ONT DeepVariant shares a systematic error with v4.2.1 at these segmental-duplication sites. That would be a shared mapping artifact, not confirmation. Long-read calls from a different caller family would test it.
 - *Next action:* author: email GIAB (the draft is updated with these numbers), add the full name, post to bioRxiv.
+
+### 2026-12-08 · HG002 model-free read check: inputs frozen, runs in progress (Claude Code)
+
+- **Change:** added the HG002 manifest (`research/replication_manifest_hg002.json`; v3.3.2 and v4.2.1 truth plus the DRAGEN callset, SHA-256 pinned, published MD5s matched), the release-pipeline wrapper `run_hg002_replication.py`, and the read-support runner and evaluator (`run_read_support.py`, `evaluate_read_support.py`) for the plan in [`PREREG_HG002_READ_SUPPORT.md`](research/PREREG_HG002_READ_SUPPORT.md).
+- **Site sets built (no reads counted yet):** HG002 has 2,508 newly asserted SNVs (2,503 in difficult regions). HG003 has 2,850, the same count as the earlier HG003 check, so the site rules reproduce.
+- **Failed run, recorded:** the first HG002 scoring pass lost one RTG job, `v3.3.2 shared`, to an out-of-memory kill. The cause was a 16-worker pileup speed test I ran at the same time, not the data. That job is being re-run alone. Pileups now use 4–6 workers.
+- **Next:** finish the HG002 scoring and both pileups, apply the preregistered rule, and report the result whatever it is.
