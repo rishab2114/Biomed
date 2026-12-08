@@ -60,7 +60,14 @@ def summarize(receipt):
         "counts": {"newly_asserted": {s: dict(t_new[s]) for s in STRATA},
                    "control_sample": {s: dict(t_ctrl[s]) for s in STRATA}},
         "not_evaluable_fraction": {"newly_asserted": not_evaluable,
-                                   "control_sample": pooled_ctrl["not_evaluable"] / len(ctrl)},
+                                   "control_sample": pooled_ctrl["not_evaluable"] / len(ctrl),
+                                   # Read-access sanity check (added after the reconnect fault, not part of the
+                                   # preregistered rule): ordinary SNVs outside difficult regions should almost all
+                                   # reach depth 10 in 2023.05 ONT data.
+                                   "control_by_stratum": {s: t_ctrl[s]["not_evaluable"] / sum(t_ctrl[s].values())
+                                                          for s in STRATA}},
+        "zero_depth_sites": {"newly_asserted": sum(r[6] == 0 for r in new),
+                             "control_sample": sum(r[6] == 0 for r in ctrl)},
         "support_rate": {"newly_asserted": s_new, "control_reweighted": s_ctrl, "ratio": s_new / s_ctrl,
                          "control_by_stratum": {s: rate(t_ctrl[s]) for s in STRATA},
                          "newly_asserted_by_stratum": {s: rate(t_new[s]) for s in STRATA}},
