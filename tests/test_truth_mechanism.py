@@ -49,7 +49,6 @@ class CommittedOrthogonalSupport(unittest.TestCase):
 class CommittedReadSupport(unittest.TestCase):
     def test_committed_output_matches_receipts_and_decision_follows_rule(self):
         from research import evaluate_read_support as ev
-        from research.run_read_support import supported
 
         built = ev.build()
         self.assertEqual(json.loads(ev.OUTPUT.read_text(encoding="utf-8")), json.loads(json.dumps(built)))
