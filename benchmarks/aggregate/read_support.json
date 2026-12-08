@@ -1,0 +1,286 @@
+{
+ "description": "Apply the preregistered decision rule to model-free nanopore read support (HG002 primary, HG003 secondary).",
+ "plan": "research/PREREG_HG002_READ_SUPPORT.md",
+ "samples": {
+  "HG002": {
+   "allele_fraction_difficult": {
+    "control_sample": {
+     "het": {
+      "below_0.35": 0.01948394,
+      "median": 0.49350649,
+      "q1": 0.44776119,
+      "q3": 0.54022989,
+      "sites": 1899
+     },
+     "hom_alt": {
+      "below_0.35": 0.0,
+      "median": 1.0,
+      "q1": 0.98850575,
+      "q3": 1.0,
+      "sites": 1089
+     }
+    },
+    "newly_asserted": {
+     "het": {
+      "below_0.35": 0.02912223,
+      "median": 0.5,
+      "q1": 0.45454545,
+      "q3": 0.55,
+      "sites": 2438
+     },
+     "hom_alt": {
+      "below_0.35": 0.0,
+      "median": 1.0,
+      "q1": 0.98947368,
+      "q3": 1.0,
+      "sites": 64
+     }
+    }
+   },
+   "counts": {
+    "control_sample": {
+     "difficult": {
+      "not_evaluable": 10,
+      "not_supported": 1,
+      "supported": 2989
+     },
+     "not_difficult": {
+      "not_supported": 1,
+      "supported": 2999
+     }
+    },
+    "newly_asserted": {
+     "difficult": {
+      "supported": 2503
+     },
+     "not_difficult": {
+      "supported": 5
+     }
+    }
+   },
+   "difficult_fraction_newly_asserted": 0.99800638,
+   "dragen_found_fraction": {
+    "control_sample": 0.9985,
+    "newly_asserted": 0.81977671
+   },
+   "limited": false,
+   "median_depth": {
+    "control_sample": 78,
+    "newly_asserted": 79
+   },
+   "newly_asserted_not_supported": [],
+   "not_evaluable_fraction": {
+    "control_by_stratum": {
+     "difficult": 0.00333333,
+     "not_difficult": 0.0
+    },
+    "control_sample": 0.00166667,
+    "newly_asserted": 0.0
+   },
+   "preregistered_decision": "A: newly asserted SNVs have nanopore read support about as often as long-standing SNVs",
+   "reads": {
+    "https://ont-open-data.s3.amazonaws.com/giab_2023.05/analysis/hg002/sup/PAO83395.pass.cram": {
+     "bytes": 103693962633,
+     "crai_sha256": "840b1edaa99d801c369393734a9513669b877cf167825633d35f86c5b85def5d",
+     "etag": "f2c00f577b0911a98da978fa4f615809-6181"
+    },
+    "https://ont-open-data.s3.amazonaws.com/giab_2023.05/analysis/hg002/sup/PAO89685.pass.cram": {
+     "bytes": 77463417103,
+     "crai_sha256": "06316da96eeefc8f1b43c0de767637ab4e1df12741514564d048f588b4b983da",
+     "etag": "e7c9e8d36895f159fcc9af238ce81417-9235"
+    }
+   },
+   "rules": {
+    "min_alt_fraction": 0.2,
+    "min_alt_reads": 3,
+    "min_baseq": 10,
+    "min_depth": 10,
+    "min_mapq": 20,
+    "window_bp": 10
+   },
+   "site_set_sizes": {
+    "long_standing": {
+     "difficult": 112701,
+     "not_difficult": 2849496
+    },
+    "newly_asserted": 2508
+   },
+   "sites": {
+    "control_sample": 6000,
+    "newly_asserted": 2508
+   },
+   "support_rate": {
+    "control_by_stratum": {
+     "difficult": 0.99966555,
+     "not_difficult": 0.99966667
+    },
+    "control_reweighted": 0.99966555,
+    "newly_asserted": 1.0,
+    "newly_asserted_by_stratum": {
+     "difficult": 1.0,
+     "not_difficult": 1.0
+    },
+    "ratio": 1.00033456
+   },
+   "zero_depth_sites": {
+    "control_sample": 5,
+    "newly_asserted": 0
+   }
+  },
+  "HG003": {
+   "agreement_with_deepvariant_ont": {
+    "dv_unsupported": 52,
+    "pileup_not_supported": 11,
+    "pileup_not_supported_also_dv_unsupported": 10,
+    "pileup_status_of_dv_unsupported": {
+     "not_evaluable": 1,
+     "not_supported": 10,
+     "supported": 41
+    }
+   },
+   "allele_fraction_difficult": {
+    "control_sample": {
+     "het": {
+      "below_0.35": 0.03915171,
+      "median": 0.5,
+      "q1": 0.43661972,
+      "q3": 0.55,
+      "sites": 1839
+     },
+     "hom_alt": {
+      "below_0.35": 0.0,
+      "median": 1.0,
+      "q1": 0.98550725,
+      "q3": 1.0,
+      "sites": 1159
+     }
+    },
+    "newly_asserted": {
+     "het": {
+      "below_0.35": 0.05585392,
+      "median": 0.49152542,
+      "q1": 0.4375,
+      "q3": 0.54385965,
+      "sites": 2793
+     },
+     "hom_alt": {
+      "below_0.35": 0.0,
+      "median": 0.98461538,
+      "q1": 0.97260274,
+      "q3": 1.0,
+      "sites": 44
+     }
+    }
+   },
+   "counts": {
+    "control_sample": {
+     "difficult": {
+      "not_evaluable": 1,
+      "not_supported": 3,
+      "supported": 2996
+     },
+     "not_difficult": {
+      "not_evaluable": 5,
+      "not_supported": 1,
+      "supported": 2994
+     }
+    },
+    "newly_asserted": {
+     "difficult": {
+      "not_evaluable": 10,
+      "not_supported": 11,
+      "supported": 2826
+     },
+     "not_difficult": {
+      "supported": 3
+     }
+    }
+   },
+   "difficult_fraction_newly_asserted": 0.99894737,
+   "dragen_found_fraction": {
+    "control_sample": 0.99933333,
+    "newly_asserted": 0.87052632
+   },
+   "limited": false,
+   "median_depth": {
+    "control_sample": 60,
+    "newly_asserted": 61
+   },
+   "newly_asserted_not_supported": [
+    "chr10:46488932 A>G GT=0/1 depth=18 alt=1",
+    "chr10:46488942 T>C GT=0/1 depth=18 alt=1",
+    "chr10:46488946 G>A GT=0/1 depth=18 alt=1",
+    "chr10:46488993 G>A GT=0/1 depth=18 alt=1",
+    "chr10:46489000 C>T GT=0/1 depth=18 alt=1",
+    "chr10:46489033 G>C GT=0/1 depth=18 alt=1",
+    "chr10:46489117 A>G GT=0/1 depth=18 alt=1",
+    "chr10:46489121 T>C GT=0/1 depth=18 alt=1",
+    "chr10:46491275 G>A GT=0/1 depth=16 alt=2",
+    "chr10:47924427 G>A GT=0/1 depth=11 alt=0",
+    "chr15:82319467 G>A GT=0/1 depth=29 alt=5"
+   ],
+   "not_evaluable_fraction": {
+    "control_by_stratum": {
+     "difficult": 0.00033333,
+     "not_difficult": 0.00166667
+    },
+    "control_sample": 0.001,
+    "newly_asserted": 0.00350877
+   },
+   "preregistered_decision": "A: newly asserted SNVs have nanopore read support about as often as long-standing SNVs",
+   "reads": {
+    "https://ont-open-data.s3.amazonaws.com/giab_2023.05/analysis/hg003/sup/PAO98397_289a47d8.pass.cram": {
+     "bytes": 36147827323,
+     "crai_sha256": "e4f4723d750bf8908dc5704699a2fbfc91c660e89e11d5712cd7e3f54366e5dd",
+     "etag": "e7784df4ad15da7045435da30ba74165-4310"
+    },
+    "https://ont-open-data.s3.amazonaws.com/giab_2023.05/analysis/hg003/sup/PAO98397_4e702cd4.pass.cram": {
+     "bytes": 44804585645,
+     "crai_sha256": "267e3cb2b982dda66253b15815bdf341e39cdf05a8b60053a1ee689b0382420a",
+     "etag": "6943c1d90a79464d439a56a4f5ce75da-5342"
+    },
+    "https://ont-open-data.s3.amazonaws.com/giab_2023.05/analysis/hg003/sup/PAQ00476_291af615.pass.cram": {
+     "bytes": 59895103463,
+     "crai_sha256": "e8dc84d78ef26c5f09b9702a6e372ad8d36fd207a05364714c81621cc7e9d293",
+     "etag": "4b7001c6cf0664df8731c553ae110070-7141"
+    }
+   },
+   "rules": {
+    "min_alt_fraction": 0.2,
+    "min_alt_reads": 3,
+    "min_baseq": 10,
+    "min_depth": 10,
+    "min_mapq": 20,
+    "window_bp": 10
+   },
+   "site_set_sizes": {
+    "long_standing": {
+     "difficult": 104448,
+     "not_difficult": 2703031
+    },
+    "newly_asserted": 2850
+   },
+   "sites": {
+    "control_sample": 6000,
+    "newly_asserted": 2850
+   },
+   "support_rate": {
+    "control_by_stratum": {
+     "difficult": 0.99899967,
+     "not_difficult": 0.99966611
+    },
+    "control_reweighted": 0.99900037,
+    "newly_asserted": 0.99612676,
+    "newly_asserted_by_stratum": {
+     "difficult": 0.99612266,
+     "not_difficult": 1.0
+    },
+    "ratio": 0.99712351
+   },
+   "zero_depth_sites": {
+    "control_sample": 0,
+    "newly_asserted": 0
+   }
+  }
+ }
+}

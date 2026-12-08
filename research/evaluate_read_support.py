@@ -42,6 +42,21 @@ def rate(counts):
     return counts["supported"] / evaluable if evaluable else None
 
 
+HET = {"0/1", "1/0", "0|1", "1|0"}
+
+
+def allele_fractions(rows):
+    """Descriptive, not preregistered: ALT read fraction at evaluable difficult-region sites, by genotype.
+    Paralogous mis-mapping would pull heterozygous fractions well below 0.5."""
+    out = {}
+    for label, keep in (("het", lambda gt: gt in HET), ("hom_alt", lambda gt: gt in {"1/1", "1|1"})):
+        af = sorted(r[7] / r[6] for r in rows if r[6] >= 10 and r[5] == "difficult" and keep(r[4]))
+        if af:
+            out[label] = {"sites": len(af), "median": af[len(af) // 2], "q1": af[len(af) // 4],
+                          "q3": af[3 * len(af) // 4], "below_0.35": sum(a < 0.35 for a in af) / len(af)}
+    return out
+
+
 def summarize(receipt):
     new, ctrl = receipt["newly_asserted"], receipt["long_standing_control"]
     t_new, t_ctrl = tally(new), tally(ctrl)
@@ -75,6 +90,8 @@ def summarize(receipt):
                          "control_sample": sorted(r[6] for r in ctrl)[len(ctrl) // 2]},
         "dragen_found_fraction": {"newly_asserted": sum(r[8] == "found" for r in new) / len(new),
                                   "control_sample": sum(r[8] == "found" for r in ctrl) / len(ctrl)},
+        "allele_fraction_difficult": {"newly_asserted": allele_fractions(new),
+                                      "control_sample": allele_fractions(ctrl)},
         "preregistered_decision": decision(s_new, s_ctrl),
         "limited": not_evaluable > LIMITED_NOT_EVALUABLE,
         "newly_asserted_not_supported": [f"{r[0]}:{r[1]} {r[2]}>{r[3]} GT={r[4]} depth={r[6]} alt={r[7]}"

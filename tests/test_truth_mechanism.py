@@ -46,5 +46,32 @@ class CommittedOrthogonalSupport(unittest.TestCase):
         self.assertEqual(snp["sites"]["newly_asserted"], 2850)
 
 
+class CommittedReadSupport(unittest.TestCase):
+    def test_committed_output_matches_receipts_and_decision_follows_rule(self):
+        from research import evaluate_read_support as ev
+        from research.run_read_support import supported
+
+        built = ev.build()
+        self.assertEqual(json.loads(ev.OUTPUT.read_text(encoding="utf-8")), json.loads(json.dumps(built)))
+        for sample, n_new in (("HG002", 2508), ("HG003", 2850)):
+            row = built["samples"][sample]
+            self.assertEqual(row["sites"]["newly_asserted"], n_new)
+            rate = row["support_rate"]
+            self.assertEqual(row["preregistered_decision"],
+                             ev.decision(rate["newly_asserted"], rate["control_reweighted"]))
+            self.assertTrue(row["preregistered_decision"].startswith("A:"))
+            self.assertFalse(row["limited"])
+            # Read-access sanity: ordinary SNVs outside difficult regions are almost all evaluable.
+            self.assertLess(row["not_evaluable_fraction"]["control_by_stratum"]["not_difficult"], 0.01)
+
+    def test_support_rule(self):
+        from research.run_read_support import supported
+
+        self.assertEqual(supported(9, 9), "not_evaluable")
+        self.assertEqual(supported(10, 2), "not_supported")
+        self.assertEqual(supported(20, 3), "not_supported")
+        self.assertEqual(supported(15, 3), "supported")
+
+
 if __name__ == "__main__":
     unittest.main()

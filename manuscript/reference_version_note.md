@@ -16,7 +16,7 @@
 2. the change in truth on those shared coordinates;
 3. expansion from the shared coordinates to the new release's scope.
 
-We applied this to public DRAGEN callsets for HG002 (v4.2.1 → v5.0q draft) and for HG003, HG005 and HG007 (v3.3.2 → v4.2.1). We then applied it to a public DeepVariant callset for HG003, preregistered before scoring.
+We applied this to public DRAGEN callsets for HG002 (v4.2.1 → v5.0q draft, and v3.3.2 → v4.2.1) and for HG003, HG005 and HG007 (v3.3.2 → v4.2.1). We then applied it to a public DeepVariant callset for HG003, preregistered before scoring.
 
 **Results.**
 - **Scope accounted for 59–99.6% of the absolute movement in all eight DRAGEN sample-class cases.**
@@ -31,6 +31,7 @@ We applied this to public DRAGEN callsets for HG002 (v4.2.1 → v5.0q draft) and
 - **Independent long reads confirm the newly asserted variants.** In a preregistered check, nanopore (ONT R10.4) calls, which v4.2.1 did not use as a variant source, supported 98.2% of the 2,850 newly asserted HG003 SNVs. Long-standing SNVs had 99.9% support; the preregistered threshold was 90% of that.
   - 99.9% of these sites lie in low-mappability or segmental-duplication regions.
   - The short-read callers found 87.1% (DRAGEN) and 12.4% (DeepVariant) of them.
+- **A second preregistered check, with no calling model, replicated this on HG002.** Counting raw nanopore reads that carry the asserted allele, 100% of the 2,508 SNVs that v4.2.1 newly asserts for HG002 were supported (control 99.97%). The same count on HG003 gave 99.6% (control 99.9%). Both are Reading A under a rule fixed in advance.
 
 **Conclusion.** An accuracy change reported across benchmark releases is mostly a statement about the benchmark. The remainder, measured on identical coordinates, is largely the older release's false reference calls in difficult regions. Such errors can hide real differences between callers. Reports should state the full benchmark version (truth VCF, BED, comparator, reference, policy), and cross-release comparisons should report the scope and truth terms separately. This applies an existing version-vector framework (Lin 2026) to germline benchmarks; it does not propose a new one.
 
@@ -213,6 +214,33 @@ No interval includes zero, and the two callers' SNV truth-term intervals do not 
   - Support: ONT 93.7% against 98.5% for the control; DRAGEN 79.7%; DeepVariant 20.3%.
 - **For GIAB.** The 64 newly asserted sites without ONT support are listed in the receipt as candidate v4.2.1 errors.
 
+### 3.7 Model-free replication on HG002 and HG003 (preregistered)
+
+**Why.** DeepVariant's ONT model is trained on GIAB-era truth, and most ONT callers are trained on HG002 against v4.2.1 labels. So this check counts reads instead of using calls.
+
+**Design.** The plan was committed before any HG002 data were inspected.
+- **Reads:** ONT R10.4.1 SUP pass CRAMs from the GIAB 2023.05 open-data release.
+- **Filters:** primary alignments, MAPQ ≥ 20, base quality ≥ 10.
+- **Support:** a site is evaluable at depth ≥ 10, and supported with ≥ 3 ALT reads making up ≥ 20% of the depth.
+- **Control:** 3,000 seeded long-standing SNVs in each stratum, reweighted to the newly asserted mix.
+- **Decision rule:** the same as §3.6. HG002 is also scored v3.3.2 → v4.2.1 with DRAGEN.
+
+| SNVs | HG002 | HG003 |
+| --- | ---: | ---: |
+| Newly asserted | 2,508 | 2,850 |
+| In difficult regions | 99.8% | 99.9% |
+| Not evaluable | 0.0% | 0.4% |
+| Supported by reads, newly asserted | 100.0% | 99.6% |
+| Supported by reads, control (reweighted) | 99.97% | 99.90% |
+| Ratio (threshold 0.9) | 1.000 | 0.997 |
+| Found by DRAGEN, newly asserted | 82.0% | 87.1% |
+
+- **Decision.** Reading A for both samples; neither is limited by depth.
+- **Agreement with §3.6.** On HG003, 10 of the 11 SNVs without read support were also unsupported by DeepVariant ONT. 41 of the 52 DeepVariant-unsupported SNVs do have read support.
+- **Allele fractions** (descriptive). Newly asserted heterozygous sites have a median ALT fraction of 0.50 on HG002 and 0.49 on HG003, the same as the control. Paralogous mis-mapping would usually pull them lower.
+- **HG002 decomposition (DRAGEN, v3.3.2 → v4.2.1).** Scope accounts for 92% (SNV) and 86% (indel) of the movement. The SNV truth term is −0.013 points, close to HG003's −0.011.
+- **Process fault, disclosed.** A network fault in a first HG003 run silently returned zero depth at 4,925 sites. That run was discarded, and the counting code was fixed to reopen and recount. Validity is checked in the final receipts: at most 0.17% of control SNVs outside difficult regions are not evaluable.
+
 ## 4. Discussion
 
 **What this adds.** This adds a measurement, not a concept. The version-vector argument (Lin 2026) predicts that undeclared reference changes confound performance claims. Here the size of that confounding is measured for germline small variants: it is mostly scope. In two cases the headline rose slightly while recall on fixed coordinates fell.
@@ -220,7 +248,7 @@ No interval includes zero, and the two callers' SNV truth-term intervals do not 
 **The truth term.**
 - It is small, but it is the part a "same regions" comparison does not remove.
 - It is the closest available estimate of the reference's own examination uncertainty between releases.
-- Its direction was the same for both callers, but its size was not: −0.088 against −0.011 points for HG003 SNVs. So a cross-release comparison *between* callers is not neutral either: the revision penalised one caller more than the other on identical coordinates; the block-bootstrap intervals do not overlap. The mechanism is newly asserted variants. Independent nanopore reads confirm 98% of them, and almost all lie in difficult regions. So the truth term measures the **older release's own false reference calls inside its confident regions**: at least about 2,850 SNVs for HG003.
+- Its direction was the same for both callers, but its size was not: −0.088 against −0.011 points for HG003 SNVs. So a cross-release comparison *between* callers is not neutral either: the revision penalised one caller more than the other on identical coordinates; the block-bootstrap intervals do not overlap. The mechanism is newly asserted variants. Independent nanopore evidence confirms them on two samples: 98–100% depending on sample and method, with no calling model in the HG002 check. Almost all lie in difficult regions. So the truth term measures the **older release's own false reference calls inside its confident regions**: at least about 2,850 SNVs for HG003 and 2,500 for HG002.
 - These errors were not neutral between callers. Under v3.3.2 a caller lost nothing by missing these variants and was charged false positives for finding them. DRAGEN finds 87% of them and DeepVariant 12%, so the old benchmark hid a real difference between the callers in difficult regions. Why DRAGEN does better there was not tested.
 
 **Recommendations**, an application of existing frameworks:
@@ -233,11 +261,11 @@ No interval includes zero, and the two callers' SNV truth-term intervals do not 
 - **Release pairs.** Two release pairs, one of them a draft.
 - **Mechanism and intervals.** These are estimated for HG003 only. Blocks of 1 Mb are not fully independent. "Absent" uses a 10 bp start window, so a long upstream deletion spanning a site would be misclassified; this was not measured.
 - **Prior-art search.** Short, not systematic. GIAB's internal analyses may already contain this split.
-- **Ground truth.** Apart from the ONT check (§3.6, one sample, one caller family whose model is trained on v4.2.1-era truth), GIAB truth was taken as given. The 64 unsupported sites were not adjudicated. Because nearly all disputed sites are in segmental duplications, a mapping artifact shared by ONT alignments and v4.2.1's inputs cannot be fully excluded.
+- **Ground truth.** Apart from the nanopore checks (§3.6, DeepVariant ONT calls on HG003; §3.7, raw read counts on HG002 and HG003, SNVs only, one ONT release), GIAB truth was taken as given. The unsupported sites (11 HG003 SNVs by read count) were not adjudicated. The read-count test has a ceiling: control support is about 99.9%, so it cannot resolve small differences. Because nearly all disputed sites are in segmental duplications, a mapping artifact shared by ONT alignments and v4.2.1's inputs cannot be fully excluded.
 
 ## Data and code availability
 
-- **Inputs:** every input URL and SHA-256 is listed in `research/hg002_release_manifest.json`, `research/replication_manifest.json` and `research/replication_manifest_deepvariant.json`.
+- **Inputs:** every input URL and SHA-256 is listed in `research/hg002_release_manifest.json`, `research/replication_manifest.json`, `research/replication_manifest_deepvariant.json` and `research/replication_manifest_hg002.json`. Nanopore read provenance (ETag, size, index SHA-256) is in `benchmarks/receipts/read_support_hg00{2,3}.json.gz`.
 - **Code:**
   - `research/run_release_replication.py`
   - `research/run_second_caller.py`

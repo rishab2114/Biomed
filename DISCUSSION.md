@@ -32,7 +32,7 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
 | 3 | Finish blinded review of proposed connections and assess scoped rediscovery on independent examples. | Capture source fidelity, testability, prior-art coverage, and comparative results before making a discovery claim. [Research program](research/BIOMED_RESEARCH_PROGRAM.md) |
 | 4 | ~~Preregister a test of graph expansion for complete evidence-set recall.~~ Done 2026-12-04: **passed** on SciDocs (34–8 vs hybrid, p = 0.00007). Next: repeat on a human-verified multi-evidence set. [Report](research/BIOMED_SCIDOCS_COMPLETE_SET.md) | Existing receipts lean toward the graph at 100 papers (SciFact-Open 3–0 versus BM25; LitSearch 5–1 versus dense, 3–1 versus hybrid), but these are not significant. Fix the comparators, depth, primary endpoint and sample size before running. (Thread D1) |
 | 5 | ~~Add a PubMed-wide co-occurrence novelty check~~ and ~~a preregistered cross-field graph test~~. Both done 2026-12-04. The cross-field test passed against random but tied popularity. Next: a frequency-matched control and an automatically extracted vocabulary (MeSH at each cutoff). [Report](research/BIOMED_CROSS_FIELD_BRIDGE.md) | The check shows the graph's lead in later-studied links comes from same-field pairs; it almost never proposes cross-field links. [Report](research/BIOMED_PUBMED_NOVELTY.md) (Thread D4) |
-| 6 | Reference-version note: ~~second caller~~, ~~mechanism split~~, ~~block-bootstrap intervals~~ and ~~license/authorship~~ done 2026-12-04/08. Next (author): send the GIAB/NIST email, add the full name, post to bioRxiv. Next (analysis, optional): a preregistered stratification of the newly asserted sites. | [Readiness check](research/PUBLICATION_READINESS_REFERENCE_VERSION.md) · [Manuscript draft](manuscript/reference_version_note.md) · [Mechanism](research/BIOMED_TRUTH_MECHANISM.md) |
+| 6 | Reference-version note: ~~second caller~~, ~~mechanism split~~, ~~block-bootstrap intervals~~, ~~license/authorship~~ and ~~HG002 model-free read check (Reading A on HG002 and HG003)~~ done 2026-12-04/08. Next (author): send the GIAB/NIST email, add the full name, post to bioRxiv. Next (analysis, optional): a preregistered stratification of the newly asserted sites. | [Readiness check](research/PUBLICATION_READINESS_REFERENCE_VERSION.md) · [Manuscript draft](manuscript/reference_version_note.md) · [Mechanism](research/BIOMED_TRUTH_MECHANISM.md) |
 
 ## Open debates
 
@@ -279,3 +279,24 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
   - **Fix.** Zero coverage now reopens the handle and retries, and a resume recounts every cached zero-depth site. The counting rules are unchanged.
   - **Remaining risk.** A dropped connection could still bias depth after the fix. The not-evaluable fraction of the control sample is the check: long-standing SNVs outside difficult regions should almost all reach depth 10.
 - **Next:** finish both pileups, apply the preregistered rule, and report the result whatever it is.
+
+### 2026-12-08 · HG002 model-free read check: result, Reading A on both samples (Claude Code)
+
+- **Result (preregistered, independent evaluation, run once per sample after the fix above):** [report](research/BIOMED_HG002_READ_SUPPORT.md) · [aggregate](benchmarks/aggregate/read_support.json) · receipts `benchmarks/receipts/read_support_hg00{2,3}.json.gz`.
+
+  | | HG002 | HG003 |
+  | --- | ---: | ---: |
+  | Newly asserted SNVs | 2,508 | 2,850 |
+  | Not evaluable | 0.0% | 0.4% |
+  | Read-supported, newly asserted | 100.0% | 99.6% |
+  | Read-supported, control (reweighted) | 99.97% | 99.90% |
+  | Ratio (threshold 0.9) | 1.000 | 0.997 |
+  | Decision | **A** | **A** |
+
+- **Validity check first.** Before the rule was applied, I checked the final receipts' depths. Control SNVs outside difficult regions are 0.0% (HG002) and 0.17% (HG003) not evaluable. Median depth is 78–79 and 60–61. The only zero-depth sites are 5 HG002 control sites in segmental duplications, and they stayed at 0 on fresh handles.
+- **Method agreement (HG003).** The model-free count gives A, as DeepVariant ONT did. 10 of the 11 read-unsupported SNVs are among DeepVariant's 52 unsupported ones; 41 of those 52 do have read support. The candidate-error list for GIAB shrinks accordingly.
+- **Descriptive, not preregistered:** allele fractions. Newly asserted heterozygous sites have a median ALT fraction of 0.50 (HG002) and 0.49 (HG003), matching the control, which argues against paralog mis-mapping. There is a small excess below 0.35: +1.0 points on HG002 and +1.7 on HG003. It is left as a lead.
+- **What would change this:** evidence that ONT alignments share a mapping artifact with v4.2.1's inputs in segmental duplications, such as an assembly-based check (not v5.0q, which uses ONT), or GIAB adjudication disagreeing at a sample of these sites.
+- **Limits:** the test has a ceiling (control ≈ 99.9%); SNVs only; one ONT release.
+- **Updated:** manuscript §3.7, abstract, discussion and limits; readiness check; tests (`CommittedReadSupport`).
+- **Next:** priority 6, the author steps (full name, the GIAB email with the HG002 result added, bioRxiv). The work queue is updated.
