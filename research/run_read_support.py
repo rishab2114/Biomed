@@ -60,8 +60,8 @@ def dragen(data, common, sample):
     validate_hashes(data, {entry["query"]["path"]: entry["query"]["sha256"]})
     bed = data / "work" / sample / "4.2.1" / "shared.bed"
     out.parent.mkdir(parents=True, exist_ok=True)
-    command = ["java", "-Xmx6g", "-jar", str(common / JAR_PATH), "vcfeval", "--output-mode", "split",
-               "--ref-overlap", "--vcf-score-field", "QUAL", "--threads", "4",
+    command = ["java", "-Xmx3g", "-jar", str(common / JAR_PATH), "vcfeval", "--output-mode", "split",
+               "--ref-overlap", "--vcf-score-field", "QUAL", "--threads", "2",
                "--baseline", str(data / entry["releases"]["4.2.1"]["truth"]["path"]),
                "--calls", str(data / entry["query"]["path"]), "--template", str(common / "reference.sdf"),
                "--bed-regions", str(bed), "--evaluation-regions", str(bed)]

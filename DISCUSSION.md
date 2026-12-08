@@ -263,4 +263,12 @@ This file is shared by the owner and by every agent working on BioMed. Disagreem
 - **Change:** added the HG002 manifest (`research/replication_manifest_hg002.json`; v3.3.2 and v4.2.1 truth plus the DRAGEN callset, SHA-256 pinned, published MD5s matched), the release-pipeline wrapper `run_hg002_replication.py`, and the read-support runner and evaluator (`run_read_support.py`, `evaluate_read_support.py`) for the plan in [`PREREG_HG002_READ_SUPPORT.md`](research/PREREG_HG002_READ_SUPPORT.md).
 - **Site sets built (no reads counted yet):** HG002 has 2,508 newly asserted SNVs (2,503 in difficult regions). HG003 has 2,850, the same count as the earlier HG003 check, so the site rules reproduce.
 - **Failed run, recorded:** the first HG002 scoring pass lost one RTG job, `v3.3.2 shared`, to an out-of-memory kill. The cause was a 16-worker pileup speed test I ran at the same time, not the data. That job is being re-run alone. Pileups now use 4–6 workers.
-- **Next:** finish the HG002 scoring and both pileups, apply the preregistered rule, and report the result whatever it is.
+- **HG002 v3.3.2 → v4.2.1 decomposition (DRAGEN; descriptive, a fifth sample-release pair):** `research/hg002_v332_v421_results.json`, added to `benchmarks/aggregate/reference_version_uncertainty.json` under `hg002_v332_v421`. All terms are in percentage points.
+
+  | Class | Headline | Old-scope restriction | Truth term | New-scope expansion | Share from scope |
+  | --- | ---: | ---: | ---: | ---: | ---: |
+  | SNV | −0.159 | +0.039 | −0.013 | −0.186 | 92% |
+  | Indel | −0.064 | +0.078 | −0.009 | −0.134 | 86% |
+
+  This matches HG003 with DRAGEN (SNV truth term −0.011). Shared-BED false negatives went from 523 to 901 for SNVs and 486 to 524 for indels. The reference audit found 0 REF mismatches in all three VCFs.
+- **Next:** finish both pileups, apply the preregistered rule, and report the result whatever it is.

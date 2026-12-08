@@ -17,7 +17,8 @@ The three terms sum to the headline change. The middle term is the only one in w
 so it is the closest available estimate of how much the truth assertions themselves moved.
 
 Reads only committed receipts: research/hg002_release_results.json and research/replication_results.json (DRAGEN), and
-research/second_caller_results.json (DeepVariant 1.10.0 on HG003, preregistered in research/PREREG_SECOND_CALLER.md).
+research/second_caller_results.json (DeepVariant 1.10.0 on HG003, preregistered in research/PREREG_SECOND_CALLER.md),
+and research/hg002_v332_v421_results.json (DRAGEN on HG002, v3.3.2 -> v4.2.1; plan research/PREREG_HG002_READ_SUPPORT.md).
 """
 
 import argparse
@@ -110,6 +111,9 @@ def build():
             "difference_pp": 100 * (second["HG003"]["4.2.1"]["all"]["metrics"][v]["recall"] - HAPPY_V421_RECALL[v])}
         for v in CLASSES}
     out["second_caller"] = {"HG003": row}
+    # Same release pair as HG003-HG007, on HG002 (inputs frozen in research/replication_manifest_hg002.json).
+    extra = json.loads((ROOT / "research" / "hg002_v332_v421_results.json").read_text(encoding="utf-8"))["samples"]
+    out["hg002_v332_v421"] = sample_row("3.3.2", "4.2.1", extra["HG002"])
     return rounded(out)
 
 
