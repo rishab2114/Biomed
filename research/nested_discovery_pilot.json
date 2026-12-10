@@ -1,0 +1,2733 @@
+{
+  "status": "archived graph development run; no source-text verification",
+  "input_git_blobs": {
+    "nodes": "17d16f3e9e8fc005ce329b4b4d96131e519843c8",
+    "edges": "6ebaf886acb4e0b3adfe64d4ccb53f859ad1ca2b"
+  },
+  "strict": {
+    "papers": 10000,
+    "representatives": 26672,
+    "outer_pairs": 39389,
+    "within_edges_checked": 21327,
+    "cross_edges_checked": 248179,
+    "threshold": 0.75,
+    "retained_edges": 9900,
+    "eligible_triples": 979,
+    "returned": 979,
+    "unique_papers": 1230
+  },
+  "sensitivity": {
+    "papers": 10000,
+    "representatives": 26672,
+    "outer_pairs": 39389,
+    "within_edges_checked": 21327,
+    "cross_edges_checked": 248179,
+    "threshold": 0.65,
+    "retained_edges": 107057,
+    "eligible_triples": 91426,
+    "returned": 1000,
+    "unique_papers": 1258
+  },
+  "top_candidates": [
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/sec[2]/p[2] sentence 1",
+        "sha256": "e76e15420e1f9d17d904460069e8d3f27e6ad20431e41e9a435af52c0533a188",
+        "paper": "PMC11258238"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[2] sentence 7",
+        "sha256": "72f7de5174667f907b5c2d6a39cd749cc78a69d4cc202cbe389cb0f1221c17c6",
+        "paper": "PMC13489959"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[8]/p[8] sentence 1",
+        "sha256": "d9acd7c7e2740ba5a673722fd23beee44f3157cfaa8eb1eeac13a1df57735cf6",
+        "paper": "PMC12558374"
+      },
+      "method_result_cosine": 0.8274931311607361,
+      "result_discussion_cosine": 0.8399336338043213,
+      "score": 0.8274931311607361,
+      "bridge_degree": 11,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[6]/p[2] sentence 2",
+        "sha256": "a7f8de3a60a0f17aeebb1aab2e1a07661f8acecfbbd6c43667c5250866dcee75",
+        "paper": "PMC12685848"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[5]/p[2] sentence 1",
+        "sha256": "7094e14c30385ba3f8b1e4a636ede39016cf17daa46807e330730b6e3d0c9a62",
+        "paper": "PMC12117788"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[6] sentence 2",
+        "sha256": "0db8d28e3a72d5d664a844120c46d02dbaae5312ad74bb18f0b1f79491d906c5",
+        "paper": "PMC12859152"
+      },
+      "method_result_cosine": 0.8221505880355835,
+      "result_discussion_cosine": 0.8474421501159668,
+      "score": 0.8221505880355835,
+      "bridge_degree": 4,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[5]/p[5] sentence 1",
+        "sha256": "d5a52f6feb6d04b8842885479f0d99aa836d13aea647e6b0745f4df2ada98a02",
+        "paper": "PMC7449570"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[7]/sec[2]/p[8] sentence 1",
+        "sha256": "25e2e0b5c8ba7591a200299154ab3b4c0e72923c23f83835fee7c4a858ec9322",
+        "paper": "PMC4632058"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[12]/sec[8]/p[3] sentence 2",
+        "sha256": "851ded0bd608c6bddcebc6a3cd88d4361203794a9494bec11f97d619862c2334",
+        "paper": "PMC3276165"
+      },
+      "method_result_cosine": 0.834840714931488,
+      "result_discussion_cosine": 0.8204220533370972,
+      "score": 0.8204220533370972,
+      "bridge_degree": 6,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[4]/sec[6]/p[2] sentence 7",
+        "sha256": "561b34cdbdea2d120c4d0f865f720f3fcee05b503b5a8c5f0a3c561c4a4e5f56",
+        "paper": "PMC4374865"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[11]/sec[4]/p[4] sentence 4",
+        "sha256": "0894c563af317292e3b3a14525400430c38a7f6ff905a3c78fc05951c1ec8177",
+        "paper": "PMC6118300"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[3] sentence 2",
+        "sha256": "5531315656f2b6b677c37827022773bcd9be2e6453224770b3ce6e8647fd3068",
+        "paper": "PMC4700420"
+      },
+      "method_result_cosine": 0.8189206719398499,
+      "result_discussion_cosine": 0.8292022943496704,
+      "score": 0.8189206719398499,
+      "bridge_degree": 3,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 9",
+        "sha256": "019e0aed3454addbb4eb7aeabe324b9d0d1421ce36b8bd3d136ee512e53dfd69",
+        "paper": "PMC12384812"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[5]/sec[5]/p[3] sentence 1",
+        "sha256": "4229dca4163462b2f15f6b9bfa88ebe455a42d35e1b08806dc992a8c439baf67",
+        "paper": "PMC12247663"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[4] sentence 4",
+        "sha256": "0e15406883c5e7e2378fd48e6ec6098bea1c2c880ddfa948a02a5c6089f8100c",
+        "paper": "PMC13163323"
+      },
+      "method_result_cosine": 0.8417540788650513,
+      "result_discussion_cosine": 0.81876540184021,
+      "score": 0.81876540184021,
+      "bridge_degree": 3,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[5]/p[4] sentence 3",
+        "sha256": "de066cde2cc83bd539092154a024e54c2a9336fbb4681cdeb09d3c29dde53d23",
+        "paper": "PMC12221767"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[7]/sec[3]/p[6] sentence 5",
+        "sha256": "159b47f0d457569b9fc407a66b4fa17a3ac21f7a816672711206116346bdd42b",
+        "paper": "PMC10161762"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[4] sentence 5",
+        "sha256": "5130d6cd6675d329c63cbb043b01d361bd0da09ff4f33b1242d897f7481f99d5",
+        "paper": "PMC13156687"
+      },
+      "method_result_cosine": 0.8174253702163696,
+      "result_discussion_cosine": 0.836702823638916,
+      "score": 0.8174253702163696,
+      "bridge_degree": 15,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[3]/sec[4]/p[3] sentence 1",
+        "sha256": "b8db6b1d927355a3b63409abbd7d1da12ea4696e3265f4a3a5a48b0357a8227c",
+        "paper": "PMC12161385"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[4]/sec[3]/p[2] sentence 10",
+        "sha256": "542ac4492e16f0cb136cae9d6a3aff60ba0b904a2932f682e0ca92047f7d4203",
+        "paper": "PMC11086529"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[5]/p[6] sentence 3",
+        "sha256": "0ecd91ec97c133c52d38d5cea7f02d2788494d356da92bd1c6d5f74c7dd34b18",
+        "paper": "PMC12164615"
+      },
+      "method_result_cosine": 0.8159886598587036,
+      "result_discussion_cosine": 0.8299734592437744,
+      "score": 0.8159886598587036,
+      "bridge_degree": 8,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[3]/sec[5]/p[4] sentence 2",
+        "sha256": "5017c6d5ba2b6a61c17fa547f77d01b8509410966ea85baeace3ce19643ff3f2",
+        "paper": "PMC12069158"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 7",
+        "sha256": "d9abfecf5dfade0d4073699baf63c805227ab50821935b88d225c2b5bcd926e6",
+        "paper": "PMC13237324"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[4] sentence 1",
+        "sha256": "d09cad628ca177971d7b81189da0414968ab8922af717f4f63d8f2c85d52ded3",
+        "paper": "PMC9883484"
+      },
+      "method_result_cosine": 0.8123894929885864,
+      "result_discussion_cosine": 0.8237098455429077,
+      "score": 0.8123894929885864,
+      "bridge_degree": 5,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/sec[3]/p[2] sentence 1",
+        "sha256": "27c6593b2fe43337178f1da99d9740e63077c9b0e25b9676d46462141ed88770",
+        "paper": "PMC9666117"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[3] sentence 6",
+        "sha256": "0e8b9a4ecdb97d94d3e17c3e63f726ec52b13b6a6fe17945cfa7c5ebab657102",
+        "paper": "PMC7869832"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[7] sentence 1",
+        "sha256": "41a4b400fe5b16fd339d864de855e2b1f0cc85240ca26888449e724bce52ea22",
+        "paper": "PMC11568199"
+      },
+      "method_result_cosine": 0.811754584312439,
+      "result_discussion_cosine": 0.8441053628921509,
+      "score": 0.811754584312439,
+      "bridge_degree": 16,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 3",
+        "sha256": "2deb671bfc9210837f88119028882bd0e56893af6e00af14ab72078eb6cc1104",
+        "paper": "PMC11404415"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[6]/p[6] sentence 4",
+        "sha256": "ac0eb181ccee63ce8cff3cc5a5c8d5ea8251888afe321da1160ed766c18c3c7f",
+        "paper": "PMC13759393"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[4] sentence 6",
+        "sha256": "efa6762652f9331cb1fbd5fcf154dbca8979dc507157cb44166e5c7a25c5c79e",
+        "paper": "PMC12326610"
+      },
+      "method_result_cosine": 0.8111469745635986,
+      "result_discussion_cosine": 0.868524432182312,
+      "score": 0.8111469745635986,
+      "bridge_degree": 26,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 3",
+        "sha256": "2deb671bfc9210837f88119028882bd0e56893af6e00af14ab72078eb6cc1104",
+        "paper": "PMC11404415"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[6]/p[6] sentence 4",
+        "sha256": "ac0eb181ccee63ce8cff3cc5a5c8d5ea8251888afe321da1160ed766c18c3c7f",
+        "paper": "PMC13759393"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[4] sentence 4",
+        "sha256": "f6c98f1fb652412dc867770f2c2bdd8b4d886a6ec36d0c7e0017a948fa786210",
+        "paper": "PMC13772557"
+      },
+      "method_result_cosine": 0.8111469745635986,
+      "result_discussion_cosine": 0.8675839304924011,
+      "score": 0.8111469745635986,
+      "bridge_degree": 26,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 3",
+        "sha256": "2deb671bfc9210837f88119028882bd0e56893af6e00af14ab72078eb6cc1104",
+        "paper": "PMC11404415"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[6]/p[6] sentence 4",
+        "sha256": "ac0eb181ccee63ce8cff3cc5a5c8d5ea8251888afe321da1160ed766c18c3c7f",
+        "paper": "PMC13759393"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[5] sentence 4",
+        "sha256": "b161927d71feb632d343f48c747dcb6a44b40d874895960d8d367b197de9afe0",
+        "paper": "PMC12359892"
+      },
+      "method_result_cosine": 0.8111469745635986,
+      "result_discussion_cosine": 0.8126829862594604,
+      "score": 0.8111469745635986,
+      "bridge_degree": 26,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/sec[2]/p[2] sentence 1",
+        "sha256": "e76e15420e1f9d17d904460069e8d3f27e6ad20431e41e9a435af52c0533a188",
+        "paper": "PMC11258238"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[2] sentence 7",
+        "sha256": "72f7de5174667f907b5c2d6a39cd749cc78a69d4cc202cbe389cb0f1221c17c6",
+        "paper": "PMC13489959"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[8] sentence 6",
+        "sha256": "8e820e1b4f688658bda7608ae53840b133598a855deee6b20c2d8ff7afcf78ef",
+        "paper": "PMC12305384"
+      },
+      "method_result_cosine": 0.8274931311607361,
+      "result_discussion_cosine": 0.809792160987854,
+      "score": 0.809792160987854,
+      "bridge_degree": 11,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 3",
+        "sha256": "2deb671bfc9210837f88119028882bd0e56893af6e00af14ab72078eb6cc1104",
+        "paper": "PMC11404415"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[6]/p[6] sentence 4",
+        "sha256": "ac0eb181ccee63ce8cff3cc5a5c8d5ea8251888afe321da1160ed766c18c3c7f",
+        "paper": "PMC13759393"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[5]/sec[7]/p[2] sentence 4",
+        "sha256": "855c48e053f312d7983f0757e6730133e4c0035cc398a83989638961ff64c310",
+        "paper": "PMC12267282"
+      },
+      "method_result_cosine": 0.8111469745635986,
+      "result_discussion_cosine": 0.8087042570114136,
+      "score": 0.8087042570114136,
+      "bridge_degree": 26,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/sec[3]/p[2] sentence 1",
+        "sha256": "27c6593b2fe43337178f1da99d9740e63077c9b0e25b9676d46462141ed88770",
+        "paper": "PMC9666117"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[3] sentence 6",
+        "sha256": "0e8b9a4ecdb97d94d3e17c3e63f726ec52b13b6a6fe17945cfa7c5ebab657102",
+        "paper": "PMC7869832"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[5] sentence 5",
+        "sha256": "a2a5411036a0c7ce52737e38fef147eebcc675f258fef17c31a90fa5ac80febc",
+        "paper": "PMC11821542"
+      },
+      "method_result_cosine": 0.811754584312439,
+      "result_discussion_cosine": 0.8084701299667358,
+      "score": 0.8084701299667358,
+      "bridge_degree": 16,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 3",
+        "sha256": "2deb671bfc9210837f88119028882bd0e56893af6e00af14ab72078eb6cc1104",
+        "paper": "PMC11404415"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[6]/p[6] sentence 4",
+        "sha256": "ac0eb181ccee63ce8cff3cc5a5c8d5ea8251888afe321da1160ed766c18c3c7f",
+        "paper": "PMC13759393"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[5] sentence 2",
+        "sha256": "6316248a6b4a58e2f71ddb5e25f62cec63a5deca0a5d82d9dab806e4419280bf",
+        "paper": "PMC12522608"
+      },
+      "method_result_cosine": 0.8111469745635986,
+      "result_discussion_cosine": 0.8072508573532104,
+      "score": 0.8072508573532104,
+      "bridge_degree": 26,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[3]/p[3] sentence 6",
+        "sha256": "6d9de2e24bd89959f791a4cfef7374975d168554c09f9ec0185729fadd4b4cb8",
+        "paper": "PMC12522608"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[3]/p[2] sentence 2",
+        "sha256": "faf1553edd02b3027fd1736c639265a1d852ceee6500c7c623b1f9ddeef9edad",
+        "paper": "PMC13807011"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[8] sentence 6",
+        "sha256": "74b5617cf35352a8be788d56fd1083cadf7575457959460664d3c75f52619b48",
+        "paper": "PMC12699906"
+      },
+      "method_result_cosine": 0.8058602809906006,
+      "result_discussion_cosine": 0.8172522783279419,
+      "score": 0.8058602809906006,
+      "bridge_degree": 13,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[5]/sec[2]/p[6] sentence 1",
+        "sha256": "38b82103892bc4d586280558a36176008a6a82a3ba595ed735054ffab92b72a2",
+        "paper": "PMC13206296"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[5]/sec[4]/p[3] sentence 1",
+        "sha256": "7511756ce978e3b93eb5f81b34cbba6c0abb8767ba85fe7055cd91ac0c0f63b5",
+        "paper": "PMC9292230"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[4] sentence 4",
+        "sha256": "f4472b82f77f1909b3fb82e53bd0568793d044f36d9e47ce8f15390cfdfbf3b1",
+        "paper": "PMC12507364"
+      },
+      "method_result_cosine": 0.8373897671699524,
+      "result_discussion_cosine": 0.8055850267410278,
+      "score": 0.8055850267410278,
+      "bridge_degree": 11,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[3]/p[2] sentence 8",
+        "sha256": "a1ef06f3a3a7fc7593ca7c08cec1c1b7200bc08f6bd6a0bffd6fb4af09a4204c",
+        "paper": "PMC12782381"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[5]/sec[4]/p[3] sentence 1",
+        "sha256": "7511756ce978e3b93eb5f81b34cbba6c0abb8767ba85fe7055cd91ac0c0f63b5",
+        "paper": "PMC9292230"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[4] sentence 4",
+        "sha256": "f4472b82f77f1909b3fb82e53bd0568793d044f36d9e47ce8f15390cfdfbf3b1",
+        "paper": "PMC12507364"
+      },
+      "method_result_cosine": 0.8099788427352905,
+      "result_discussion_cosine": 0.8055850267410278,
+      "score": 0.8055850267410278,
+      "bridge_degree": 11,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[5]/p[2] sentence 7",
+        "sha256": "ebafcda5c0d3f5d84dc09aeab71389c4b59fb26c3427ea1ec531b5ddc6c4485c",
+        "paper": "PMC13147865"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[4]/sec[5]/p[5] sentence 2",
+        "sha256": "370d6adb6c8551db8990c122f573c23d6336235d281a5d6ff6db5d288c77ac55",
+        "paper": "PMC6759913"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[4] sentence 1",
+        "sha256": "9849e10cb9f1b82ee2329a713193db24a476bc808925d119e491afdc2e7e3b0b",
+        "paper": "PMC9778508"
+      },
+      "method_result_cosine": 0.8469591736793518,
+      "result_discussion_cosine": 0.8054357767105103,
+      "score": 0.8054357767105103,
+      "bridge_degree": 4,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[6]/p[2] sentence 6",
+        "sha256": "bebeb85be6c46b0ae75225349204dec34337e14f572ca9dbefca24ce1383573f",
+        "paper": "PMC4032576"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[4]/sec[2]/p[3] sentence 1",
+        "sha256": "c09d7a614193d67f27fa528f192319096c60ef866574fea3e1f9f8298b86af85",
+        "paper": "PMC10070069"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[6] sentence 3",
+        "sha256": "254c5a1985fe93c30c210dce7376709f34d19cdce5675a2307d2e5be3d68f131",
+        "paper": "PMC12381304"
+      },
+      "method_result_cosine": 0.8030338287353516,
+      "result_discussion_cosine": 0.8070641756057739,
+      "score": 0.8030338287353516,
+      "bridge_degree": 6,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[3]/sec[4]/p[2] sentence 3",
+        "sha256": "8c8b8449bda58ebbc25507c95c4765fd1b68773be1c59f719a663c023b4014ac",
+        "paper": "PMC11802380"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[4]/sec[5]/p[3] sentence 4",
+        "sha256": "0051685387a4fb41a7fc122575bc3a20669f0cef57620244c149dfea7aebea6f",
+        "paper": "PMC12690436"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[6]/p[9] sentence 3",
+        "sha256": "9812c2560c387a42c62fcb75de80167238b968f0c66252bed33f101b7323be62",
+        "paper": "PMC12351357"
+      },
+      "method_result_cosine": 0.8028041124343872,
+      "result_discussion_cosine": 0.8074872493743896,
+      "score": 0.8028041124343872,
+      "bridge_degree": 4,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[4]/sec[4]/p[2] sentence 6",
+        "sha256": "1f8dafc6929e4e9b286727fe6f791f12fb2df68adb5cee656b4be772a3a5ac9e",
+        "paper": "PMC9671423"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[2]/sec[5]/p[5] sentence 2",
+        "sha256": "c2efa94bf322e3b3ccb0c474fd697c692556f5637cb0aba3b92bf3fcc15f2e3e",
+        "paper": "PMC12507255"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[5] sentence 5",
+        "sha256": "a2a5411036a0c7ce52737e38fef147eebcc675f258fef17c31a90fa5ac80febc",
+        "paper": "PMC11821542"
+      },
+      "method_result_cosine": 0.8026995062828064,
+      "result_discussion_cosine": 0.8150945901870728,
+      "score": 0.8026995062828064,
+      "bridge_degree": 5,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[5]/sec[5]/p[2] sentence 5",
+        "sha256": "594f16556272e6f68db1dfe7e409bbeda77231c663f18a1c5bb8d0ed2315623f",
+        "paper": "PMC13777345"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/sec[2]/p[2] sentence 1",
+        "sha256": "b8bacf53b9ceac12600ed300875fb5fd0a4357fbf211dcb1e1ffb61ddde24c52",
+        "paper": "PMC10460611"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[5] sentence 1",
+        "sha256": "e242154dc519ddebf37391bda4c5adece63bd2e15a63a1483a2e8b2b3c0a4565",
+        "paper": "PMC11608742"
+      },
+      "method_result_cosine": 0.8019673824310303,
+      "result_discussion_cosine": 0.805961012840271,
+      "score": 0.8019673824310303,
+      "bridge_degree": 5,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 2",
+        "sha256": "98a4ebe4e7ae97f16d4531d2d426038b93e788adadbfeac1b59f94250a05b417",
+        "paper": "PMC11958933"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[2]/sec[4]/p[4] sentence 1",
+        "sha256": "761f8d628388937ccfaf8dfbaaa5681f33f12ccbb0fa4c936059c471b020016a",
+        "paper": "PMC10671380"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[4] sentence 4",
+        "sha256": "893acb03ad031b39ed6ff4e182df34a19ad52edf35e436d84d04876fe33ac621",
+        "paper": "PMC13527105"
+      },
+      "method_result_cosine": 0.8018530607223511,
+      "result_discussion_cosine": 0.8031857013702393,
+      "score": 0.8018530607223511,
+      "bridge_degree": 8,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[5]/sec[6]/p[2] sentence 1",
+        "sha256": "781129de01b938be77ec4dad75f7ff39ef7854236e97d9ca76d2e619b64c7c5a",
+        "paper": "PMC11834205"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[2]/sec[5]/p[3] sentence 4",
+        "sha256": "e195d4f199344d8921ecb898cb77118e951203e16878363a8333e0e6f8151275",
+        "paper": "PMC13331141"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[4] sentence 1",
+        "sha256": "09eaba7b53fa3db76e4e897872933e48d84a26f3d3eff40fbb8f2d6c6960f322",
+        "paper": "PMC8284891"
+      },
+      "method_result_cosine": 0.8017961978912354,
+      "result_discussion_cosine": 0.8073475360870361,
+      "score": 0.8017961978912354,
+      "bridge_degree": 8,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 3",
+        "sha256": "2deb671bfc9210837f88119028882bd0e56893af6e00af14ab72078eb6cc1104",
+        "paper": "PMC11404415"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[6]/p[6] sentence 4",
+        "sha256": "ac0eb181ccee63ce8cff3cc5a5c8d5ea8251888afe321da1160ed766c18c3c7f",
+        "paper": "PMC13759393"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[6] sentence 6",
+        "sha256": "c68b5fcd7e7f43faa40e381299879a88a3b3e5bcfd1408d62ad07340357b2b76",
+        "paper": "PMC12625315"
+      },
+      "method_result_cosine": 0.8111469745635986,
+      "result_discussion_cosine": 0.8017101287841797,
+      "score": 0.8017101287841797,
+      "bridge_degree": 26,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[3] sentence 1",
+        "sha256": "db0e03c03f66dc0de8f1397a05e508aac673ebd09bb58a4cc955602fa90f3a5f",
+        "paper": "PMC13731904"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[5]/p[2] sentence 1",
+        "sha256": "ae7b04d5e10069d889b689466236a84acb23f2a8712a9dfe592dafa4872d7e8d",
+        "paper": "PMC5011075"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[5] sentence 2",
+        "sha256": "dafed0788ba0e23914b085e3d3bd838822cd2e523edd10df4e8632675f3dbdbb",
+        "paper": "PMC11975323"
+      },
+      "method_result_cosine": 0.8051848411560059,
+      "result_discussion_cosine": 0.801602840423584,
+      "score": 0.801602840423584,
+      "bridge_degree": 20,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[4]/p[4] sentence 2",
+        "sha256": "d425e95bc4d7616cd99fb53a9df98aa6881620490a8f6af774a16899ef4a74fe",
+        "paper": "PMC12548302"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[3]/p[6] sentence 2",
+        "sha256": "2df26246909265e8a2ac809e24201522318e9725701bcf7a5884f10ae34351e3",
+        "paper": "PMC10522100"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[7] sentence 2",
+        "sha256": "7eba1092e634790af7fb3ccf8b29c83711f6d542ef6dc5c35da47a63e5ca1696",
+        "paper": "PMC5217265"
+      },
+      "method_result_cosine": 0.8192345499992371,
+      "result_discussion_cosine": 0.7996810674667358,
+      "score": 0.7996810674667358,
+      "bridge_degree": 3,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[3] sentence 2",
+        "sha256": "06c62bc54c25c3759ffba44f0e0fdd1e5df7fb678f45084bdbf4ba1fa4c6f34b",
+        "paper": "PMC13096724"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/p[6] sentence 1",
+        "sha256": "ab0557605a2b073ea1a2ad91f09f083f6831ec60aebdebab926bc94976d9e5aa",
+        "paper": "PMC13664056"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[8] sentence 1",
+        "sha256": "b0c95dff58297bc025f339b2318ef2e5134a723016403573390766e3f44f314f",
+        "paper": "PMC11119326"
+      },
+      "method_result_cosine": 0.7991481423377991,
+      "result_discussion_cosine": 0.8070365786552429,
+      "score": 0.7991481423377991,
+      "bridge_degree": 14,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[6]/p[2] sentence 2",
+        "sha256": "a7f8de3a60a0f17aeebb1aab2e1a07661f8acecfbbd6c43667c5250866dcee75",
+        "paper": "PMC12685848"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[2] sentence 7",
+        "sha256": "72f7de5174667f907b5c2d6a39cd749cc78a69d4cc202cbe389cb0f1221c17c6",
+        "paper": "PMC13489959"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[8]/p[8] sentence 1",
+        "sha256": "d9acd7c7e2740ba5a673722fd23beee44f3157cfaa8eb1eeac13a1df57735cf6",
+        "paper": "PMC12558374"
+      },
+      "method_result_cosine": 0.7987228631973267,
+      "result_discussion_cosine": 0.8399336338043213,
+      "score": 0.7987228631973267,
+      "bridge_degree": 11,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[6]/p[2] sentence 2",
+        "sha256": "a7f8de3a60a0f17aeebb1aab2e1a07661f8acecfbbd6c43667c5250866dcee75",
+        "paper": "PMC12685848"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[2] sentence 7",
+        "sha256": "72f7de5174667f907b5c2d6a39cd749cc78a69d4cc202cbe389cb0f1221c17c6",
+        "paper": "PMC13489959"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[8] sentence 6",
+        "sha256": "8e820e1b4f688658bda7608ae53840b133598a855deee6b20c2d8ff7afcf78ef",
+        "paper": "PMC12305384"
+      },
+      "method_result_cosine": 0.7987228631973267,
+      "result_discussion_cosine": 0.809792160987854,
+      "score": 0.7987228631973267,
+      "bridge_degree": 11,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[6]/p[3] sentence 3",
+        "sha256": "ac8eab6cd69e49f8f6857d84bdea66b78558ac3c4df3286da5f697b5ce12e120",
+        "paper": "PMC6900378"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[4]/sec[4]/p[2] sentence 4",
+        "sha256": "40482043d0211d378afe3b6be1d059567df4fe2110f73321e2c7d28e7e44557d",
+        "paper": "PMC7589246"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/sec[3]/p[2] sentence 5",
+        "sha256": "ebc08541c1a3320af7000d85f14eab7cb8b24d4ccc8ff244904602eefbd8c5aa",
+        "paper": "PMC3869742"
+      },
+      "method_result_cosine": 0.7984886765480042,
+      "result_discussion_cosine": 0.8227158784866333,
+      "score": 0.7984886765480042,
+      "bridge_degree": 5,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[5]/p[5] sentence 1",
+        "sha256": "d5a52f6feb6d04b8842885479f0d99aa836d13aea647e6b0745f4df2ada98a02",
+        "paper": "PMC7449570"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[9]/sec[4]/p[5] sentence 4",
+        "sha256": "1948bb54a2c0176492e8035e55be3eea3ed44cee7f55bea680ec8602e26ce8e1",
+        "paper": "PMC3781962"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[12]/sec[8]/p[3] sentence 2",
+        "sha256": "851ded0bd608c6bddcebc6a3cd88d4361203794a9494bec11f97d619862c2334",
+        "paper": "PMC3276165"
+      },
+      "method_result_cosine": 0.7983548641204834,
+      "result_discussion_cosine": 0.8022559881210327,
+      "score": 0.7983548641204834,
+      "bridge_degree": 15,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[3]/p[3] sentence 6",
+        "sha256": "6d9de2e24bd89959f791a4cfef7374975d168554c09f9ec0185729fadd4b4cb8",
+        "paper": "PMC12522608"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[3]/p[2] sentence 1",
+        "sha256": "34b442c7b55448ced655f7ff503bd0b805fc929858ac67f3586e641f8f9a001b",
+        "paper": "PMC12884696"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[4] sentence 6",
+        "sha256": "efa6762652f9331cb1fbd5fcf154dbca8979dc507157cb44166e5c7a25c5c79e",
+        "paper": "PMC12326610"
+      },
+      "method_result_cosine": 0.7982522249221802,
+      "result_discussion_cosine": 0.8219389915466309,
+      "score": 0.7982522249221802,
+      "bridge_degree": 6,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[4]/sec[11]/p[3] sentence 2",
+        "sha256": "0470df3755364c47fe84eba570dd43d3cfb0c614a846cd491c1157de223fe548",
+        "paper": "PMC11196113"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[4]/sec[3]/sec[5]/p[5] sentence 6",
+        "sha256": "273e561cb55e963194636874187ab2dc053ea73ed9801e446b33fd443adec494",
+        "paper": "PMC4428155"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[2] sentence 7",
+        "sha256": "a937ffd9247152724d940ea83a69138eb9280cdd8a65ab4eebc4a443f0a497d5",
+        "paper": "PMC5481142"
+      },
+      "method_result_cosine": 0.7975565791130066,
+      "result_discussion_cosine": 0.8450791239738464,
+      "score": 0.7975565791130066,
+      "bridge_degree": 13,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 2",
+        "sha256": "6c451a753152a505b1c68737eefca871001b1cde849af60c7adf2b1e6177d296",
+        "paper": "PMC13092576"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[3]/p[2] sentence 5",
+        "sha256": "9451247a89bd01184080dd01b7222c78acb05d2d2abbd7307f27b180aa89d119",
+        "paper": "PMC10866056"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[6] sentence 6",
+        "sha256": "c68b5fcd7e7f43faa40e381299879a88a3b3e5bcfd1408d62ad07340357b2b76",
+        "paper": "PMC12625315"
+      },
+      "method_result_cosine": 0.7975521683692932,
+      "result_discussion_cosine": 0.8378989696502686,
+      "score": 0.7975521683692932,
+      "bridge_degree": 13,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[3] sentence 2",
+        "sha256": "172870967077818669263c4cc6a653ec0ab16dc1a6c4c78ade33d45cb0439435",
+        "paper": "PMC13079617"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[8]/sec[3]/p[4] sentence 3",
+        "sha256": "736925062457bf8e50480977b06563553f87654ba2589ef16db063da7d11ba13",
+        "paper": "PMC10042442"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[5] sentence 1",
+        "sha256": "91dc709be5bcfb7f162e90e0fed3193ea60807ea9ff7556d9b80740c464497d2",
+        "paper": "PMC12794540"
+      },
+      "method_result_cosine": 0.7973818182945251,
+      "result_discussion_cosine": 0.8131220936775208,
+      "score": 0.7973818182945251,
+      "bridge_degree": 10,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 4",
+        "sha256": "e9cb25c049a15e3dece73aae34fa70f47b7ba92a42666d23ab448160322270d1",
+        "paper": "PMC5325536"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[7]/p[2] sentence 5",
+        "sha256": "df4496e2c14c7cb5a47e8a7f66d07d380af92f6c2242d59a90f9fdbd5dbd25f4",
+        "paper": "PMC5648382"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[5] sentence 3",
+        "sha256": "6c147d8d1bf4ff821fcc5262257a0675ffd4119041626d1673090763f3d6a078",
+        "paper": "PMC5055182"
+      },
+      "method_result_cosine": 0.7954508662223816,
+      "result_discussion_cosine": 0.8132866024971008,
+      "score": 0.7954508662223816,
+      "bridge_degree": 8,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/sec[4]/p[5] sentence 1",
+        "sha256": "a002aabb6d018d5c0271b5375d435177c0a5b1ddbb67bb5543cedfaeb07000da",
+        "paper": "PMC13345918"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[3] sentence 6",
+        "sha256": "ff1d886ad08349b256dc13abc1fa06d72024395f92de6e86c1b65700c30d3134",
+        "paper": "PMC9141003"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[2] sentence 12",
+        "sha256": "34d1096ea75638c9c0909e74419af0d4bcee9b87756d4eb20652ab08d001bbb1",
+        "paper": "PMC10076746"
+      },
+      "method_result_cosine": 0.7950663566589355,
+      "result_discussion_cosine": 0.8085092306137085,
+      "score": 0.7950663566589355,
+      "bridge_degree": 11,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/sec[4]/p[5] sentence 1",
+        "sha256": "a002aabb6d018d5c0271b5375d435177c0a5b1ddbb67bb5543cedfaeb07000da",
+        "paper": "PMC13345918"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[3] sentence 6",
+        "sha256": "ff1d886ad08349b256dc13abc1fa06d72024395f92de6e86c1b65700c30d3134",
+        "paper": "PMC9141003"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/sec[8]/p[3] sentence 5",
+        "sha256": "b2c51f79d14a83b6f45008fafe7d381b6000ed01f194d50a84077f630383043f",
+        "paper": "PMC12191266"
+      },
+      "method_result_cosine": 0.7950663566589355,
+      "result_discussion_cosine": 0.7968775033950806,
+      "score": 0.7950663566589355,
+      "bridge_degree": 11,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[5]/p[3] sentence 1",
+        "sha256": "40b61221d5d598be1d20c7be16aaa184ef395b2696c21d66f69222f33f467bef",
+        "paper": "PMC13776389"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[4]/sec[3]/p[6] sentence 4",
+        "sha256": "a1c96f2f210faaf2d18c12daf5de935bd83b28aa138c1de9dfab40a2f0184728",
+        "paper": "PMC11919442"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[4] sentence 6",
+        "sha256": "9a356f1667ea1f2b51c0b7dc028d7e9bd04016d9d1b7aa4b1162b17356a01af0",
+        "paper": "PMC11960118"
+      },
+      "method_result_cosine": 0.7950619459152222,
+      "result_discussion_cosine": 0.8458501696586609,
+      "score": 0.7950619459152222,
+      "bridge_degree": 8,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[5]/p[3] sentence 1",
+        "sha256": "40b61221d5d598be1d20c7be16aaa184ef395b2696c21d66f69222f33f467bef",
+        "paper": "PMC13776389"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[4]/sec[3]/p[6] sentence 4",
+        "sha256": "a1c96f2f210faaf2d18c12daf5de935bd83b28aa138c1de9dfab40a2f0184728",
+        "paper": "PMC11919442"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[5] sentence 1",
+        "sha256": "78ab901fd9fdd8f3707f24dd51abd85691e37a362c7b50c886b5aee736fb6490",
+        "paper": "PMC12179200"
+      },
+      "method_result_cosine": 0.7950619459152222,
+      "result_discussion_cosine": 0.8362060189247131,
+      "score": 0.7950619459152222,
+      "bridge_degree": 8,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[5]/p[3] sentence 1",
+        "sha256": "40b61221d5d598be1d20c7be16aaa184ef395b2696c21d66f69222f33f467bef",
+        "paper": "PMC13776389"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[4]/sec[3]/p[6] sentence 4",
+        "sha256": "a1c96f2f210faaf2d18c12daf5de935bd83b28aa138c1de9dfab40a2f0184728",
+        "paper": "PMC11919442"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[6] sentence 1",
+        "sha256": "bf7ff9b069e5f8ea24e7b77bf902be328ad7b3242966d71c916abda3593248e4",
+        "paper": "PMC13159750"
+      },
+      "method_result_cosine": 0.7950619459152222,
+      "result_discussion_cosine": 0.8132551908493042,
+      "score": 0.7950619459152222,
+      "bridge_degree": 8,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 2",
+        "sha256": "df7774237e92cb7e2c473b1000b60760a09be48def468fd081875bf5716fd161",
+        "paper": "PMC10923134"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[2] sentence 3",
+        "sha256": "660dc0c5a79871b9a41c76fad470ee895197bef9130219d0627e334b6f287caf",
+        "paper": "PMC11890493"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[7] sentence 2",
+        "sha256": "fbf24aff4cff9d1bdf6d62d30853a0b3dfea22943b565f3cb121d7a70138cf2c",
+        "paper": "PMC12533746"
+      },
+      "method_result_cosine": 0.8023621439933777,
+      "result_discussion_cosine": 0.7949206829071045,
+      "score": 0.7949206829071045,
+      "bridge_degree": 4,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[4]/sec[5]/p[2] sentence 4",
+        "sha256": "aab556c1006987410cd9d4ea3eba3fcab044f355ef88dd5677900c54e185c364",
+        "paper": "PMC4835786"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[2]/sec[5]/p[2] sentence 3",
+        "sha256": "f89d4ae0314b2a7550eff5a061fbf17fbc1f3e28566d9d5147932cb530df3ab4",
+        "paper": "PMC6548229"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[5]/p[6] sentence 1",
+        "sha256": "45b9de8532d98d355d52e5f2a903e8b7b294c0530f51d3bffc1b4346fceb1cbc",
+        "paper": "PMC7671345"
+      },
+      "method_result_cosine": 0.794891357421875,
+      "result_discussion_cosine": 0.7950305938720703,
+      "score": 0.794891357421875,
+      "bridge_degree": 5,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[6]/p[2] sentence 2",
+        "sha256": "a7f8de3a60a0f17aeebb1aab2e1a07661f8acecfbbd6c43667c5250866dcee75",
+        "paper": "PMC12685848"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[3]/p[2] sentence 3",
+        "sha256": "71ed89e25c701419d0b36e6f32ae3b55b40efb8facdb0045263b8b76b10da6dd",
+        "paper": "PMC10606650"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[4] sentence 3",
+        "sha256": "053b734c9afdce12e78f1c62e420645175ae4265eb90ad33e10a38aa1d0c36dc",
+        "paper": "PMC5477417"
+      },
+      "method_result_cosine": 0.7948369383811951,
+      "result_discussion_cosine": 0.8167832493782043,
+      "score": 0.7948369383811951,
+      "bridge_degree": 4,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[5]/sec[6]/p[2] sentence 1",
+        "sha256": "781129de01b938be77ec4dad75f7ff39ef7854236e97d9ca76d2e619b64c7c5a",
+        "paper": "PMC11834205"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[2]/sec[5]/p[3] sentence 4",
+        "sha256": "e195d4f199344d8921ecb898cb77118e951203e16878363a8333e0e6f8151275",
+        "paper": "PMC13331141"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[5] sentence 4",
+        "sha256": "340f7260fe1a98199c912d574c336050d49382d0d1da3acb1bb736cc3b27f832",
+        "paper": "PMC13012733"
+      },
+      "method_result_cosine": 0.8017961978912354,
+      "result_discussion_cosine": 0.794150173664093,
+      "score": 0.794150173664093,
+      "bridge_degree": 8,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[6]/p[3] sentence 4",
+        "sha256": "65d2a726c5cb1f8a0ebb940e364248a97f78123eb3c4ee99f34f88aaa3e99ca8",
+        "paper": "PMC13085961"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[3]/p[5] sentence 1",
+        "sha256": "504c669ca04c0289494f297022a98c9fa415b46018308d0b02e7ace61135cab9",
+        "paper": "PMC10058065"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[5] sentence 3",
+        "sha256": "8d87b7c780e6f05a0272934ca23ae186b98bc6fdb2c584c453f002bd7b627cf2",
+        "paper": "PMC10637475"
+      },
+      "method_result_cosine": 0.7940125465393066,
+      "result_discussion_cosine": 0.7954559326171875,
+      "score": 0.7940125465393066,
+      "bridge_degree": 7,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/sec[4]/p[5] sentence 1",
+        "sha256": "a002aabb6d018d5c0271b5375d435177c0a5b1ddbb67bb5543cedfaeb07000da",
+        "paper": "PMC13345918"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[3] sentence 6",
+        "sha256": "ff1d886ad08349b256dc13abc1fa06d72024395f92de6e86c1b65700c30d3134",
+        "paper": "PMC9141003"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[8] sentence 3",
+        "sha256": "74f3253b24e1219865b4eaa83f30c445fbe452d8bf001c6fcf52294ab887f25a",
+        "paper": "PMC13665253"
+      },
+      "method_result_cosine": 0.7950663566589355,
+      "result_discussion_cosine": 0.7939804792404175,
+      "score": 0.7939804792404175,
+      "bridge_degree": 11,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/sec[4]/p[5] sentence 1",
+        "sha256": "a002aabb6d018d5c0271b5375d435177c0a5b1ddbb67bb5543cedfaeb07000da",
+        "paper": "PMC13345918"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[3] sentence 6",
+        "sha256": "ff1d886ad08349b256dc13abc1fa06d72024395f92de6e86c1b65700c30d3134",
+        "paper": "PMC9141003"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[12] sentence 1",
+        "sha256": "b7df92d9ca948d7261f52791177e9f2e1dee7c6e20bdf6c991650f016e2ebbdb",
+        "paper": "PMC13114441"
+      },
+      "method_result_cosine": 0.7950663566589355,
+      "result_discussion_cosine": 0.7934906482696533,
+      "score": 0.7934906482696533,
+      "bridge_degree": 11,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[5]/sec[4]/p[2] sentence 2",
+        "sha256": "3288addfb82717298fb2a84cab1b2b79e79d11ba7bd4d5e1fc5258eefa028494",
+        "paper": "PMC12394655"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[2]/sec[3]/p[7] sentence 1",
+        "sha256": "36537348c3def73cd92ac151cc2c8961d657063edbb6d81b966cb80f0c3fe7da",
+        "paper": "PMC12425806"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[5] sentence 1",
+        "sha256": "bcc0e3d20c386885509631338e5a1283e4653852a0799cf7f65871f345f964cc",
+        "paper": "PMC12243311"
+      },
+      "method_result_cosine": 0.8057297468185425,
+      "result_discussion_cosine": 0.7933496832847595,
+      "score": 0.7933496832847595,
+      "bridge_degree": 10,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[11]/p[3] sentence 2",
+        "sha256": "b9a07dc5d786e52ee555f079b2a8c94a7b0a79c3b04f4f6d59818536556ce994",
+        "paper": "PMC12771297"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[5] sentence 2",
+        "sha256": "68b41baaad2b8af6e4eb64d135efe40dae223c538648c9b7d305d3c9498c2f55",
+        "paper": "PMC13809490"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[9] sentence 1",
+        "sha256": "52f3789424c9f7257cc9326fbff543a70919c5e6d73cc7f6ce50fb87bd96cb9e",
+        "paper": "PMC13524295"
+      },
+      "method_result_cosine": 0.8322727084159851,
+      "result_discussion_cosine": 0.7932087779045105,
+      "score": 0.7932087779045105,
+      "bridge_degree": 8,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[3]/p[2] sentence 4",
+        "sha256": "2f34297cb73be7780c9a825be5d70de058237ca3b0d8b821dcc5c6bff7c7008b",
+        "paper": "PMC13469954"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/p[4] sentence 8",
+        "sha256": "1c1364216a1ce6ecd00976355b9ecb575c736f3613ba167b1349431e5cf6f897",
+        "paper": "PMC7868620"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[5] sentence 1",
+        "sha256": "b38e6337fd2b7ba0a28c9b63a30ab773f88339588b55237b96edbe3f3d6c3011",
+        "paper": "PMC12517278"
+      },
+      "method_result_cosine": 0.8486968278884888,
+      "result_discussion_cosine": 0.7927749156951904,
+      "score": 0.7927749156951904,
+      "bridge_degree": 5,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[3]/p[3] sentence 2",
+        "sha256": "3219962c88be9163aee23c2ef7f0de4eb4ca6711b7b0a3d31b8d9e134b80fba5",
+        "paper": "PMC13555718"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[8]/sec[3]/p[10] sentence 2",
+        "sha256": "33857a33eee05f142f571775ecf481dd4aec7bbf2da1ad589c8ce0bfec35540a",
+        "paper": "PMC13126514"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[7] sentence 6",
+        "sha256": "0f2e39a6c637eaa175007f0464a1b4fd34f05ba7a84f35d94d678c9f63a1c64c",
+        "paper": "PMC13209999"
+      },
+      "method_result_cosine": 0.7925019264221191,
+      "result_discussion_cosine": 0.8081856966018677,
+      "score": 0.7925019264221191,
+      "bridge_degree": 4,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[3]/p[2] sentence 4",
+        "sha256": "2fe64636f792566488d9c9f3d52e7b33d7b4395b780ffaf33c953802be50db4e",
+        "paper": "PMC7745368"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/p[12] sentence 2",
+        "sha256": "0c3a8bbc816a3a8a5ca4abdd49f9512b96567da206b4c7943e2bbcdf6784a15f",
+        "paper": "PMC11191046"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[3] sentence 10",
+        "sha256": "0ae4b47044aad31e391146ea0bab1c1ae4861d81ebc707643e07cfb47231c59a",
+        "paper": "PMC10671380"
+      },
+      "method_result_cosine": 0.8023083806037903,
+      "result_discussion_cosine": 0.7924277782440186,
+      "score": 0.7924277782440186,
+      "bridge_degree": 9,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 4",
+        "sha256": "07fc628d6e953de27cd1da3b6b47a744a680ea777c1b21a7aea014ea21e4a2f3",
+        "paper": "PMC13031745"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[9]/p[5] sentence 3",
+        "sha256": "68dfdc5aad699e3cb3491994b224c50a25578312352cf4a73b48a36536c80d56",
+        "paper": "PMC12956786"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[7] sentence 2",
+        "sha256": "e64b112925334711177b40f40ec51eb2944d32051d9638a4bc41726ed4c80e3e",
+        "paper": "PMC13052943"
+      },
+      "method_result_cosine": 0.7995330095291138,
+      "result_discussion_cosine": 0.7921704053878784,
+      "score": 0.7921704053878784,
+      "bridge_degree": 8,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[5]/p[3] sentence 7",
+        "sha256": "801f8231e4781c958b008a10bb1fec44891148170ad25502163b09ec79b7684c",
+        "paper": "PMC12888353"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[2]/p[3] sentence 5",
+        "sha256": "82619fae7c8391af873f4a59d8c1b75a3d610b48c7f14bb74b21c92cf9e07b58",
+        "paper": "PMC11491422"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[6] sentence 6",
+        "sha256": "0cae1cb2bdcdeca1f5847e08476f23915de23e22f82b3687b9d58fbd5d7d1015",
+        "paper": "PMC13253087"
+      },
+      "method_result_cosine": 0.7920825481414795,
+      "result_discussion_cosine": 0.7963339686393738,
+      "score": 0.7920825481414795,
+      "bridge_degree": 3,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[3]/sec[9]/sec[2]/p[2] sentence 5",
+        "sha256": "72a14a16bb788db2ab72a9f1c48d3a95c97d90bdbd947a2e89bc5b2241741f22",
+        "paper": "PMC12800076"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[2] sentence 8",
+        "sha256": "fd1ec86d97a327a52b339296a22b23ff83e404f3c8d5f457c52a58af760f399f",
+        "paper": "PMC7760597"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/sec[8]/p[2] sentence 1",
+        "sha256": "7dcc63831f52f23cb27c72ef4e9a30940d74869db05ae123dc28aec6e1a07dfd",
+        "paper": "PMC12111203"
+      },
+      "method_result_cosine": 0.7916210889816284,
+      "result_discussion_cosine": 0.821061909198761,
+      "score": 0.7916210889816284,
+      "bridge_degree": 7,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[3]/sec[9]/sec[2]/p[2] sentence 5",
+        "sha256": "72a14a16bb788db2ab72a9f1c48d3a95c97d90bdbd947a2e89bc5b2241741f22",
+        "paper": "PMC12800076"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[2] sentence 8",
+        "sha256": "fd1ec86d97a327a52b339296a22b23ff83e404f3c8d5f457c52a58af760f399f",
+        "paper": "PMC7760597"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/sec[4]/p[4] sentence 2",
+        "sha256": "4de9091f579227b30afb2e419aeeb378fbee7e43a04e93315f64da204ad765ff",
+        "paper": "PMC13072666"
+      },
+      "method_result_cosine": 0.7916210889816284,
+      "result_discussion_cosine": 0.7929899096488953,
+      "score": 0.7916210889816284,
+      "bridge_degree": 7,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[3]/sec[4]/p[2] sentence 3",
+        "sha256": "8c8b8449bda58ebbc25507c95c4765fd1b68773be1c59f719a663c023b4014ac",
+        "paper": "PMC11802380"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[4]/sec[5]/p[3] sentence 4",
+        "sha256": "0051685387a4fb41a7fc122575bc3a20669f0cef57620244c149dfea7aebea6f",
+        "paper": "PMC12690436"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[5] sentence 6",
+        "sha256": "8aed5f61a93cbbd9bd9edb9918bf639324f39e727f4993e39e1d0bf4519d9db2",
+        "paper": "PMC13479743"
+      },
+      "method_result_cosine": 0.8028041124343872,
+      "result_discussion_cosine": 0.7915216088294983,
+      "score": 0.7915216088294983,
+      "bridge_degree": 4,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[4] sentence 1",
+        "sha256": "61c9e9a3d82d0836f270c8f4897f8b3aac5429bf7db9c0b990b1f707709a4773",
+        "paper": "PMC12801790"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[7]/sec[3]/p[6] sentence 5",
+        "sha256": "159b47f0d457569b9fc407a66b4fa17a3ac21f7a816672711206116346bdd42b",
+        "paper": "PMC10161762"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[4] sentence 5",
+        "sha256": "5130d6cd6675d329c63cbb043b01d361bd0da09ff4f33b1242d897f7481f99d5",
+        "paper": "PMC13156687"
+      },
+      "method_result_cosine": 0.7913380861282349,
+      "result_discussion_cosine": 0.836702823638916,
+      "score": 0.7913380861282349,
+      "bridge_degree": 15,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 2",
+        "sha256": "6c451a753152a505b1c68737eefca871001b1cde849af60c7adf2b1e6177d296",
+        "paper": "PMC13092576"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[6] sentence 2",
+        "sha256": "3f449d3cbe0ed509f5a8b563f080a5d26305b069b9848251843265622cfc4eb2",
+        "paper": "PMC12512415"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[10] sentence 3",
+        "sha256": "66fb966478597d76230b53c3f566f6e66eb4aaea1a4c71348fa58b5f44e9e341",
+        "paper": "PMC13566854"
+      },
+      "method_result_cosine": 0.8086901307106018,
+      "result_discussion_cosine": 0.7912982702255249,
+      "score": 0.7912982702255249,
+      "bridge_degree": 28,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[3] sentence 3",
+        "sha256": "d5e63c0fe6e5b571f327f2d73446a595371b12935bfcbf97a9399617543b1aa2",
+        "paper": "PMC12446296"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[6] sentence 2",
+        "sha256": "3f449d3cbe0ed509f5a8b563f080a5d26305b069b9848251843265622cfc4eb2",
+        "paper": "PMC12512415"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[10] sentence 3",
+        "sha256": "66fb966478597d76230b53c3f566f6e66eb4aaea1a4c71348fa58b5f44e9e341",
+        "paper": "PMC13566854"
+      },
+      "method_result_cosine": 0.8019705414772034,
+      "result_discussion_cosine": 0.7912982702255249,
+      "score": 0.7912982702255249,
+      "bridge_degree": 28,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[3]/p[3] sentence 6",
+        "sha256": "6d9de2e24bd89959f791a4cfef7374975d168554c09f9ec0185729fadd4b4cb8",
+        "paper": "PMC12522608"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[6] sentence 2",
+        "sha256": "3f449d3cbe0ed509f5a8b563f080a5d26305b069b9848251843265622cfc4eb2",
+        "paper": "PMC12512415"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[10] sentence 3",
+        "sha256": "66fb966478597d76230b53c3f566f6e66eb4aaea1a4c71348fa58b5f44e9e341",
+        "paper": "PMC13566854"
+      },
+      "method_result_cosine": 0.7976799011230469,
+      "result_discussion_cosine": 0.7912982702255249,
+      "score": 0.7912982702255249,
+      "bridge_degree": 28,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 4",
+        "sha256": "6747ada66ae86b8ff71a79f8f25ab2775bbecdc2994a8699b5aaaa2859a1e9dc",
+        "paper": "PMC13098683"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/p[5] sentence 10",
+        "sha256": "1d193dc0bc9c8d00930467367f40c6b5c20eaa36168196f44603829b73288de9",
+        "paper": "PMC13740848"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[8] sentence 2",
+        "sha256": "1ba7f5fb7deea38edbcaa9374abfbc127884ccc3d84400425747fc2bbc4dd8b7",
+        "paper": "PMC11518683"
+      },
+      "method_result_cosine": 0.8479691743850708,
+      "result_discussion_cosine": 0.7910879254341125,
+      "score": 0.7910879254341125,
+      "bridge_degree": 16,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[11]/p[3] sentence 2",
+        "sha256": "b9a07dc5d786e52ee555f079b2a8c94a7b0a79c3b04f4f6d59818536556ce994",
+        "paper": "PMC12771297"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/p[5] sentence 10",
+        "sha256": "1d193dc0bc9c8d00930467367f40c6b5c20eaa36168196f44603829b73288de9",
+        "paper": "PMC13740848"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[8] sentence 2",
+        "sha256": "1ba7f5fb7deea38edbcaa9374abfbc127884ccc3d84400425747fc2bbc4dd8b7",
+        "paper": "PMC11518683"
+      },
+      "method_result_cosine": 0.8129638433456421,
+      "result_discussion_cosine": 0.7910879254341125,
+      "score": 0.7910879254341125,
+      "bridge_degree": 16,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[4]/sec[6]/sec[2]/p[10] sentence 3",
+        "sha256": "f87c04741892720f3fd2a511af42b09e3f562302f5acea63235e4df96b6ea742",
+        "paper": "PMC12936211"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[2]/p[6] sentence 4",
+        "sha256": "e3b9b4be91e24bf9711a9ccb9400cafe575050ac6c776c0e8d342bf57b6e1f21",
+        "paper": "PMC12799782"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[6] sentence 2",
+        "sha256": "f1a77c0b1da9be340d12bf8f9d822431427ba15555703ff21542466010541d91",
+        "paper": "PMC7869832"
+      },
+      "method_result_cosine": 0.7906631827354431,
+      "result_discussion_cosine": 0.8170197010040283,
+      "score": 0.7906631827354431,
+      "bridge_degree": 12,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[4]/sec[6]/sec[2]/p[10] sentence 3",
+        "sha256": "f87c04741892720f3fd2a511af42b09e3f562302f5acea63235e4df96b6ea742",
+        "paper": "PMC12936211"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[2]/p[6] sentence 4",
+        "sha256": "e3b9b4be91e24bf9711a9ccb9400cafe575050ac6c776c0e8d342bf57b6e1f21",
+        "paper": "PMC12799782"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/sec[12]/p[4] sentence 1",
+        "sha256": "f8ad39fc8a4b9a4d39bd5fa25fbafee3536d3b5f5c97eb60e8d8cf67ec0c8139",
+        "paper": "PMC12932743"
+      },
+      "method_result_cosine": 0.7906631827354431,
+      "result_discussion_cosine": 0.7915569543838501,
+      "score": 0.7906631827354431,
+      "bridge_degree": 12,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[5]/p[4] sentence 3",
+        "sha256": "de066cde2cc83bd539092154a024e54c2a9336fbb4681cdeb09d3c29dde53d23",
+        "paper": "PMC12221767"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[7]/sec[3]/p[6] sentence 5",
+        "sha256": "159b47f0d457569b9fc407a66b4fa17a3ac21f7a816672711206116346bdd42b",
+        "paper": "PMC10161762"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[5] sentence 3",
+        "sha256": "9e9b95ea53f574e6c08253fd6069ce8b090eb06b985ec05be00a75b5f5500345",
+        "paper": "PMC10776501"
+      },
+      "method_result_cosine": 0.8174253702163696,
+      "result_discussion_cosine": 0.7904739379882812,
+      "score": 0.7904739379882812,
+      "bridge_degree": 15,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[4] sentence 1",
+        "sha256": "61c9e9a3d82d0836f270c8f4897f8b3aac5429bf7db9c0b990b1f707709a4773",
+        "paper": "PMC12801790"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[7]/sec[3]/p[6] sentence 5",
+        "sha256": "159b47f0d457569b9fc407a66b4fa17a3ac21f7a816672711206116346bdd42b",
+        "paper": "PMC10161762"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[5] sentence 3",
+        "sha256": "9e9b95ea53f574e6c08253fd6069ce8b090eb06b985ec05be00a75b5f5500345",
+        "paper": "PMC10776501"
+      },
+      "method_result_cosine": 0.7913380861282349,
+      "result_discussion_cosine": 0.7904739379882812,
+      "score": 0.7904739379882812,
+      "bridge_degree": 15,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[3]/p[2] sentence 5",
+        "sha256": "f8036d9dba953546b16bd9dcdd795bca9819d2863314a56616fe650f25450cd0",
+        "paper": "PMC3355265"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[3]/sec[2]/p[4] sentence 4",
+        "sha256": "c1c02eff40f5e57c8086fb4e053c63b6e7d0f3416e0e3a713a226aaea0fdc698",
+        "paper": "PMC12562651"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[5]/p[4] sentence 1",
+        "sha256": "487564bfc3999a18bd714d4876abf936f3e4099f3f25eeea83c6bae6d95c54a0",
+        "paper": "PMC3483423"
+      },
+      "method_result_cosine": 0.8039053678512573,
+      "result_discussion_cosine": 0.7902226448059082,
+      "score": 0.7902226448059082,
+      "bridge_degree": 2,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[3] sentence 5",
+        "sha256": "d1d74fd3a5609bad5db8d1333d590618885a9fa60cd9dd7042ef23d6b1637e20",
+        "paper": "PMC13088193"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[8]/sec[3]/p[4] sentence 3",
+        "sha256": "736925062457bf8e50480977b06563553f87654ba2589ef16db063da7d11ba13",
+        "paper": "PMC10042442"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[5] sentence 1",
+        "sha256": "91dc709be5bcfb7f162e90e0fed3193ea60807ea9ff7556d9b80740c464497d2",
+        "paper": "PMC12794540"
+      },
+      "method_result_cosine": 0.7901057004928589,
+      "result_discussion_cosine": 0.8131220936775208,
+      "score": 0.7901057004928589,
+      "bridge_degree": 10,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 1",
+        "sha256": "e37f11b7cde403c15456ada0d22efeba74e1a0756c846cfb6cf3527a7c8dc949",
+        "paper": "PMC10007965"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[6]/p[2] sentence 3",
+        "sha256": "1d610a728e3e952eb518c281e31473e69246f719c5a5fff4fa6770666e7ba9cd",
+        "paper": "PMC8762224"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[6]/p[2] sentence 3",
+        "sha256": "b756c32617d84237e9614bdc72170a079a2070c9cfae4f9278cefe3dcf7dd851",
+        "paper": "PMC4677316"
+      },
+      "method_result_cosine": 0.8042052388191223,
+      "result_discussion_cosine": 0.7897220253944397,
+      "score": 0.7897220253944397,
+      "bridge_degree": 7,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[10]/sec[6]/p[2] sentence 1",
+        "sha256": "75a9f58a734ff4269bc1260aa4bd850fadb69b8e57fd6a634644b2a4e2b6bf83",
+        "paper": "PMC6925600"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[3] sentence 1",
+        "sha256": "727170692931327ff2ee3235675bf29880c49360b7b15934fc146e971edaa9b3",
+        "paper": "PMC9277102"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[6] sentence 2",
+        "sha256": "2848f6a307a4a8669a5b9b99dc06e124bf4421ba42c86d02728da25c5446aacb",
+        "paper": "PMC13338043"
+      },
+      "method_result_cosine": 0.8158820867538452,
+      "result_discussion_cosine": 0.7896773815155029,
+      "score": 0.7896773815155029,
+      "bridge_degree": 6,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[4]/sec[9]/p[3] sentence 3",
+        "sha256": "f9e72b272aa0bef20a58ea1ca8455336c8f75ebca21dfe61fa0446dedd89527b",
+        "paper": "PMC13454572"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[3]/p[3] sentence 5",
+        "sha256": "aaf3c6522d7a74132094ffb680eb4c5f0c7581acbb80f473f9be145b1f779462",
+        "paper": "PMC9666117"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[6] sentence 2",
+        "sha256": "f1a77c0b1da9be340d12bf8f9d822431427ba15555703ff21542466010541d91",
+        "paper": "PMC7869832"
+      },
+      "method_result_cosine": 0.7978659272193909,
+      "result_discussion_cosine": 0.7896108031272888,
+      "score": 0.7896108031272888,
+      "bridge_degree": 9,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[8]/sec[5]/sec[3]/sec[3]/p[2] sentence 5",
+        "sha256": "4b83ab30da611f4fd4d3152382d1caa50f49247d394941f8f66adca6c2e84882",
+        "paper": "PMC7610464"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[6]/sec[2]/p[4] sentence 1",
+        "sha256": "2b927a683bd80d43bf63b82d6501147d3b1266fe638c22fa2de52a02b44d7776",
+        "paper": "PMC12135285"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/sec[6]/p[13] sentence 1",
+        "sha256": "eb6cd94caf0dd6da8110e472f7be40689913db55d0274a2c0124141a77fa3c98",
+        "paper": "PMC11916961"
+      },
+      "method_result_cosine": 0.8292108774185181,
+      "result_discussion_cosine": 0.7894476652145386,
+      "score": 0.7894476652145386,
+      "bridge_degree": 7,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[6]/p[3] sentence 2",
+        "sha256": "5b0d0498bad51e6787c88e5544f3e75ae022b99dba764f8359ee0cd6cbe95612",
+        "paper": "PMC7216812"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[6]/p[2] sentence 3",
+        "sha256": "1d610a728e3e952eb518c281e31473e69246f719c5a5fff4fa6770666e7ba9cd",
+        "paper": "PMC8762224"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[6]/p[2] sentence 3",
+        "sha256": "b756c32617d84237e9614bdc72170a079a2070c9cfae4f9278cefe3dcf7dd851",
+        "paper": "PMC4677316"
+      },
+      "method_result_cosine": 0.7894451022148132,
+      "result_discussion_cosine": 0.7897220253944397,
+      "score": 0.7894451022148132,
+      "bridge_degree": 7,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[4]/sec[7]/p[4] sentence 2",
+        "sha256": "5303ec18f05a7718f6158487d4281f23c95e6f9e280c83720eb2a82e1fcbd7df",
+        "paper": "PMC13331141"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[2]/sec[2]/p[15] sentence 2",
+        "sha256": "79085aefbdb28b6549bb1429ef6eddc51ee24ffd6da42a14b286f4eb64d26ab0",
+        "paper": "PMC10076017"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[5] sentence 4",
+        "sha256": "340f7260fe1a98199c912d574c336050d49382d0d1da3acb1bb736cc3b27f832",
+        "paper": "PMC13012733"
+      },
+      "method_result_cosine": 0.7893598079681396,
+      "result_discussion_cosine": 0.827343225479126,
+      "score": 0.7893598079681396,
+      "bridge_degree": 7,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[4]/sec[7]/p[4] sentence 2",
+        "sha256": "5303ec18f05a7718f6158487d4281f23c95e6f9e280c83720eb2a82e1fcbd7df",
+        "paper": "PMC13331141"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[2]/sec[2]/p[15] sentence 2",
+        "sha256": "79085aefbdb28b6549bb1429ef6eddc51ee24ffd6da42a14b286f4eb64d26ab0",
+        "paper": "PMC10076017"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[4] sentence 1",
+        "sha256": "09eaba7b53fa3db76e4e897872933e48d84a26f3d3eff40fbb8f2d6c6960f322",
+        "paper": "PMC8284891"
+      },
+      "method_result_cosine": 0.7893598079681396,
+      "result_discussion_cosine": 0.8112149238586426,
+      "score": 0.7893598079681396,
+      "bridge_degree": 7,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[3]/p[2] sentence 4",
+        "sha256": "e41eb955d701576a4351c7a20477e5eacc8869e939da38488beadb8753254c43",
+        "paper": "PMC11543248"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[2] sentence 4",
+        "sha256": "0edf1da75fa0f27afbb7ccd7316d614e6d2f4d6f0d0cfed016f7d6b4ed9dfdff",
+        "paper": "PMC13072118"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[8] sentence 7",
+        "sha256": "31c9cd0cbad6a1a499eac8f3bb0b0706d4b99bad64b1c5bbf5378d74b4aeaa68",
+        "paper": "PMC12085933"
+      },
+      "method_result_cosine": 0.8132286071777344,
+      "result_discussion_cosine": 0.7892407774925232,
+      "score": 0.7892407774925232,
+      "bridge_degree": 16,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[4]/sec[6]/sec[2]/p[10] sentence 3",
+        "sha256": "f87c04741892720f3fd2a511af42b09e3f562302f5acea63235e4df96b6ea742",
+        "paper": "PMC12936211"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[2]/p[6] sentence 4",
+        "sha256": "e3b9b4be91e24bf9711a9ccb9400cafe575050ac6c776c0e8d342bf57b6e1f21",
+        "paper": "PMC12799782"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[6] sentence 3",
+        "sha256": "c11b56273b6550ce84a68465b46e92075a0804676b5b7a4ac800cacdd80bebc8",
+        "paper": "PMC12536657"
+      },
+      "method_result_cosine": 0.7906631827354431,
+      "result_discussion_cosine": 0.7891331315040588,
+      "score": 0.7891331315040588,
+      "bridge_degree": 12,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/p[12] sentence 1",
+        "sha256": "98b9a3ce2042d3b810fe5923e86d55e1324b046f43f0798646276f3d13bd9a68",
+        "paper": "PMC13399946"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[4]/p[5] sentence 4",
+        "sha256": "430b0786f7ceaef8dc47e51015da07379954f532b71f30d97baad9224a258c4e",
+        "paper": "PMC13183586"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[7] sentence 1",
+        "sha256": "c1b7e207719fbafcaea403ed1307c0e3408b546706e3c2681d8466e5ed3aa3f2",
+        "paper": "PMC12964312"
+      },
+      "method_result_cosine": 0.788886547088623,
+      "result_discussion_cosine": 0.8070294857025146,
+      "score": 0.788886547088623,
+      "bridge_degree": 4,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[4]/sec[5]/sec[5]/p[2] sentence 2",
+        "sha256": "b37b6ea16a4bd23289e6794c877f23af6782aa043fd76cad759a7307d6273596",
+        "paper": "PMC9314402"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[9]/sec[4]/p[5] sentence 4",
+        "sha256": "1948bb54a2c0176492e8035e55be3eea3ed44cee7f55bea680ec8602e26ce8e1",
+        "paper": "PMC3781962"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[12]/sec[8]/p[3] sentence 2",
+        "sha256": "851ded0bd608c6bddcebc6a3cd88d4361203794a9494bec11f97d619862c2334",
+        "paper": "PMC3276165"
+      },
+      "method_result_cosine": 0.7887660264968872,
+      "result_discussion_cosine": 0.8022559881210327,
+      "score": 0.7887660264968872,
+      "bridge_degree": 15,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[5]/sec[6]/p[2] sentence 7",
+        "sha256": "f5dd6d4897f6dbcdbb6068e17c46eb1bec6a766d020e92516ee0e1435e8d0cfc",
+        "paper": "PMC4603968"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 5",
+        "sha256": "fe9847d8149604b2acdc7e908656f12bc5f5b5b5cd7a7b4edc1443fc2ca636b8",
+        "paper": "PMC4701492"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/sec[5]/sec[5]/p[2] sentence 4",
+        "sha256": "cb5394fabebd668d5d09e5215a88c4fddd590f4c89beb2e2983b7a685fdc7843",
+        "paper": "PMC11152066"
+      },
+      "method_result_cosine": 0.7886419296264648,
+      "result_discussion_cosine": 0.7966066598892212,
+      "score": 0.7886419296264648,
+      "bridge_degree": 5,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 1",
+        "sha256": "fd319264c2109c10598a9773b719f5f620fe8fc2b080bb1cfdd610ff3212d64f",
+        "paper": "PMC12554270"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[2]/p[5] sentence 8",
+        "sha256": "2a635bc3c20ebac84275dbd763a4548402ad09cbe45553dd8e72a428efa4761d",
+        "paper": "PMC12536524"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[10] sentence 3",
+        "sha256": "f9e36d08f9d3e53d6353c2089220f9690e091c0d5c6617a532f2d3a9d04e454a",
+        "paper": "PMC11404415"
+      },
+      "method_result_cosine": 0.7884365320205688,
+      "result_discussion_cosine": 0.832373857498169,
+      "score": 0.7884365320205688,
+      "bridge_degree": 20,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[3]/sec[3]/p[2] sentence 2",
+        "sha256": "8ac80c1ba6e6cafec04fcc9770dac30e39d6ef4662f7e7d27b2ec2e1c2195bf5",
+        "paper": "PMC12918516"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[3]/sec[3]/p[2] sentence 6",
+        "sha256": "67d3d0d9a314a7a0e5c6a1fa426b16d45ef48991e9e0a7a809c90597e2cb7a14",
+        "paper": "PMC13529097"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[7] sentence 2",
+        "sha256": "e64b112925334711177b40f40ec51eb2944d32051d9638a4bc41726ed4c80e3e",
+        "paper": "PMC13052943"
+      },
+      "method_result_cosine": 0.7882745265960693,
+      "result_discussion_cosine": 0.7885327339172363,
+      "score": 0.7882745265960693,
+      "bridge_degree": 10,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[3]/p[3] sentence 2",
+        "sha256": "52a9abec346f9c755bd3f8836d4da3b71f45dd2e63ee12a72ab6f2b5411aca3e",
+        "paper": "PMC11191046"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[2]/sec[4]/p[4] sentence 1",
+        "sha256": "761f8d628388937ccfaf8dfbaaa5681f33f12ccbb0fa4c936059c471b020016a",
+        "paper": "PMC10671380"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[4] sentence 4",
+        "sha256": "893acb03ad031b39ed6ff4e182df34a19ad52edf35e436d84d04876fe33ac621",
+        "paper": "PMC13527105"
+      },
+      "method_result_cosine": 0.7881523370742798,
+      "result_discussion_cosine": 0.8031857013702393,
+      "score": 0.7881523370742798,
+      "bridge_degree": 8,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[3]/p[2] sentence 4",
+        "sha256": "2f34297cb73be7780c9a825be5d70de058237ca3b0d8b821dcc5c6bff7c7008b",
+        "paper": "PMC13469954"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/p[4] sentence 8",
+        "sha256": "1c1364216a1ce6ecd00976355b9ecb575c736f3613ba167b1349431e5cf6f897",
+        "paper": "PMC7868620"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[8] sentence 5",
+        "sha256": "fc20195362710c843a54a7b11f34d520efa8838ea3cb231c49e1728bb93e0385",
+        "paper": "PMC12985645"
+      },
+      "method_result_cosine": 0.8486968278884888,
+      "result_discussion_cosine": 0.7878560423851013,
+      "score": 0.7878560423851013,
+      "bridge_degree": 5,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[7]/p[4] sentence 1",
+        "sha256": "f226b195c95db5de7c46029733579d34e5c78f6ae96967bf8bc6cfd2cbd67be5",
+        "paper": "PMC11070919"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[3]/p[3] sentence 1",
+        "sha256": "284fd193d4b8c1190761b9e1faa958e9d1df611ca3b747fdbf9059b6acfc0e4a",
+        "paper": "PMC12737703"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[7] sentence 1",
+        "sha256": "d4fcc6a4f653a8bfcc7860496107d9fb8857a09d012a59a5f2b8a2ad39c91adb",
+        "paper": "PMC12809397"
+      },
+      "method_result_cosine": 0.8224576711654663,
+      "result_discussion_cosine": 0.7878142595291138,
+      "score": 0.7878142595291138,
+      "bridge_degree": 5,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[5]/p[5] sentence 1",
+        "sha256": "d5a52f6feb6d04b8842885479f0d99aa836d13aea647e6b0745f4df2ada98a02",
+        "paper": "PMC7449570"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[9]/sec[4]/p[5] sentence 4",
+        "sha256": "1948bb54a2c0176492e8035e55be3eea3ed44cee7f55bea680ec8602e26ce8e1",
+        "paper": "PMC3781962"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[4] sentence 5",
+        "sha256": "34436ace2e6fb18c5fb236fb3f65d234239f3d8121a2b5765338a60a70a9b7e2",
+        "paper": "PMC12550477"
+      },
+      "method_result_cosine": 0.7983548641204834,
+      "result_discussion_cosine": 0.787621021270752,
+      "score": 0.787621021270752,
+      "bridge_degree": 15,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[4]/sec[5]/sec[5]/p[2] sentence 2",
+        "sha256": "b37b6ea16a4bd23289e6794c877f23af6782aa043fd76cad759a7307d6273596",
+        "paper": "PMC9314402"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[9]/sec[4]/p[5] sentence 4",
+        "sha256": "1948bb54a2c0176492e8035e55be3eea3ed44cee7f55bea680ec8602e26ce8e1",
+        "paper": "PMC3781962"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[4] sentence 5",
+        "sha256": "34436ace2e6fb18c5fb236fb3f65d234239f3d8121a2b5765338a60a70a9b7e2",
+        "paper": "PMC12550477"
+      },
+      "method_result_cosine": 0.7887660264968872,
+      "result_discussion_cosine": 0.787621021270752,
+      "score": 0.787621021270752,
+      "bridge_degree": 15,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[7]/sec[4]/p[3] sentence 2",
+        "sha256": "b98d6cbf92e44e304cb04a4e0b0aa4581d270a0f1240996071a6be2e97b50d01",
+        "paper": "PMC12890726"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[4]/sec[4]/p[4] sentence 1",
+        "sha256": "ac205ed34092b332980de8b174d0e052fe7d89fbdd65cc5ea6cd7982ce00102c",
+        "paper": "PMC12069158"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[3]/p[4] sentence 1",
+        "sha256": "d09cad628ca177971d7b81189da0414968ab8922af717f4f63d8f2c85d52ded3",
+        "paper": "PMC9883484"
+      },
+      "method_result_cosine": 0.7872781753540039,
+      "result_discussion_cosine": 0.803040087223053,
+      "score": 0.7872781753540039,
+      "bridge_degree": 6,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[3]/sec[4]/p[3] sentence 9",
+        "sha256": "d7d431466947840e190f08e59a4ff2968286b611e0067ffb8bd14a38d05b256c",
+        "paper": "PMC10405565"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[6]/p[3] sentence 3",
+        "sha256": "591dbe03504eab5d3c03f5a34a344dd526191701fe2da13b2b627b7bec01ad7d",
+        "paper": "PMC12172999"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[5]/p[6] sentence 1",
+        "sha256": "cd2757d1b6f263bfc5bcbb883f55c28538d94c0c55c02178c7937d261c717110",
+        "paper": "PMC13436105"
+      },
+      "method_result_cosine": 0.7869037389755249,
+      "result_discussion_cosine": 0.796915590763092,
+      "score": 0.7869037389755249,
+      "bridge_degree": 7,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[6]/p[2] sentence 1",
+        "sha256": "ced87552a37250c0f6f180b2df8cf65f7d8ca29bb9cbe355f1dc04c383384cbf",
+        "paper": "PMC11409808"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[2]/p[6] sentence 3",
+        "sha256": "168429af46e34b22322d49ce7064a7068977106d6545ff38b05b9851694b46a0",
+        "paper": "PMC13273952"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[7] sentence 1",
+        "sha256": "8b0ced2431b4f11044e1f0cbb1294f7e0f185b293a462d6d1946bcb206588a8e",
+        "paper": "PMC13814754"
+      },
+      "method_result_cosine": 0.7867509126663208,
+      "result_discussion_cosine": 0.7944790124893188,
+      "score": 0.7867509126663208,
+      "bridge_degree": 2,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[8]/sec[5]/sec[3]/sec[3]/p[2] sentence 5",
+        "sha256": "4b83ab30da611f4fd4d3152382d1caa50f49247d394941f8f66adca6c2e84882",
+        "paper": "PMC7610464"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[6]/sec[2]/p[4] sentence 1",
+        "sha256": "2b927a683bd80d43bf63b82d6501147d3b1266fe638c22fa2de52a02b44d7776",
+        "paper": "PMC12135285"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[7] sentence 3",
+        "sha256": "f26986f938f5936484f45429e9272ae64298b2f470a5c65de9013d5a6eb8011f",
+        "paper": "PMC12540209"
+      },
+      "method_result_cosine": 0.8292108774185181,
+      "result_discussion_cosine": 0.7865197062492371,
+      "score": 0.7865197062492371,
+      "bridge_degree": 7,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[3] sentence 2",
+        "sha256": "06c62bc54c25c3759ffba44f0e0fdd1e5df7fb678f45084bdbf4ba1fa4c6f34b",
+        "paper": "PMC13096724"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/p[6] sentence 1",
+        "sha256": "ab0557605a2b073ea1a2ad91f09f083f6831ec60aebdebab926bc94976d9e5aa",
+        "paper": "PMC13664056"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[7] sentence 7",
+        "sha256": "c0a59e7e688ecf1945d6afe4a40d8c38c3115c06d30d1e48f108fd342a83a03a",
+        "paper": "PMC12524629"
+      },
+      "method_result_cosine": 0.7991481423377991,
+      "result_discussion_cosine": 0.786307692527771,
+      "score": 0.786307692527771,
+      "bridge_degree": 14,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[4]/p[2] sentence 3",
+        "sha256": "2deb671bfc9210837f88119028882bd0e56893af6e00af14ab72078eb6cc1104",
+        "paper": "PMC11404415"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[5]/p[2] sentence 2",
+        "sha256": "794d0e641d2b9301ff64be953b24fc666d3ec5183a28c6e79c0d67744dc7e4ad",
+        "paper": "PMC13791630"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[6] sentence 6",
+        "sha256": "7005ddca4d3b8be3193a6743268fe166a9d81d7d0b4a2ead538c7a3592c70326",
+        "paper": "PMC11394086"
+      },
+      "method_result_cosine": 0.8006762266159058,
+      "result_discussion_cosine": 0.7862656116485596,
+      "score": 0.7862656116485596,
+      "bridge_degree": 25,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[6]/p[2] sentence 6",
+        "sha256": "bebeb85be6c46b0ae75225349204dec34337e14f572ca9dbefca24ce1383573f",
+        "paper": "PMC4032576"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[5]/p[2] sentence 5",
+        "sha256": "2f5e98563675b12b4ea801a17779312bca4fa77feba03efff47fd4060e97e31e",
+        "paper": "PMC4101866"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[4]/p[4] sentence 6",
+        "sha256": "2594dffca94b6b677d4322d79aec84724734d6c93af72086f2650aedd3bb7260",
+        "paper": "PMC10952352"
+      },
+      "method_result_cosine": 0.8153870701789856,
+      "result_discussion_cosine": 0.7861785292625427,
+      "score": 0.7861785292625427,
+      "bridge_degree": 3,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    },
+    {
+      "method": {
+        "role": "methods",
+        "locator": "body/sec[2]/sec[3]/sec[3]/p[2] sentence 2",
+        "sha256": "8ac80c1ba6e6cafec04fcc9770dac30e39d6ef4662f7e7d27b2ec2e1c2195bf5",
+        "paper": "PMC12918516"
+      },
+      "result": {
+        "role": "results",
+        "locator": "body/sec[3]/sec[3]/sec[3]/p[2] sentence 6",
+        "sha256": "67d3d0d9a314a7a0e5c6a1fa426b16d45ef48991e9e0a7a809c90597e2cb7a14",
+        "paper": "PMC13529097"
+      },
+      "discussion": {
+        "role": "discussion",
+        "locator": "body/sec[5]/p[5] sentence 14",
+        "sha256": "7f188dc0c292636ef60f363ed3919e2d049f505b215e44d36e2e4579c46665cf",
+        "paper": "PMC11474875"
+      },
+      "method_result_cosine": 0.7882745265960693,
+      "result_discussion_cosine": 0.7860515117645264,
+      "score": 0.7860515117645264,
+      "bridge_degree": 10,
+      "status": "unreviewed_semantic_path",
+      "source_support": "not_checked",
+      "novelty": "not_checked"
+    }
+  ]
+}
