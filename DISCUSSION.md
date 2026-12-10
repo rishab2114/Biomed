@@ -29,6 +29,11 @@ Use this file for technical decisions, open questions, and the next work. The [a
 
 ## Updates
 
+### 2026-12-10 · Independent benchmark receipt replay
+
+- Recomputed the 122 exact-passage, 137 citation and 7 historical rediscovery cases from committed outputs at `d23c7ec8df6677df255d13e684e14ccb184f5aad`. Checked rank/list consistency where full lists exist, hit counts and reciprocal ranks; no discrepancies detected in the checks performed. The graph still has no established advantage over strong baselines. This was receipt replay only, not fresh retrieval or unit-test execution; raw corpus and model access were unavailable in the execution environment. Prioritize independent question and anchor validation and fixed-shortlist passage ranker comparisons. [Replay report](research/EVALUATION_REPLAY_2026-12-10.md)
+
+
 ### 2026-12-03 20:46:39 UTC · Transfer evaluation controls from GRAPH and Cross-Engine
 
 - For the independent passage study, bind each run to its BioMed and upstream revisions, deduplicated corpus and graph snapshot hashes, model and tokenizer hashes, question and answer key hashes, software versions, seeds, and retrieval settings. Check the tracked working tree before producing a result for comparison. Follow GRAPH's run-manifest approach and keep private keys out of the public artifact. [GRAPH manifest change](https://github.com/rishab2114/GRAPH/commit/2c8eb41a6e903538c03dc87309ec8ada0d05a323)
