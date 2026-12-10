@@ -28,3 +28,22 @@ Freeze seed corpus and output budget before comparing typed graph, hybrid retrie
 ## Current blockers
 
 10,000-paper full run and full-text source checks not executed in this session; source XML, pinned embeddings and typed extraction pipeline were not available in the execution sandbox. No LLM or new model trained. The existing graph archive is not being modified. The existing passage-ranking improvement remains necessary for Stage B.
+
+## Stage B1 — existing nested graph traversal (executed 2026-12-10)
+
+The earlier 200-paper concept mapper is an auxiliary baseline, not the new architecture. This stage actually consumes the existing archived 10,000-paper graph: compressed node manifest and NPZ edge arrays. It does not create a replacement graph.
+
+```sh
+node research/nested_discovery.mjs research/fulltext_graph_nodes.jsonl.gz research/fulltext_graph_edges.npz /tmp/nested-discovery.json 0.75 1000
+```
+
+The code checks paper and representative index alignment: all 21,327 within-paper edges join different section roles of the same paper; all 248,179 cross-paper edges join different papers connected by the outer graph, with no duplicate pairs. The 39,389 unique outer links reconcile with the prior inventory. For each Results representative, enumerate Methods and Discussion neighbors from two different other papers, rank by weaker link cosine (ties by sum, bridge degree, stable index), and preserve exact archived locators and hashes. These are section-role paths, **not** verified limitation, causal or scientific relations.
+
+| Cutoff | Retained cross edges | Eligible three-paper paths | Returned | Unique papers in returned paths |
+| --- | ---: | ---: | ---: | ---: |
+| 0.75 | 9,900 | 979 | 979 | 1,230 |
+| 0.65 | 107,057 | 91,426 | 1,000 | 1,258 |
+
+The graph archive holds 26,672 semantic representatives, not embeddings for all 1,355,025 passages. The count difference demonstrates sensitivity to the edge cutoff, not increased discovery quality. The execution sandbox decoded and traversed the actual compressed GitHub blobs using the same mapping functions as the committed Node script; the Node wrapper itself was not executed locally. The [receipt](nested_discovery_pilot.json) preserves summary counts, the top 100 strict candidates and both source blob IDs. The CLI regenerates all ranked candidates up to its requested cap and includes SHA-256 file fingerprints.
+
+Next priority: retrieve the exact candidate passages, match source hashes using the archive's original extraction procedure, then label actual method, finding, limitation and qualifiers. Reject unsupported scientific links and duplicate lineages, search prior art, and draft an executable experimental comparison only for verified candidates. Compare against matched direct retrieval and degree-preserving rewiring; no scientific hypothesis or novelty claim from path counts alone. Raw XML and encoder artifacts remain unavailable in this execution environment, so no text entailment, fresh embeddings, full-passage search or independent validation was performed.
