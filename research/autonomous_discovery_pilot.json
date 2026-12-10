@@ -1,0 +1,2561 @@
+{
+  "input_blob": "b9721fe488574334c50d5f4bb48b91b656b82e62",
+  "test": "3 fixture checks passed",
+  "records": 200,
+  "concepts": 83,
+  "candidates": 189,
+  "returned": 189,
+  "top20_overlap": 2,
+  "top1000_overlap": 189,
+  "top10": [
+    {
+      "a": "knowledge graphs",
+      "b": "metabolomics",
+      "score": 1.594880871989879,
+      "bridges": [
+        {
+          "bridge": "evidence provenance",
+          "witness": [
+            "21696594",
+            "29133785"
+          ]
+        },
+        {
+          "bridge": "entity normalization",
+          "witness": [
+            "37673376",
+            "36409330"
+          ]
+        },
+        {
+          "bridge": "model evaluation",
+          "witness": [
+            "32339214",
+            "35292629"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "metabolomics",
+      "b": "relation extraction",
+      "score": 1.517549774882907,
+      "bridges": [
+        {
+          "bridge": "entity normalization",
+          "witness": [
+            "36409330",
+            "36053172"
+          ]
+        },
+        {
+          "bridge": "evidence provenance",
+          "witness": [
+            "29133785",
+            "36918777"
+          ]
+        },
+        {
+          "bridge": "model evaluation",
+          "witness": [
+            "35292629",
+            "36053172"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "false discovery rate",
+      "b": "literature-based discovery",
+      "score": 1.4507766062984433,
+      "bridges": [
+        {
+          "bridge": "model evaluation",
+          "witness": [
+            "35292629",
+            "28617217"
+          ]
+        },
+        {
+          "bridge": "evidence provenance",
+          "witness": [
+            "29133785",
+            "30304355"
+          ]
+        },
+        {
+          "bridge": "metabolomics",
+          "witness": [
+            "29133785",
+            "34250435"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "literature retrieval",
+      "b": "metabolomics",
+      "score": 1.3408769577370143,
+      "bridges": [
+        {
+          "bridge": "entity normalization",
+          "witness": [
+            "36053172",
+            "36409330"
+          ]
+        },
+        {
+          "bridge": "model evaluation",
+          "witness": [
+            "36053172",
+            "35292629"
+          ]
+        },
+        {
+          "bridge": "evidence provenance",
+          "witness": [
+            "38572754",
+            "29133785"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "false discovery rate",
+      "b": "large language models",
+      "score": 1.2661044778932218,
+      "bridges": [
+        {
+          "bridge": "model evaluation",
+          "witness": [
+            "35292629",
+            "39288310"
+          ]
+        },
+        {
+          "bridge": "evidence provenance",
+          "witness": [
+            "29133785",
+            "41362614"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "large language models",
+      "b": "metabolomics",
+      "score": 1.2628278557574526,
+      "bridges": [
+        {
+          "bridge": "model evaluation",
+          "witness": [
+            "39288310",
+            "35292629"
+          ]
+        },
+        {
+          "bridge": "evidence provenance",
+          "witness": [
+            "41362614",
+            "29133785"
+          ]
+        },
+        {
+          "bridge": "reproducible benchmarking",
+          "witness": [
+            "41912700",
+            "35328113"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "false discovery rate",
+      "b": "knowledge graphs",
+      "score": 1.2561764786624927,
+      "bridges": [
+        {
+          "bridge": "model evaluation",
+          "witness": [
+            "35292629",
+            "32339214"
+          ]
+        },
+        {
+          "bridge": "evidence provenance",
+          "witness": [
+            "29133785",
+            "21696594"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "false discovery rate",
+      "b": "hypothesis generation",
+      "score": 1.0680940336231248,
+      "bridges": [
+        {
+          "bridge": "evidence provenance",
+          "witness": [
+            "29133785",
+            "21696594"
+          ]
+        },
+        {
+          "bridge": "metabolomics",
+          "witness": [
+            "29133785",
+            "34250435"
+          ]
+        },
+        {
+          "bridge": "model evaluation",
+          "witness": [
+            "35292629",
+            "40462712"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "false discovery rate",
+      "b": "literature retrieval",
+      "score": 0.9802454296793324,
+      "bridges": [
+        {
+          "bridge": "model evaluation",
+          "witness": [
+            "35292629",
+            "36053172"
+          ]
+        },
+        {
+          "bridge": "evidence provenance",
+          "witness": [
+            "29133785",
+            "38572754"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "false discovery rate",
+      "b": "hypothesis ranking",
+      "score": 0.9730301163514621,
+      "bridges": [
+        {
+          "bridge": "model evaluation",
+          "witness": [
+            "35292629",
+            "28617217"
+          ]
+        },
+        {
+          "bridge": "evidence provenance",
+          "witness": [
+            "29133785",
+            "21696594"
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "development replay, not verified discovery",
+  "graph": [
+    {
+      "a": "knowledge graphs",
+      "b": "metabolomics",
+      "paths": [
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "21696594",
+            "35139158",
+            "38168218",
+            "39392404",
+            "42412787"
+          ],
+          "right_ids": [
+            "29133785"
+          ],
+          "cross_scope_witness": [
+            "21696594",
+            "29133785"
+          ],
+          "weight": 0.5470552429085289
+        },
+        {
+          "bridge": "entity normalization",
+          "left_ids": [
+            "37673376",
+            "38782169",
+            "39392404"
+          ],
+          "right_ids": [
+            "36409330"
+          ],
+          "cross_scope_witness": [
+            "37673376",
+            "36409330"
+          ],
+          "weight": 0.5464011945963378
+        },
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "32339214",
+            "33746351",
+            "37673376",
+            "39288310",
+            "39372928"
+          ],
+          "right_ids": [
+            "35292629"
+          ],
+          "cross_scope_witness": [
+            "32339214",
+            "35292629"
+          ],
+          "weight": 0.5014244344850123
+        }
+      ],
+      "score": 1.594880871989879,
+      "popularity": 552,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "metabolomics",
+      "b": "relation extraction",
+      "paths": [
+        {
+          "bridge": "entity normalization",
+          "left_ids": [
+            "36409330"
+          ],
+          "right_ids": [
+            "36053172",
+            "37673376",
+            "38572754",
+            "38782169",
+            "38994795"
+          ],
+          "cross_scope_witness": [
+            "36409330",
+            "36053172"
+          ],
+          "weight": 0.7054009090064849
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "29133785"
+          ],
+          "right_ids": [
+            "36918777",
+            "38168218",
+            "38572754"
+          ],
+          "cross_scope_witness": [
+            "29133785",
+            "36918777"
+          ],
+          "weight": 0.42374716904803705
+        },
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "35292629"
+          ],
+          "right_ids": [
+            "36053172",
+            "37673376",
+            "38994795"
+          ],
+          "cross_scope_witness": [
+            "35292629",
+            "36053172"
+          ],
+          "weight": 0.3884016968283849
+        }
+      ],
+      "score": 1.517549774882907,
+      "popularity": 168,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "false discovery rate",
+      "b": "literature-based discovery",
+      "paths": [
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "35292629",
+            "38426325"
+          ],
+          "right_ids": [
+            "28617217",
+            "31416434",
+            "35789222",
+            "37146741"
+          ],
+          "cross_scope_witness": [
+            "35292629",
+            "28617217"
+          ],
+          "weight": 0.634257314973807
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "29133785"
+          ],
+          "right_ids": [
+            "30304355",
+            "36918777",
+            "38168218",
+            "41408154"
+          ],
+          "cross_scope_witness": [
+            "29133785",
+            "30304355"
+          ],
+          "weight": 0.4893010842364521
+        },
+        {
+          "bridge": "metabolomics",
+          "left_ids": [
+            "29133785",
+            "35292629"
+          ],
+          "right_ids": [
+            "34250435"
+          ],
+          "cross_scope_witness": [
+            "29133785",
+            "34250435"
+          ],
+          "weight": 0.3272182070881844
+        }
+      ],
+      "score": 1.4507766062984433,
+      "popularity": 60,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "literature retrieval",
+      "b": "metabolomics",
+      "paths": [
+        {
+          "bridge": "entity normalization",
+          "left_ids": [
+            "36053172",
+            "38572754",
+            "38782169"
+          ],
+          "right_ids": [
+            "36409330"
+          ],
+          "cross_scope_witness": [
+            "36053172",
+            "36409330"
+          ],
+          "weight": 0.5464011945963378
+        },
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "36053172",
+            "39288310",
+            "42424436",
+            "43053088"
+          ],
+          "right_ids": [
+            "35292629"
+          ],
+          "cross_scope_witness": [
+            "36053172",
+            "35292629"
+          ],
+          "weight": 0.4484876484351509
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "38572754",
+            "43053088"
+          ],
+          "right_ids": [
+            "29133785"
+          ],
+          "cross_scope_witness": [
+            "38572754",
+            "29133785"
+          ],
+          "weight": 0.34598811470552543
+        }
+      ],
+      "score": 1.3408769577370143,
+      "popularity": 240,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "false discovery rate",
+      "b": "large language models",
+      "paths": [
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "35292629",
+            "38426325"
+          ],
+          "right_ids": [
+            "39288310",
+            "40462712",
+            "41258076",
+            "41912700",
+            "42424436",
+            "43053088"
+          ],
+          "cross_scope_witness": [
+            "35292629",
+            "39288310"
+          ],
+          "weight": 0.7768033936567698
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "29133785"
+          ],
+          "right_ids": [
+            "41362614",
+            "41408154",
+            "42412787",
+            "43053088"
+          ],
+          "cross_scope_witness": [
+            "29133785",
+            "41362614"
+          ],
+          "weight": 0.4893010842364521
+        }
+      ],
+      "score": 1.2661044778932218,
+      "popularity": 39,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "large language models",
+      "b": "metabolomics",
+      "paths": [
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "39288310",
+            "40462712",
+            "41258076",
+            "41912700",
+            "42424436",
+            "43053088"
+          ],
+          "right_ids": [
+            "35292629"
+          ],
+          "cross_scope_witness": [
+            "39288310",
+            "35292629"
+          ],
+          "weight": 0.549282947303425
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "41362614",
+            "41408154",
+            "42412787",
+            "43053088"
+          ],
+          "right_ids": [
+            "29133785"
+          ],
+          "cross_scope_witness": [
+            "41362614",
+            "29133785"
+          ],
+          "weight": 0.4893010842364521
+        },
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "41912700"
+          ],
+          "right_ids": [
+            "35328113"
+          ],
+          "cross_scope_witness": [
+            "41912700",
+            "35328113"
+          ],
+          "weight": 0.22424382421757544
+        }
+      ],
+      "score": 1.2628278557574526,
+      "popularity": 312,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "false discovery rate",
+      "b": "knowledge graphs",
+      "paths": [
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "35292629",
+            "38426325"
+          ],
+          "right_ids": [
+            "32339214",
+            "33746351",
+            "37673376",
+            "39288310",
+            "39372928"
+          ],
+          "cross_scope_witness": [
+            "35292629",
+            "32339214"
+          ],
+          "weight": 0.7091212357539638
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "29133785"
+          ],
+          "right_ids": [
+            "21696594",
+            "35139158",
+            "38168218",
+            "39392404",
+            "42412787"
+          ],
+          "cross_scope_witness": [
+            "29133785",
+            "21696594"
+          ],
+          "weight": 0.5470552429085289
+        }
+      ],
+      "score": 1.2561764786624927,
+      "popularity": 69,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "false discovery rate",
+      "b": "hypothesis generation",
+      "paths": [
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "29133785"
+          ],
+          "right_ids": [
+            "21696594",
+            "41362614",
+            "42412787"
+          ],
+          "cross_scope_witness": [
+            "29133785",
+            "21696594"
+          ],
+          "weight": 0.42374716904803705
+        },
+        {
+          "bridge": "metabolomics",
+          "left_ids": [
+            "29133785",
+            "35292629"
+          ],
+          "right_ids": [
+            "34250435"
+          ],
+          "cross_scope_witness": [
+            "29133785",
+            "34250435"
+          ],
+          "weight": 0.3272182070881844
+        },
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "35292629",
+            "38426325"
+          ],
+          "right_ids": [
+            "40462712"
+          ],
+          "cross_scope_witness": [
+            "35292629",
+            "40462712"
+          ],
+          "weight": 0.3171286574869035
+        }
+      ],
+      "score": 1.0680940336231248,
+      "popularity": 48,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "false discovery rate",
+      "b": "literature retrieval",
+      "paths": [
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "35292629",
+            "38426325"
+          ],
+          "right_ids": [
+            "36053172",
+            "39288310",
+            "42424436",
+            "43053088"
+          ],
+          "cross_scope_witness": [
+            "35292629",
+            "36053172"
+          ],
+          "weight": 0.634257314973807
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "29133785"
+          ],
+          "right_ids": [
+            "38572754",
+            "43053088"
+          ],
+          "cross_scope_witness": [
+            "29133785",
+            "38572754"
+          ],
+          "weight": 0.34598811470552543
+        }
+      ],
+      "score": 0.9802454296793324,
+      "popularity": 30,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "false discovery rate",
+      "b": "hypothesis ranking",
+      "paths": [
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "35292629",
+            "38426325"
+          ],
+          "right_ids": [
+            "28617217",
+            "31416434",
+            "35789222"
+          ],
+          "cross_scope_witness": [
+            "35292629",
+            "28617217"
+          ],
+          "weight": 0.549282947303425
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "29133785"
+          ],
+          "right_ids": [
+            "21696594",
+            "36918777",
+            "41408154"
+          ],
+          "cross_scope_witness": [
+            "29133785",
+            "21696594"
+          ],
+          "weight": 0.42374716904803705
+        }
+      ],
+      "score": 0.9730301163514621,
+      "popularity": 24,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "false discovery rate",
+      "b": "multi-hop reasoning",
+      "paths": [
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "35292629",
+            "38426325"
+          ],
+          "right_ids": [
+            "28617217",
+            "31416434",
+            "39372928"
+          ],
+          "cross_scope_witness": [
+            "35292629",
+            "28617217"
+          ],
+          "weight": 0.549282947303425
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "29133785"
+          ],
+          "right_ids": [
+            "30304355",
+            "35139158",
+            "42412787"
+          ],
+          "cross_scope_witness": [
+            "29133785",
+            "30304355"
+          ],
+          "weight": 0.42374716904803705
+        }
+      ],
+      "score": 0.9730301163514621,
+      "popularity": 24,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "false discovery rate",
+      "b": "relation extraction",
+      "paths": [
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "35292629",
+            "38426325"
+          ],
+          "right_ids": [
+            "36053172",
+            "37673376",
+            "38994795"
+          ],
+          "cross_scope_witness": [
+            "35292629",
+            "36053172"
+          ],
+          "weight": 0.549282947303425
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "29133785"
+          ],
+          "right_ids": [
+            "36918777",
+            "38168218",
+            "38572754"
+          ],
+          "cross_scope_witness": [
+            "29133785",
+            "36918777"
+          ],
+          "weight": 0.42374716904803705
+        }
+      ],
+      "score": 0.9730301163514621,
+      "popularity": 21,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "entity normalization",
+      "b": "false discovery rate",
+      "paths": [
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "36053172",
+            "37673376",
+            "38994795"
+          ],
+          "right_ids": [
+            "35292629",
+            "38426325"
+          ],
+          "cross_scope_witness": [
+            "36053172",
+            "35292629"
+          ],
+          "weight": 0.549282947303425
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "38572754",
+            "39392404"
+          ],
+          "right_ids": [
+            "29133785"
+          ],
+          "cross_scope_witness": [
+            "38572754",
+            "29133785"
+          ],
+          "weight": 0.34598811470552543
+        }
+      ],
+      "score": 0.8952710620089503,
+      "popularity": 21,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "false discovery rate",
+      "b": "link prediction",
+      "paths": [
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "35292629",
+            "38426325"
+          ],
+          "right_ids": [
+            "32339214",
+            "33746351",
+            "37146741",
+            "39372928"
+          ],
+          "cross_scope_witness": [
+            "35292629",
+            "32339214"
+          ],
+          "weight": 0.634257314973807
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "29133785"
+          ],
+          "right_ids": [
+            "35139158"
+          ],
+          "cross_scope_witness": [
+            "29133785",
+            "35139158"
+          ],
+          "weight": 0.24465054211822604
+        }
+      ],
+      "score": 0.878907857092033,
+      "popularity": 27,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "metabolomics",
+      "b": "novelty evaluation",
+      "paths": [
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "35292629"
+          ],
+          "right_ids": [
+            "35789222",
+            "38994795"
+          ],
+          "cross_scope_witness": [
+            "35292629",
+            "35789222"
+          ],
+          "weight": 0.3171286574869035
+        },
+        {
+          "bridge": "entity normalization",
+          "left_ids": [
+            "36409330"
+          ],
+          "right_ids": [
+            "38994795"
+          ],
+          "cross_scope_witness": [
+            "36409330",
+            "38994795"
+          ],
+          "weight": 0.31546487678572877
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "29133785"
+          ],
+          "right_ids": [
+            "30304355"
+          ],
+          "cross_scope_witness": [
+            "29133785",
+            "30304355"
+          ],
+          "weight": 0.24465054211822604
+        }
+      ],
+      "score": 0.8772440763908582,
+      "popularity": 144,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "metabolomics",
+      "b": "research agents",
+      "paths": [
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "35292629"
+          ],
+          "right_ids": [
+            "41258076",
+            "41912700",
+            "42424436"
+          ],
+          "cross_scope_witness": [
+            "35292629",
+            "41258076"
+          ],
+          "weight": 0.3884016968283849
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "29133785"
+          ],
+          "right_ids": [
+            "41362614"
+          ],
+          "cross_scope_witness": [
+            "29133785",
+            "41362614"
+          ],
+          "weight": 0.24465054211822604
+        },
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "35328113"
+          ],
+          "right_ids": [
+            "41912700"
+          ],
+          "cross_scope_witness": [
+            "35328113",
+            "41912700"
+          ],
+          "weight": 0.22424382421757544
+        }
+      ],
+      "score": 0.8572960631641864,
+      "popularity": 144,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "hypothesis ranking",
+      "b": "metabolomics",
+      "paths": [
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "21696594",
+            "36918777",
+            "41408154"
+          ],
+          "right_ids": [
+            "29133785"
+          ],
+          "cross_scope_witness": [
+            "21696594",
+            "29133785"
+          ],
+          "weight": 0.42374716904803705
+        },
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "28617217",
+            "31416434",
+            "35789222"
+          ],
+          "right_ids": [
+            "35292629"
+          ],
+          "cross_scope_witness": [
+            "28617217",
+            "35292629"
+          ],
+          "weight": 0.3884016968283849
+        }
+      ],
+      "score": 0.812148865876422,
+      "popularity": 192,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "metabolomics",
+      "b": "multi-hop reasoning",
+      "paths": [
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "29133785"
+          ],
+          "right_ids": [
+            "30304355",
+            "35139158",
+            "42412787"
+          ],
+          "cross_scope_witness": [
+            "29133785",
+            "30304355"
+          ],
+          "weight": 0.42374716904803705
+        },
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "35292629"
+          ],
+          "right_ids": [
+            "28617217",
+            "31416434",
+            "39372928"
+          ],
+          "cross_scope_witness": [
+            "35292629",
+            "28617217"
+          ],
+          "weight": 0.3884016968283849
+        }
+      ],
+      "score": 0.812148865876422,
+      "popularity": 192,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "false discovery rate",
+      "b": "research agents",
+      "paths": [
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "35292629",
+            "38426325"
+          ],
+          "right_ids": [
+            "41258076",
+            "41912700",
+            "42424436"
+          ],
+          "cross_scope_witness": [
+            "35292629",
+            "41258076"
+          ],
+          "weight": 0.549282947303425
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "29133785"
+          ],
+          "right_ids": [
+            "41362614"
+          ],
+          "cross_scope_witness": [
+            "29133785",
+            "41362614"
+          ],
+          "weight": 0.24465054211822604
+        }
+      ],
+      "score": 0.793933489421651,
+      "popularity": 18,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "hypothesis generation",
+      "b": "quality assurance",
+      "paths": [
+        {
+          "bridge": "metabolomics",
+          "left_ids": [
+            "34250435"
+          ],
+          "right_ids": [
+            "31179719",
+            "32872787",
+            "33238061",
+            "34156835",
+            "35397018",
+            "36330660",
+            "36856823",
+            "39812976",
+            "40858289",
+            "42684415"
+          ],
+          "cross_scope_witness": [
+            "34250435",
+            "31179719"
+          ],
+          "weight": 0.7316821545247838
+        }
+      ],
+      "score": 0.7316821545247838,
+      "popularity": 208,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "literature-based discovery",
+      "b": "quality assurance",
+      "paths": [
+        {
+          "bridge": "metabolomics",
+          "left_ids": [
+            "34250435"
+          ],
+          "right_ids": [
+            "31179719",
+            "32872787",
+            "33238061",
+            "34156835",
+            "35397018",
+            "36330660",
+            "36856823",
+            "39812976",
+            "40858289",
+            "42684415"
+          ],
+          "cross_scope_witness": [
+            "34250435",
+            "31179719"
+          ],
+          "weight": 0.7316821545247838
+        }
+      ],
+      "score": 0.7316821545247838,
+      "popularity": 260,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "measurement uncertainty",
+      "b": "relation extraction",
+      "paths": [
+        {
+          "bridge": "entity normalization",
+          "left_ids": [
+            "36409330"
+          ],
+          "right_ids": [
+            "36053172",
+            "37673376",
+            "38572754",
+            "38782169",
+            "38994795"
+          ],
+          "cross_scope_witness": [
+            "36409330",
+            "36053172"
+          ],
+          "weight": 0.7054009090064849
+        }
+      ],
+      "score": 0.7054009090064849,
+      "popularity": 70,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "false discovery rate",
+      "b": "novelty evaluation",
+      "paths": [
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "35292629",
+            "38426325"
+          ],
+          "right_ids": [
+            "35789222",
+            "38994795"
+          ],
+          "cross_scope_witness": [
+            "35292629",
+            "35789222"
+          ],
+          "weight": 0.4484876484351509
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "29133785"
+          ],
+          "right_ids": [
+            "30304355"
+          ],
+          "cross_scope_witness": [
+            "29133785",
+            "30304355"
+          ],
+          "weight": 0.24465054211822604
+        }
+      ],
+      "score": 0.6931381905533769,
+      "popularity": 18,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "link prediction",
+      "b": "metabolomics",
+      "paths": [
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "32339214",
+            "33746351",
+            "37146741",
+            "39372928"
+          ],
+          "right_ids": [
+            "35292629"
+          ],
+          "cross_scope_witness": [
+            "32339214",
+            "35292629"
+          ],
+          "weight": 0.4484876484351509
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "35139158"
+          ],
+          "right_ids": [
+            "29133785"
+          ],
+          "cross_scope_witness": [
+            "35139158",
+            "29133785"
+          ],
+          "weight": 0.24465054211822604
+        }
+      ],
+      "score": 0.6931381905533769,
+      "popularity": 216,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "batch effects",
+      "b": "hypothesis generation",
+      "paths": [
+        {
+          "bridge": "metabolomics",
+          "left_ids": [
+            "32807888",
+            "33238061",
+            "36438654",
+            "37115661",
+            "37233706",
+            "38055671",
+            "40858289",
+            "42275003"
+          ],
+          "right_ids": [
+            "34250435"
+          ],
+          "cross_scope_witness": [
+            "32807888",
+            "34250435"
+          ],
+          "weight": 0.6544364141763688
+        }
+      ],
+      "score": 0.6544364141763688,
+      "popularity": 160,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    }
+  ],
+  "popularity": [
+    {
+      "a": "metabolomics",
+      "b": "small variants",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "35328113"
+          ],
+          "right_ids": [
+            "24894505",
+            "33214604",
+            "38025398",
+            "38071244",
+            "39345270",
+            "40258889"
+          ],
+          "cross_scope_witness": [
+            "35328113",
+            "24894505"
+          ],
+          "weight": 0.549282947303425
+        }
+      ],
+      "score": 0.549282947303425,
+      "popularity": 1008,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "model evaluation",
+      "b": "small variants",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "41912700"
+          ],
+          "right_ids": [
+            "24894505",
+            "33214604",
+            "38025398",
+            "38071244",
+            "39345270",
+            "40258889"
+          ],
+          "cross_scope_witness": [
+            "41912700",
+            "24894505"
+          ],
+          "weight": 0.549282947303425
+        }
+      ],
+      "score": 0.549282947303425,
+      "popularity": 756,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "long reads",
+      "b": "metabolomics",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "42644200"
+          ],
+          "right_ids": [
+            "35328113"
+          ],
+          "cross_scope_witness": [
+            "42644200",
+            "35328113"
+          ],
+          "weight": 0.22424382421757544
+        }
+      ],
+      "score": 0.22424382421757544,
+      "popularity": 624,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "knowledge graphs",
+      "b": "metabolomics",
+      "paths": [
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "21696594",
+            "35139158",
+            "38168218",
+            "39392404",
+            "42412787"
+          ],
+          "right_ids": [
+            "29133785"
+          ],
+          "cross_scope_witness": [
+            "21696594",
+            "29133785"
+          ],
+          "weight": 0.5470552429085289
+        },
+        {
+          "bridge": "entity normalization",
+          "left_ids": [
+            "37673376",
+            "38782169",
+            "39392404"
+          ],
+          "right_ids": [
+            "36409330"
+          ],
+          "cross_scope_witness": [
+            "37673376",
+            "36409330"
+          ],
+          "weight": 0.5464011945963378
+        },
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "32339214",
+            "33746351",
+            "37673376",
+            "39288310",
+            "39372928"
+          ],
+          "right_ids": [
+            "35292629"
+          ],
+          "cross_scope_witness": [
+            "32339214",
+            "35292629"
+          ],
+          "weight": 0.5014244344850123
+        }
+      ],
+      "score": 1.594880871989879,
+      "popularity": 552,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "large language models",
+      "b": "small variants",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "41912700"
+          ],
+          "right_ids": [
+            "24894505",
+            "33214604",
+            "38025398",
+            "38071244",
+            "39345270",
+            "40258889"
+          ],
+          "cross_scope_witness": [
+            "41912700",
+            "24894505"
+          ],
+          "weight": 0.549282947303425
+        }
+      ],
+      "score": 0.549282947303425,
+      "popularity": 546,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "quality assurance",
+      "b": "small variants",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "37792961"
+          ],
+          "right_ids": [
+            "24894505",
+            "33214604",
+            "38025398",
+            "38071244",
+            "39345270",
+            "40258889"
+          ],
+          "cross_scope_witness": [
+            "37792961",
+            "24894505"
+          ],
+          "weight": 0.549282947303425
+        }
+      ],
+      "score": 0.549282947303425,
+      "popularity": 546,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "metabolomics",
+      "b": "truth sets",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "35328113"
+          ],
+          "right_ids": [
+            "24894505",
+            "39345270",
+            "42395516"
+          ],
+          "cross_scope_witness": [
+            "35328113",
+            "24894505"
+          ],
+          "weight": 0.3884016968283849
+        }
+      ],
+      "score": 0.3884016968283849,
+      "popularity": 528,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "metabolomics",
+      "b": "read alignment",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "35328113"
+          ],
+          "right_ids": [
+            "33214604"
+          ],
+          "cross_scope_witness": [
+            "35328113",
+            "33214604"
+          ],
+          "weight": 0.22424382421757544
+        }
+      ],
+      "score": 0.22424382421757544,
+      "popularity": 504,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "metabolomics",
+      "b": "short reads",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "35328113"
+          ],
+          "right_ids": [
+            "42395516"
+          ],
+          "cross_scope_witness": [
+            "35328113",
+            "42395516"
+          ],
+          "weight": 0.22424382421757544
+        }
+      ],
+      "score": 0.22424382421757544,
+      "popularity": 480,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "long reads",
+      "b": "model evaluation",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "42644200"
+          ],
+          "right_ids": [
+            "41912700"
+          ],
+          "cross_scope_witness": [
+            "42644200",
+            "41912700"
+          ],
+          "weight": 0.22424382421757544
+        }
+      ],
+      "score": 0.22424382421757544,
+      "popularity": 468,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "metabolomics",
+      "b": "phased haplotypes",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "35328113"
+          ],
+          "right_ids": [
+            "38071244"
+          ],
+          "cross_scope_witness": [
+            "35328113",
+            "38071244"
+          ],
+          "weight": 0.22424382421757544
+        }
+      ],
+      "score": 0.22424382421757544,
+      "popularity": 432,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "literature-based discovery",
+      "b": "reference materials",
+      "paths": [
+        {
+          "bridge": "metabolomics",
+          "left_ids": [
+            "34250435"
+          ],
+          "right_ids": [
+            "34156835",
+            "34642781",
+            "35397018",
+            "36438654",
+            "39757418",
+            "42684415"
+          ],
+          "cross_scope_witness": [
+            "34250435",
+            "34156835"
+          ],
+          "weight": 0.5667585598383298
+        }
+      ],
+      "score": 0.5667585598383298,
+      "popularity": 420,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "model evaluation",
+      "b": "truth sets",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "41912700"
+          ],
+          "right_ids": [
+            "24894505",
+            "39345270",
+            "42395516"
+          ],
+          "cross_scope_witness": [
+            "41912700",
+            "24894505"
+          ],
+          "weight": 0.3884016968283849
+        }
+      ],
+      "score": 0.3884016968283849,
+      "popularity": 396,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "model evaluation",
+      "b": "read alignment",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "41912700"
+          ],
+          "right_ids": [
+            "33214604"
+          ],
+          "cross_scope_witness": [
+            "41912700",
+            "33214604"
+          ],
+          "weight": 0.22424382421757544
+        }
+      ],
+      "score": 0.22424382421757544,
+      "popularity": 378,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "model evaluation",
+      "b": "short reads",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "41912700"
+          ],
+          "right_ids": [
+            "42395516"
+          ],
+          "cross_scope_witness": [
+            "41912700",
+            "42395516"
+          ],
+          "weight": 0.22424382421757544
+        }
+      ],
+      "score": 0.22424382421757544,
+      "popularity": 360,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "large language models",
+      "b": "long reads",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "41912700"
+          ],
+          "right_ids": [
+            "42644200"
+          ],
+          "cross_scope_witness": [
+            "41912700",
+            "42644200"
+          ],
+          "weight": 0.22424382421757544
+        }
+      ],
+      "score": 0.22424382421757544,
+      "popularity": 338,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "long reads",
+      "b": "quality assurance",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "42644200"
+          ],
+          "right_ids": [
+            "37792961"
+          ],
+          "cross_scope_witness": [
+            "42644200",
+            "37792961"
+          ],
+          "weight": 0.22424382421757544
+        }
+      ],
+      "score": 0.22424382421757544,
+      "popularity": 338,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "hypothesis generation",
+      "b": "reference materials",
+      "paths": [
+        {
+          "bridge": "metabolomics",
+          "left_ids": [
+            "34250435"
+          ],
+          "right_ids": [
+            "34156835",
+            "34642781",
+            "35397018",
+            "36438654",
+            "39757418",
+            "42684415"
+          ],
+          "cross_scope_witness": [
+            "34250435",
+            "34156835"
+          ],
+          "weight": 0.5667585598383298
+        }
+      ],
+      "score": 0.5667585598383298,
+      "popularity": 336,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "model evaluation",
+      "b": "phased haplotypes",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "41912700"
+          ],
+          "right_ids": [
+            "38071244"
+          ],
+          "cross_scope_witness": [
+            "41912700",
+            "38071244"
+          ],
+          "weight": 0.22424382421757544
+        }
+      ],
+      "score": 0.22424382421757544,
+      "popularity": 324,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "large language models",
+      "b": "metabolomics",
+      "paths": [
+        {
+          "bridge": "model evaluation",
+          "left_ids": [
+            "39288310",
+            "40462712",
+            "41258076",
+            "41912700",
+            "42424436",
+            "43053088"
+          ],
+          "right_ids": [
+            "35292629"
+          ],
+          "cross_scope_witness": [
+            "39288310",
+            "35292629"
+          ],
+          "weight": 0.549282947303425
+        },
+        {
+          "bridge": "evidence provenance",
+          "left_ids": [
+            "41362614",
+            "41408154",
+            "42412787",
+            "43053088"
+          ],
+          "right_ids": [
+            "29133785"
+          ],
+          "cross_scope_witness": [
+            "41362614",
+            "29133785"
+          ],
+          "weight": 0.4893010842364521
+        },
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "41912700"
+          ],
+          "right_ids": [
+            "35328113"
+          ],
+          "cross_scope_witness": [
+            "41912700",
+            "35328113"
+          ],
+          "weight": 0.22424382421757544
+        }
+      ],
+      "score": 1.2628278557574526,
+      "popularity": 312,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "metabolomics",
+      "b": "structural variants",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "35328113"
+          ],
+          "right_ids": [
+            "40687987"
+          ],
+          "cross_scope_witness": [
+            "35328113",
+            "40687987"
+          ],
+          "weight": 0.22424382421757544
+        }
+      ],
+      "score": 0.22424382421757544,
+      "popularity": 288,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "large language models",
+      "b": "truth sets",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "41912700"
+          ],
+          "right_ids": [
+            "24894505",
+            "39345270",
+            "42395516"
+          ],
+          "cross_scope_witness": [
+            "41912700",
+            "24894505"
+          ],
+          "weight": 0.3884016968283849
+        }
+      ],
+      "score": 0.3884016968283849,
+      "popularity": 286,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "quality assurance",
+      "b": "truth sets",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "37792961"
+          ],
+          "right_ids": [
+            "24894505",
+            "39345270",
+            "42395516"
+          ],
+          "cross_scope_witness": [
+            "37792961",
+            "24894505"
+          ],
+          "weight": 0.3884016968283849
+        }
+      ],
+      "score": 0.3884016968283849,
+      "popularity": 286,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "large language models",
+      "b": "read alignment",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "41912700"
+          ],
+          "right_ids": [
+            "33214604"
+          ],
+          "cross_scope_witness": [
+            "41912700",
+            "33214604"
+          ],
+          "weight": 0.22424382421757544
+        }
+      ],
+      "score": 0.22424382421757544,
+      "popularity": 273,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    },
+    {
+      "a": "quality assurance",
+      "b": "read alignment",
+      "paths": [
+        {
+          "bridge": "reproducible benchmarking",
+          "left_ids": [
+            "37792961"
+          ],
+          "right_ids": [
+            "33214604"
+          ],
+          "cross_scope_witness": [
+            "37792961",
+            "33214604"
+          ],
+          "weight": 0.22424382421757544
+        }
+      ],
+      "score": 0.22424382421757544,
+      "popularity": 273,
+      "status": "unreviewed_cooccurrence_hypothesis",
+      "prior_art": "not_checked"
+    }
+  ],
+  "sources": {
+    "21696594": {
+      "title": "BioGraph: unsupervised biomedical knowledge discovery via automated hypothesis generation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21696594/",
+      "doi": "10.1186/gb-2011-12-6-r57",
+      "year": 2011,
+      "scope": "discovery"
+    },
+    "24894505": {
+      "title": "SMaSH: a benchmarking toolkit for human genome variant calling",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24894505/",
+      "doi": "10.1093/bioinformatics/btu345",
+      "year": 2014,
+      "scope": "genomics"
+    },
+    "28617217": {
+      "title": "Quantifying and filtering knowledge generated by literature based discovery",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28617217/",
+      "doi": "10.1186/s12859-017-1641-9",
+      "year": 2017,
+      "scope": "discovery"
+    },
+    "29133785": {
+      "title": "Significance estimation for large scale metabolomics annotations by spectral matching",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29133785/",
+      "doi": "10.1038/s41467-017-01318-5",
+      "year": 2017,
+      "scope": "chemistry"
+    },
+    "30304355": {
+      "title": "LION LBD: a literature-based discovery system for cancer biology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30304355/",
+      "doi": "10.1093/bioinformatics/bty845",
+      "year": 2019,
+      "scope": "discovery"
+    },
+    "31179719": {
+      "title": "Ontology-based metabolomics data integration with quality control",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31179719/",
+      "doi": "10.4155/bio-2018-0303",
+      "year": 2019,
+      "scope": "chemistry"
+    },
+    "31416434": {
+      "title": "Indirect association and ranking hypotheses for literature based discovery",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31416434/",
+      "doi": "10.1186/s12859-019-2989-9",
+      "year": 2019,
+      "scope": "discovery"
+    },
+    "32339214": {
+      "title": "OpenBioLink: a benchmarking framework for large-scale biomedical link prediction",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32339214/",
+      "doi": "10.1093/bioinformatics/btaa274",
+      "year": 2020,
+      "scope": "discovery"
+    },
+    "32807888": {
+      "title": "Addressing the batch effect issue for LC/MS metabolomics data in data preprocessing",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32807888/",
+      "doi": "10.1038/s41598-020-70850-0",
+      "year": 2020,
+      "scope": "chemistry"
+    },
+    "32872787": {
+      "title": "Untargeted Metabolomics Workshop Report: Quality Control Considerations from Sample Preparation to Data Analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32872787/",
+      "doi": "10.1021/jasms.0c00224",
+      "year": 2020,
+      "scope": "chemistry"
+    },
+    "33214604": {
+      "title": "Accuracy and efficiency of germline variant calling pipelines for human genome data",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33214604/",
+      "doi": "10.1038/s41598-020-77218-4",
+      "year": 2020,
+      "scope": "genomics"
+    },
+    "33238061": {
+      "title": "Evaluating and minimizing batch effects in metabolomics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33238061/",
+      "doi": "10.1002/mas.21672",
+      "year": 2020,
+      "scope": "chemistry"
+    },
+    "33746351": {
+      "title": "Benchmark and Best Practices for Biomedical Knowledge Graph Embeddings",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33746351/",
+      "doi": "10.18653/v1/2020.bionlp-1.18",
+      "year": 2020,
+      "scope": "discovery"
+    },
+    "33808182": {
+      "title": "Calibration-Curve-Locking Database for Semi-Quantitative Metabolomics by Gas Chromatography/Mass Spectrometry",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33808182/",
+      "doi": "10.3390/metabo11040207",
+      "year": 2021,
+      "scope": "chemistry"
+    },
+    "34156835": {
+      "title": "Long-Term Metabolomics Reference Material",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34156835/",
+      "doi": "10.1021/acs.analchem.1c01294",
+      "year": 2021,
+      "scope": "chemistry"
+    },
+    "34250435": {
+      "title": "Using Literature Based Discovery to Gain Insights Into the Metabolomic Processes of Cardiac Arrest",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34250435/",
+      "doi": "10.3389/frma.2021.644728",
+      "year": 2021,
+      "scope": "discovery"
+    },
+    "34642781": {
+      "title": "Yeast-based reference materials for quantitative metabolomics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34642781/",
+      "doi": "10.1007/s00216-021-03694-w",
+      "year": 2021,
+      "scope": "chemistry"
+    },
+    "35139158": {
+      "title": "LinkExplorer: predicting, explaining and exploring links in large biomedical knowledge graphs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35139158/",
+      "doi": "10.1093/bioinformatics/btac068",
+      "year": 2022,
+      "scope": "discovery"
+    },
+    "35292629": {
+      "title": "DIAMetAlyzer allows automated false-discovery rate-controlled analysis for data-independent acquisition in metabolomics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35292629/",
+      "doi": "10.1038/s41467-022-29006-z",
+      "year": 2022,
+      "scope": "chemistry"
+    },
+    "35328113": {
+      "title": "A Real-Life Reproducibility Assessment for NMR Metabolomics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35328113/",
+      "doi": "10.3390/diagnostics12030559",
+      "year": 2022,
+      "scope": "chemistry"
+    },
+    "35397018": {
+      "title": "Reference materials for MS-based untargeted metabolomics and lipidomics: a review by the metabolomics quality assurance and quality control consortium (mQACC)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35397018/",
+      "doi": "10.1007/s11306-021-01848-6",
+      "year": 2022,
+      "scope": "chemistry"
+    },
+    "35789222": {
+      "title": "Large-Scale Validation of Hypothesis Generation Systems via Candidate Ranking",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35789222/",
+      "doi": "10.1109/bigdata.2018.8622637",
+      "year": 2019,
+      "scope": "discovery"
+    },
+    "36053172": {
+      "title": "BERN2: an advanced neural biomedical named entity recognition and normalization tool",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36053172/",
+      "doi": "10.1093/bioinformatics/btac598",
+      "year": 2022,
+      "scope": "discovery"
+    },
+    "36330660": {
+      "title": "Designing a quality assurance process for quality control of nuclear magnetic resonance metabolomics studies of human blood",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36330660/",
+      "doi": "10.1002/nbm.4868",
+      "year": 2022,
+      "scope": "chemistry"
+    },
+    "36409330": {
+      "title": "Compound Identification Strategies in Mass Spectrometry-Based Metabolomics and Pharmacometabolomics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36409330/",
+      "doi": "10.1007/164_2022_617",
+      "year": 2023,
+      "scope": "chemistry"
+    },
+    "36438654": {
+      "title": "An anchored experimental design and meta-analysis approach to address batch effects in large-scale metabolomics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36438654/",
+      "doi": "10.3389/fmolb.2022.930204",
+      "year": 2022,
+      "scope": "chemistry"
+    },
+    "36856823": {
+      "title": "Model-driven data curation pipeline for LC-MS-based untargeted metabolomics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36856823/",
+      "doi": "10.1007/s11306-023-01976-1",
+      "year": 2023,
+      "scope": "chemistry"
+    },
+    "36918777": {
+      "title": "Avoiding background knowledge: literature based discovery from important information",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36918777/",
+      "doi": "10.1186/s12859-022-04892-8",
+      "year": 2023,
+      "scope": "discovery"
+    },
+    "37115661": {
+      "title": "Concordance-Based Batch Effect Correction for Large-Scale Metabolomics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37115661/",
+      "doi": "10.1021/acs.analchem.2c05748",
+      "year": 2023,
+      "scope": "chemistry"
+    },
+    "37146741": {
+      "title": "Exploring a deep learning neural architecture for closed Literature-based discovery",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37146741/",
+      "doi": "10.1016/j.jbi.2023.104362",
+      "year": 2023,
+      "scope": "discovery"
+    },
+    "37233706": {
+      "title": "Instrumental Drift in Untargeted Metabolomics: Optimizing Data Quality with Intrastudy QC Samples",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37233706/",
+      "doi": "10.3390/metabo13050665",
+      "year": 2023,
+      "scope": "chemistry"
+    },
+    "37673376": {
+      "title": "BioREx: Improving biomedical relation extraction by leveraging heterogeneous datasets",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37673376/",
+      "doi": "10.1016/j.jbi.2023.104487",
+      "year": 2023,
+      "scope": "discovery"
+    },
+    "37792961": {
+      "title": "LipidSpace: Simple Exploration, Reanalysis, and Quality Control of Large-Scale Lipidomics Studies",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37792961/",
+      "doi": "10.1021/acs.analchem.3c02449",
+      "year": 2023,
+      "scope": "chemistry"
+    },
+    "38025398": {
+      "title": "Software pipelines for RNA-Seq, ChIP-Seq and germline variant calling analyses in common workflow language (CWL)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38025398/",
+      "doi": "10.3389/fbinf.2023.1275593",
+      "year": 2023,
+      "scope": "genomics"
+    },
+    "38055671": {
+      "title": "Current Practices in LC-MS Untargeted Metabolomics: A Scoping Review on the Use of Pooled Quality Control Samples",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38055671/",
+      "doi": "10.1021/acs.analchem.3c02924",
+      "year": 2023,
+      "scope": "chemistry"
+    },
+    "38071244": {
+      "title": "vcfdist: accurately benchmarking phased small variant calls in human genomes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38071244/",
+      "doi": "10.1038/s41467-023-43876-x",
+      "year": 2023,
+      "scope": "genomics"
+    },
+    "38168218": {
+      "title": "A comprehensive large scale biomedical knowledge graph for AI powered data driven biomedical research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38168218/",
+      "doi": "10.1101/2023.10.13.562216",
+      "year": 2025,
+      "scope": "discovery"
+    },
+    "38426325": {
+      "title": "Ion entropy and accurate entropy-based FDR estimation in metabolomics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38426325/",
+      "doi": "10.1093/bib/bbae056",
+      "year": 2024,
+      "scope": "chemistry"
+    },
+    "38572754": {
+      "title": "PubTator 3.0: an AI-powered literature resource for unlocking biomedical knowledge",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38572754/",
+      "doi": "10.1093/nar/gkae235",
+      "year": 2024,
+      "scope": "discovery"
+    },
+    "38782169": {
+      "title": "Enhancing the coverage of SemRep using a relation classification approach",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38782169/",
+      "doi": "10.1016/j.jbi.2024.104658",
+      "year": 2024,
+      "scope": "discovery"
+    },
+    "38994795": {
+      "title": "Towards discovery: an end-to-end system for uncovering novel biomedical relations",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38994795/",
+      "doi": "10.1093/database/baae057",
+      "year": 2024,
+      "scope": "discovery"
+    },
+    "39288310": {
+      "title": "Biomedical knowledge graph-optimized prompt generation for large language models",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39288310/",
+      "doi": "10.1093/bioinformatics/btae560",
+      "year": 2024,
+      "scope": "discovery"
+    },
+    "39345270": {
+      "title": "NCBench: providing an open, reproducible, transparent, adaptable, and continuous benchmark approach for DNA-sequencing-based variant calling",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39345270/",
+      "doi": "10.12688/f1000research.140344.2",
+      "year": 2024,
+      "scope": "genomics"
+    },
+    "39372928": {
+      "title": "BioPathNet: Enhancing Link Prediction in Biomedical Knowledge Graphs through Path Representation Learning",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39372928/",
+      "doi": "10.21203/rs.3.rs-5057842/v1",
+      "year": 2024,
+      "scope": "discovery"
+    },
+    "39392404": {
+      "title": "TarKG: a comprehensive biomedical knowledge graph for target discovery",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39392404/",
+      "doi": "10.1093/bioinformatics/btae598",
+      "year": 2024,
+      "scope": "discovery"
+    },
+    "39757418": {
+      "title": "Comprehensive, Quantitative Analysis of SRM 1950: the NIST Human Plasma Reference Material",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39757418/",
+      "doi": "10.1021/acs.analchem.4c05018",
+      "year": 2025,
+      "scope": "chemistry"
+    },
+    "39812976": {
+      "title": "Quality Control and Validation Issues in LC-MS-Based Metabolomics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39812976/",
+      "doi": "10.1007/978-1-0716-4334-1_3",
+      "year": 2025,
+      "scope": "chemistry"
+    },
+    "40258889": {
+      "title": "Benchmarking of variant calling software for whole-exome sequencing using gold standard datasets",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40258889/",
+      "doi": "10.1038/s41598-025-97047-7",
+      "year": 2025,
+      "scope": "genomics"
+    },
+    "40462712": {
+      "title": "Scientific hypothesis generation by large language models: laboratory validation in breast cancer treatment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40462712/",
+      "doi": "10.1098/rsif.2024.0674",
+      "year": 2025,
+      "scope": "discovery"
+    },
+    "40687987": {
+      "title": "ASVBM: Structural variant benchmarking with local joint analysis for multiple callsets",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40687987/",
+      "doi": "10.1016/j.csbj.2025.06.045",
+      "year": 2025,
+      "scope": "genomics"
+    },
+    "40858289": {
+      "title": "QC4Metabolomics: Real-Time and Retrospective Quality Control of Metabolomics Data",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40858289/",
+      "doi": "10.1021/acs.analchem.4c07078",
+      "year": 2025,
+      "scope": "chemistry"
+    },
+    "41258076": {
+      "title": "A survey on large language models in biology and chemistry",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41258076/",
+      "doi": "10.1038/s12276-025-01583-1",
+      "year": 2026,
+      "scope": "discovery"
+    },
+    "41362614": {
+      "title": "Multi agent large language models for biomedical hypothesis generation in drug combination discovery",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41362614/",
+      "doi": "10.1016/j.isci.2025.113984",
+      "year": 2025,
+      "scope": "discovery"
+    },
+    "41408154": {
+      "title": "SKiM-GPT: combining biomedical literature-based discovery with large language model hypothesis evaluation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41408154/",
+      "doi": "10.1186/s12859-025-06350-7",
+      "year": 2025,
+      "scope": "discovery"
+    },
+    "41912700": {
+      "title": "Empowering AI data scientists using a multi-agent LLM framework with self-evolving capabilities for autonomous, tool-aware biomedical data analyses",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41912700/",
+      "doi": "10.1038/s41551-026-01634-6",
+      "year": 2026,
+      "scope": "discovery"
+    },
+    "42275003": {
+      "title": "Robust Metabolomics Data Normalization across Scales and Experimental Designs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42275003/",
+      "doi": "10.1021/acs.analchem.5c06841",
+      "year": 2026,
+      "scope": "chemistry"
+    },
+    "42395516": {
+      "title": "Short-Read Sequencing Benchmarking with Donor-Specific Assemblies",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42395516/",
+      "doi": "10.64898/2026.06.24.734333",
+      "year": 2026,
+      "scope": "genomics"
+    },
+    "42412787": {
+      "title": "eGoT: enhanced graph-of-thoughts for multi-hop knowledge retrieval and hypothesis generation in biomedicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42412787/",
+      "doi": "10.1093/bioinformatics/btag216",
+      "year": 2026,
+      "scope": "discovery"
+    },
+    "42424436": {
+      "title": "Autonomous biomedical research with an artificial intelligence agent",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42424436/",
+      "doi": "10.1126/science.adz4351",
+      "year": 2026,
+      "scope": "discovery"
+    },
+    "42644200": {
+      "title": "Benchmarking of Oxford Nanopore whole genome sequencing for germline variant and CpG methylation detection across Canada's national platform for genome sequencing and analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42644200/",
+      "doi": "10.3389/fgene.2026.1863034",
+      "year": 2026,
+      "scope": "genomics"
+    },
+    "42684415": {
+      "title": "Redefining reference materials for the evolving metabolomics landscape",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42684415/",
+      "doi": "10.1007/s00216-026-06769-8",
+      "year": 2026,
+      "scope": "chemistry"
+    },
+    "43053088": {
+      "title": "Benchmarking generative AI tools for literature retrieval and summarization in genomic variant interpretation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43053088/",
+      "doi": "10.1186/s13059-026-04237-1",
+      "year": 2026,
+      "scope": "discovery"
+    }
+  }
+}

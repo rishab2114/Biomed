@@ -29,6 +29,16 @@ Use this file for technical decisions, open questions, and the next work. The [a
 
 ## Updates
 
+### 2026-12-10 · Phase 2B: extend the existing nested graph
+
+- Clarified the earlier 200-paper mapper is only an auxiliary baseline; the original discovery infrastructure already exists. Implemented and executed three-distinct-paper Methods–Results–Discussion path enumeration using the archived 10,000-paper graph and all 26,672 semantic representatives. Validated index alignment for 21,327 within-paper and 248,179 cross-paper edges. At cosine 0.75: 979 eligible paths across 1,230 papers; at 0.65: 91,426 eligible paths, with the top 1,000 retained. Source locators and hashes are preserved; paths are unreviewed semantic candidates, not established scientific relationships. Prioritize exact passage verification, typed limitation and method extraction, prior-art search, and blinded matched-baseline proposal evaluation. Raw source XML/model access and Node wrapper integration tests remain pending. [Protocol](research/PHASE_2_AUTONOMOUS_DISCOVERY.md#stage-b1--existing-nested-graph-traversal-executed-2026-12-10) · [Mapper](research/nested_discovery.mjs) · [Receipt](research/nested_discovery_pilot.json)
+
+
+### 2026-12-10 · Phase 2A autonomous discovery initiated
+
+- Added a query-free cross-scope concept gap mapper, development receipt and protocol. On the 200-paper curated tag corpus, 83 concepts yielded 189 absent-pair hypotheses with cross-scope two-hop witnesses; graph and popularity top-20 overlap was 2. Three fixture checks passed in the JavaScript execution sandbox. The candidates are unreviewed, not established discoveries; generic bridges and tag-selection bias are material limitations. Next: typed passage extraction and a frozen 10,000-paper run with matched baselines, prior-art checks and independent blinded review. Full-text/model artifacts were not available in this session. [Protocol](research/PHASE_2_AUTONOMOUS_DISCOVERY.md) · [Pilot receipt](research/autonomous_discovery_pilot.json) · [Mapper](research/autonomous_discovery.mjs)
+
+
 ### 2026-12-10 · Independent benchmark receipt replay
 
 - Recomputed the 122 exact-passage, 137 citation and 7 historical rediscovery cases from committed outputs at `d23c7ec8df6677df255d13e684e14ccb184f5aad`. Checked rank/list consistency where full lists exist, hit counts and reciprocal ranks; no discrepancies detected in the checks performed. The graph still has no established advantage over strong baselines. This was receipt replay only, not fresh retrieval or unit-test execution; raw corpus and model access were unavailable in the execution environment. Prioritize independent question and anchor validation and fixed-shortlist passage ranker comparisons. [Replay report](research/EVALUATION_REPLAY_2026-12-10.md)
