@@ -80,6 +80,44 @@ class CommittedReadSupport(unittest.TestCase):
                 if 0 in per:
                     self.assertLess(max(per), 10, f"{sample} {row[0]}:{row[1]} {per}")
 
+    def test_decision_needs_a_validated_control(self):
+        """Audit counterexample: with 0% support in both sets the old rule returned A."""
+        from research import evaluate_orthogonal_support as eo
+        from research import evaluate_read_support as ev
+
+        for module in (ev, eo):
+            self.assertTrue(module.decision(0.0, 0.0).startswith("inconclusive"))
+            self.assertTrue(module.decision(0.5, 0.6).startswith("inconclusive"))
+            self.assertTrue(module.decision(0.99, 0.999).startswith("A:"))
+            self.assertTrue(module.decision(0.4, 0.999).startswith("B:"))
+
+    def test_resume_refuses_a_different_configuration(self):
+        import tempfile
+        from pathlib import Path
+
+        from research.resume import checkpoint_guard, done_record, finished
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out, bed = Path(tmp) / "run", Path(tmp) / "a.bed"
+            out.mkdir()
+            bed.write_text("chr1\t0\t10\n")
+            (out / "x.vcf.gz").write_bytes(b"x")
+            from biomed.benchmark import digest
+
+            (out / "done.json").write_text(done_record(bed, "cfg1", {"x.vcf.gz": digest(out / "x.vcf.gz")}))
+            self.assertTrue(finished(out, bed, "cfg1"))
+            with self.assertRaises(SystemExit):
+                finished(out, bed, "cfg2")
+            bed.write_text("chr1\t0\t11\n")
+            with self.assertRaises(SystemExit):
+                finished(out, bed, "cfg1")
+            cache = Path(tmp) / "c.jsonl"
+            checkpoint_guard(cache, {"a": 1})
+            cache.write_text("[]\n")
+            checkpoint_guard(cache, {"a": 1})
+            with self.assertRaises(SystemExit):
+                checkpoint_guard(cache, {"a": 2})
+
     def test_support_rule(self):
         from research.run_read_support import supported
 

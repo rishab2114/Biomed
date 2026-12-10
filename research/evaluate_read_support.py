@@ -22,7 +22,14 @@ STRATA = ("difficult", "not_difficult")
 LIMITED_NOT_EVALUABLE = 0.20
 
 
+# Guard added 9 Dec after an audit counterexample (decision(0, 0) returned A); not part of the preregistered rule.
+# A ratio means nothing if the method fails on known variants, so the control must itself be well supported.
+MIN_CONTROL_SUPPORT = 0.9
+
+
 def decision(s_new, s_ctrl):
+    if s_new is None or s_ctrl is None or s_ctrl < MIN_CONTROL_SUPPORT:
+        return "inconclusive: the control's support rate is missing or below 0.9, so the method is not validated"
     if s_new >= 0.9 * s_ctrl:
         return "A: newly asserted SNVs have nanopore read support about as often as long-standing SNVs"
     if s_new < 0.5 * s_ctrl:
@@ -55,6 +62,19 @@ def allele_fractions(rows):
             out[label] = {"sites": len(af), "median": af[len(af) // 2], "q1": af[len(af) // 4],
                           "q3": af[3 * len(af) // 4], "below_0.35": sum(a < 0.35 for a in af) / len(af)}
     return out
+
+
+def genotype_consistency(rows):
+    """Descriptive, not preregistered (added 9 Dec after an audit): the support rule tests ALT presence only.
+    Here an evaluable site counts as genotype-consistent when its ALT fraction fits the asserted genotype:
+    0.2-0.8 for heterozygous, >= 0.8 for homozygous ALT. Multiallelic sites are listed apart, because the
+    receipt sums reads over the asserted ALT alleles and cannot show each allele separately."""
+    het = [r for r in rows if r[6] >= 10 and r[4] in HET and "," not in r[3]]
+    hom = [r for r in rows if r[6] >= 10 and r[4] in {"1/1", "1|1"} and "," not in r[3]]
+    return {"het_evaluable": len(het), "het_fraction_0.2_to_0.8": sum(.2 <= r[7] / r[6] <= .8 for r in het),
+            "hom_alt_evaluable": len(hom), "hom_alt_fraction_at_least_0.8": sum(r[7] / r[6] >= .8 for r in hom),
+            "multiallelic_sites": [f"{r[0]}:{r[1]} {r[2]}>{r[3]} GT={r[4]} depth={r[6]} alt={r[7]}"
+                                   for r in rows if "," in r[3]]}
 
 
 def summarize(receipt):
@@ -92,6 +112,8 @@ def summarize(receipt):
                                   "control_sample": sum(r[8] == "found" for r in ctrl) / len(ctrl)},
         "allele_fraction_difficult": {"newly_asserted": allele_fractions(new),
                                       "control_sample": allele_fractions(ctrl)},
+        "genotype_consistency": {"newly_asserted": genotype_consistency(new),
+                                 "control_sample": genotype_consistency(ctrl)},
         "preregistered_decision": decision(s_new, s_ctrl),
         "limited": not_evaluable > LIMITED_NOT_EVALUABLE,
         "newly_asserted_not_supported": [f"{r[0]}:{r[1]} {r[2]}>{r[3]} GT={r[4]} depth={r[6]} alt={r[7]}"

@@ -63,6 +63,28 @@
     "control_sample": 0.9985,
     "newly_asserted": 0.81977671
    },
+   "genotype_consistency": {
+    "control_sample": {
+     "het_evaluable": 3789,
+     "het_fraction_0.2_to_0.8": 3787,
+     "hom_alt_evaluable": 2198,
+     "hom_alt_fraction_at_least_0.8": 2194,
+     "multiallelic_sites": [
+      "chr11:98327988 A>C,G GT=1/2 depth=82 alt=82",
+      "chr13:97731400 A>G,T GT=1/2 depth=90 alt=90",
+      "chr8:40026688 C>A,T GT=1/2 depth=66 alt=66"
+     ]
+    },
+    "newly_asserted": {
+     "het_evaluable": 2442,
+     "het_fraction_0.2_to_0.8": 2442,
+     "hom_alt_evaluable": 65,
+     "hom_alt_fraction_at_least_0.8": 65,
+     "multiallelic_sites": [
+      "chr1:237020948 A>C,G GT=1/2 depth=72 alt=72"
+     ]
+    }
+   },
    "limited": false,
    "median_depth": {
     "control_sample": 78,
@@ -197,6 +219,25 @@
    "dragen_found_fraction": {
     "control_sample": 0.99933333,
     "newly_asserted": 0.87052632
+   },
+   "genotype_consistency": {
+    "control_sample": {
+     "het_evaluable": 3692,
+     "het_fraction_0.2_to_0.8": 3691,
+     "hom_alt_evaluable": 2306,
+     "hom_alt_fraction_at_least_0.8": 2300,
+     "multiallelic_sites": [
+      "chr8:53610674 G>A,C GT=1/2 depth=46 alt=46",
+      "chr9:29469437 C>A,G GT=1/2 depth=61 alt=60"
+     ]
+    },
+    "newly_asserted": {
+     "het_evaluable": 2805,
+     "het_fraction_0.2_to_0.8": 2795,
+     "hom_alt_evaluable": 44,
+     "hom_alt_fraction_at_least_0.8": 42,
+     "multiallelic_sites": []
+    }
    },
    "limited": false,
    "median_depth": {

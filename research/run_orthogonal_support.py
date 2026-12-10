@@ -17,6 +17,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from biomed.benchmark import digest, read_bed
+from research.resume import done_record, finished, fingerprint
 from research.run_phase2 import JAR_PATH, JAR_SHA256, run_tool, validate_hashes
 from research.run_truth_mechanism import WINDOW, manifests, output_dir, records, span, variant_class
 
@@ -42,7 +43,9 @@ def run(data, common):
     for name, item in LONG_READS.items():
         validate_hashes(data, {item["path"]: item["sha256"]})
         out = output_dir(data, name, "4.2.1", "shared")
-        if (out / "done.json").exists():
+        config = fingerprint(jar=JAR_SHA256, flags=["--output-mode", "split", "--ref-overlap", "--vcf-score-field", "QUAL"],
+                             baseline=manifests()["dragen"]["releases"]["4.2.1"]["truth"]["sha256"], calls=item["sha256"])
+        if finished(out, bed, config):
             continue
         out.parent.mkdir(parents=True, exist_ok=True)
         command = ["java", "-Xmx6g", "-jar", str(common / JAR_PATH), "vcfeval", "--output-mode", "split",
@@ -54,7 +57,7 @@ def run(data, common):
             staged = Path(temp) / "shared"
             run_tool([*command, "--output", str(staged)], out.parent / "shared.log")
             files = {f: digest(staged / f) for f in ("tp-baseline.vcf.gz", "fn.vcf.gz")}
-            (staged / "done.json").write_text(json.dumps({"bed_sha256": digest(bed), "outputs_sha256": files}, indent=1))
+            (staged / "done.json").write_text(done_record(bed, config, files))
             staged.rename(out)
 
 

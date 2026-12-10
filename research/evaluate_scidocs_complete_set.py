@@ -122,15 +122,22 @@ def load(data_dir):
 
 def retrieve(encoder, corpus, queries, query_ids, cache):
     ids = sorted(corpus)
+    # Bind the cache to the exact document texts and model files, not only to the document ids (audit, 9 Dec).
+    texts_sha = hashlib.sha256(json.dumps([corpus[i] for i in ids]).encode()).hexdigest()
+    models = list(MODEL_HASHES.values())
     if cache and cache.exists():
         with np.load(cache) as saved:
             if saved["ids"].tolist() != ids:
                 raise ValueError("Cached document vectors are for a different corpus")
+            if "texts_sha256" not in saved or saved["texts_sha256"].item() != texts_sha \
+                    or saved["model_hashes"].tolist() != models:
+                raise ValueError("Cached document vectors are for different texts or a different model; delete the cache")
             vectors = saved["vectors"]
     else:
         vectors = encoder.encode([corpus[i] for i in ids])
         if cache:
-            np.savez(cache, ids=np.asarray(ids), vectors=vectors)
+            np.savez(cache, ids=np.asarray(ids), vectors=vectors, texts_sha256=np.asarray(texts_sha),
+                     model_hashes=np.asarray(models))
     edges = exact_neighbors(vectors)
     shuffled = shuffled_neighbors(edges, 17)
     _, cv, bm, *_ = make_index({i: [corpus[i]] for i in ids})

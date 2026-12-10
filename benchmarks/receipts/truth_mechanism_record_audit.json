@@ -1,0 +1,83 @@
+{
+ "deepvariant": {
+  "fn_reclassified_by_overlap": {
+   "3.3.2": {
+    "indel": {
+     "absent_in_other_release->absent_in_other_release": 7,
+     "allele_or_representation_differs->allele_or_representation_differs": 2,
+     "identical->identical": 883
+    },
+    "snp": {
+     "absent_in_other_release->absent_in_other_release": 39,
+     "genotype_differs->genotype_differs": 5,
+     "identical->identical": 1026
+    }
+   },
+   "4.2.1": {
+    "indel": {
+     "absent_in_other_release->absent_in_other_release": 128,
+     "allele_or_representation_differs->allele_or_representation_differs": 1,
+     "genotype_differs->genotype_differs": 1,
+     "identical->identical": 883
+    },
+    "snp": {
+     "absent_in_other_release->absent_in_other_release": 2496,
+     "allele_or_representation_differs->allele_or_representation_differs": 15,
+     "genotype_differs->genotype_differs": 7,
+     "identical->identical": 1026
+    }
+   }
+  },
+  "paired_identical_records": {
+   "indel": {
+    "FN->FN": 884,
+    "TP->TP": 416342
+   },
+   "snp": {
+    "FN->FN": 1026,
+    "TP->TP": 2806453
+   }
+  }
+ },
+ "dragen": {
+  "fn_reclassified_by_overlap": {
+   "3.3.2": {
+    "indel": {
+     "absent_in_other_release->absent_in_other_release": 7,
+     "allele_or_representation_differs->allele_or_representation_differs": 4,
+     "identical->identical": 503
+    },
+    "snp": {
+     "absent_in_other_release->absent_in_other_release": 50,
+     "allele_or_representation_differs->allele_or_representation_differs": 1,
+     "genotype_differs->genotype_differs": 10,
+     "identical->identical": 356
+    }
+   },
+   "4.2.1": {
+    "indel": {
+     "absent_in_other_release->absent_in_other_release": 32,
+     "allele_or_representation_differs->allele_or_representation_differs": 2,
+     "genotype_differs->genotype_differs": 1,
+     "identical->identical": 503
+    },
+    "snp": {
+     "absent_in_other_release->absent_in_other_release": 369,
+     "allele_or_representation_differs->allele_or_representation_differs": 9,
+     "genotype_differs->genotype_differs": 1,
+     "identical->identical": 356
+    }
+   }
+  },
+  "paired_identical_records": {
+   "indel": {
+    "FN->FN": 503,
+    "TP->TP": 416723
+   },
+   "snp": {
+    "FN->FN": 356,
+    "TP->TP": 2807123
+   }
+  }
+ }
+}

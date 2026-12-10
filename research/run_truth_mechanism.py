@@ -21,6 +21,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from biomed.benchmark import AUTOSOMES, digest, read_bed
+from research.resume import done_record, finished, fingerprint
 from research.run_phase2 import JAR_PATH, JAR_SHA256, run_tool, validate_hashes
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -57,9 +58,11 @@ def output_dir(data, caller, release, scope):
 def run_one(data, common, caller, release, scope):
     sample = manifests()[caller]
     out = output_dir(data, caller, release, scope)
-    if (out / "done.json").exists():
-        return
     bed = data / "work" / "HG003" / release / f"{scope}.bed"
+    config = fingerprint(jar=JAR_SHA256, flags=["--output-mode", "split", "--ref-overlap", "--vcf-score-field", "QUAL"],
+                         baseline=sample["releases"][release]["truth"]["sha256"], calls=sample["query"]["sha256"])
+    if finished(out, bed, config):
+        return
     out.parent.mkdir(parents=True, exist_ok=True)
     command = ["java", "-Xmx3g", "-jar", str(common / JAR_PATH), "vcfeval", "--output-mode", "split",
                "--ref-overlap", "--vcf-score-field", "QUAL", "--threads", "2",
@@ -71,7 +74,7 @@ def run_one(data, common, caller, release, scope):
         staged = Path(temp) / scope
         run_tool([*command, "--output", str(staged)], out.parent / f"{scope}.log")
         files = {name: digest(staged / name) for name in ("tp-baseline.vcf.gz", "fn.vcf.gz")}
-        (staged / "done.json").write_text(json.dumps({"bed_sha256": digest(bed), "outputs_sha256": files}, indent=1))
+        (staged / "done.json").write_text(done_record(bed, config, files))
         staged.rename(out)
 
 

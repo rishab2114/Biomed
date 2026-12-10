@@ -67,6 +67,16 @@ def bootstrap(matrix, rng):
     return out
 
 
+def recall_split(totals):
+    """Exact split of the shared-BED recall change (added 9 Dec after an audit): recall = 1 - FN/N, so
+    delta = -(FN_new - FN_old)/N_new [false-negative change] + FN_old * (1/N_old - 1/N_new) [truth-count change]."""
+    (tp1, fn1), (tp2, fn2) = (totals[RUNS.index((r, "shared"))] for r in ("3.3.2", "4.2.1"))
+    n1, n2 = tp1 + fn1, tp2 + fn2
+    return {"truth_records": [int(n1), int(n2)], "delta": 100 * float(fn1 / n1 - fn2 / n2),
+            "from_false_negative_change": 100 * float(-(fn2 - fn1) / n2),
+            "from_truth_count_change": 100 * float(fn1 * (1 / n1 - 1 / n2))}
+
+
 def build():
     import numpy as np
 
@@ -102,6 +112,7 @@ def build():
                 "bootstrap_95_interval_pp": bootstrap(matrix, rng),
                 "shared_fn_by_mechanism": mech,
                 "shared_fn_change": {"old": fn_old, "new": fn_new, "change": fn_new - fn_old, "by_mechanism": change},
+                "truth_term_recall_split_pp": recall_split(totals),
             }
         out["callers"][caller] = row
     return rounded(out)

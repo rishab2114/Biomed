@@ -62,6 +62,22 @@ A paralogous copy mis-mapped onto a site can push the ALT fraction past 20% with
 
 The newly asserted heterozygous sites look like ordinary heterozygous SNVs, centred on 0.5. There is a slight excess of low fractions: 1.0 point more than the control on HG002 and 1.1 points more on HG003. That excess is small and is left as a lead.
 
+### What "supported" means, and genotype fit (descriptive, added 9 December)
+
+The preregistered rule asks only whether enough reads carry an asserted **ALT** allele. It does not test the asserted genotype. An external audit showed synthetic cases it would pass: a homozygous-ALT site with 80% reference reads, and a 1/2 site with one ALT allele absent. So "supported" in this report means *ALT-allele support*.
+
+To see how far genotypes also fit, an evaluable site counts as genotype-consistent when its ALT fraction is 0.2–0.8 for a heterozygous call or ≥ 0.8 for homozygous ALT ([aggregate](../benchmarks/aggregate/read_support.json), `genotype_consistency`).
+
+| | HG002 newly asserted | HG002 control | HG003 newly asserted | HG003 control |
+| --- | ---: | ---: | ---: | ---: |
+| Heterozygous, fraction 0.2–0.8 | 2,442 / 2,442 | 3,787 / 3,789 | 2,795 / 2,805 | 3,691 / 3,692 |
+| Homozygous ALT, fraction ≥ 0.8 | 65 / 65 | 2,194 / 2,198 | 42 / 44 | 2,300 / 2,306 |
+| Multiallelic (1/2), not split by allele | 1 | 3 | 0 | 2 |
+
+The 10 heterozygous HG003 misfits are the 10 unsupported sites. The two homozygous ones have ALT fractions of 0.78 and 0.79. So beyond ALT presence, the asserted genotypes also fit the reads at almost every site. The multiallelic sites cannot be checked per allele, because the receipt sums reads over the asserted ALTs.
+
+**Decision guard.** The audit also showed that `decision(0, 0)` returned A, because 0 ≥ 0.9 × 0. A ratio is meaningless when the method fails on known variants, so the rule now returns inconclusive unless the control's support is at least 0.9. This guard was added after the fact and is not preregistered. It changes nothing here, since the controls are at 99.97%.
+
 ## Read-access fault: what happened and how validity was checked
 
 This is recorded in DISCUSSION.md (8 December).
@@ -93,3 +109,5 @@ An independent audit (8 December) recounted a seeded sample of sites (seed 777; 
 - **SNVs only.** Indels were not assessed.
 - **Read source.** One ONT release and one basecaller for each sample.
 - **The fault.** It is the reason the sanity fields exist. A future rerun should check them first, and repeat the samtools comparison.
+- **Partial undercounts.** The retry logic catches zero counts, not partial ones. As a check (9 December), each CRAM's count was compared with its usual share of depth at every site with depth ≥ 30. Seven of about 17,300 sites fell more than 4 SD low; a `samtools mpileup` recount reproduced every one of them exactly, so they are real flowcell coverage differences.
+- **Genotypes.** The rule tests ALT presence (see above). The genotype fit is descriptive.

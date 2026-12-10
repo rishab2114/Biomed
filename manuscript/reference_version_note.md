@@ -31,7 +31,7 @@ We applied this to public DRAGEN callsets for HG002 (v4.2.1 → v5.0q draft, and
 - **Independent long reads confirm the newly asserted variants.** In a preregistered check, nanopore (ONT R10.4) calls, which v4.2.1 did not use as a variant source, supported 98.2% of the 2,850 newly asserted HG003 SNVs. Long-standing SNVs had 99.9% support; the preregistered threshold was 90% of that.
   - 99.9% of these sites lie in low-mappability or segmental-duplication regions.
   - The short-read callers found 87.1% (DRAGEN) and 12.4% (DeepVariant) of them.
-- **A second preregistered check, with no calling model, replicated this on HG002.** Counting raw nanopore reads that carry the asserted allele, 100% of the 2,508 SNVs that v4.2.1 newly asserts for HG002 were supported (control 99.97%). The same count on HG003 gave 99.6% (control 99.97%). Both are Reading A under a rule fixed in advance.
+- **A second preregistered check, with no calling model, replicated this on HG002.** Counting raw nanopore reads that carry the asserted ALT allele, 100% of the 2,508 SNVs that v4.2.1 newly asserts for HG002 were supported (control 99.97%). The same count on HG003 gave 99.6% (control 99.97%). Both are Reading A under a rule fixed in advance. The rule tests ALT presence, not the genotype; ALT fractions also fit the asserted genotype at 2,507 of 2,507 single-ALT HG002 sites and 2,837 of 2,849 HG003 sites (descriptive).
 
 **Conclusion.** An accuracy change reported across benchmark releases is mostly a statement about the benchmark. The remainder, measured on identical coordinates, is largely the older release's false reference calls in difficult regions. Such errors can hide real differences between callers. Reports should state the full benchmark version (truth VCF, BED, comparator, reference, policy), and cross-release comparisons should report the scope and truth terms separately. This applies an existing version-vector framework (Lin 2026) to germline benchmarks; it does not propose a new one.
 
@@ -174,8 +174,9 @@ Change in shared-coordinate false negatives, v3.3.2 → v4.2.1, by mechanism:
 | DRAGEN | Indel | +24 | 0 | +1 | −2 | +25 |
 
 - **Newly asserted variants.** Almost all of the truth term comes from variants that v4.2.1 asserts inside coordinates v3.3.2 also called confident, with no v3.3.2 record nearby. So v3.3.2 asserted the reference genotype there.
-- **Representation.** Representation changes are negligible.
-- **Matching context.** Records identical in both releases were missed equally often under both, so there is no matching-context effect.
+- **Representation.** Representation changes are negligible: at most 15 records against thousands. A record-level audit (9 Dec, not preregistered) reclassified every false negative by span overlap instead of start-within-10-bp. No class changed for either caller, so no earlier record that starts further upstream but spans the site was missed.
+- **Matching context.** Paired record by record, every truth record identical in both releases had the same outcome under both: zero TP→FN and zero FN→TP transitions, for both callers and both classes (2.8 million SNV and 0.4 million indel records each). Equal counts alone would not have shown this.
+- **Numerator, not denominator.** The truth term is a recall change, so it also moves with the number of truth records. Splitting it exactly, the denominator part is at most 0.8% of the term (+0.00001 to +0.00008 points). So the false-negative attribution carries over to recall.
 - **Stop rule.** Per-record and ROC recalls agreed within 0.0002 points.
 
 Block-bootstrap 95% intervals, in points:
@@ -230,8 +231,9 @@ No interval includes zero, and the two callers' SNV truth-term intervals do not 
 | Newly asserted | 2,508 | 2,850 |
 | In difficult regions | 99.8% | 99.9% |
 | Not evaluable | 0.0% | 0.04% |
-| Supported by reads, newly asserted | 100.0% | 99.6% |
-| Supported by reads, control (reweighted) | 99.97% | 99.97% |
+| ALT read support, newly asserted | 100.0% | 99.6% |
+| ALT read support, control (reweighted) | 99.97% | 99.97% |
+| Allele fraction fits the genotype, newly asserted (descriptive) | 2,507 / 2,507 | 2,837 / 2,849 |
 | Ratio (threshold 0.9) | 1.000 | 0.997 |
 | Found by DRAGEN, newly asserted | 82.0% | 87.1% |
 
@@ -248,7 +250,7 @@ No interval includes zero, and the two callers' SNV truth-term intervals do not 
 **The truth term.**
 - It is small, but it is the part a "same regions" comparison does not remove.
 - It is the closest available estimate of the reference's own examination uncertainty between releases.
-- Its direction was the same for both callers, but its size was not: −0.088 against −0.011 points for HG003 SNVs. So a cross-release comparison *between* callers is not neutral either: the revision penalised one caller more than the other on identical coordinates; the block-bootstrap intervals do not overlap. The mechanism is newly asserted variants. Independent nanopore evidence confirms them on two samples: 98–100% depending on sample and method, with no calling model in the HG002 check. Almost all lie in difficult regions. So the truth term measures the **older release's own false reference calls inside its confident regions**: at least about 2,850 SNVs for HG003 and 2,500 for HG002.
+- Its direction was the same for both callers, but its size was not: −0.088 against −0.011 points for HG003 SNVs. So a cross-release comparison *between* callers is not neutral either: the revision penalised one caller more than the other on identical coordinates; the block-bootstrap intervals do not overlap. The mechanism is newly asserted variants. Independent nanopore evidence confirms them on two samples: 98–100% depending on sample and method, with no calling model in the HG002 check. Almost all lie in difficult regions. So the truth term mostly measures the **older release's reference calls inside its confident regions at sites where independent reads carry the ALT allele**: 2,839 of the 2,849 evaluable newly asserted HG003 SNVs and all 2,508 for HG002. This is strong evidence that those reference calls were wrong, not proof. The reads were aligned to the same reference, so a shared mapping artifact in segmental duplications cannot be fully excluded (§5).
 - These errors were not neutral between callers. Under v3.3.2 a caller lost nothing by missing these variants and was charged false positives for finding them. DRAGEN finds 87% of them and DeepVariant 12%, so the old benchmark hid a real difference between the callers in difficult regions. Why DRAGEN does better there was not tested.
 
 **Recommendations**, an application of existing frameworks:

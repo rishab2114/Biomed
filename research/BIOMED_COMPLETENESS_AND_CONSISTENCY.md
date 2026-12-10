@@ -54,7 +54,7 @@ The 15 source papers in the matched passage experiment carry 3 to 9 questions ea
 | Rewired control | 67.2% | 15/15 | 1/15 |
 | Direct passage search | 93.4% | 15/15 | 7/15 |
 
-**Reading.** Every method found something for every paper. No paper-shortlist method answered every question about a paper more than once in 15. The variants are not equally hard: masked questions reuse source wording, and the paraphrase does not. So this is a lower bound on consistency for equal-difficulty variants, not an estimate of it. A proper test needs several *independent paraphrases of the same information need*. The planned human-authored retrieval set (DISCUSSION priority 1) should collect at least three per need.
+**Reading.** Every method found something for every paper. No paper-shortlist method answered every question about a paper more than once in 15. The variants are not equally hard: masked questions reuse source wording, and the paraphrase does not. So this measures *coverage of different questions about the same paper*, not robustness to paraphrase, and it is no bound on paraphrase consistency either way. (An earlier version called it a lower bound; an audit on 9 December showed that this was not justified, because the questions target different information.) A proper test needs several *independent paraphrases of the same information need*. The planned human-authored retrieval set (DISCUSSION priority 1) should collect at least three per need.
 
 ## Limits
 

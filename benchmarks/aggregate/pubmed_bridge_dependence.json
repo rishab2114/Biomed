@@ -1,0 +1,172 @@
+{
+ "cutoffs": {
+  "2020": {
+   "arms": {
+    "graph": {
+     "proposals": 183,
+     "unique_pairs": 148,
+     "unique_rate": 0.195946,
+     "unique_studied_later": 29
+    },
+    "popularity": {
+     "proposals": 183,
+     "unique_pairs": 153,
+     "unique_rate": 0.163399,
+     "unique_studied_later": 25
+    },
+    "random": {
+     "proposals": 183,
+     "unique_pairs": 176,
+     "unique_rate": 0.079545,
+     "unique_studied_later": 14
+    }
+   },
+   "frequency_tertiles": {
+    "expected_co_mention_cuts": [
+     0.007283,
+     0.079388
+    ],
+    "studied_later_by_tertile": {
+     "graph": [
+      "1/37",
+      "12/55",
+      "16/56"
+     ],
+     "popularity": [
+      "0/6",
+      "4/44",
+      "21/103"
+     ],
+     "random": [
+      "0/82",
+      "4/57",
+      "10/37"
+     ]
+    }
+   },
+   "graph_minus_popularity": {
+    "anchor_level_preregistered": {
+     "anchor_bootstrap_95": [
+      -0.038251,
+      0.060109
+     ],
+     "difference": 0.010929
+    },
+    "concept_cluster_bootstrap_95": [
+     -0.063294,
+     0.125632
+    ],
+    "frequency_standardised_difference": 0.085017,
+    "unique_pair_bootstrap_95": [
+     -0.054187,
+     0.119502
+    ],
+    "unique_pair_difference": 0.032547
+   },
+   "graph_minus_random": {
+    "anchor_level_preregistered": {
+     "anchor_bootstrap_95": [
+      0.076503,
+      0.180328
+     ],
+     "difference": 0.131148
+    },
+    "concept_cluster_bootstrap_95": [
+     0.023203,
+     0.22992
+    ],
+    "frequency_standardised_difference": 0.067603,
+    "unique_pair_bootstrap_95": [
+     0.043151,
+     0.195332
+    ],
+    "unique_pair_difference": 0.1164
+   }
+  },
+  "2022": {
+   "arms": {
+    "graph": {
+     "proposals": 186,
+     "unique_pairs": 147,
+     "unique_rate": 0.183673,
+     "unique_studied_later": 27
+    },
+    "popularity": {
+     "proposals": 186,
+     "unique_pairs": 150,
+     "unique_rate": 0.133333,
+     "unique_studied_later": 20
+    },
+    "random": {
+     "proposals": 186,
+     "unique_pairs": 174,
+     "unique_rate": 0.063218,
+     "unique_studied_later": 11
+    }
+   },
+   "frequency_tertiles": {
+    "expected_co_mention_cuts": [
+     0.008693,
+     0.093444
+    ],
+    "studied_later_by_tertile": {
+     "graph": [
+      "3/34",
+      "8/59",
+      "16/54"
+     ],
+     "popularity": [
+      "1/4",
+      "2/43",
+      "17/103"
+     ],
+     "random": [
+      "3/86",
+      "0/54",
+      "8/34"
+     ]
+    }
+   },
+   "graph_minus_popularity": {
+    "anchor_level_preregistered": {
+     "anchor_bootstrap_95": [
+      -0.026882,
+      0.075269
+     ],
+     "difference": 0.026882
+    },
+    "concept_cluster_bootstrap_95": [
+     -0.038056,
+     0.14547
+    ],
+    "frequency_standardised_difference": 0.046552,
+    "unique_pair_bootstrap_95": [
+     -0.030612,
+     0.131701
+    ],
+    "unique_pair_difference": 0.05034
+   },
+   "graph_minus_random": {
+    "anchor_level_preregistered": {
+     "anchor_bootstrap_95": [
+      0.080645,
+      0.188172
+     ],
+     "difference": 0.134409
+    },
+    "concept_cluster_bootstrap_95": [
+     0.036822,
+     0.221368
+    ],
+    "frequency_standardised_difference": 0.089171,
+    "unique_pair_bootstrap_95": [
+     0.051959,
+     0.193174
+    ],
+    "unique_pair_difference": 0.120455
+   }
+  }
+ },
+ "description": "Cross-field bridge results counted once per unique concept pair, with dependence-aware intervals.",
+ "resamples": 5000
+}

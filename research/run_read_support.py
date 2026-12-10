@@ -20,6 +20,7 @@ from multiprocessing import Pool
 from pathlib import Path
 
 from biomed.benchmark import digest, read_bed
+from research.resume import checkpoint_guard, done_record, finished, fingerprint
 from research.run_orthogonal_support import inside
 from research.run_phase2 import JAR_PATH, JAR_SHA256, run_tool, validate_hashes
 from research.run_truth_mechanism import WINDOW, records, span, variant_class
@@ -53,12 +54,14 @@ def dragen_dir(data, sample):
 def dragen(data, common, sample):
     """RTG split run of DRAGEN against v4.2.1 on the shared BED (HG003 already has one from the mechanism run)."""
     out = dragen_dir(data, sample)
-    if (out / "done.json").exists():
+    entry = manifest(sample)["samples"][sample]
+    bed = data / "work" / sample / "4.2.1" / "shared.bed"
+    config = fingerprint(jar=JAR_SHA256, flags=["--output-mode", "split", "--ref-overlap", "--vcf-score-field", "QUAL"],
+                         baseline=entry["releases"]["4.2.1"]["truth"]["sha256"], calls=entry["query"]["sha256"])
+    if finished(out, bed, config):
         return
     validate_hashes(common, {JAR_PATH: JAR_SHA256})
-    entry = manifest(sample)["samples"][sample]
     validate_hashes(data, {entry["query"]["path"]: entry["query"]["sha256"]})
-    bed = data / "work" / sample / "4.2.1" / "shared.bed"
     out.parent.mkdir(parents=True, exist_ok=True)
     command = ["java", "-Xmx3g", "-jar", str(common / JAR_PATH), "vcfeval", "--output-mode", "split",
                "--ref-overlap", "--vcf-score-field", "QUAL", "--threads", "2",
@@ -69,7 +72,7 @@ def dragen(data, common, sample):
         staged = Path(temp) / "shared"
         run_tool([*command, "--output", str(staged)], out.parent / "shared.log")
         files = {f: digest(staged / f) for f in ("tp-baseline.vcf.gz", "fn.vcf.gz")}
-        (staged / "done.json").write_text(json.dumps({"bed_sha256": digest(bed), "outputs_sha256": files}, indent=1))
+        (staged / "done.json").write_text(done_record(bed, config, files))
         staged.rename(out)
 
 
@@ -196,6 +199,8 @@ def pileup(data, common, sample, workers):
     # Checkpoint with per-CRAM counts, so a stopped run resumes and per-CRAM dropouts stay visible.
     cache = data / "read_support" / f"{sample}.per_cram.jsonl"
     cache.parent.mkdir(parents=True, exist_ok=True)
+    checkpoint_guard(cache, {"crams": CRAMS[sample], "min_mapq": MIN_MAPQ, "min_baseq": MIN_BASEQ,
+                             "reference_fai_sha256": digest(common / "grch38.fa.fai")})
     done = {}
     if cache.exists():
         for line in cache.read_text().splitlines():

@@ -33,9 +33,31 @@ The table counts false negatives on the coordinates both releases assess, v3.3.2
    - So the plan's downgrade condition, "mostly representation, so a comparator artifact", **did not occur**.
    - Finding 3 of the note stands. It is a statement about truth *content*.
 3. **There is no matching-context effect.** Records that are identical in both releases were missed equally often under both (for example 1,026 against 1,026 DeepVariant SNVs).
+   - *Correction, 9 December (audit):* equal counts do not show that the *same* records were missed. A record-level check now does: see "Record-level audit" below. Every identical record has the same outcome under both releases.
 4. **Who is right is not settled here.** Either v3.3.2 had false reference calls in its confident regions, which is what a later, better-supported release would fix, or v4.2.1 added false variants.
    - Both callers miss many of these sites, and DeepVariant misses about 8 times as many SNVs as DRAGEN.
    - Settling it needs orthogonal evidence such as long reads or trio consistency. The receipt lists example sites for that review.
+
+### Record-level audit (9 December, not preregistered)
+
+An external audit raised three points about section 1. Each was checked on the RTG per-record output with [`audit_truth_mechanism.py`](audit_truth_mechanism.py) → [`truth_mechanism_record_audit.json`](../benchmarks/receipts/truth_mechanism_record_audit.json).
+
+| Check | DRAGEN | DeepVariant |
+| --- | --- | --- |
+| Identical records, SNV: TP→TP / FN→FN / any transition | 2,807,123 / 356 / **0** | 2,806,453 / 1,026 / **0** |
+| Identical records, indel: TP→TP / FN→FN / any transition | 416,723 / 503 / **0** | 416,342 / 884 / **0** |
+| FNs whose class changes under span overlap instead of start-within-10-bp | **0** | **0** |
+
+| Recall split of the truth term (points) | Δ recall | From FN change | From truth-count change |
+| --- | ---: | ---: | ---: |
+| DRAGEN SNV | −0.0113 | −0.0113 | +0.00001 |
+| DRAGEN indel | −0.0057 | −0.0057 | +0.00005 |
+| DeepVariant SNV | −0.0880 | −0.0880 | +0.00004 |
+| DeepVariant indel | −0.0289 | −0.0290 | +0.00008 |
+
+- **Matching context.** Paired record by record, no identical record changed outcome. This, not the equal counts, is the evidence for item 3.
+- **Representation.** The preregistered rule looks only at records that *start* within 10 bp, so it could miss an earlier deletion that spans the site. Under span overlap no FN changes class, so item 2 holds.
+- **Recall, not only FN counts.** Recall = 1 − FN/N, so the truth term also moves with N. The exact split shows that the denominator part is at most 0.8% of the term. The FN-based attribution in item 1 carries over to recall.
 
 ## 2. Block-bootstrap intervals (1 Mb blocks, 2,000 resamples, paired across runs)
 

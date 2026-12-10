@@ -87,6 +87,15 @@
      "old_scope_restriction": 0.2095945,
      "scope_total": -0.13239101,
      "truth_change_on_shared": -0.0289029
+    },
+    "truth_term_recall_split_pp": {
+     "delta": -0.0289029,
+     "from_false_negative_change": -0.02898329,
+     "from_truth_count_change": 8.038e-05,
+     "truth_records": [
+      417325,
+      417482
+     ]
     }
    },
    "snp": {
@@ -174,6 +183,15 @@
      "old_scope_restriction": 0.03137264,
      "scope_total": -0.46692779,
      "truth_change_on_shared": -0.08799202
+    },
+    "truth_term_recall_split_pp": {
+     "delta": -0.08799202,
+     "from_false_negative_change": -0.08803042,
+     "from_truth_count_change": 3.84e-05,
+     "truth_records": [
+      2807560,
+      2810392
+     ]
     }
    }
   },
@@ -263,6 +281,15 @@
      "old_scope_restriction": 0.12956348,
      "scope_total": 0.023112,
      "truth_change_on_shared": -0.00570243
+    },
+    "truth_term_recall_split_pp": {
+     "delta": -0.00570243,
+     "from_false_negative_change": -0.00574875,
+     "from_truth_count_change": 4.632e-05,
+     "truth_records": [
+      417325,
+      417482
+     ]
     }
    },
    "snp": {
@@ -351,6 +378,15 @@
      "old_scope_restriction": 0.02868317,
      "scope_total": -0.14847005,
      "truth_change_on_shared": -0.01130018
+    },
+    "truth_term_recall_split_pp": {
+     "delta": -0.01130018,
+     "from_false_negative_change": -0.01131515,
+     "from_truth_count_change": 1.497e-05,
+     "truth_records": [
+      2807560,
+      2810392
+     ]
     }
    }
   }

@@ -49,6 +49,26 @@ The intervals below are anchor-clustered bootstrap 95% intervals with 5,000 resa
 2. **The graph was not shown to beat a popularity ranking.** The plan says to read this as "the graph mainly finds frequent concepts". That reading holds for the *preregistered* comparison.
 3. **A descriptive point, not tested.** The graph's proposals are far less frequent than the popularity arm's: the median expected co-occurrence under independence is 0.05 against 0.30. Only 61 of the 186 graph proposals at the 2022 cutoff are also popularity proposals for the same anchor. So the graph reaches the same hit rate as popularity through rarer pairs. That would make its proposals less obvious, but whether it holds at equal frequency is untested. It is the next test (below).
 
+### Audit (9 December): duplicate pairs, dependence and frequency
+
+An external audit pointed out that two anchors can propose the same unordered pair (A → B and B → A). The pair then counts twice, and the anchor bootstrap treats the two copies as separate observations. A reanalysis from the committed outputs, [`evaluate_bridge_dependence.py`](evaluate_bridge_dependence.py) → [`pubmed_bridge_dependence.json`](../benchmarks/aggregate/pubmed_bridge_dependence.json), counts each pair once. It is not preregistered.
+
+| | 2022 | 2020 |
+| --- | --- | --- |
+| Unique pairs, graph / popularity / random | 147 / 150 / 174 (39 / 36 / 12 duplicates) | 148 / 153 / 176 (35 / 30 / 7 duplicates) |
+| Studied later, unique pairs | 18.4% / 13.3% / 6.3% | 19.6% / 16.3% / 8.0% |
+| Graph − random, unique pairs | +12.0 pts | +11.6 pts |
+| … pair bootstrap 95% | [+5.2, +19.3] | [+4.3, +19.5] |
+| … concept-cluster bootstrap 95% | [+3.7, +22.1] | [+2.3, +23.0] |
+| … random reweighted to the graph arm's frequency mix | +8.9 pts | +6.8 pts |
+| Graph − popularity, unique pairs | +5.0 pts [−3.1, +13.2] | +3.3 pts [−5.4, +12.0] |
+
+The concept-cluster bootstrap resamples concepts, so it keeps dependence through any shared concept, not only through the anchor.
+
+- **The primary result survives.** Counted once per pair, graph − random is +12.0 and +11.6 points, and every dependence-aware interval excludes zero.
+- **Part of it is frequency.** Random pairs are much rarer than graph pairs (median expected co-mention 0.01 against 0.05), and frequent pairs are studied later more often in every arm. Reweighted to the graph arm's frequency mix (tertiles of expected co-mention), the advantage shrinks to +8.9 and +6.8 points. Tertiles are coarse and this has no interval, so a frequency-matched random arm is the proper test. That was already the planned next test (below).
+- **Graph versus popularity** is still not established, as the preregistered result already said.
+
 ## Examples relevant to genome sequencing
 
 All of these were proposed by the graph at the 2022 cutoff. All had zero shared PubMed records up to 2022 and were co-mentioned in 2023–2025. A co-mention is not proof that the link was tested.
@@ -82,4 +102,5 @@ These were stated in advance in the plan:
 The next test should be preregistered the same way:
 
 - **Design:** graph against a **frequency-matched** random arm. For each graph proposal, draw a random eligible candidate whose expected co-occurrence lies in the same decile. This separates "path structure" from "concept frequency".
+- **Unit of analysis:** score each unordered pair once, and use a concept-cluster bootstrap (added after the 9 December audit).
 - **Vocabulary:** run it on an automatically extracted vocabulary, for example MeSH terms at each cutoff, to remove the hindsight in the concept list.
