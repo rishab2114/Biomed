@@ -1,67 +1,109 @@
-"""Record-level audit of the truth mechanism (9 Dec 2026, after an external audit; not preregistered).
+"""Record-level audit of the truth mechanism (9-10 Dec 2026, after an external audit; not preregistered).
 
 1. Paired transitions: for every truth record identical in v3.3.2 and v4.2.1 on the shared BED, its TP/FN status
    under each release. Equal FN counts alone do not show that the same records were missed.
-2. Overlap rule: each FN is reclassified with span overlap (+-10 bp) instead of the preregistered start-within-10-bp
-   rule, so an earlier deletion that starts further upstream but spans the site is no longer missed.
+2. Overlap rule: each FN is reclassified with span overlap (+-10 bp) instead of the preregistered rule.
+   - The preregistered rule ("start") uses other-release records that start inside the shared BED and within
+     10 bp of the FN's span.
+   - The overlap rule ("overlap") uses *every* other-release record, wherever it starts. A record counts if its
+     span comes within 10 bp of the FN's span. The lookback is the chromosome's longest record, so no record
+     length is out of reach. (A first version of this audit looked back only 1,010 bp and only at records that
+     start in the BED; a code review on 10 Dec caught that.)
 
   python3 -m research.audit_truth_mechanism DATA_DIR OUTPUT_JSON
 """
-import bisect, json, sys
+
+import bisect
+import json
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
+
 from research import run_truth_mechanism as m
 
-data = Path(sys.argv[1])
-sample = m.manifests()["dragen"]
-bed = m.read_bed(data / "work" / "HG003" / m.RELEASES[0] / "shared.bed")
-BED_ENDS = {c: [e for _, e in iv] for c, iv in bed.items()}
-def inbed(c, p):
-    ends = BED_ENDS.get(c, [])
-    i = bisect.bisect_right(ends, p - 1)
-    return i < len(bed[c]) and bed[c][i][0] <= p - 1 < bed[c][i][1]
-truth = {}
-for rel in m.RELEASES:
-    recs = defaultdict(list)
-    for r in m.records(data / sample["releases"][rel]["truth"]["path"]):
-        if inbed(r[0], r[1]): recs[r[0]].append(r)
-    truth[rel] = recs
-    print(rel, "truth records in shared BED", sum(map(len, recs.values())), flush=True)
-out = {}
-for caller in m.manifests():
-    status = {}
-    for rel in m.RELEASES:
-        d = m.output_dir(data, caller, rel, "shared"); s = {}
-        for name, lab in (("tp-baseline.vcf.gz", "TP"), ("fn.vcf.gz", "FN")):
-            for r in m.records(d / name):
-                cls = m.variant_class(r[2], r[3])
-                if cls != "other": s[r] = (lab, cls)
-        status[rel] = s
-    a, b = m.RELEASES
-    trans = {"snp": Counter(), "indel": Counter()}
-    for k, (la, cls) in status[a].items():
-        if k in status[b]:
-            trans[cls][f"{la}->{status[b][k][0]}"] += 1
-    # Finding 3: FNs labelled absent (start-window rule) that overlap any other-release record by span (+-10 bp)
-    over = {}
-    for rel in m.RELEASES:
-        other = m.RELEASES[1 - m.RELEASES.index(rel)]
-        idx = {c: sorted(v, key=lambda r: r[1]) for c, v in truth[other].items()}
-        starts = {c: [r[1] for r in v] for c, v in idx.items()}
-        cnt = {"snp": Counter(), "indel": Counter()}
-        for k, (lab, cls) in status[rel].items():
-            if lab != "FN": continue
-            c, pos, ref = k[0], k[1], k[2]
-            st, en = m.span(pos, ref)
-            lo = bisect.bisect_left(starts.get(c, []), st - m.WINDOW - 1000)
-            hi = bisect.bisect_right(starts.get(c, []), en + m.WINDOW)
-            cand = idx.get(c, [])[lo:hi]
-            win = [r for r in cand if st - m.WINDOW <= r[1] <= en + m.WINDOW]
-            ovl = [r for r in cand if r[1] <= en + m.WINDOW and m.span(r[1], r[2])[1] >= st - m.WINDOW]
-            old = m.classify((c, pos, ref, k[3], k[4]), win)
-            new = m.classify((c, pos, ref, k[3], k[4]), ovl)
-            cnt[cls][f"{old}->{new}"] += 1
-        over[rel] = {c: dict(v) for c, v in cnt.items()}
-    out[caller] = {"paired_identical_records": {c: dict(v) for c, v in trans.items()}, "fn_reclassified_by_overlap": over}
-    print(caller, json.dumps(out[caller], indent=1), flush=True)
-Path(sys.argv[2]).write_text(json.dumps(out, indent=1, sort_keys=True) + "\n")
+
+def bed_test(bed):
+    ends = {c: [e for _, e in iv] for c, iv in bed.items()}
+
+    def inside(chrom, pos):
+        if chrom not in bed:
+            return False
+        i = bisect.bisect_right(ends[chrom], pos - 1)
+        return i < len(bed[chrom]) and bed[chrom][i][0] <= pos - 1 < bed[chrom][i][1]
+    return inside
+
+
+class SpanIndex:
+    """All records of one release, sorted by start, with the longest span per chromosome as lookback."""
+
+    def __init__(self, records):
+        by_chrom = defaultdict(list)
+        for r in records:
+            by_chrom[r[0]].append(r)
+        self.recs = {c: sorted(v, key=lambda r: r[1]) for c, v in by_chrom.items()}
+        self.starts = {c: [r[1] for r in v] for c, v in self.recs.items()}
+        self.longest = {c: max(len(r[2]) for r in v) for c, v in self.recs.items()}
+
+    def overlapping(self, chrom, start, end):
+        """Records whose span [pos, pos+len(ref)-1] intersects [start, end]."""
+        starts = self.starts.get(chrom, [])
+        lo = bisect.bisect_left(starts, start - self.longest.get(chrom, 1))
+        hi = bisect.bisect_right(starts, end)
+        return [r for r in self.recs.get(chrom, [])[lo:hi] if m.span(r[1], r[2])[1] >= start]
+
+
+def statuses(data, caller, release):
+    out = {}
+    d = m.output_dir(data, caller, release, "shared")
+    for name, label in (("tp-baseline.vcf.gz", "TP"), ("fn.vcf.gz", "FN")):
+        for r in m.records(d / name):
+            cls = m.variant_class(r[2], r[3])
+            if cls != "other":
+                out[r] = (label, cls)
+    return out
+
+
+def main():
+    data, output = Path(sys.argv[1]), Path(sys.argv[2])
+    sample = m.manifests()["dragen"]
+    inside = bed_test(m.read_bed(data / "work" / "HG003" / m.RELEASES[0] / "shared.bed"))
+    index = {}
+    for release in m.RELEASES:
+        index[release] = SpanIndex(m.records(data / sample["releases"][release]["truth"]["path"]))
+        print(release, "longest record per chromosome, max", max(index[release].longest.values()), flush=True)
+    out = {}
+    for caller in m.manifests():
+        status = {release: statuses(data, caller, release) for release in m.RELEASES}
+        a, b = m.RELEASES
+        transitions = {"snp": Counter(), "indel": Counter()}
+        for key, (label, cls) in status[a].items():
+            if key in status[b]:
+                transitions[cls][f"{label}->{status[b][key][0]}"] += 1
+        reclassified = {}
+        for release in m.RELEASES:
+            other = index[m.RELEASES[1 - m.RELEASES.index(release)]]
+            counts = {"snp": Counter(), "indel": Counter()}
+            changed = []
+            for key, (label, cls) in status[release].items():
+                if label != "FN":
+                    continue
+                chrom, pos, ref, alts, gt = key
+                start, end = m.span(pos, ref)
+                nearby = other.overlapping(chrom, start - m.WINDOW, end + m.WINDOW)
+                preregistered = [r for r in nearby if start - m.WINDOW <= r[1] <= end + m.WINDOW and inside(r[0], r[1])]
+                old = m.classify(key, preregistered)
+                new = m.classify(key, nearby)
+                counts[cls][f"{old}->{new}"] += 1
+                if old != new and len(changed) < 20:
+                    changed.append(f"{chrom}:{pos} {ref}>{','.join(alts)} {old}->{new}")
+            reclassified[release] = {"counts": {c: dict(sorted(v.items())) for c, v in counts.items()},
+                                     "examples_of_changes": changed}
+        out[caller] = {"paired_identical_records": {c: dict(sorted(v.items())) for c, v in transitions.items()},
+                       "fn_reclassified_by_overlap": reclassified}
+        print(caller, json.dumps(out[caller], indent=1), flush=True)
+    out["overlap_rule"] = "all other-release records; lookback = longest record on the chromosome"
+    output.write_text(json.dumps(out, indent=1, sort_keys=True) + "\n")
+
+
+if __name__ == "__main__":
+    main()

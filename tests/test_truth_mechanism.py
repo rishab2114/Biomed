@@ -86,10 +86,17 @@ class CommittedReadSupport(unittest.TestCase):
         from research import evaluate_read_support as ev
 
         for module in (ev, eo):
-            self.assertTrue(module.decision(0.0, 0.0).startswith("inconclusive"))
-            self.assertTrue(module.decision(0.5, 0.6).startswith("inconclusive"))
+            # the preregistered rule is unchanged, including its known degenerate case
+            self.assertTrue(module.decision(0.0, 0.0).startswith("A:"))
             self.assertTrue(module.decision(0.99, 0.999).startswith("A:"))
             self.assertTrue(module.decision(0.4, 0.999).startswith("B:"))
+            self.assertEqual(module.decision(0.6, 0.999), "inconclusive")
+            # the guarded variant refuses an unvalidated control
+            self.assertTrue(module.guarded_decision(0.0, 0.0).startswith("inconclusive"))
+            self.assertTrue(module.guarded_decision(0.5, 0.6).startswith("inconclusive"))
+            self.assertTrue(module.guarded_decision(None, 0.99).startswith("inconclusive"))
+            self.assertTrue(module.guarded_decision(0.99, 0.999).startswith("A:"))
+            self.assertTrue(module.guarded_decision(0.4, 0.999).startswith("B:"))
 
     def test_resume_refuses_a_different_configuration(self):
         import tempfile
@@ -115,6 +122,42 @@ class CommittedReadSupport(unittest.TestCase):
             checkpoint_guard(cache, {"a": 1})
             cache.write_text("[]\n")
             checkpoint_guard(cache, {"a": 1})
+            with self.assertRaises(SystemExit):
+                checkpoint_guard(cache, {"a": 2})
+
+    def test_configless_done_and_cache_need_an_explicit_backfill(self):
+        import json
+        import os
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+
+        from biomed.benchmark import digest
+        from research.resume import BACKFILL_ENV, checkpoint_guard, finished
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out, bed = Path(tmp) / "run", Path(tmp) / "a.bed"
+            out.mkdir()
+            bed.write_text("chr1\t0\t10\n")
+            (out / "x.vcf.gz").write_bytes(b"x")
+            legacy = {"bed_sha256": digest(bed), "outputs_sha256": {"x.vcf.gz": digest(out / "x.vcf.gz")}}
+            (out / "done.json").write_text(json.dumps(legacy))
+            cache = Path(tmp) / "c.jsonl"
+            cache.write_text("[]\n")
+            with mock.patch.dict(os.environ, {}, clear=False):
+                os.environ.pop(BACKFILL_ENV, None)
+                with self.assertRaises(SystemExit):
+                    finished(out, bed, "cfg1")
+                with self.assertRaises(SystemExit):
+                    checkpoint_guard(cache, {"a": 1})
+            with mock.patch.dict(os.environ, {BACKFILL_ENV: "1"}):
+                self.assertTrue(finished(out, bed, "cfg1"))
+                checkpoint_guard(cache, {"a": 1})
+            # the attested configuration is now enforced without the variable
+            os.environ.pop(BACKFILL_ENV, None)
+            self.assertTrue(finished(out, bed, "cfg1"))
+            with self.assertRaises(SystemExit):
+                finished(out, bed, "cfg2")
             with self.assertRaises(SystemExit):
                 checkpoint_guard(cache, {"a": 2})
 

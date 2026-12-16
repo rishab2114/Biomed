@@ -58,6 +58,7 @@
      }
     }
    },
+   "decision_with_control_guard": "A: newly asserted SNVs have nanopore read support about as often as long-standing SNVs",
    "difficult_fraction_newly_asserted": 0.99800638,
    "dragen_found_fraction": {
     "control_sample": 0.9985,
@@ -215,6 +216,7 @@
      }
     }
    },
+   "decision_with_control_guard": "A: newly asserted SNVs have nanopore read support about as often as long-standing SNVs",
    "difficult_fraction_newly_asserted": 0.99894737,
    "dragen_found_fraction": {
     "control_sample": 0.99933333,

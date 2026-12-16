@@ -46,7 +46,7 @@ An external audit raised three points about section 1. Each was checked on the R
 | --- | --- | --- |
 | Identical records, SNV: TP→TP / FN→FN / any transition | 2,807,123 / 356 / **0** | 2,806,453 / 1,026 / **0** |
 | Identical records, indel: TP→TP / FN→FN / any transition | 416,723 / 503 / **0** | 416,342 / 884 / **0** |
-| FNs whose class changes under span overlap instead of start-within-10-bp | **0** | **0** |
+| FNs whose class changes under span overlap instead of start-within-10-bp | **0** | **1 per release** (indel chr17:14756245 CT>C: absent → identical) |
 
 | Recall split of the truth term (points) | Δ recall | From FN change | From truth-count change |
 | --- | ---: | ---: | ---: |

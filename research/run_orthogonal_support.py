@@ -17,7 +17,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from biomed.benchmark import digest, read_bed
-from research.resume import done_record, finished, fingerprint
+from research.resume import done_record, finished, fingerprint, reference_fingerprint
 from research.run_phase2 import JAR_PATH, JAR_SHA256, run_tool, validate_hashes
 from research.run_truth_mechanism import WINDOW, manifests, output_dir, records, span, variant_class
 
@@ -44,6 +44,7 @@ def run(data, common):
         validate_hashes(data, {item["path"]: item["sha256"]})
         out = output_dir(data, name, "4.2.1", "shared")
         config = fingerprint(jar=JAR_SHA256, flags=["--output-mode", "split", "--ref-overlap", "--vcf-score-field", "QUAL"],
+                         reference=reference_fingerprint(common),
                              baseline=manifests()["dragen"]["releases"]["4.2.1"]["truth"]["sha256"], calls=item["sha256"])
         if finished(out, bed, config):
             continue

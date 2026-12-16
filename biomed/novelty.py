@@ -35,6 +35,28 @@ def date_filter(start, end):
     return f"{start}:{end}[pdat]"
 
 
+def checked_count(term, result):
+    """Return the count of an esearch result, or raise if PubMed did not run the query as written.
+
+    Every query here is an AND of quoted phrases and a date window. PubMed reports a quoted phrase that is not in
+    its index under warninglist.quotedphrasesnotfound and returns 0, which is the right count for an AND. The
+    results that would be wrong are an ignored phrase (the query ran without it), an unknown field, or a nonzero
+    count next to a not-found phrase: each could inflate a count (audit, 10 Dec). They are rejected, not stored.
+    """
+    if "ERROR" in result or "count" not in result:
+        raise ValueError(f"PubMed rejected the query {term!r}: {result.get('ERROR')}")
+    warnings, errors = result.get("warninglist") or {}, result.get("errorlist") or {}
+    count = int(result["count"])
+    if warnings.get("phrasesignored"):
+        raise ValueError(f"PubMed ignored a phrase in {term!r}: {warnings['phrasesignored']}")
+    if errors.get("fieldsnotfound") or errors.get("phrasesnotfound"):
+        raise ValueError(f"PubMed could not resolve {term!r}: {errors}")
+    if warnings.get("quotedphrasesnotfound") and count != 0:
+        raise ValueError(f"PubMed returned {count} for {term!r} although a phrase was not found: "
+                         f"{warnings['quotedphrasesnotfound']}")
+    return count
+
+
 class PubMedCounts:
     """Exact-query PubMed record counts with a replayable cache.
 
@@ -63,9 +85,7 @@ class PubMedCounts:
             try:
                 with urlopen(f"{ESEARCH}?{query}", timeout=30) as response:
                     result = json.load(response)["esearchresult"]
-                if "ERROR" in result or "count" not in result:
-                    raise ValueError(f"PubMed rejected the query {term!r}: {result.get('ERROR')}")
-                return int(result["count"])
+                return checked_count(term, result)
             except (OSError, KeyError, json.JSONDecodeError):
                 if attempt == self.retries - 1:
                     raise

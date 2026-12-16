@@ -22,19 +22,25 @@ STRATA = ("difficult", "not_difficult")
 LIMITED_NOT_EVALUABLE = 0.20
 
 
-# Guard added 9 Dec after an audit counterexample (decision(0, 0) returned A); not part of the preregistered rule.
-# A ratio means nothing if the method fails on known variants, so the control must itself be well supported.
-MIN_CONTROL_SUPPORT = 0.9
-
-
 def decision(s_new, s_ctrl):
-    if s_new is None or s_ctrl is None or s_ctrl < MIN_CONTROL_SUPPORT:
-        return "inconclusive: the control's support rate is missing or below 0.9, so the method is not validated"
+    """The preregistered rule, unchanged: A if s_new >= 0.9*s_ctrl, B if < 0.5*s_ctrl, else inconclusive."""
     if s_new >= 0.9 * s_ctrl:
         return "A: newly asserted SNVs have nanopore read support about as often as long-standing SNVs"
     if s_new < 0.5 * s_ctrl:
         return "B: newly asserted SNVs lack independent nanopore read support"
     return "inconclusive"
+
+
+# Added 9 Dec after an audit counterexample (decision(0, 0) returns A). NOT part of the preregistered rule, so it is
+# reported in a separate field. A ratio means nothing if the method fails on known variants, so the control must
+# itself be well supported.
+MIN_CONTROL_SUPPORT = 0.9
+
+
+def guarded_decision(s_new, s_ctrl):
+    if s_new is None or s_ctrl is None or s_ctrl < MIN_CONTROL_SUPPORT:
+        return "inconclusive: the control's support rate is missing or below 0.9, so the method is not validated"
+    return decision(s_new, s_ctrl)
 
 
 def tally(rows):
@@ -115,6 +121,7 @@ def summarize(receipt):
         "genotype_consistency": {"newly_asserted": genotype_consistency(new),
                                  "control_sample": genotype_consistency(ctrl)},
         "preregistered_decision": decision(s_new, s_ctrl),
+        "decision_with_control_guard": guarded_decision(s_new, s_ctrl),
         "limited": not_evaluable > LIMITED_NOT_EVALUABLE,
         "newly_asserted_not_supported": [f"{r[0]}:{r[1]} {r[2]}>{r[3]} GT={r[4]} depth={r[6]} alt={r[7]}"
                                          for r in new if supported(r[6], r[7]) == "not_supported"],

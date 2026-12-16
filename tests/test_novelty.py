@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 from biomed import upstream
-from biomed.novelty import PubMedCounts, assess, label, phrase
+from biomed.novelty import PubMedCounts, assess, checked_count, label, phrase
 
 
 def fake_pubmed(table):
@@ -93,6 +93,21 @@ class CommittedReplay(unittest.TestCase):
         papers = [{"concepts": ["a", "b"], "scope": "genomics"}, {"concepts": ["a"], "scope": "chemistry"},
                   {"concepts": ["a"], "scope": "chemistry"}, {"concepts": ["b"], "scope": "discovery"}]
         self.assertEqual(concept_fields(papers), {"a": "chemistry", "b": "discovery"})
+
+class CheckedCount(unittest.TestCase):
+    def test_accepts_normal_and_zero_with_unfound_phrase(self):
+        self.assertEqual(checked_count("t", {"count": "12"}), 12)
+        self.assertEqual(checked_count("t", {"count": "0", "warninglist": {"quotedphrasesnotfound": ["x"]}}), 0)
+
+    def test_rejects_results_that_may_not_reflect_the_query(self):
+        for bad in ({"count": "5", "warninglist": {"phrasesignored": ["x"]}},
+                    {"count": "5", "errorlist": {"fieldsnotfound": ["x"]}},
+                    {"count": "5", "errorlist": {"phrasesnotfound": ["x"]}},
+                    {"count": "5", "warninglist": {"quotedphrasesnotfound": ["x"]}},
+                    {"ERROR": "bad"}, {}):
+            with self.assertRaises(ValueError, msg=str(bad)):
+                checked_count("t", bad)
+
 
 if __name__ == "__main__":
     unittest.main()

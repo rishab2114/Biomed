@@ -21,7 +21,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from biomed.benchmark import AUTOSOMES, digest, read_bed
-from research.resume import done_record, finished, fingerprint
+from research.resume import done_record, finished, fingerprint, reference_fingerprint
 from research.run_phase2 import JAR_PATH, JAR_SHA256, run_tool, validate_hashes
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -60,6 +60,7 @@ def run_one(data, common, caller, release, scope):
     out = output_dir(data, caller, release, scope)
     bed = data / "work" / "HG003" / release / f"{scope}.bed"
     config = fingerprint(jar=JAR_SHA256, flags=["--output-mode", "split", "--ref-overlap", "--vcf-score-field", "QUAL"],
+                         reference=reference_fingerprint(common),
                          baseline=sample["releases"][release]["truth"]["sha256"], calls=sample["query"]["sha256"])
     if finished(out, bed, config):
         return

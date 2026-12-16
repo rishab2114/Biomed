@@ -36,19 +36,25 @@ def pooled(rows, callset):
     return total
 
 
-# Guard added 9 Dec after an audit counterexample (decision(0, 0) returned A); not part of the preregistered rule.
-# A ratio means nothing if the method fails on known variants, so the control must itself be well supported.
-MIN_CONTROL_SUPPORT = 0.9
-
-
 def decision(s_new, s_ctrl):
-    if s_new is None or s_ctrl is None or s_ctrl < MIN_CONTROL_SUPPORT:
-        return "inconclusive: the control's support rate is missing or below 0.9, so the method is not validated"
+    """The preregistered rule, unchanged: A if s_new >= 0.9*s_ctrl, B if < 0.5*s_ctrl, else inconclusive."""
     if s_new >= 0.9 * s_ctrl:
         return "A: newly asserted SNVs are supported by ONT about as often as long-standing SNVs"
     if s_new < 0.5 * s_ctrl:
         return "B: newly asserted SNVs lack independent ONT support"
     return "inconclusive"
+
+
+# Added 9 Dec after an audit counterexample (decision(0, 0) returns A). NOT part of the preregistered rule, so it is
+# reported in a separate field. A ratio means nothing if the method fails on known variants, so the control must
+# itself be well supported.
+MIN_CONTROL_SUPPORT = 0.9
+
+
+def guarded_decision(s_new, s_ctrl):
+    if s_new is None or s_ctrl is None or s_ctrl < MIN_CONTROL_SUPPORT:
+        return "inconclusive: the control's support rate is missing or below 0.9, so the method is not validated"
+    return decision(s_new, s_ctrl)
 
 
 def build():
@@ -89,6 +95,7 @@ def build():
         if cls == "snp":
             r = block["support_rate"]["ont"]
             block["preregistered_decision_ont"] = decision(r["newly_asserted"], r["long_standing_reweighted"])
+            block["decision_ont_with_control_guard"] = guarded_decision(r["newly_asserted"], r["long_standing_reweighted"])
         out["classes"][cls] = block
     return rounded(out)
 

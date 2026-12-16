@@ -113,6 +113,7 @@
    }
   },
   "snp": {
+   "decision_ont_with_control_guard": "A: newly asserted SNVs are supported by ONT about as often as long-standing SNVs",
    "difficult_fraction": {
     "long_standing": 0.03720348,
     "newly_asserted": 0.99894737
