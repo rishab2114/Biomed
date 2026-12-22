@@ -368,3 +368,16 @@ Validation: tests (100), `ruff`, manifest, and `--check` of the four evaluators 
 
 - **What would change my position:** a record-level case where the widened audit flips a class in the direction that changes the absent difference, or a PubMed query whose count rises when a phrase is dropped.
 - **Next:** unchanged: priority 5 (frequency-matched cross-field test), priority 6 (author steps).
+
+### 2026-12-22 · Full rerun and audit of the truth-mechanism and read-support results (Claude Code)
+
+Repeat of the experiments and audits after the 10 Dec code-review fixes, to check that nothing depended on the earlier local state. This is a rerun and recount of existing inputs, not new data.
+
+- **RTG truth mechanism, fresh run.** All 8 HG003 vcfeval split runs (DRAGEN and DeepVariant, v3.3.2 and v4.2.1, all and shared BEDs) were rerun into an empty output directory with the current guards. The 16 per-record outputs (`fn`, `tp-baseline`) have identical record bodies to the original run (header `##CL` lines differ only by directory path). The extracted receipt is identical in content to the committed one; only the byte hashes of the compressed outputs differ, because vcfeval writes the run directory into the header. So output hashes in `done.json` are not comparable across directories; record content is.
+- **Span-overlap audit, rerun on the fresh outputs.** `truth_mechanism_record_audit.json` is identical to the committed receipt (one DeepVariant indel per release changes class, net zero).
+- **Evaluators.** `--check` passes for read support, truth mechanism, bridge dependence and orthogonal support. Tests (100), `ruff` and the manifest pass.
+- **Independent samtools recount, new draw.** 210 sites (HG002: 60 newly asserted + 40 control; HG003: 60 + 40 + 12 below-threshold sites), seed 77123, samtools `mpileup -q20 -Q10 -B --ff 0xF04`. **Verdict agreement 210/210. ALT-read counts equal at every site.** Depth differs by 1–6 reads at 25 sites, with samtools higher, probably because its depth column counts deletion bases. No verdict is affected. A first recount that kept supplementary alignments disagreed on counts (about +15%), which is the pipeline's filter at work, not an error: the preregistered rule excludes secondary, supplementary, duplicate and QC-fail reads.
+- **Not rerun:** the long-read streaming pileups (hundreds of GB from S3), which the 9 Dec per-CRAM audit already checked on 639 sites, and the retrieval/bridge benchmarks (re-evaluated from receipts only).
+- **Position:** unchanged. Reading A holds on both samples; the truth-mechanism split and its audit reproduce.
+- **What would change my position:** a fresh RTG run whose record bodies differ, or a recount verdict that disagrees with a receipt.
+- **Next:** unchanged: priority 5 (frequency-matched cross-field test) and the author steps. GIAB draft (local, unsent) corrected: the indel count is now 10 plus 2 not evaluable, and the 10 SNVs are described as below threshold (0–2 ALT reads).
