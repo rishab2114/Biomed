@@ -381,3 +381,18 @@ Repeat of the experiments and audits after the 10 Dec code-review fixes, to chec
 - **Position:** unchanged. Reading A holds on both samples; the truth-mechanism split and its audit reproduce.
 - **What would change my position:** a fresh RTG run whose record bodies differ, or a recount verdict that disagrees with a receipt.
 - **Next:** unchanged: priority 5 (frequency-matched cross-field test) and the author steps. GIAB draft (local, unsent) corrected: the indel count is now 10 plus 2 not evaluable, and the 10 SNVs are described as below threshold (0–2 ALT reads).
+
+### 2026-12-28 · Novelty search and removal of the v5.0q draft from headline numbers (Claude Code)
+
+**Why.** The author asked whether the GIAB email is needed and whether this is a big discovery. Verdict: it is a modest methods note, and the email is optional. Two things were done instead: a prior-work search, and removing the draft release from every headline claim so no permission question arises.
+
+**Novelty search** (web search, PubMed, and a read of Wagner et al. 2022, Cell Genomics, [PMC9706577](https://pmc.ncbi.nlm.nih.gov/articles/PMC9706577/)). The published text is the only source read in full; the middle of the article (about characters 40,000–140,000, including Figure 5 and Table 2) was returned only as a model-written summary, so those numbers are **unverified**.
+- *Already known, so not claimed as new:* v4.2.1 covers about 6% more autosomal bases, mostly segmental duplications and low-mappability regions; it adds more than 300,000 SNVs and 50,000 indels; it corrects or excludes errors in v3.3.2 (20 HiFi-curated errors all corrected or excluded); and measured recall against v4.2.1 is lower for the same callset. Secondhand sources say about eight times more false negatives for a short-read callset.
+- *Not found in what was searched:* an exact decomposition of the recall change into scope and shared-coordinate truth terms; a paired record-level audit (identical truth records change outcome 0 times); the HG003 attribution to variants newly asserted over a v3.3.2 reference genotype; a model-free read-count check of those variants. No published procedure for the split turned up. This is absence in a bounded search, not proof of absence.
+- *Searches that returned nothing useful:* two PubMed natural-language queries returned 0 hits (PubMed required every term to match). The v5.0q README was not retrievable.
+- *Position:* the contribution is the exact accounting and its audits, a small methods result. The headline that scope dominates is the qualitative point GIAB already states. The manuscript now says so.
+
+**v5.0q draft removed from headlines.** The HG002 rows now use the final releases (v3.3.2 → v4.2.1, same DRAGEN deposit, already in the aggregate). Ranges change: scope share 59–98% (was 59–99.6%, the 99.6% was the draft); truth term 0.003–0.013 points (was 0.003–0.025), negative in all eight cases. The draft result remains as one labelled aside in §3.1. "Two release pairs" became one. The local GIAB draft now says the same and no longer asks about draft numbers. Nothing in the aggregate receipts changed; only which rows the note treats as headline.
+
+- **What would change my position:** a closer precedent found in GIAB or GA4GH material (then cite it and narrow the claim), or a check of Wagner Figure 5 that shows they already split scope from shared-coordinate truth change.
+- **Next:** verify Figure 5 and Table 2 in the full article, then do a short search of GA4GH benchmarking and precisionFDA papers before posting. The email is now optional.

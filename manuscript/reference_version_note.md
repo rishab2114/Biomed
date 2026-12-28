@@ -16,13 +16,12 @@
 2. the change in truth on those shared coordinates;
 3. expansion from the shared coordinates to the new release's scope.
 
-We applied this to public DRAGEN callsets for HG002 (v4.2.1 → v5.0q draft, and v3.3.2 → v4.2.1) and for HG003, HG005 and HG007 (v3.3.2 → v4.2.1). We then applied it to a public DeepVariant callset for HG003, preregistered before scoring.
+We applied this to public DRAGEN callsets for HG002, HG003, HG005 and HG007, all for the final releases v3.3.2 → v4.2.1. (A draft HG002 release, v5.0q, is not used for any headline number; see §3.1.) We then applied it to a public DeepVariant callset for HG003, preregistered before scoring.
 
 **Results.**
-- **Scope accounted for 59–99.6% of the absolute movement in all eight DRAGEN sample-class cases.**
-  - HG002's 3.3-point indel recall drop was almost entirely new scope.
+- **Scope accounted for 59–98% of the absolute movement in all eight DRAGEN sample-class cases.**
   - In two cases a near-zero headline (+0.003 and +0.017 points) hid opposing scope movements of about 0.1–0.15 points each.
-- **On identical coordinates, the newer truth set lowered DRAGEN recall in all eight cases**, by 0.003–0.025 points.
+- **On identical coordinates, the newer truth set lowered DRAGEN recall in all eight cases**, by 0.003–0.013 points.
 - **A preregistered replication with DeepVariant on HG003 agreed.**
   - Scope was 84% (SNV) and 82% (indel) of the movement.
   - The truth term was again negative, and larger: −0.088 and −0.029 points. Shared-coordinate SNV false negatives rose from 1,070 to 3,544.
@@ -41,7 +40,8 @@ GIAB benchmark sets are the reference standard for germline small-variant accura
 
 - **v3.3.2** (Zook et al. 2019) excluded most difficult regions.
 - **v4.2.1** (Wagner et al. 2022) used linked and long reads to add segmental duplications and other difficult regions.
-- **The draft v5.0q** extends scope further.
+- **A draft v5.0q** for HG002 extends scope further. It is not a final release and is not used for any headline number here.
+- **What is already reported.** Wagner et al. 2022 state that v4.2.1 covers 6% more of the autosomal assembled bases, mostly in segmental duplications and low-mappability regions; that it adds more than 300,000 SNVs and 50,000 indels; and that it corrects or excludes errors in v3.3.2. They also report more false negatives for a short-read callset against v4.2.1 (their Figure 5; we have not checked those figures against the full article). That scored accuracy falls when a benchmark grows into harder regions is therefore not new. In the sources we searched (28 Dec 2026; see `DISCUSSION.md`), we did not find an exact split of the recall change into scope and shared-coordinate truth terms, a paired record-level audit of that truth term, or a read-level check of the newly asserted variants. A narrower search could still miss a closer precedent.
 
 Benchmarking practice is codified by the GA4GH Benchmarking Team (Krusche et al. 2019) and implemented in comparators such as RTG vcfeval (Cleary et al. 2015) and hap.py. Callers are routinely compared across releases, and precisionFDA Truth Challenge V2 results (Olson et al. 2022) are often quoted against a later release.
 
@@ -59,8 +59,7 @@ All inputs are public and pinned by SHA-256 before scoring. Publisher MD5 checks
 
 | Sample | Callset | Old → new release |
 | --- | --- | --- |
-| HG002 | DRAGEN 4.2.4, 35×, public deposit (Zenodo 8350256; Behera et al. 2024) | v4.2.1 → v5.0q (draft) |
-| HG003, HG005, HG007 | DRAGEN 35× hard-filtered, same deposit | v3.3.2 → v4.2.1 |
+| HG002, HG003, HG005, HG007 | DRAGEN 4.2.4, 35×, public deposit (Zenodo 8350256; Behera et al. 2024), hard-filtered | v3.3.2 → v4.2.1 |
 | HG003 | DeepVariant 1.10.0 WGS model, 35× NovaSeq PCR-free, Google case-study output (Poplin et al. 2018) | v3.3.2 → v4.2.1 |
 
 - **Reference:** the GRCh38 no-alt analysis set.
@@ -118,8 +117,8 @@ Recall change in percentage points, DRAGEN:
 
 | Sample | Class | Headline | Old-scope restriction | Truth (shared) | New-scope expansion | Scope share |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| HG002 | Indel | −3.296 | +0.056 | −0.013 | −3.338 | 99.6% |
-| HG002 | SNV | −0.431 | +0.118 | −0.025 | −0.524 | 94.2% |
+| HG002 | Indel | −0.064 | +0.078 | −0.009 | −0.134 | 86.3% |
+| HG002 | SNV | −0.159 | +0.039 | −0.013 | −0.186 | 92.0% |
 | HG003 | Indel | +0.017 | +0.130 | −0.006 | −0.106 | 80.2% |
 | HG003 | SNV | −0.160 | +0.029 | −0.011 | −0.177 | 92.9% |
 | HG005 | Indel | +0.003 | +0.152 | −0.006 | −0.144 | 59.3% |
@@ -129,7 +128,7 @@ Recall change in percentage points, DRAGEN:
 
 The scope share is |scope| / (|scope| + |truth|), where scope = old-scope restriction + new-scope expansion, netted (signed sum) before the absolute value is taken.
 
-- **HG002 indels.** The draft v5.0q adds 58% more truth indels (525,394 → 831,515), and recall in the added regions is about 91%. The 3.3-point drop is therefore almost entirely scope.
+- **Draft v5.0q, HG002 only (not final; excluded from every range and count in this note).** Against the draft, scored v4.2.1 → v5.0q, the HG002 indel recall change was −3.296 points, 99.6% of it scope (SNV −0.431, 94.2%). The draft adds 58% more truth indels (525,394 → 831,515) and recall in the added regions is about 91%. Draft numbers may change before release.
 
 ### 3.2 Stable headlines can hide movement
 
@@ -142,8 +141,8 @@ A stable headline is not evidence that the benchmark change did not matter.
 
 ### 3.3 The truth term
 
-- **DRAGEN.** On identical coordinates, the newer release lowered recall in 8 of 8 cases, by 0.003–0.025 points. False negatives on shared coordinates rose in all 8; for example, HG003 SNVs went from 417 to 735.
-- **Independence.** The cases share two release pairs and one caller family, so they are not independent. We do not report a p-value as confirmatory.
+- **DRAGEN.** On identical coordinates, the newer release lowered recall in 8 of 8 cases, by 0.003–0.013 points. False negatives on shared coordinates rose in all 8; for example, HG003 SNVs went from 417 to 735.
+- **Independence.** The cases share one release pair and one caller family, so they are not independent. We do not report a p-value as confirmatory.
 - **Precision.** The truth term for precision was small and positive throughout.
 
 ### 3.4 Second caller (DeepVariant, HG003)
@@ -260,7 +259,7 @@ No interval includes zero, and the two callers' SNV truth-term intervals do not 
 
 **Limitations.**
 - **Callers.** Two caller families; one sample for the second caller. DeepVariant's training data is taken from its documentation, not verified.
-- **Release pairs.** Two release pairs, one of them a draft.
+- **Release pairs.** One release pair (v3.3.2 → v4.2.1). The headline cases use no draft; the HG002 v5.0q draft appears only as a labelled aside in §3.1.
 - **Mechanism and intervals.** These are estimated for HG003 only. Blocks of 1 Mb are not fully independent. "Absent" uses a 10 bp start window, so a long upstream deletion spanning a site would be misclassified; this was not measured.
 - **Prior-art search.** Short, not systematic. GIAB's internal analyses may already contain this split.
 - **Ground truth.** Apart from the nanopore checks (§3.6, DeepVariant ONT calls on HG003; §3.7, raw read counts on HG002 and HG003, SNVs only, one ONT release), GIAB truth was taken as given. The unsupported sites (10 HG003 SNVs by read count) were not adjudicated. The read-count test has a ceiling: control support is about 99.9%, so it cannot resolve small differences. Because nearly all disputed sites are in segmental duplications, a mapping artifact shared by ONT alignments and v4.2.1's inputs cannot be fully excluded.
