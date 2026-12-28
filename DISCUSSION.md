@@ -396,3 +396,20 @@ Repeat of the experiments and audits after the 10 Dec code-review fixes, to chec
 
 - **What would change my position:** a closer precedent found in GIAB or GA4GH material (then cite it and narrow the claim), or a check of Wagner Figure 5 that shows they already split scope from shared-coordinate truth change.
 - **Next:** verify Figure 5 and Table 2 in the full article, then do a short search of GA4GH benchmarking and precisionFDA papers before posting. The email is now optional.
+
+### 2026-12-28 · GA4GH / precisionFDA prior-work check and replay of the updated Cross Engine (Claude Code)
+
+**Prior-work check (short).** Searched PubMed and the web, then read [Olson et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9205427/) (precisionFDA Truth Challenge V2) and [Krusche et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6699627/) (GA4GH best practices).
+- *Read verbatim:* only the first ~40,000 characters of each; the rest came back as a model-written summary, so claims from it are **unverified**.
+- *Krusche et al.:* defines the truth set, confident regions and scoring framework. In the readable text, no callset is scored against two GIAB releases and no scope/truth split appears. It says challenge results were an initial evaluation and that truth sets and comparison methods were new.
+- *Olson et al.:* the challenge used v4.1 for HG002 and v3.3.2 for HG003/HG004; v4.2 covers 92% of GRCh38 autosomes. A summary (unverified) says earlier winners' scores change a lot against v4.2 and that the paper attributes this to harder regions; it does not split scope from shared-region truth changes.
+- *Result:* neither paper, in the text read, scores the same callsets against two releases and separates scope from shared-coordinate truth change. Qualitative claim "harder regions lower scores" is established; our exact split is still not found. A full-text read of both papers' unread parts is still needed before posting.
+- *What would change my position:* a sentence in the unread parts that already splits the change, or a third paper that does.
+
+**Cross Engine replay.** The upgraded tool is [rishab2114/cross-engine](https://github.com/rishab2114/cross-engine) (HEAD `e7ac5fc`, 28 Dec). The copy under `upstream/cross-engine` here is stale (last commit 1 Dec) and has an uncommitted tie-break edit in `graph.py`; it was left untouched.
+- `pytest`: 119 passed, 1 skipped.
+- `python -m discovery.analysis --set main` on the stored labels: reproduces the committed analysis. Match rates G 3.75%, P 10.5%, R 2.75%, RN 11.25%, B 3.5%; G vs RN −7.5 points, p = 0.0006; no files changed. The ideas file hash matches the final receipt (`61c55feb…`).
+- **Not rerun:** idea generation and the model judging, which ran as separate model jobs and cost money. A rerun of those would not be a replay, since model outputs vary.
+- **What it says:** the primary graph-vs-retrieval test is null (p = 0.43). Every significant method difference reverses under the stricter matching rule, so the study calls them inconclusive. Its labels are all model-judged and its human check has not been done.
+- **Consequence for this project:** this agrees with our own bridge result, where graph beats random but beating a popularity baseline is not established. Do not describe the cross-field engine as better than retrieval.
+- **Next:** read the unread parts of Olson and Krusche, and (author) complete the blind human check in `experiments/human_check` if the Cross Engine result is to be cited.
