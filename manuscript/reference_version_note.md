@@ -39,7 +39,7 @@ In the sources we searched (28–29 December 2026) we did not find the complete 
 
 Benchmarking practice is codified by the GA4GH Benchmarking Team (Krusche et al. 2019) and implemented in comparators such as RTG vcfeval (Cleary et al. 2015) and hap.py. Callers are routinely compared across releases, and precisionFDA Truth Challenge V2 results (Olson et al. 2022) are often quoted against a later release.
 
-From a metrology view, a variant benchmark is a reference for a *nominal* property. The uncertainty of such a reference is the subject of IFCC–IUPAC terminology (Nordin et al. 2018) and of work on uncertainty for nominal properties (Mari et al. 2019; Dong and Zheng 2025).
+From a metrology view, a variant benchmark is a reference for a *nominal* property. The uncertainty of such a reference is the subject of IFCC–IUPAC terminology (Nordin et al. 2018) and of work on uncertainty for nominal properties (Mari et al. 2020; Dong and Zheng 2025).
 
 Lin (2026) argues that a molecular examination's performance claim must carry a joint version vector, including reference data, with the denominator defined at the result layer. Hasan (2026) reports benchmark-context dependence for somatic calling.
 
@@ -337,7 +337,7 @@ Analysis code, text and the literature check were drafted with Claude Code, an A
 7. Krusche P, et al. Best practices for benchmarking germline small-variant calls in human genomes. *Nat Biotechnol* 37 (2019). doi:10.1038/s41587-019-0054-x
 8. Li H. Minimap2: pairwise alignment for nucleotide sequences. *Bioinformatics* (2018). doi:10.1093/bioinformatics/bty191
 9. Lin G. From reference materials to examination results: a specification-anchored framework for version-defined qualitative properties. *Research Square* preprint (2026). doi:10.21203/rs.3.rs-10833905/v1
-10. Mari L, Narduzzi C, Nordin G, Trapmann S. Foundations of uncertainty in evaluation of nominal properties. *Measurement* (2019). doi:10.1016/j.measurement.2019.107397
+10. Mari L, Narduzzi C, Nordin G, Trapmann S. Foundations of uncertainty in evaluation of nominal properties. *Measurement* 152, 107397 (2020). doi:10.1016/j.measurement.2019.107397
 11. Nordin G, et al. Vocabulary on nominal property, examination, and related concepts for clinical laboratory sciences (IFCC-IUPAC Recommendations 2017). *Pure Appl Chem* (2018). doi:10.1515/pac-2011-0613
 12. Olson ND, et al. PrecisionFDA Truth Challenge V2: calling variants from short and long reads in difficult-to-map regions. *Cell Genomics* (2022). doi:10.1016/j.xgen.2022.100129
 13. Olson ND, Dwarshuis N, Hansen NF, et al. The Genome In A Bottle HG002 assembly-based variant benchmark set enables comprehensive benchmarking of small and structural variants. *bioRxiv* preprint (2026). doi:10.64898/2026.09.23.752440
