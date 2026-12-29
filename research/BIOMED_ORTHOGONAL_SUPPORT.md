@@ -1,5 +1,7 @@
 # Are the variants newly asserted by GIAB v4.2.1 real? An independent long-read check (HG003, preregistered)
 
+> **Status, 29 Dec 2026.** Still valid, and extended by the model-free [read-support check](BIOMED_HG002_READ_SUPPORT.md), the [genotype recount](BIOMED_GENOTYPE_RECOUNT.md) and the [assembly check](BIOMED_ASSEMBLY_CHECK.md). The model-free count left 10 unsupported HG003 SNVs, against 52 in this check.
+
 8 December 2026. A **preregistered check with a decision rule fixed in advance**, run once.
 
 | Item | Location |

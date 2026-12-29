@@ -1,8 +1,10 @@
 # Biomed prior-work review and 100-paper evaluation
 
+> **Status, 29 Dec 2026.** The prior-work review still stands. The 100-paper replay was replaced by the [200-paper pool](POOL_200.md) and, for cross-field links, by the [frequency-matched test](BIOMED_FREQUENCY_MATCHED_BRIDGE.md). See the [research index](README.md).
+
 Reviewed 1 December 2026. Scope is literature-assisted **human germline sequencing benchmark design**, biomedical literature discovery, and scientific AI systems with overlapping capabilities.
 
-This review records the 100-paper experiment. See the [chemistry update](CHEMISTRY_UPDATE.md) for the later 120-paper experiment and use `--scope genomics-discovery` to reproduce the full-pool numbers below.
+This review records the 100-paper experiment. See the [chemistry update](archive/CHEMISTRY_UPDATE.md) for the later 120-paper experiment and use `--scope genomics-discovery` to reproduce the full-pool numbers below.
 
 ## Verdict
 

@@ -2,7 +2,7 @@
 
 **Draft for review · 1 December 2026** · Baseline commit `a5c9efdb51611f67d4c8707d06693cb403d0771e`
 
-[Project log](PROJECT_LOG.md) · [Full-pool run](FULL_POOL_RUN.md) · [Prior-work review](NOVELTY_REVIEW.md)
+[Project log](PROJECT_LOG.md) · [Full-pool run](archive/FULL_POOL_RUN.md) · [Prior-work review](NOVELTY_REVIEW.md)
 
 **Execution update:** The public benchmark, evidence checks and three retrieval runs are complete. Proposal drafting and independent review are pending. [Phase 2 results](PHASE_2_RESULTS.md) · [Review protocol](PHASE_2_REVIEW_PROTOCOL.md)
 

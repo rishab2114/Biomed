@@ -1,10 +1,12 @@
 # Chemistry extension and automated discovery check
 
-This is the record of the 120-paper edition. Use `--edition 120` for its replays. The 200-paper extension has a [separate comparison](POOL_200.md).
+> **Archived 29 Dec 2026.** This 120-paper edition was replaced by the [200-paper pool](../POOL_200.md). Kept as a record of that run.
+
+This is the record of the 120-paper edition. Use `--edition 120` for its replays. The 200-paper extension has a [separate comparison](../POOL_200.md).
 
 ## What ran
 
-Biomed now includes **120 papers**: 64 on genomics, 36 on biomedical discovery and AI, and 20 on analytical chemistry and metrology. The chemistry additions concern validation, measurement interference, quality control, reference materials, and how to compare methods. All 20 have verified PubMed IDs and DOIs. The original 100 records and the 14-paper seed remain available. [Corpus](papers.json) · [Search record](search_manifest.json) · [Bibliography](references.bib)
+Biomed now includes **120 papers**: 64 on genomics, 36 on biomedical discovery and AI, and 20 on analytical chemistry and metrology. The chemistry additions concern validation, measurement interference, quality control, reference materials, and how to compare methods. All 20 have verified PubMed IDs and DOIs. The original 100 records and the 14-paper seed remain available. [Corpus](../papers.json) · [Search record](../search_manifest.json) · [Bibliography](../references.bib)
 
 | Analysis | Human input | What the code did |
 | --- | --- | --- |
@@ -37,7 +39,7 @@ The code used recurring terms from titles and abstracts, retaining up to 24 term
 
 The extra support requirement removed most links. Broad terms still dominated the surviving top ranks. These outputs are graph associations, and the cited papers support co-occurrence at the individual hops. **Neither run provided a specific, defensible new benchmark hypothesis in its strongest displayed candidates.** We have an automated candidate generator with inspectable provenance. The original method remains the more informative result for the current sequencing question. The two literature methods use different vocabularies, so their scores and candidate counts are not comparable measures of accuracy. Use a shared independently judged benchmark-design task to establish whether one method is better.
 
-The [one-paper results](../ARCHIVE.md#access-to-working-materials) and [two-paper results](../ARCHIVE.md#access-to-working-materials) preserve what the software returned, including PMID-linked evidence. A larger number of graph paths indicates connectivity under the extraction rules and does not measure research value.
+The [one-paper results](../../ARCHIVE.md#access-to-working-materials) and [two-paper results](../../ARCHIVE.md#access-to-working-materials) preserve what the software returned, including PMID-linked evidence. A larger number of graph paths indicates connectivity under the extraction rules and does not measure research value.
 
 ## Separate quantitative follow-up on the same benchmark
 
@@ -63,4 +65,4 @@ python3 -m biomed challenge-stability local-data/anonymized_results_by_genome.ts
 python3 -m biomed challenge-stability local-data/anonymized_results_by_genome.tsv --minimum-f1-gap 0.001
 ```
 
-The first and last two commands use the published TSV and SHA-256 in the [data manifest](datasets.json). The PubMed source text is fetched when requested; the repository stores the derived terms and citations. The checked-in run used NetworkX 3.7, pandas 2.2.3 and scikit-learn 1.8.0.
+The first and last two commands use the published TSV and SHA-256 in the [data manifest](../datasets.json). The PubMed source text is fetched when requested; the repository stores the derived terms and citations. The checked-in run used NetworkX 3.7, pandas 2.2.3 and scikit-learn 1.8.0.

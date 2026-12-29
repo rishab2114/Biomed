@@ -1,8 +1,10 @@
 # Biomed full-pool run
 
-This report preserves the initial run. The [later audit](PHASE_2_CODE_AUDIT.md) made tied paths deterministic and reports the corrected strict-edge path counts.
+> **Archived 29 Dec 2026.** Its path counts were corrected in [the Phase 2 code audit](../PHASE_2_CODE_AUDIT.md) (15,477 became 15,492). Kept as a record of the first run.
 
-The selected index is the 200-paper edition: **84 human genomics, 70 analytical chemistry, and 46 biomedical discovery**. The automatic run admits all three scope pairings as candidate endpoints. The original chemistry–genomics command remains available for reproducing the narrower experiment. [Corpus expansion and source record](POOL_200.md)
+This report preserves the initial run. The [later audit](../PHASE_2_CODE_AUDIT.md) made tied paths deterministic and reports the corrected strict-edge path counts.
+
+The selected index is the 200-paper edition: **84 human genomics, 70 analytical chemistry, and 46 biomedical discovery**. The automatic run admits all three scope pairings as candidate endpoints. The original chemistry–genomics command remains available for reproducing the narrower experiment. [Corpus expansion and source record](../POOL_200.md)
 
 ## Tagged literature replay
 
@@ -26,7 +28,7 @@ All **200 abstracts** were available. Text extraction used one shared index with
 | Chemistry ↔ genomics | 71,866 | 15,477 | 1,180 |
 | Biomedical discovery ↔ genomics | 30,334 | 9,029 | 695 |
 
-With two papers required per hop, the top Cross Engine suggestions included **reference-material comparability ↔ sequencing error rates** and **knowledge graphs ↔ read mapping**. These are text-derived review leads. Supporting papers establish co-occurrence at each hop. The connections have yet to demonstrate usefulness on a benchmark-design task. [One-paper output](../ARCHIVE.md#access-to-working-materials) · [Two-paper output](../ARCHIVE.md#access-to-working-materials)
+With two papers required per hop, the top Cross Engine suggestions included **reference-material comparability ↔ sequencing error rates** and **knowledge graphs ↔ read mapping**. These are text-derived review leads. Supporting papers establish co-occurrence at each hop. The connections have yet to demonstrate usefulness on a benchmark-design task. [One-paper output](../../ARCHIVE.md#access-to-working-materials) · [Two-paper output](../../ARCHIVE.md#access-to-working-materials)
 
 The original tagged replay and the automatic abstract run answer different questions. The former scores later co-mentions; the latter ranks candidates and records the source evidence behind each link.
 
