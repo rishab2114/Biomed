@@ -4,7 +4,7 @@
 
 ## Verdict
 
-**29 December update, final check before bioRxiv: the text is ready except for four author items.** (1) Full name and affiliation. (2) Funding and competing-interest confirmation. (3) Merge the pull request and tag a release, because the default branch does not yet hold the manuscript or its evidence. (4) Read Olson et al. 2026, the GIAB v5.0q preprint, for overlap: bioRxiv refused automated access, so only its abstract was read. Every main-table number was recomputed and matches.
+**29 December update, final check before bioRxiv: the text is ready except for three author items.** (1) Full name and affiliation. (2) Funding and competing-interest confirmation. (3) Merge the pull request and tag a release, because the default branch does not yet hold the manuscript or its evidence. *Closed the same day:* Olson et al. 2026, the GIAB v5.0q preprint, was read in full (main text and methods, not the supplement). It contains no scope/truth split, so the main claim stands. Every main-table number was recomputed and matches.
 
 **9 December update:** an external adversarial audit found real wording and inference problems (overstated evidence in §4, an unsupported matching-context inference, ALT support described as if it were genotype support) and some code-robustness gaps. All are now fixed or measured; no preregistered decision or headline number changed (DISCUSSION.md, 9 December). The verdict below stands.
 

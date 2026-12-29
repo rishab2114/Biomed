@@ -22,7 +22,7 @@ GIAB benchmark sets are the reference standard for germline small-variant accura
 
 - **v3.3.2** (Zook et al. 2019) excluded most difficult regions.
 - **v4.2.1** (Wagner et al. 2022) used linked and long reads to add segmental duplications and other difficult regions.
-- **v5.0q** (Olson et al. 2026) is built from the complete HG002 assembly and exists for HG002 only. GIAB now lists v4.2.1 as deprecated for HG002 in its favour, although the v5.0q documentation still describes the files as draft sets. v4.2.1 remains the current release for the other six GIAB samples. We study v3.3.2 → v4.2.1 because it is available for several samples; v5.0q appears only as a labelled aside in §3.1.
+- **v5.0q** (Olson et al. 2026) is built from the complete HG002 assembly and exists for HG002 only. GIAB now lists v4.2.1 as deprecated for HG002 in its favour, although the README distributed with the files still calls them draft sets. v4.2.1 remains the current release for the other six GIAB samples. We study v3.3.2 → v4.2.1 because it is available for several samples; v5.0q appears only as a labelled aside in §3.1.
 
 **What is already reported.** That scores fall when a benchmark grows into harder regions is not new.
 
@@ -32,10 +32,10 @@ GIAB benchmark sets are the reference standard for germline small-variant accura
   - They curated disputed calls by hand: 433 of 452 sampled false positives and false negatives inside v3.3.2 regions were judged correct in the new benchmark (Table S12).
 - **Olson et al. 2022** (precisionFDA Truth Challenge V2) re-scored the 2016 challenge winners against v4.2 and v3.2. SNV error rates rose by up to 10-fold, which they attribute to wider coverage (92% against 85% for HG002 on GRCh38) and harder regions. They do not separate scope from truth changes in shared regions.
 - **Hansen et al. 2026 is the closest precedent for our assembly check (§3.9).** They describe the complete HG002 assembly and compare it with v4.2.1. In regions reliably covered by both, 219 differences remain outside segmental duplications, nearly all attributed to v4.2.1 errors. Within segmental duplications 1,015 differences remain, and 20 inspected examples suggested regions that v4.2.1 should have excluded. They do not report the variants newly asserted since v3.3.2 separately.
-- **Olson et al. 2026** present v5.0q and report that it adds about 200 Mb and 18% more small variants than v4.2.1. We had access to the abstract and release documentation, not the full text, so we cannot say whether it separates scope from truth.
+- **Olson et al. 2026** present v5.0q. It adds 197 Mb of benchmark regions and 17.8% more small variants than v4.2.1 on GRCh38, and some regions of v4.2.1 are dropped. They validate it by curating discrepancies with five small-variant callsets. The main text compares the size and coverage of the two releases. It does not score one callset against both, separate changed truth from changed regions, or discuss v3.3.2.
 - **Krusche et al. 2019** (GA4GH best practices) predates v4.2 and does not compare releases.
 
-In the sources we searched (28–29 December 2026) we did not find the complete three-term split, a paired record-level audit of the shared-coordinate truth term, or a check of the variants newly asserted within shared coordinates. We read the supplements of Wagner et al. and Olson et al., but not that of Krusche et al. or Hansen et al. A narrower search could still miss a closer precedent.
+In the sources we searched (28–29 December 2026) we did not find the complete three-term split, a paired record-level audit of the shared-coordinate truth term, or a check of the variants newly asserted within shared coordinates. We read the supplements of Wagner et al. and Olson et al. 2022, but not those of Krusche et al., Hansen et al. or Olson et al. 2026. A narrower search could still miss a closer precedent.
 
 Benchmarking practice is codified by the GA4GH Benchmarking Team (Krusche et al. 2019) and implemented in comparators such as RTG vcfeval (Cleary et al. 2015) and hap.py. Callers are routinely compared across releases, and precisionFDA Truth Challenge V2 results (Olson et al. 2022) are often quoted against a later release.
 
