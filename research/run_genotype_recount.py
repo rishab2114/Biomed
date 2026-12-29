@@ -85,13 +85,42 @@ def _keep(read):
         and read.mapping_quality >= MIN_MAPQ
 
 
+def base_at(read, pos):
+    """(base, quality) a read shows at a 0-based reference position, or None if deleted, skipped or not covered."""
+    ref, query = read.reference_start, 0
+    for op, length in read.cigartuples:
+        if op in (0, 7, 8):
+            if pos < ref + length:
+                i = query + pos - ref
+                return read.query_sequence[i], read.query_qualities[i]
+            ref, query = ref + length, query + length
+        elif op in (2, 3):
+            ref += length
+            if pos < ref:
+                return None
+        elif op in (1, 4):
+            query += length
+    return None
+
+
+def _coverage(handle, chrom, pos):
+    """Same counts as pysam's count_coverage at one position, without expanding every long read."""
+    counts = [0, 0, 0, 0]
+    for read in handle.fetch(chrom, pos - 1, pos):
+        if read.is_unmapped or not _keep(read):
+            continue
+        seen = base_at(read, pos - 1)
+        if seen and seen[1] >= MIN_BASEQ and seen[0] in BASES:
+            counts[BASES.index(seen[0])] += 1
+    return counts
+
+
 def _count(site):
     """ACGT counts. A zero or an error gets a fresh handle and up to 3 more tries (network dropouts)."""
     chrom, pos = site
     for attempt in range(4):
         try:
-            cov = _BAM["handle"].count_coverage(chrom, pos - 1, pos, quality_threshold=MIN_BASEQ, read_callback=_keep)
-            counts = [c[0] for c in cov]
+            counts = _coverage(_BAM["handle"], chrom, pos)
             if sum(counts):
                 return chrom, pos, counts
         except (OSError, ValueError):

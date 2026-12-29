@@ -213,6 +213,10 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"accuracy profiles\"[tiab] AND \"homopolymers\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
   "\"accuracy profiles\"[tiab] AND \"homopolymers\"[tiab] AND 2023:2025[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
@@ -889,6 +893,10 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"algorithm design\"[tiab] AND \"commutability\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
   "\"algorithm design\"[tiab] AND \"commutability\"[tiab] AND 2023:2025[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
@@ -936,6 +944,10 @@
   "\"algorithm design\"[tiab] AND \"fit for purpose\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"algorithm design\"[tiab] AND \"fit for purpose\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"algorithm design\"[tiab] AND \"genome assembly\"[tiab] AND 1800:2020[pdat]": {
    "count": 1,
@@ -1016,6 +1028,10 @@
   "\"algorithm design\"[tiab] AND \"lipidomics\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"algorithm design\"[tiab] AND \"lipidomics\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"algorithm design\"[tiab] AND \"liquid chromatography mass spectrometry\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
@@ -2653,6 +2669,10 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"assembly graphs\"[tiab] AND \"commutability\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
   "\"assembly graphs\"[tiab] AND \"data curation\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
@@ -2908,6 +2928,10 @@
   "\"assembly graphs\"[tiab] AND \"measurement range\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"assembly graphs\"[tiab] AND \"measurement range\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"assembly graphs\"[tiab] AND \"measurement range\"[tiab] AND 2023:2025[pdat]": {
    "count": 0,
@@ -5045,6 +5069,10 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"calibration traceability\"[tiab] AND \"machine learning\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
   "\"calibration traceability\"[tiab] AND \"matrix effects\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
@@ -5733,6 +5761,10 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"commutability\"[tiab] AND \"graph mapping\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
   "\"commutability\"[tiab] AND \"graph mapping\"[tiab] AND 2023:2025[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
@@ -6300,6 +6332,10 @@
   "\"commutability\"[tiab] AND \"variant representation\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"commutability\"[tiab] AND \"variant representation\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"commutability\"[tiab] AND 1800:2020[pdat]": {
    "count": 288,
@@ -6948,6 +6984,10 @@
   "\"entity normalization\"[tiab] AND \"false negatives\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"entity normalization\"[tiab] AND \"false negatives\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"entity normalization\"[tiab] AND \"fit for purpose\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
@@ -8341,6 +8381,10 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"false negatives\"[tiab] AND \"link prediction\"[tiab] AND 2023:2025[pdat]": {
+   "count": 2,
+   "retrieved": "2026-12-29"
+  },
   "\"false negatives\"[tiab] AND \"lipidomics\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
@@ -8973,6 +9017,10 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"fit for purpose\"[tiab] AND \"long reads\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
   "\"fit for purpose\"[tiab] AND \"low mappability\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
@@ -9160,6 +9208,10 @@
   "\"fit for purpose\"[tiab] AND \"population diversity\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"fit for purpose\"[tiab] AND \"population diversity\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"fit for purpose\"[tiab] AND \"population diversity\"[tiab] AND 2023:2025[pdat]": {
    "count": 0,
@@ -10665,6 +10717,10 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"homopolymers\"[tiab] AND \"measurement range\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
   "\"homopolymers\"[tiab] AND \"measurement repeatability\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
@@ -11337,6 +11393,10 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"hypothesis generation\"[tiab] AND \"measurement repeatability\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
   "\"hypothesis generation\"[tiab] AND \"measurement uncertainty\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
@@ -11344,6 +11404,14 @@
   "\"hypothesis generation\"[tiab] AND \"measurement uncertainty\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"hypothesis generation\"[tiab] AND \"measurement uncertainty\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
+  "\"hypothesis generation\"[tiab] AND \"measurement uncertainty\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"hypothesis generation\"[tiab] AND \"metabolomics\"[tiab] AND 1800:2020[pdat]": {
    "count": 22,
@@ -11364,6 +11432,10 @@
   "\"hypothesis generation\"[tiab] AND \"method agreement\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"hypothesis generation\"[tiab] AND \"method agreement\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"hypothesis generation\"[tiab] AND \"method agreement\"[tiab] AND 2023:2025[pdat]": {
    "count": 0,
@@ -11476,6 +11548,10 @@
   "\"hypothesis generation\"[tiab] AND \"population diversity\"[tiab] AND 2021:2023[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"hypothesis generation\"[tiab] AND \"population diversity\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"hypothesis generation\"[tiab] AND \"quality assurance\"[tiab] AND 1800:2020[pdat]": {
    "count": 2,
@@ -12553,6 +12629,10 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"knowledge graphs\"[tiab] AND \"matrix effects\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
   "\"knowledge graphs\"[tiab] AND \"measurement bias\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
@@ -12877,6 +12957,10 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"knowledge graphs\"[tiab] AND \"structural variants\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
   "\"knowledge graphs\"[tiab] AND \"systematic review\"[tiab] AND 1800:2020[pdat]": {
    "count": 1,
    "retrieved": "2026-12-04"
@@ -13000,6 +13084,10 @@
   "\"link prediction\"[tiab] AND \"long reads\"[tiab] AND 2021:2023[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"link prediction\"[tiab] AND \"long reads\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"link prediction\"[tiab] AND \"low mappability\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
@@ -13665,6 +13753,10 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"lipidomics\"[tiab] AND \"population diversity\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
   "\"lipidomics\"[tiab] AND \"population diversity\"[tiab] AND 2023:2025[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
@@ -13840,6 +13932,10 @@
   "\"lipidomics\"[tiab] AND \"temporal evaluation\"[tiab] AND 2021:2023[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"lipidomics\"[tiab] AND \"temporal evaluation\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"lipidomics\"[tiab] AND \"total analytical error\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
@@ -14556,6 +14652,10 @@
   "\"literature retrieval\"[tiab] AND \"read alignment\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"literature retrieval\"[tiab] AND \"read alignment\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"literature retrieval\"[tiab] AND \"reference errors\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
@@ -15541,6 +15641,10 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"long reads\"[tiab] AND \"pooled quality control\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
   "\"long reads\"[tiab] AND \"population diversity\"[tiab] AND 1800:2020[pdat]": {
    "count": 1,
    "retrieved": "2026-12-04"
@@ -15608,6 +15712,10 @@
   "\"long reads\"[tiab] AND \"relation extraction\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"long reads\"[tiab] AND \"relation extraction\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"long reads\"[tiab] AND \"reproducible benchmarking\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,
@@ -15956,6 +16064,10 @@
   "\"low mappability\"[tiab] AND \"quality assurance\"[tiab] AND 2021:2023[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"low mappability\"[tiab] AND \"quality assurance\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"low mappability\"[tiab] AND \"read alignment\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
@@ -16701,6 +16813,14 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"matrix effects\"[tiab] AND \"population diversity\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
+  "\"matrix effects\"[tiab] AND \"population diversity\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
   "\"matrix effects\"[tiab] AND \"quality assurance\"[tiab] AND 1800:2020[pdat]": {
    "count": 22,
    "retrieved": "2026-12-04"
@@ -16816,6 +16936,14 @@
   "\"matrix effects\"[tiab] AND \"short reads\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"matrix effects\"[tiab] AND \"short reads\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
+  "\"matrix effects\"[tiab] AND \"short reads\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"matrix effects\"[tiab] AND \"simulation\"[tiab] AND 1800:2020[pdat]": {
    "count": 15,
@@ -17073,6 +17201,10 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"measurement bias\"[tiab] AND \"population diversity\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
   "\"measurement bias\"[tiab] AND \"quality assurance\"[tiab] AND 1800:2020[pdat]": {
    "count": 9,
    "retrieved": "2026-12-04"
@@ -17104,6 +17236,10 @@
   "\"measurement bias\"[tiab] AND \"reference errors\"[tiab] AND 2021:2023[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"measurement bias\"[tiab] AND \"reference errors\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"measurement bias\"[tiab] AND \"reference materials\"[tiab] AND 1800:2020[pdat]": {
    "count": 7,
@@ -17272,6 +17408,10 @@
   "\"measurement bias\"[tiab] AND \"truth sets\"[tiab] AND 2021:2023[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"measurement bias\"[tiab] AND \"truth sets\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"measurement bias\"[tiab] AND \"variant representation\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
@@ -17865,6 +18005,14 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"measurement range\"[tiab] AND \"sequencing platforms\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
+  "\"measurement range\"[tiab] AND \"sequencing platforms\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
   "\"measurement range\"[tiab] AND \"short reads\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
@@ -18104,6 +18252,14 @@
   "\"measurement repeatability\"[tiab] AND \"population diversity\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"measurement repeatability\"[tiab] AND \"population diversity\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
+  "\"measurement repeatability\"[tiab] AND \"population diversity\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"measurement repeatability\"[tiab] AND \"quality assurance\"[tiab] AND 1800:2020[pdat]": {
    "count": 2,
@@ -18409,6 +18565,10 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"measurement uncertainty\"[tiab] AND \"population diversity\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
   "\"measurement uncertainty\"[tiab] AND \"quality assurance\"[tiab] AND 1800:2020[pdat]": {
    "count": 35,
    "retrieved": "2026-12-04"
@@ -18564,6 +18724,10 @@
   "\"measurement uncertainty\"[tiab] AND \"structural variants\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"measurement uncertainty\"[tiab] AND \"structural variants\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"measurement uncertainty\"[tiab] AND \"structural variants\"[tiab] AND 2023:2025[pdat]": {
    "count": 0,
@@ -19176,6 +19340,14 @@
   "\"method agreement\"[tiab] AND \"sequencing platforms\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"method agreement\"[tiab] AND \"sequencing platforms\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
+  "\"method agreement\"[tiab] AND \"sequencing platforms\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"method agreement\"[tiab] AND \"short reads\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
@@ -20957,6 +21129,10 @@
    "count": 0,
    "retrieved": "2026-12-04"
   },
+  "\"pooled quality control\"[tiab] AND \"population diversity\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
+  },
   "\"pooled quality control\"[tiab] AND \"quality assurance\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
@@ -21032,6 +21208,10 @@
   "\"pooled quality control\"[tiab] AND \"segmental duplications\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"pooled quality control\"[tiab] AND \"segmental duplications\"[tiab] AND 2021:2023[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"pooled quality control\"[tiab] AND \"sequencing platforms\"[tiab] AND 1800:2020[pdat]": {
    "count": 0,
@@ -21660,6 +21840,10 @@
   "\"read alignment\"[tiab] AND \"relation extraction\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,
    "retrieved": "2026-12-04"
+  },
+  "\"read alignment\"[tiab] AND \"relation extraction\"[tiab] AND 2023:2025[pdat]": {
+   "count": 0,
+   "retrieved": "2026-12-29"
   },
   "\"read alignment\"[tiab] AND \"reproducible benchmarking\"[tiab] AND 1800:2022[pdat]": {
    "count": 0,

@@ -22,6 +22,11 @@ from pathlib import Path
 
 import numpy as np
 
+try:
+    from isal.igzip import decompress  # same output, about three times faster
+except ImportError:
+    from gzip import decompress
+
 ROOT = Path(__file__).resolve().parents[1]
 BASELINE = "https://ftp.ncbi.nlm.nih.gov/pubmed/baseline/pubmed26n{:04d}.xml.gz"
 FILES = 1334
@@ -56,16 +61,10 @@ def scan_one(work, i):
             pass
         if attempt == 3:
             raise RuntimeError(f"{url} failed")
-    zcat = subprocess.Popen(["zcat"], stdin=subprocess.PIPE, stdout=subprocess.PIPE)
-    parse = subprocess.Popen([str(work / "mesh_scan")], stdin=zcat.stdout, stdout=subprocess.PIPE,
-                             stderr=subprocess.PIPE)
-    zcat.stdout.close()
-    with ThreadPoolExecutor(1) as feeder:
-        fed = feeder.submit(lambda: (zcat.stdin.write(raw), zcat.stdin.close()))
-        out, err = parse.communicate()
-        fed.result()
-    if zcat.wait() or parse.returncode:
+    parse = subprocess.run([str(work / "mesh_scan")], input=decompress(raw), capture_output=True)
+    if parse.returncode:
         raise RuntimeError(f"{url}: parse failed")
+    out, err = parse.stdout, parse.stderr
     flat, years, lengths, keep, j = np.frombuffer(out, np.int32), [], [], [], 0
     values = flat.tolist()
     while j < len(values):

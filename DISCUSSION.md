@@ -431,3 +431,17 @@ Reply to the two entries above. [Wagner et al. 2022](https://pmc.ncbi.nlm.nih.go
 - **Not found in the main text:** a split of the change into scope versus shared-region truth change, or a read-level check of all newly added variants. Orthogonal confirmation exists for chosen subsets (long-range PCR/Sanger, curation).
 - **Not accessible:** the supplementary tables of all three papers (PMC returns an HTML page; the Europe PMC bundle was truncated). Wagner Table S2 (v4.2.1 vs v3.3.2 via hap.py) and Table S8 (v3.3.2 errors corrected in v4.2.1) are the most relevant; the manuscript says so.
 - **Status:** the three-paper prior-art read is complete for main texts. The prior-art limit is now stated in the manuscript rather than left open. Someone with journal access could check Tables S2 and S8 (what would change my position: a shared-region truth-change count there).
+
+### 2026-12-29 · Supplements read: a partial precedent, and a correction; two tests in progress (Claude Code)
+
+Reply to the 28 December entries that called the supplements inaccessible.
+
+- **Correction.** That was wrong for two of the three papers. The Wagner et al. and Olson et al. supplements are in the PMC open-data bucket (`pmc-oa-opendata`, prefixes `PMC9706577` and `PMC9205427`).
+- **Closest precedent: Wagner Table S8.** One nanopore callset per sample (HG002, HG003, HG004) is scored on the v3.3.2 regions, on the regions shared with v4.2, and on the regions v4.2 dropped, all against v3.3.2 truth, and separately against v4.2 on its own regions. HG002 SNV recall: 0.99575, 0.99674, 0.95214 and 0.99527. So the first of our three terms (old-scope restriction) **is already published** for one callset. v4.2 truth is not scored on the shared regions, so revised truth and added scope stay combined.
+- **Wagner Table S12:** hand curation, with 433 of 452 disputed calls inside v3.3.2 regions judged correct in the new benchmark. This is related evidence, not a genome-wide read check.
+- **Olson supplement:** figures, submission metrics and methods; no release comparison beyond the main text.
+- **Krusche supplement:** still not obtained (publisher, PMC, Europe PMC and bioRxiv all refused). It predates v4.2.
+- **Evidence type:** literature reading, not an experiment. The manuscript (§1 and Limitations) now states this.
+- **What would change my position:** a source that scores new truth on the shared regions, which would publish the remaining split.
+- **In progress, no results yet:** the [frequency-matched cross-field test](research/PREREG_FREQUENCY_MATCHED_BRIDGE.md) and the [genotype-aware recount](research/PREREG_GENOTYPE_RECOUNT.md). Both plans were committed in `2065e1e` before any outcome was computed. Since then two speed changes were made to the code, with no change to the rules: a faster gzip library (identical output on 2 files) and a direct per-read base lookup (identical counts at 500 of 500 sites).
+- **Next:** finish both runs and report them whatever they show.

@@ -1,0 +1,3025 @@
+{
+ "2020": {
+  "result": {
+   "concept_cluster_bootstrap_95": [
+    0.017201,
+    0.405405
+   ],
+   "control": "0/46",
+   "control_rate": 0.0,
+   "difference": 0.177778,
+   "graph": "8/45",
+   "graph_rate": 0.177778,
+   "proposals_dropped_by_caliper": 136
+  },
+  "rows": [
+   {
+    "anchor": "accuracy profiles",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "homopolymers",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "simulation",
+      1
+     ],
+     [
+      "false negatives",
+      0
+     ],
+     [
+      "structural variants",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "algorithm design",
+    "frequency_matched": [
+     [
+      "commutability",
+      0
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "relation extraction",
+      0
+     ],
+     [
+      "knowledge graphs",
+      0
+     ],
+     [
+      "model evaluation",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "analytical validation",
+    "frequency_matched": [
+     null,
+     [
+      "population diversity",
+      0
+     ],
+     null
+    ],
+    "graph": [
+     [
+      "long reads",
+      0
+     ],
+     [
+      "short reads",
+      1
+     ],
+     [
+      "genome assembly",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "assembly graphs",
+    "frequency_matched": [
+     null,
+     [
+      "commutability",
+      0
+     ],
+     [
+      "measurement range",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "ontology",
+      0
+     ],
+     [
+      "data curation",
+      0
+     ],
+     [
+      "hypothesis generation",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "batch effects",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "short reads",
+      0
+     ],
+     [
+      "long reads",
+      0
+     ],
+     [
+      "genome assembly",
+      1
+     ]
+    ]
+   },
+   {
+    "anchor": "calibration curves",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "hypothesis generation",
+      0
+     ],
+     [
+      "relation extraction",
+      0
+     ],
+     [
+      "structural variants",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "calibration traceability",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "simulation",
+      0
+     ],
+     [
+      "false negatives",
+      0
+     ],
+     [
+      "stratification",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "commutability",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "population diversity",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "false negatives",
+      0
+     ],
+     [
+      "machine learning",
+      0
+     ],
+     [
+      "sequencing platforms",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "data curation",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "long reads",
+      0
+     ],
+     [
+      "knowledge graphs",
+      1
+     ],
+     [
+      "entity normalization",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "entity normalization",
+    "frequency_matched": [
+     null,
+     [
+      "false negatives",
+      0
+     ],
+     null
+    ],
+    "graph": [
+     [
+      "data curation",
+      0
+     ],
+     [
+      "false discovery rate",
+      0
+     ],
+     [
+      "simulation",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "false discovery rate",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "knowledge graphs",
+      2
+     ],
+     [
+      "read alignment",
+      0
+     ],
+     [
+      "relation extraction",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "false negatives",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "relation extraction",
+      0
+     ],
+     [
+      "commutability",
+      0
+     ],
+     [
+      "lipidomics",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "fit for purpose",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "population diversity",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "stratification",
+      5
+     ],
+     [
+      "structural variants",
+      0
+     ],
+     [
+      "sequencing platforms",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "genome assembly",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "matrix effects",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "batch effects",
+      1
+     ],
+     [
+      "analytical validation",
+      0
+     ],
+     [
+      "reference materials",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "graph mapping",
+    "frequency_matched": [
+     [
+      "commutability",
+      0
+     ],
+     [
+      "measurement range",
+      0
+     ],
+     null
+    ],
+    "graph": [
+     [
+      "relation extraction",
+      0
+     ],
+     [
+      "model evaluation",
+      0
+     ],
+     [
+      "knowledge graphs",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "homopolymers",
+    "frequency_matched": [
+     null,
+     [
+      "measurement range",
+      0
+     ],
+     null
+    ],
+    "graph": [
+     [
+      "false discovery rate",
+      0
+     ],
+     [
+      "model evaluation",
+      0
+     ],
+     [
+      "ontology",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "hypothesis generation",
+    "frequency_matched": [
+     [
+      "population diversity",
+      0
+     ],
+     null,
+     [
+      "measurement repeatability",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "short reads",
+      0
+     ],
+     [
+      "long reads",
+      0
+     ],
+     [
+      "data curation",
+      3
+     ]
+    ]
+   },
+   {
+    "anchor": "interlaboratory comparisons",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "machine learning",
+      0
+     ],
+     [
+      "systematic review",
+      0
+     ],
+     [
+      "stratification",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "knowledge graphs",
+    "frequency_matched": [
+     [
+      "reference materials",
+      0
+     ],
+     [
+      "commutability",
+      0
+     ],
+     null
+    ],
+    "graph": [
+     [
+      "false discovery rate",
+      2
+     ],
+     [
+      "data curation",
+      1
+     ],
+     [
+      "simulation",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "link prediction",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "metabolomics",
+      1
+     ],
+     [
+      "data curation",
+      0
+     ],
+     [
+      "quality assurance",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "lipidomics",
+    "frequency_matched": [
+     [
+      "population diversity",
+      0
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "model evaluation",
+      0
+     ],
+     [
+      "false negatives",
+      0
+     ],
+     [
+      "short reads",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "liquid chromatography mass spectrometry",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "genome assembly",
+      1
+     ],
+     [
+      "relation extraction",
+      0
+     ],
+     [
+      "knowledge graphs",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "literature retrieval",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "false discovery rate",
+      0
+     ],
+     [
+      "metabolomics",
+      2
+     ],
+     [
+      "false negatives",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "literature-based discovery",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "metabolomics",
+      2
+     ],
+     [
+      "false discovery rate",
+      0
+     ],
+     [
+      "stratification",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "long reads",
+    "frequency_matched": [
+     [
+      "relation extraction",
+      0
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "data curation",
+      0
+     ],
+     [
+      "analytical validation",
+      0
+     ],
+     [
+      "hypothesis generation",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "low mappability",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "ontology",
+      0
+     ],
+     [
+      "metabolomics",
+      0
+     ],
+     [
+      "batch effects",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "machine learning",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "commutability",
+      0
+     ],
+     [
+      "paired comparisons",
+      1
+     ],
+     [
+      "method agreement",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "matrix effects",
+    "frequency_matched": [
+     [
+      "population diversity",
+      0
+     ],
+     null,
+     [
+      "short reads",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "hypothesis generation",
+      0
+     ],
+     [
+      "structural variants",
+      0
+     ],
+     [
+      "sequencing platforms",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "measurement bias",
+    "frequency_matched": [
+     [
+      "population diversity",
+      0
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "model evaluation",
+      0
+     ],
+     [
+      "literature retrieval",
+      0
+     ],
+     [
+      "algorithm design",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "measurement interference",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "simulation",
+      1
+     ],
+     [
+      "false negatives",
+      0
+     ],
+     [
+      "machine learning",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "measurement range",
+    "frequency_matched": [
+     [
+      "sequencing platforms",
+      0
+     ],
+     null,
+     [
+      "read alignment",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "model evaluation",
+      0
+     ],
+     [
+      "false negatives",
+      0
+     ],
+     [
+      "algorithm design",
+      1
+     ]
+    ]
+   },
+   {
+    "anchor": "measurement repeatability",
+    "frequency_matched": [
+     null,
+     [
+      "read alignment",
+      0
+     ],
+     [
+      "population diversity",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "false negatives",
+      0
+     ],
+     [
+      "algorithm design",
+      0
+     ],
+     [
+      "model evaluation",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "measurement uncertainty",
+    "frequency_matched": [
+     null,
+     [
+      "hypothesis generation",
+      0
+     ],
+     [
+      "population diversity",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "stratification",
+      1
+     ],
+     [
+      "model evaluation",
+      1
+     ],
+     [
+      "sequencing platforms",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "metabolomics",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "relation extraction",
+      0
+     ],
+     [
+      "knowledge graphs",
+      1
+     ],
+     [
+      "literature-based discovery",
+      2
+     ]
+    ]
+   },
+   {
+    "anchor": "method agreement",
+    "frequency_matched": [
+     null,
+     [
+      "hypothesis generation",
+      0
+     ],
+     null
+    ],
+    "graph": [
+     [
+      "machine learning",
+      0
+     ],
+     [
+      "model evaluation",
+      0
+     ],
+     [
+      "short reads",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "method ranking",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "machine learning",
+      0
+     ],
+     [
+      "stratification",
+      0
+     ],
+     [
+      "false negatives",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "model evaluation",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "read alignment",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "false discovery rate",
+      1
+     ],
+     [
+      "lipidomics",
+      0
+     ],
+     [
+      "algorithm design",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "ontology",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "low mappability",
+      0
+     ],
+     [
+      "assembly graphs",
+      0
+     ],
+     [
+      "small variants",
+      2
+     ]
+    ]
+   },
+   {
+    "anchor": "paired comparisons",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "machine learning",
+      1
+     ],
+     [
+      "model evaluation",
+      1
+     ],
+     [
+      "short reads",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "phased haplotypes",
+    "frequency_matched": [
+     [
+      "metabolomics",
+      0
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "ontology",
+      0
+     ],
+     [
+      "analytical validation",
+      0
+     ],
+     [
+      "false discovery rate",
+      1
+     ]
+    ]
+   },
+   {
+    "anchor": "pooled quality control",
+    "frequency_matched": [
+     null,
+     [
+      "segmental duplications",
+      0
+     ],
+     [
+      "population diversity",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "stratification",
+      0
+     ],
+     [
+      "hypothesis generation",
+      0
+     ],
+     [
+      "sequencing platforms",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "population diversity",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "ontology",
+      1
+     ],
+     [
+      "false discovery rate",
+      1
+     ],
+     [
+      "metabolomics",
+      1
+     ]
+    ]
+   },
+   {
+    "anchor": "quality assurance",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "relation extraction",
+      0
+     ],
+     [
+      "short reads",
+      0
+     ],
+     [
+      "long reads",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "read alignment",
+    "frequency_matched": [
+     [
+      "reference materials",
+      0
+     ],
+     [
+      "measurement repeatability",
+      0
+     ],
+     null
+    ],
+    "graph": [
+     [
+      "false discovery rate",
+      0
+     ],
+     [
+      "data curation",
+      0
+     ],
+     [
+      "batch effects",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "reference errors",
+    "frequency_matched": [
+     [
+      "measurement bias",
+      0
+     ],
+     [
+      "literature retrieval",
+      0
+     ],
+     null
+    ],
+    "graph": [
+     [
+      "analytical validation",
+      0
+     ],
+     [
+      "batch effects",
+      0
+     ],
+     [
+      "ontology",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "reference materials",
+    "frequency_matched": [
+     [
+      "model evaluation",
+      0
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "short reads",
+      1
+     ],
+     [
+      "genome assembly",
+      0
+     ],
+     [
+      "algorithm design",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "relation extraction",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "false discovery rate",
+      0
+     ],
+     [
+      "simulation",
+      0
+     ],
+     [
+      "stratification",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "response linearity",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "false negatives",
+      0
+     ],
+     [
+      "stratification",
+      0
+     ],
+     [
+      "systematic review",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "segmental duplications",
+    "frequency_matched": [
+     null,
+     [
+      "measurement repeatability",
+      0
+     ],
+     null
+    ],
+    "graph": [
+     [
+      "analytical validation",
+      0
+     ],
+     [
+      "data curation",
+      0
+     ],
+     [
+      "metabolomics",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "sequencing platforms",
+    "frequency_matched": [
+     [
+      "measurement uncertainty",
+      0
+     ],
+     [
+      "method agreement",
+      0
+     ],
+     null
+    ],
+    "graph": [
+     [
+      "fit for purpose",
+      0
+     ],
+     [
+      "commutability",
+      0
+     ],
+     [
+      "liquid chromatography mass spectrometry",
+      1
+     ]
+    ]
+   },
+   {
+    "anchor": "short reads",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "hypothesis generation",
+      0
+     ],
+     [
+      "batch effects",
+      0
+     ],
+     [
+      "analytical validation",
+      1
+     ]
+    ]
+   },
+   {
+    "anchor": "simulation",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "relation extraction",
+      0
+     ],
+     [
+      "knowledge graphs",
+      0
+     ],
+     [
+      "accuracy profiles",
+      1
+     ]
+    ]
+   },
+   {
+    "anchor": "small variants",
+    "frequency_matched": [
+     [
+      "quality assurance",
+      0
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "ontology",
+      2
+     ],
+     [
+      "false discovery rate",
+      0
+     ],
+     [
+      "analytical validation",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "stratification",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "relation extraction",
+      0
+     ],
+     [
+      "pooled quality control",
+      0
+     ],
+     [
+      "fit for purpose",
+      5
+     ]
+    ]
+   },
+   {
+    "anchor": "structural variants",
+    "frequency_matched": [
+     null,
+     [
+      "measurement uncertainty",
+      0
+     ],
+     null
+    ],
+    "graph": [
+     [
+      "data curation",
+      0
+     ],
+     [
+      "fit for purpose",
+      0
+     ],
+     [
+      "matrix effects",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "systematic review",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "measurement interference",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "batch effects",
+      4
+     ],
+     [
+      "commutability",
+      0
+     ],
+     [
+      "pooled quality control",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "tandem repeats",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "metabolomics",
+      0
+     ],
+     [
+      "batch effects",
+      0
+     ],
+     [
+      "analytical validation",
+      1
+     ]
+    ]
+   },
+   {
+    "anchor": "temporal evaluation",
+    "frequency_matched": [
+     [
+      "ontology",
+      0
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "metabolomics",
+      0
+     ],
+     [
+      "lipidomics",
+      0
+     ],
+     [
+      "matrix effects",
+      1
+     ]
+    ]
+   },
+   {
+    "anchor": "total analytical error",
+    "frequency_matched": [
+     null,
+     [
+      "hypothesis generation",
+      0
+     ],
+     null
+    ],
+    "graph": [
+     [
+      "structural variants",
+      0
+     ],
+     [
+      "sequencing platforms",
+      0
+     ],
+     [
+      "false negatives",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "truth sets",
+    "frequency_matched": [
+     [
+      "method agreement",
+      0
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "relation extraction",
+      0
+     ],
+     [
+      "analytical validation",
+      0
+     ],
+     [
+      "false discovery rate",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "variant representation",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "data curation",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "false discovery rate",
+      0
+     ],
+     [
+      "knowledge graphs",
+      0
+     ],
+     [
+      "relation extraction",
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "2022": {
+  "result": {
+   "concept_cluster_bootstrap_95": [
+    -0.153789,
+    0.289053
+   ],
+   "control": "3/46",
+   "control_rate": 0.065217,
+   "difference": 0.062442,
+   "graph": "6/47",
+   "graph_rate": 0.12766,
+   "proposals_dropped_by_caliper": 138
+  },
+  "rows": [
+   {
+    "anchor": "accuracy profiles",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "machine learning",
+      0
+     ],
+     [
+      "false negatives",
+      0
+     ],
+     [
+      "structural variants",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "algorithm design",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "model evaluation",
+      3
+     ],
+     [
+      "relation extraction",
+      0
+     ],
+     [
+      "knowledge graphs",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "analytical validation",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "long reads",
+      0
+     ],
+     [
+      "short reads",
+      1
+     ],
+     [
+      "genome assembly",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "assembly graphs",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "link prediction",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "ontology",
+      0
+     ],
+     [
+      "metabolomics",
+      0
+     ],
+     [
+      "data curation",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "batch effects",
+    "frequency_matched": [
+     [
+      "population diversity",
+      1
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "short reads",
+      0
+     ],
+     [
+      "long reads",
+      0
+     ],
+     [
+      "read alignment",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "calibration curves",
+    "frequency_matched": [
+     null,
+     [
+      "population diversity",
+      0
+     ],
+     null
+    ],
+    "graph": [
+     [
+      "temporal evaluation",
+      0
+     ],
+     [
+      "hypothesis generation",
+      0
+     ],
+     [
+      "relation extraction",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "calibration traceability",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "machine learning",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "simulation",
+      0
+     ],
+     [
+      "false negatives",
+      0
+     ],
+     [
+      "stratification",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "commutability",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "false negatives",
+      0
+     ],
+     [
+      "machine learning",
+      0
+     ],
+     [
+      "small variants",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "data curation",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "long reads",
+      0
+     ],
+     [
+      "link prediction",
+      0
+     ],
+     [
+      "literature-based discovery",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "entity normalization",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "false discovery rate",
+      0
+     ],
+     [
+      "data curation",
+      1
+     ],
+     [
+      "stratification",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "false discovery rate",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "read alignment",
+      0
+     ],
+     [
+      "relation extraction",
+      0
+     ],
+     [
+      "small variants",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "false negatives",
+    "frequency_matched": [
+     [
+      "link prediction",
+      2
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "commutability",
+      0
+     ],
+     [
+      "lipidomics",
+      1
+     ],
+     [
+      "relation extraction",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "fit for purpose",
+    "frequency_matched": [
+     null,
+     [
+      "long reads",
+      0
+     ],
+     [
+      "algorithm design",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "structural variants",
+      0
+     ],
+     [
+      "sequencing platforms",
+      0
+     ],
+     [
+      "knowledge graphs",
+      2
+     ]
+    ]
+   },
+   {
+    "anchor": "genome assembly",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "analytical validation",
+      0
+     ],
+     [
+      "liquid chromatography mass spectrometry",
+      3
+     ],
+     [
+      "reference materials",
+      1
+     ]
+    ]
+   },
+   {
+    "anchor": "graph mapping",
+    "frequency_matched": [
+     [
+      "measurement range",
+      0
+     ],
+     [
+      "link prediction",
+      1
+     ],
+     null
+    ],
+    "graph": [
+     [
+      "model evaluation",
+      0
+     ],
+     [
+      "relation extraction",
+      0
+     ],
+     [
+      "metabolomics",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "homopolymers",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "false discovery rate",
+      0
+     ],
+     [
+      "model evaluation",
+      0
+     ],
+     [
+      "ontology",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "hypothesis generation",
+    "frequency_matched": [
+     [
+      "population diversity",
+      0
+     ],
+     [
+      "measurement range",
+      0
+     ],
+     null
+    ],
+    "graph": [
+     [
+      "short reads",
+      0
+     ],
+     [
+      "long reads",
+      0
+     ],
+     [
+      "batch effects",
+      3
+     ]
+    ]
+   },
+   {
+    "anchor": "interlaboratory comparisons",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "machine learning",
+      1
+     ],
+     [
+      "systematic review",
+      0
+     ],
+     [
+      "stratification",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "knowledge graphs",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "matrix effects",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "simulation",
+      10
+     ],
+     [
+      "metabolomics",
+      3
+     ],
+     [
+      "lipidomics",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "link prediction",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "commutability",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "data curation",
+      0
+     ],
+     [
+      "lipidomics",
+      0
+     ],
+     [
+      "algorithm design",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "lipidomics",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "algorithm design",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "model evaluation",
+      0
+     ],
+     [
+      "false negatives",
+      1
+     ],
+     [
+      "knowledge graphs",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "liquid chromatography mass spectrometry",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "algorithm design",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "genome assembly",
+      3
+     ],
+     [
+      "literature-based discovery",
+      0
+     ],
+     [
+      "knowledge graphs",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "literature retrieval",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "false discovery rate",
+      1
+     ],
+     [
+      "false negatives",
+      0
+     ],
+     [
+      "data curation",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "literature-based discovery",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "data curation",
+      0
+     ],
+     [
+      "false discovery rate",
+      0
+     ],
+     [
+      "liquid chromatography mass spectrometry",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "long reads",
+    "frequency_matched": [
+     [
+      "link prediction",
+      0
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "data curation",
+      0
+     ],
+     [
+      "batch effects",
+      0
+     ],
+     [
+      "analytical validation",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "low mappability",
+    "frequency_matched": [
+     [
+      "quality assurance",
+      0
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "ontology",
+      0
+     ],
+     [
+      "metabolomics",
+      0
+     ],
+     [
+      "liquid chromatography mass spectrometry",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "machine learning",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "commutability",
+      0
+     ],
+     [
+      "accuracy profiles",
+      0
+     ],
+     [
+      "interlaboratory comparisons",
+      1
+     ]
+    ]
+   },
+   {
+    "anchor": "matrix effects",
+    "frequency_matched": [
+     [
+      "short reads",
+      0
+     ],
+     null,
+     [
+      "population diversity",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "hypothesis generation",
+      0
+     ],
+     [
+      "structural variants",
+      0
+     ],
+     [
+      "sequencing platforms",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "measurement bias",
+    "frequency_matched": [
+     [
+      "short reads",
+      0
+     ],
+     null,
+     [
+      "read alignment",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "model evaluation",
+      0
+     ],
+     [
+      "literature retrieval",
+      0
+     ],
+     [
+      "algorithm design",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "measurement interference",
+    "frequency_matched": [
+     [
+      "stratification",
+      0
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "machine learning",
+      0
+     ],
+     [
+      "false negatives",
+      0
+     ],
+     [
+      "systematic review",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "measurement range",
+    "frequency_matched": [
+     [
+      "sequencing platforms",
+      0
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "model evaluation",
+      0
+     ],
+     [
+      "false negatives",
+      0
+     ],
+     [
+      "algorithm design",
+      1
+     ]
+    ]
+   },
+   {
+    "anchor": "measurement repeatability",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "population diversity",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "false negatives",
+      0
+     ],
+     [
+      "algorithm design",
+      0
+     ],
+     [
+      "model evaluation",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "measurement uncertainty",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "hypothesis generation",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "stratification",
+      1
+     ],
+     [
+      "structural variants",
+      0
+     ],
+     [
+      "sequencing platforms",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "metabolomics",
+    "frequency_matched": [
+     [
+      "read alignment",
+      0
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "knowledge graphs",
+      3
+     ],
+     [
+      "relation extraction",
+      0
+     ],
+     [
+      "algorithm design",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "method agreement",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "long reads",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "machine learning",
+      0
+     ],
+     [
+      "model evaluation",
+      0
+     ],
+     [
+      "hypothesis generation",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "method ranking",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "machine learning",
+      0
+     ],
+     [
+      "stratification",
+      0
+     ],
+     [
+      "false negatives",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "model evaluation",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "commutability",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "false discovery rate",
+      1
+     ],
+     [
+      "lipidomics",
+      0
+     ],
+     [
+      "algorithm design",
+      3
+     ]
+    ]
+   },
+   {
+    "anchor": "ontology",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "assembly graphs",
+      0
+     ],
+     [
+      "low mappability",
+      0
+     ],
+     [
+      "phased haplotypes",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "paired comparisons",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "model evaluation",
+      1
+     ],
+     [
+      "hypothesis generation",
+      0
+     ],
+     [
+      "false negatives",
+      1
+     ]
+    ]
+   },
+   {
+    "anchor": "phased haplotypes",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "ontology",
+      0
+     ],
+     [
+      "metabolomics",
+      0
+     ],
+     [
+      "analytical validation",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "pooled quality control",
+    "frequency_matched": [
+     null,
+     [
+      "population diversity",
+      0
+     ],
+     [
+      "long reads",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "stratification",
+      0
+     ],
+     [
+      "hypothesis generation",
+      0
+     ],
+     [
+      "sequencing platforms",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "population diversity",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "metabolomics",
+      1
+     ],
+     [
+      "model evaluation",
+      0
+     ],
+     [
+      "batch effects",
+      1
+     ]
+    ]
+   },
+   {
+    "anchor": "quality assurance",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "short reads",
+      0
+     ],
+     [
+      "relation extraction",
+      1
+     ],
+     [
+      "long reads",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "read alignment",
+    "frequency_matched": [
+     null,
+     [
+      "literature retrieval",
+      0
+     ],
+     [
+      "relation extraction",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "false discovery rate",
+      0
+     ],
+     [
+      "batch effects",
+      0
+     ],
+     [
+      "data curation",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "reference errors",
+    "frequency_matched": [
+     [
+      "literature retrieval",
+      0
+     ],
+     [
+      "measurement bias",
+      0
+     ],
+     [
+      "quality assurance",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "batch effects",
+      0
+     ],
+     [
+      "analytical validation",
+      0
+     ],
+     [
+      "ontology",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "reference materials",
+    "frequency_matched": [
+     [
+      "population diversity",
+      0
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "short reads",
+      2
+     ],
+     [
+      "genome assembly",
+      1
+     ],
+     [
+      "read alignment",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "relation extraction",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "stratification",
+      0
+     ],
+     [
+      "simulation",
+      0
+     ],
+     [
+      "false discovery rate",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "reproducible benchmarking",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "false discovery rate",
+      0
+     ],
+     [
+      "knowledge graphs",
+      0
+     ],
+     [
+      "relation extraction",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "response linearity",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "false negatives",
+      0
+     ],
+     [
+      "stratification",
+      0
+     ],
+     [
+      "systematic review",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "segmental duplications",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "relation extraction",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "analytical validation",
+      0
+     ],
+     [
+      "metabolomics",
+      2
+     ],
+     [
+      "data curation",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "sequencing platforms",
+    "frequency_matched": [
+     [
+      "method agreement",
+      0
+     ],
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "commutability",
+      0
+     ],
+     [
+      "pooled quality control",
+      0
+     ],
+     [
+      "fit for purpose",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "short reads",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "measurement bias",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "batch effects",
+      0
+     ],
+     [
+      "hypothesis generation",
+      0
+     ],
+     [
+      "analytical validation",
+      1
+     ]
+    ]
+   },
+   {
+    "anchor": "simulation",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "knowledge graphs",
+      10
+     ],
+     [
+      "relation extraction",
+      0
+     ],
+     [
+      "calibration traceability",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "small variants",
+    "frequency_matched": [
+     null,
+     [
+      "measurement bias",
+      0
+     ],
+     [
+      "relation extraction",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "false discovery rate",
+      0
+     ],
+     [
+      "analytical validation",
+      1
+     ],
+     [
+      "commutability",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "stratification",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "measurement interference",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "relation extraction",
+      0
+     ],
+     [
+      "measurement uncertainty",
+      1
+     ],
+     [
+      "pooled quality control",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "structural variants",
+    "frequency_matched": [
+     null,
+     [
+      "knowledge graphs",
+      0
+     ],
+     null
+    ],
+    "graph": [
+     [
+      "data curation",
+      0
+     ],
+     [
+      "commutability",
+      0
+     ],
+     [
+      "fit for purpose",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "systematic review",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "commutability",
+      0
+     ],
+     [
+      "short reads",
+      1
+     ],
+     [
+      "pooled quality control",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "tandem repeats",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "metabolomics",
+      0
+     ],
+     [
+      "batch effects",
+      0
+     ],
+     [
+      "analytical validation",
+      1
+     ]
+    ]
+   },
+   {
+    "anchor": "temporal evaluation",
+    "frequency_matched": [
+     null,
+     [
+      "ontology",
+      0
+     ],
+     [
+      "lipidomics",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "calibration curves",
+      0
+     ],
+     [
+      "metabolomics",
+      0
+     ],
+     [
+      "reference materials",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "total analytical error",
+    "frequency_matched": [
+     null,
+     null,
+     null
+    ],
+    "graph": [
+     [
+      "false negatives",
+      0
+     ],
+     [
+      "structural variants",
+      0
+     ],
+     [
+      "machine learning",
+      1
+     ]
+    ]
+   },
+   {
+    "anchor": "truth sets",
+    "frequency_matched": [
+     [
+      "metabolomics",
+      0
+     ],
+     null,
+     [
+      "measurement bias",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "ontology",
+      0
+     ],
+     [
+      "reference materials",
+      1
+     ],
+     [
+      "analytical validation",
+      0
+     ]
+    ]
+   },
+   {
+    "anchor": "variant representation",
+    "frequency_matched": [
+     null,
+     null,
+     [
+      "commutability",
+      0
+     ]
+    ],
+    "graph": [
+     [
+      "false discovery rate",
+      0
+     ],
+     [
+      "analytical validation",
+      0
+     ],
+     [
+      "knowledge graphs",
+      0
+     ]
+    ]
+   }
+  ]
+ }
+}
