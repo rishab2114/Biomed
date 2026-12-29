@@ -4,6 +4,8 @@
 
 ## Verdict
 
+**29 December update, final check before bioRxiv: the text is ready except for four author items.** (1) Full name and affiliation. (2) Funding and competing-interest confirmation. (3) Merge the pull request and tag a release, because the default branch does not yet hold the manuscript or its evidence. (4) Read Olson et al. 2026, the GIAB v5.0q preprint, for overlap: bioRxiv refused automated access, so only its abstract was read. Every main-table number was recomputed and matches.
+
 **9 December update:** an external adversarial audit found real wording and inference problems (overstated evidence in §4, an unsupported matching-context inference, ALT support described as if it were genotype support) and some code-robustness gaps. All are now fixed or measured; no preregistered decision or headline number changed (DISCUSSION.md, 9 December). The verdict below stands.
 
 **8 December update: ready for a bioRxiv preprint once the author's full name is filled in and the GIAB/NIST reply (or a reasonable wait) is in.** The analytical gates for HG003 are closed. Original verdict, 4 December: not ready to submit; it could be ready as a bioRxiv preprint or short application note once the open gates are closed. The analysis is correct and reproducible. Novelty is narrow, and two owner decisions are open (license, authorship). A preprint is realistic. A high-impact journal is not.

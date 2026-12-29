@@ -44,9 +44,9 @@ This fits real calls. It tests them as a group, not one by one.
 
 ## Limits
 
-- **Not fully independent.** The assembly was built from HiFi and nanopore reads of the same person. We also did not check whether GIAB-trained tools were used to polish it. An error shared by those platforms would not show up here.
+- **Not fully independent.** The assembly was built from HiFi and nanopore reads of the same person. *Checked later on 29 December* in Hansen et al. 2026 ([doi](https://doi.org/10.1016/j.cell.2026.06.016)): it was also corrected with short reads, including Element, and with DeepVariant, DeepTrio and DeepPolisher. We found no statement that v4.2.1 was used to correct it. An error shared by those platforms would not show up here.
 - **The assembly was still aligned to GRCh38**, as whole chromosomes. Two alignments agree, but both are alignments.
-- **Probably not new to GIAB.** Their draft v5.0q benchmark is derived from this assembly.
+- **Not new in general.** Hansen et al. already compared this assembly with v4.2.1. They found 219 differences outside segmental duplications and 1,015 inside them, mostly attributed to v4.2.1. Their count covers all v4.2.1 regions; ours covers only SNVs newly asserted where v3.3.2 was also confident. So our result does **not** show that v4.2.1 is right in segmental duplications generally.
 - HG002 only for the direct test, SNVs only, and variants GIAB missed are not covered.
 
 ## Checks
