@@ -63,7 +63,7 @@ These paired differences are medians of individual differences. Both samples are
 
 ### 2. F1 rankings in the same benchmark
 
-The analyst proposed a second question about rank agreement across benchmark conditions after reading analytical-chemistry methods. Python counted strict pairwise order reversals. The second denominator excludes comparisons with a gap below 0.001 F1 on either side. [Chemistry update](CHEMISTRY_UPDATE.md)
+The analyst proposed a second question about rank agreement across benchmark conditions after reading analytical-chemistry methods. Python counted strict pairwise order reversals. The second denominator excludes comparisons with a gap below 0.001 F1 on either side. [Chemistry update](archive/CHEMISTRY_UPDATE.md)
 
 | Sample | Variant class | Reversals | Reversals after gap filter |
 | --- | --- | ---: | ---: |
@@ -90,7 +90,7 @@ The assistant selected papers and assigned tags. Code constructed the graph and 
 | 2023 → 2025 | 122 / 56 | 45 | 21 / 0.417 | 11 / 0.241 | 3 / 0.122 |
 | 2024 → 2026 | 148 / 52 | 45 | 25 / 0.462 | 14 / 0.275 | 6 / 0.145 |
 
-The replay uses overlapping time windows, recurring anchors, a curated corpus and incomplete proxy labels. Later co-mentions need not imply importance, prior absence or novelty in the wider literature. The baseline for the next experiment needs to be stronger than term matching in short curated summaries. [14-paper seed](PILOT.md) · [100-paper audit](NOVELTY_REVIEW.md) · [120-paper test](CHEMISTRY_UPDATE.md) · [200-paper matched replay](POOL_200.md) · [All-pool replay JSON](full-pool-replay.json)
+The replay uses overlapping time windows, recurring anchors, a curated corpus and incomplete proxy labels. Later co-mentions need not imply importance, prior absence or novelty in the wider literature. The baseline for the next experiment needs to be stronger than term matching in short curated summaries. [14-paper seed](PILOT.md) · [100-paper audit](NOVELTY_REVIEW.md) · [120-paper test](archive/CHEMISTRY_UPDATE.md) · [200-paper matched replay](POOL_200.md) · [All-pool replay JSON](full-pool-replay.json)
 
 ### 4. Automatic source-text ranking
 
@@ -150,7 +150,7 @@ The follow-up discussion confirmed public DRAGEN 4.2 HG003/HG005 GRCh38 callsets
 ## Optional 30-hop graph traversal
 
 - Added an optional bounded traversal to the research retrieval runner. Controlled three- versus 30-hop runs used the same algorithm and the same 200 papers, ten prompts and output budget.
-- The deeper run reached 4,532 candidate anchor–term pairs versus 679, changed one graph shortlist, and left the phrase-level result at seven out of eight. The ordinary default and both comparison arms reproduced. [Depth test](PHASE_2_HOP_TEST.md)
+- The deeper run reached 4,532 candidate anchor–term pairs versus 679, changed one graph shortlist, and left the phrase-level result at seven out of eight. The ordinary default and both comparison arms reproduced. [Depth test](archive/PHASE_2_HOP_TEST.md)
 
 ## Geometric corpus and depth sweep
 
@@ -206,7 +206,7 @@ The follow-up discussion confirmed public DRAGEN 4.2 HG003/HG005 GRCh38 callsets
 
 - Built a 12,000-record MVP literature catalog with 200 curated papers and 11,800 open-access article metadata records from Europe PMC, deduplicated and recorded in a checksum-bound manifest.
 - Generated 144 synthetic audit traces of 20 events each with matched hard negatives and a donor-family holdout. The traces cover software provenance join errors.
-- Recorded the published literature comparison and specified the distinct retrieval and topic-rediscovery endpoints. The existing graph findings remain development evidence. [Methods and evaluation](CATALOG_EXPANSION_AND_SYNTHETIC_EVAL.md)
+- Recorded the published literature comparison and specified the distinct retrieval and topic-rediscovery endpoints. The existing graph findings remain development evidence. [Methods and evaluation](archive/CATALOG_EXPANSION_AND_SYNTHETIC_EVAL.md)
 
 ## Contextual evidence graph and 62,000-publication MVP
 

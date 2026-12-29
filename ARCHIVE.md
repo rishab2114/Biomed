@@ -12,9 +12,11 @@ The working snapshot for these records is `a8a2da8b0ff4a2a0ff92fb7d01798efb096f4
 | Discovery and reviewer feedback | [Discovery benchmark](research/BIOMED_DISCOVERY_BENCHMARK.md), [historical replay](research/discovery_historical_results.json), [prospective execution](research/BIOMED_PROSPECTIVE_EXECUTION.md), [feedback report](research/BIOMED_EVIDENCE_FEEDBACK.md) |
 | Research questions, related work and next tests | [Bibliography](research/references.bib), [retrieval confirmation plan](research/BIOMED_RETRIEVAL_CONFIRMATION_PLAN.md), [full-text backlog](research/BIOMED_FULL_TEXT_DISCOVERY_BACKLOG.md), [graph confirmation plan](research/GRAPH_CONFIRMATION_PLAN.md) |
 
+The [research index](research/README.md) lists every report and plan by line of work, says which is current, and points superseded files to what replaced them. Superseded reports that nothing depends on are in [research/archive](research/archive).
+
 ## Running the public checkout
 
-Run `python3 verify.py` to check the published exact-passage ranking receipt. Open [the standalone review page](docs/index.html) to browse that experiment. For research commands and data requirements, use [the original working instructions](research/ORIGINAL_README.md) alongside the setup below.
+Run `python3 verify.py` to check the published exact-passage ranking receipt. Open [the standalone review page](docs/index.html) to browse that experiment. For research commands and data requirements, use [the original working instructions](research/archive/ORIGINAL_README.md) alongside the setup below.
 
 The early graph experiments import two pinned projects into local folders. To recreate that environment from the root of a fresh checkout:
 
