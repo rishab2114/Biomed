@@ -1,0 +1,1550 @@
+{
+ "description": "Scope/truth split for many precisionFDA Truth Challenge V2 submissions. Plan: research/PREREG_MANY_CALLERS.md.",
+ "plan": "research/PREREG_MANY_CALLERS.md",
+ "rounds": {
+  "A": {
+   "callsets": {
+    "13678": {
+     "indel": {
+      "minus_published_happy_pp": -0.0003107712,
+      "precision_truth_pp": 0.0287655794,
+      "recall_new_all": 0.9893738923,
+      "recall_pp": {
+       "headline_change": 0.5314272888,
+       "new_scope_expansion": -0.1679614211,
+       "old_scope_restriction": 0.7064804011,
+       "scope_total": 0.53851898,
+       "truth_change_on_shared": -0.0070916913
+      },
+      "scope_share": 0.9870022864
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0040122591,
+      "precision_truth_pp": 0.0881295194,
+      "recall_new_all": 0.9986461226,
+      "recall_pp": {
+       "headline_change": -0.0902907702,
+       "new_scope_expansion": -0.0983110626,
+       "old_scope_restriction": 0.0197724896,
+       "scope_total": -0.078538573,
+       "truth_change_on_shared": -0.0117521972
+      },
+      "scope_share": 0.8698405474
+     },
+     "technology": "combined"
+    },
+    "23O09": {
+     "indel": {
+      "minus_published_happy_pp": 0.0490312959,
+      "precision_truth_pp": 0.0031738359,
+      "recall_new_all": 0.964541313,
+      "recall_pp": {
+       "headline_change": -0.5856941918,
+       "new_scope_expansion": -1.1119913154,
+       "old_scope_restriction": 0.5574907527,
+       "scope_total": -0.5545005627,
+       "truth_change_on_shared": -0.0311936291
+      },
+      "scope_share": 0.9467407574
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0154663505,
+      "precision_truth_pp": 0.0673621029,
+      "recall_new_all": 0.9810156635,
+      "recall_pp": {
+       "headline_change": -0.8176327134,
+       "new_scope_expansion": -0.8853009619,
+       "old_scope_restriction": 0.0993081096,
+       "scope_total": -0.7859928524,
+       "truth_change_on_shared": -0.031639861
+      },
+      "scope_share": 0.9613030882
+     },
+     "technology": "combined"
+    },
+    "4HL0B": {
+     "indel": {
+      "minus_published_happy_pp": 0.0030006395,
+      "precision_truth_pp": 0.0093852651,
+      "recall_new_all": 0.9926430064,
+      "recall_pp": {
+       "headline_change": -0.0072205719,
+       "new_scope_expansion": -0.301908203,
+       "old_scope_restriction": 0.3206431689,
+       "scope_total": 0.0187349659,
+       "truth_change_on_shared": -0.0259555377
+      },
+      "scope_share": 0.4192158147
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.005896913,
+      "precision_truth_pp": 0.0160636219,
+      "recall_new_all": 0.9928639691,
+      "recall_pp": {
+       "headline_change": -0.5951715042,
+       "new_scope_expansion": -0.5402464877,
+       "old_scope_restriction": 0.0289588735,
+       "scope_total": -0.5112876142,
+       "truth_change_on_shared": -0.08388389
+      },
+      "scope_share": 0.8590592974
+     },
+     "technology": "illumina"
+    },
+    "60Z59": {
+     "indel": {
+      "minus_published_happy_pp": 0.0022098751,
+      "precision_truth_pp": 0.0074479842,
+      "recall_new_all": 0.9877660988,
+      "recall_pp": {
+       "headline_change": -0.1895571339,
+       "new_scope_expansion": -0.5982134705,
+       "old_scope_restriction": 0.4371757095,
+       "scope_total": -0.161037761,
+       "truth_change_on_shared": -0.0285193728
+      },
+      "scope_share": 0.8495473515
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0066515008,
+      "precision_truth_pp": 0.0167789778,
+      "recall_new_all": 0.992434515,
+      "recall_pp": {
+       "headline_change": -0.6302769814,
+       "new_scope_expansion": -0.5973892075,
+       "old_scope_restriction": 0.050404929,
+       "scope_total": -0.5469842785,
+       "truth_change_on_shared": -0.0832927029
+      },
+      "scope_share": 0.8678474618
+     },
+     "technology": "illumina"
+    },
+    "7NJ5C": {
+     "indel": {
+      "minus_published_happy_pp": -0.0015684754,
+      "precision_truth_pp": 0.0358535059,
+      "recall_new_all": 0.9829883152,
+      "recall_pp": {
+       "headline_change": 0.4083006879,
+       "new_scope_expansion": -0.2153559134,
+       "old_scope_restriction": 0.6230976303,
+       "scope_total": 0.4077417169,
+       "truth_change_on_shared": 0.000558971
+      },
+      "scope_share": 0.998630982
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0167512003,
+      "precision_truth_pp": 0.1017512678,
+      "recall_new_all": 0.998184512,
+      "recall_pp": {
+       "headline_change": -0.065927105,
+       "new_scope_expansion": -0.1079647587,
+       "old_scope_restriction": 0.0401825233,
+       "scope_total": -0.0677822354,
+       "truth_change_on_shared": 0.0018551304
+      },
+      "scope_share": 0.9733601291
+     },
+     "technology": "pacbio"
+    },
+    "9DGOR": {
+     "indel": {
+      "minus_published_happy_pp": -0.0746177032,
+      "precision_truth_pp": 0.0378121597,
+      "recall_new_all": 0.971160823,
+      "recall_pp": {
+       "headline_change": 1.1714152793,
+       "new_scope_expansion": -0.2979379484,
+       "old_scope_restriction": 1.4676615034,
+       "scope_total": 1.1697235551,
+       "truth_change_on_shared": 0.0016917242
+      },
+      "scope_share": 0.9985558288
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0053900946,
+      "precision_truth_pp": 0.101427458,
+      "recall_new_all": 0.9985199009,
+      "recall_pp": {
+       "headline_change": -0.039534346,
+       "new_scope_expansion": -0.0996892441,
+       "old_scope_restriction": 0.0585033415,
+       "scope_total": -0.0411859026,
+       "truth_change_on_shared": 0.0016515566
+      },
+      "scope_share": 0.9614459731
+     },
+     "technology": "pacbio"
+    },
+    "CN36L": {
+     "indel": {
+      "minus_published_happy_pp": -0.0013522543,
+      "precision_truth_pp": 0.0358461742,
+      "recall_new_all": 0.9833094775,
+      "recall_pp": {
+       "headline_change": 0.4338387434,
+       "new_scope_expansion": -0.2174926661,
+       "old_scope_restriction": 0.6507853246,
+       "scope_total": 0.4332926586,
+       "truth_change_on_shared": 0.0005460848
+      },
+      "scope_share": 0.9987412723
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0168905947,
+      "precision_truth_pp": 0.1016123489,
+      "recall_new_all": 0.9983519059,
+      "recall_pp": {
+       "headline_change": -0.079367991,
+       "new_scope_expansion": -0.1225377222,
+       "old_scope_restriction": 0.0414530401,
+       "scope_total": -0.0810846821,
+       "truth_change_on_shared": 0.0017166912
+      },
+      "scope_share": 0.9792673589
+     },
+     "technology": "combined"
+    },
+    "EIUT6": {
+     "indel": {
+      "minus_published_happy_pp": -0.0169470483,
+      "precision_truth_pp": 0.0367206525,
+      "recall_new_all": 0.9767395295,
+      "recall_pp": {
+       "headline_change": 0.5152960858,
+       "new_scope_expansion": -0.1889489219,
+       "old_scope_restriction": 0.7027221552,
+       "scope_total": 0.5137732333,
+       "truth_change_on_shared": 0.0015228525
+      },
+      "scope_share": 0.997044704
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0015894923,
+      "precision_truth_pp": 0.1010562513,
+      "recall_new_all": 0.9991428949,
+      "recall_pp": {
+       "headline_change": -0.0339183714,
+       "new_scope_expansion": -0.07279416,
+       "old_scope_restriction": 0.0377585982,
+       "scope_total": -0.0350355618,
+       "truth_change_on_shared": 0.0011171904
+      },
+      "scope_share": 0.9690980537
+     },
+     "technology": "pacbio"
+    },
+    "H9OJ3": {
+     "indel": {
+      "minus_published_happy_pp": 0.01161209,
+      "precision_truth_pp": 0.0002870487,
+      "recall_new_all": 0.7270121209,
+      "recall_pp": {
+       "headline_change": 2.6305922995,
+       "new_scope_expansion": -2.2256111024,
+       "old_scope_restriction": 4.8839120492,
+       "scope_total": 2.6583009468,
+       "truth_change_on_shared": -0.0277086473
+      },
+      "scope_share": 0.9896840848
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0152755671,
+      "precision_truth_pp": -0.0008090409,
+      "recall_new_all": 0.8999747557,
+      "recall_pp": {
+       "headline_change": -0.137423348,
+       "new_scope_expansion": -1.6195657567,
+       "old_scope_restriction": 1.5752337267,
+       "scope_total": -0.04433203,
+       "truth_change_on_shared": -0.0930913181
+      },
+      "scope_share": 0.3225945997
+     },
+     "technology": "illumina"
+    },
+    "ISKOS": {
+     "indel": {
+      "minus_published_happy_pp": 0.0093597707,
+      "precision_truth_pp": 0.0028434867,
+      "recall_new_all": 0.9113175977,
+      "recall_pp": {
+       "headline_change": -0.3592769482,
+       "new_scope_expansion": -1.2954586483,
+       "old_scope_restriction": 0.96807788,
+       "scope_total": -0.3273807683,
+       "truth_change_on_shared": -0.0318961799
+      },
+      "scope_share": 0.91122119
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0093278217,
+      "precision_truth_pp": 0.0018559531,
+      "recall_new_all": 0.9872882782,
+      "recall_pp": {
+       "headline_change": -0.8846911401,
+       "new_scope_expansion": -0.8586318637,
+       "old_scope_restriction": 0.0718662126,
+       "scope_total": -0.7867656511,
+       "truth_change_on_shared": -0.097925489
+      },
+      "scope_share": 0.8893111002
+     },
+     "technology": "illumina"
+    },
+    "JBBK0": {
+     "indel": {
+      "minus_published_happy_pp": -0.0192520041,
+      "precision_truth_pp": 0.0357074387,
+      "recall_new_all": 0.99655048,
+      "recall_pp": {
+       "headline_change": 0.1409834535,
+       "new_scope_expansion": -0.1169182206,
+       "old_scope_restriction": 0.2573366437,
+       "scope_total": 0.1404184231,
+       "truth_change_on_shared": 0.0005650304
+      },
+      "scope_share": 0.995992222
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0022856131,
+      "precision_truth_pp": 0.1011323118,
+      "recall_new_all": 0.9990638561,
+      "recall_pp": {
+       "headline_change": -0.0475807868,
+       "new_scope_expansion": -0.0793103325,
+       "old_scope_restriction": 0.0306465736,
+       "scope_total": -0.0486637589,
+       "truth_change_on_shared": 0.0010829721
+      },
+      "scope_share": 0.9782302866
+     },
+     "technology": "combined"
+    },
+    "K4GT3": {
+     "indel": {
+      "minus_published_happy_pp": -0.007733272,
+      "precision_truth_pp": 0.0363567651,
+      "recall_new_all": 0.9974346673,
+      "recall_pp": {
+       "headline_change": 0.107387824,
+       "new_scope_expansion": -0.0874241847,
+       "old_scope_restriction": 0.1940295246,
+       "scope_total": 0.10660534,
+       "truth_change_on_shared": 0.000782484
+      },
+      "scope_share": 0.9927134758
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0012784654,
+      "precision_truth_pp": 0.1015116125,
+      "recall_new_all": 0.9994217847,
+      "recall_pp": {
+       "headline_change": -0.0225071376,
+       "new_scope_expansion": -0.0467554627,
+       "old_scope_restriction": 0.0226343474,
+       "scope_total": -0.0241211153,
+       "truth_change_on_shared": 0.0016139777
+      },
+      "scope_share": 0.9372849493
+     },
+     "technology": "combined"
+    },
+    "KFA0T": {
+     "indel": {
+      "minus_published_happy_pp": -0.0008650809,
+      "precision_truth_pp": 0.0058274492,
+      "recall_new_all": 0.9724593492,
+      "recall_pp": {
+       "headline_change": -0.5185497772,
+       "new_scope_expansion": -0.8747026174,
+       "old_scope_restriction": 0.385158867,
+       "scope_total": -0.4895437505,
+       "truth_change_on_shared": -0.0290060267
+      },
+      "scope_share": 0.9440631778
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0189961893,
+      "precision_truth_pp": 0.0107768602,
+      "recall_new_all": 0.9699099619,
+      "recall_pp": {
+       "headline_change": -1.3114497663,
+       "new_scope_expansion": -1.3313730745,
+       "old_scope_restriction": 0.1077394011,
+       "scope_total": -1.2236336734,
+       "truth_change_on_shared": -0.0878160929
+      },
+      "scope_share": 0.9330389199
+     },
+     "technology": "illumina"
+    },
+    "KPXT2": {
+     "indel": {
+      "minus_published_happy_pp": -0.0025928198,
+      "precision_truth_pp": 0.013643022,
+      "recall_new_all": 0.9948990718,
+      "recall_pp": {
+       "headline_change": 0.2773772601,
+       "new_scope_expansion": -0.1165429183,
+       "old_scope_restriction": 0.4160569128,
+       "scope_total": 0.2995139945,
+       "truth_change_on_shared": -0.0221367344
+      },
+      "scope_share": 0.9311777267
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0050917247,
+      "precision_truth_pp": 0.0360963795,
+      "recall_new_all": 0.9977319172,
+      "recall_pp": {
+       "headline_change": -0.1572201807,
+       "new_scope_expansion": -0.1311988372,
+       "old_scope_restriction": 0.0377811164,
+       "scope_total": -0.0934177208,
+       "truth_change_on_shared": -0.0638024598
+      },
+      "scope_share": 0.5941840319
+     },
+     "technology": "pacbio"
+    },
+    "KXBR8": {
+     "indel": {
+      "minus_published_happy_pp": 0.0005998696,
+      "precision_truth_pp": 0.0067110555,
+      "recall_new_all": 0.9946809987,
+      "recall_pp": {
+       "headline_change": -0.1720108134,
+       "new_scope_expansion": -0.2997943151,
+       "old_scope_restriction": 0.1566903714,
+       "scope_total": -0.1431039437,
+       "truth_change_on_shared": -0.0289068697
+      },
+      "scope_share": 0.8319473694
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0059631469,
+      "precision_truth_pp": 0.0130362865,
+      "recall_new_all": 0.9938106315,
+      "recall_pp": {
+       "headline_change": -0.5552113646,
+       "new_scope_expansion": -0.496107013,
+       "old_scope_restriction": 0.0277868086,
+       "scope_total": -0.4683202044,
+       "truth_change_on_shared": -0.0868911603
+      },
+      "scope_share": 0.8434989523
+     },
+     "technology": "illumina"
+    },
+    "PGXA4": {
+     "indel": {
+      "minus_published_happy_pp": -0.0019074089,
+      "precision_truth_pp": 0.0040923524,
+      "recall_new_all": 0.9866539259,
+      "recall_pp": {
+       "headline_change": 0.3381564392,
+       "new_scope_expansion": -0.3740869554,
+       "old_scope_restriction": 0.7437516873,
+       "scope_total": 0.369664732,
+       "truth_change_on_shared": -0.0315082928
+      },
+      "scope_share": 0.9214595926
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.00813828,
+      "precision_truth_pp": 0.0058438065,
+      "recall_new_all": 0.9921883828,
+      "recall_pp": {
+       "headline_change": -0.6466686776,
+       "new_scope_expansion": -0.5803000608,
+       "old_scope_restriction": 0.027638692,
+       "scope_total": -0.5526613688,
+       "truth_change_on_shared": -0.0940073088
+      },
+      "scope_share": 0.8546283251
+     },
+     "technology": "illumina"
+    },
+    "R9CXN": {
+     "indel": {
+      "minus_published_happy_pp": -0.0041478012,
+      "precision_truth_pp": 0.0059940539,
+      "recall_new_all": 0.993150522,
+      "recall_pp": {
+       "headline_change": -0.1881902003,
+       "new_scope_expansion": -0.3828988506,
+       "old_scope_restriction": 0.2243080712,
+       "scope_total": -0.1585907794,
+       "truth_change_on_shared": -0.0295994209
+      },
+      "scope_share": 0.8427153974
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0073603424,
+      "precision_truth_pp": 0.0087979788,
+      "recall_new_all": 0.9927696034,
+      "recall_pp": {
+       "headline_change": -0.6224734131,
+       "new_scope_expansion": -0.5660864639,
+       "old_scope_restriction": 0.0347083465,
+       "scope_total": -0.5313781174,
+       "truth_change_on_shared": -0.0910952958
+      },
+      "scope_share": 0.8536559252
+     },
+     "technology": "illumina"
+    },
+    "RU88N": {
+     "indel": {
+      "minus_published_happy_pp": -0.1023664334,
+      "precision_truth_pp": 0.0400537958,
+      "recall_new_all": 0.6346383357,
+      "recall_pp": {
+       "headline_change": 3.0985543977,
+       "new_scope_expansion": -0.2663392313,
+       "old_scope_restriction": 3.3586769804,
+       "scope_total": 3.0923377492,
+       "truth_change_on_shared": 0.0062166486
+      },
+      "scope_share": 0.9979936939
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0043895693,
+      "precision_truth_pp": 0.1000577105,
+      "recall_new_all": 0.9952708957,
+      "recall_pp": {
+       "headline_change": -0.0482357273,
+       "new_scope_expansion": -0.1372633039,
+       "old_scope_restriction": 0.0888670982,
+       "scope_total": -0.0483962057,
+       "truth_change_on_shared": 0.0001604784
+      },
+      "scope_share": 0.9966950302
+     },
+     "technology": "nanopore"
+    },
+    "S7K7S": {
+     "indel": {
+      "minus_published_happy_pp": -0.0012245027,
+      "precision_truth_pp": 0.0052730859,
+      "recall_new_all": 0.994821755,
+      "recall_pp": {
+       "headline_change": -0.1664231412,
+       "new_scope_expansion": -0.3120671287,
+       "old_scope_restriction": 0.175998498,
+       "scope_total": -0.1360686307,
+       "truth_change_on_shared": -0.0303545105
+      },
+      "scope_share": 0.8176064322
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0057404823,
+      "precision_truth_pp": 0.00758557,
+      "recall_new_all": 0.9938524048,
+      "recall_pp": {
+       "headline_change": -0.5603309432,
+       "new_scope_expansion": -0.4882291262,
+       "old_scope_restriction": 0.0202351824,
+       "scope_total": -0.4679939438,
+       "truth_change_on_shared": -0.0923369994
+      },
+      "scope_share": 0.8352098871
+     },
+     "technology": "illumina"
+    },
+    "SEX9X": {
+     "indel": {
+      "minus_published_happy_pp": -0.002881118,
+      "precision_truth_pp": 0.0043945956,
+      "recall_new_all": 0.9644421888,
+      "recall_pp": {
+       "headline_change": -0.5900894345,
+       "new_scope_expansion": -1.1187898226,
+       "old_scope_restriction": 0.5589343601,
+       "scope_total": -0.5598554625,
+       "truth_change_on_shared": -0.030233972
+      },
+      "scope_share": 0.9487637462
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0244586522,
+      "precision_truth_pp": 0.0009141644,
+      "recall_new_all": 0.9497075865,
+      "recall_pp": {
+       "headline_change": -2.0617566105,
+       "new_scope_expansion": -2.1279378997,
+       "old_scope_restriction": 0.1626292756,
+       "scope_total": -1.9653086242,
+       "truth_change_on_shared": -0.0964479864
+      },
+      "scope_share": 0.9532204791
+     },
+     "technology": "illumina"
+    },
+    "TG5TE": {
+     "indel": {
+      "minus_published_happy_pp": 0.0010133572,
+      "precision_truth_pp": 0.0043157085,
+      "recall_new_all": 0.9929681336,
+      "recall_pp": {
+       "headline_change": -0.2108852185,
+       "new_scope_expansion": -0.3850890961,
+       "old_scope_restriction": 0.205714232,
+       "scope_total": -0.1793748641,
+       "truth_change_on_shared": -0.0315103545
+      },
+      "scope_share": 0.8505805447
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0091864053,
+      "precision_truth_pp": 0.0053075002,
+      "recall_new_all": 0.9920068641,
+      "recall_pp": {
+       "headline_change": -0.6568418575,
+       "new_scope_expansion": -0.5874926103,
+       "old_scope_restriction": 0.0251812786,
+       "scope_total": -0.5623113317,
+       "truth_change_on_shared": -0.0945305258
+      },
+      "scope_share": 0.8560832798
+     },
+     "technology": "pacbio"
+    },
+    "TZMTX": {
+     "indel": {
+      "minus_published_happy_pp": -0.0041096162,
+      "precision_truth_pp": 0.0045753586,
+      "recall_new_all": 0.9863169038,
+      "recall_pp": {
+       "headline_change": 0.4033389145,
+       "new_scope_expansion": -0.4003636928,
+       "old_scope_restriction": 0.8347288638,
+       "scope_total": 0.434365171,
+       "truth_change_on_shared": -0.0310262565
+      },
+      "scope_share": 0.9333329867
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0089310493,
+      "precision_truth_pp": 0.0059138523,
+      "recall_new_all": 0.9920333105,
+      "recall_pp": {
+       "headline_change": -0.6545094233,
+       "new_scope_expansion": -0.5880503665,
+       "old_scope_restriction": 0.0274691913,
+       "scope_total": -0.5605811752,
+       "truth_change_on_shared": -0.0939282481
+      },
+      "scope_share": 0.85649061
+     },
+     "technology": "illumina"
+    },
+    "W607K": {
+     "indel": {
+      "minus_published_happy_pp": -0.0030146105,
+      "precision_truth_pp": 0.0263495774,
+      "recall_new_all": 0.9969608539,
+      "recall_pp": {
+       "headline_change": -0.0320878327,
+       "new_scope_expansion": -0.1448658371,
+       "old_scope_restriction": 0.1220634039,
+       "scope_total": -0.0228024332,
+       "truth_change_on_shared": -0.0092853995
+      },
+      "scope_share": 0.7106255328
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0088762547,
+      "precision_truth_pp": 0.0750558648,
+      "recall_new_all": 0.9966187625,
+      "recall_pp": {
+       "headline_change": -0.2732881775,
+       "new_scope_expansion": -0.2748585496,
+       "old_scope_restriction": 0.026474856,
+       "scope_total": -0.2483836936,
+       "truth_change_on_shared": -0.024904484
+      },
+      "scope_share": 0.9088709794
+     },
+     "technology": "illumina"
+    },
+    "W91C1": {
+     "indel": {
+      "minus_published_happy_pp": -0.0061874235,
+      "precision_truth_pp": 0.0361652392,
+      "recall_new_all": 0.9976091258,
+      "recall_pp": {
+       "headline_change": 0.0545958399,
+       "new_scope_expansion": -0.0881827139,
+       "old_scope_restriction": 0.1422425398,
+       "scope_total": 0.0540598259,
+       "truth_change_on_shared": 0.000536014
+      },
+      "scope_share": 0.9901821459
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0014114717,
+      "precision_truth_pp": 0.1009799467,
+      "recall_new_all": 0.9992111147,
+      "recall_pp": {
+       "headline_change": -0.0436435112,
+       "new_scope_expansion": -0.0735867768,
+       "old_scope_restriction": 0.0289049923,
+       "scope_total": -0.0446817845,
+       "truth_change_on_shared": 0.0010382733
+      },
+      "scope_share": 0.9772906391
+     },
+     "technology": "combined"
+    },
+    "XV7ZN": {
+     "indel": {
+      "minus_published_happy_pp": -0.4580160327,
+      "precision_truth_pp": 0.0431744465,
+      "recall_new_all": 0.4724038397,
+      "recall_pp": {
+       "headline_change": 2.6830732911,
+       "new_scope_expansion": -0.2385492562,
+       "old_scope_restriction": 2.9109694413,
+       "scope_total": 2.6724201851,
+       "truth_change_on_shared": 0.0106531061
+      },
+      "scope_share": 0.9960295136
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0110732314,
+      "precision_truth_pp": 0.1024590531,
+      "recall_new_all": 0.9909637323,
+      "recall_pp": {
+       "headline_change": 0.0656458901,
+       "new_scope_expansion": -0.0570544755,
+       "old_scope_restriction": 0.1203504629,
+       "scope_total": 0.0632959874,
+       "truth_change_on_shared": 0.0023499027
+      },
+      "scope_share": 0.9642033543
+     },
+     "technology": "nanopore"
+    },
+    "Y8QR8": {
+     "indel": {
+      "minus_published_happy_pp": -0.4099625224,
+      "precision_truth_pp": 0.0169683642,
+      "recall_new_all": 0.3503423748,
+      "recall_pp": {
+       "headline_change": 2.4895059517,
+       "new_scope_expansion": -0.4444178895,
+       "old_scope_restriction": 2.9355296614,
+       "scope_total": 2.4911117718,
+       "truth_change_on_shared": -0.0016058201
+      },
+      "scope_share": 0.9993557954
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0061147788,
+      "precision_truth_pp": 0.100373595,
+      "recall_new_all": 0.9968381478,
+      "recall_pp": {
+       "headline_change": -0.0194471545,
+       "new_scope_expansion": -0.1001299521,
+       "old_scope_restriction": 0.080607334,
+       "scope_total": -0.0195226181,
+       "truth_change_on_shared": 7.54636e-05
+      },
+      "scope_share": 0.9961494406
+     },
+     "technology": "pacbio"
+    },
+    "YGOTK": {
+     "indel": {
+      "minus_published_happy_pp": -0.0021094858,
+      "precision_truth_pp": 0.0055215195,
+      "recall_new_all": 0.9916359051,
+      "recall_pp": {
+       "headline_change": -0.1671341874,
+       "new_scope_expansion": -0.3796233249,
+       "old_scope_restriction": 0.2427492096,
+       "scope_total": -0.1368741154,
+       "truth_change_on_shared": -0.0302600721
+      },
+      "scope_share": 0.8189474426
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0027987426,
+      "precision_truth_pp": 0.0887026876,
+      "recall_new_all": 0.9976579874,
+      "recall_pp": {
+       "headline_change": -0.1090051289,
+       "new_scope_expansion": -0.1406555883,
+       "old_scope_restriction": 0.0428114243,
+       "scope_total": -0.097844164,
+       "truth_change_on_shared": -0.0111609649
+      },
+      "scope_share": 0.8976106443
+     },
+     "technology": "combined"
+    },
+    "YJN61": {
+     "indel": {
+      "minus_published_happy_pp": 0.1161228838,
+      "precision_truth_pp": 0.0365982686,
+      "recall_new_all": 0.9543652288,
+      "recall_pp": {
+       "headline_change": 0.8896099532,
+       "new_scope_expansion": -0.5098891771,
+       "old_scope_restriction": 1.3955779339,
+       "scope_total": 0.8856887568,
+       "truth_change_on_shared": 0.0039211964
+      },
+      "scope_share": 0.9955922296
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0045071117,
+      "precision_truth_pp": 0.1019090246,
+      "recall_new_all": 0.9983320711,
+      "recall_pp": {
+       "headline_change": -0.0305306571,
+       "new_scope_expansion": -0.0957351853,
+       "old_scope_restriction": 0.0635656549,
+       "scope_total": -0.0321695305,
+       "truth_change_on_shared": 0.0016388734
+      },
+      "scope_share": 0.9515246738
+     },
+     "technology": "pacbio"
+    }
+   },
+   "classes": {
+    "indel": {
+     "by_technology_median": {
+      "combined": {
+       "n": 7,
+       "precision_truth_pp": 0.0357074387,
+       "scope_share": 0.9901821459,
+       "truth_term_pp": 0.000536014
+      },
+      "illumina": {
+       "n": 12,
+       "precision_truth_pp": 0.0055502676,
+       "scope_share": 0.8803842707,
+       "truth_term_pp": -0.0293027238
+      },
+      "nanopore": {
+       "n": 2,
+       "precision_truth_pp": 0.0416141212,
+       "scope_share": 0.9970116037,
+       "truth_term_pp": 0.0084348773
+      },
+      "pacbio": {
+       "n": 7,
+       "precision_truth_pp": 0.0358535059,
+       "scope_share": 0.997044704,
+       "truth_term_pp": 0.000558971
+      }
+     },
+     "headline_negative": "12/28",
+     "max_abs_gap_to_published_happy_pp": 0.4580160327,
+     "median_abs_gap_to_published_happy_pp": 0.0035621134,
+     "scope_dominates": "27/28",
+     "scope_share_median_min_max": [
+      0.9477522518,
+      0.4192158147,
+      0.9993557954
+     ],
+     "truth_term_negative": "18/28"
+    },
+    "snp": {
+     "by_technology_median": {
+      "combined": {
+       "n": 7,
+       "precision_truth_pp": 0.1009799467,
+       "scope_share": 0.9613030882,
+       "truth_term_pp": 0.0010382733
+      },
+      "illumina": {
+       "n": 12,
+       "precision_truth_pp": 0.0081917744,
+       "scope_share": 0.8577749537,
+       "truth_term_pp": -0.0917161476
+      },
+      "nanopore": {
+       "n": 2,
+       "precision_truth_pp": 0.1012583818,
+       "scope_share": 0.9804491923,
+       "truth_term_pp": 0.0012551905
+      },
+      "pacbio": {
+       "n": 7,
+       "precision_truth_pp": 0.1010562513,
+       "scope_share": 0.9614459731,
+       "truth_term_pp": 0.0011171904
+      }
+     },
+     "headline_negative": "27/28",
+     "max_abs_gap_to_published_happy_pp": 0.0244586522,
+     "median_abs_gap_to_published_happy_pp": 0.0063831398,
+     "scope_dominates": "27/28",
+     "scope_share_median_min_max": [
+      0.9209549496,
+      0.3225945997,
+      0.9966950302
+     ],
+     "truth_term_negative": "17/28"
+    }
+   },
+   "constant_qual": [
+    "YGOTK"
+   ],
+   "excluded": {},
+   "new": "4.2.1",
+   "old": "3.3.2",
+   "planned": 28,
+   "sample": "HG003",
+   "scored": 28
+  },
+  "B": {
+   "callsets": {
+    "4HL0B": {
+     "indel": {
+      "minus_published_happy_pp": 0.0094521458,
+      "precision_truth_pp": 0.0085358018,
+      "recall_new_all": 0.9924065215,
+      "recall_pp": {
+       "headline_change": 0.0255909634,
+       "new_scope_expansion": -0.3130804761,
+       "old_scope_restriction": 0.3640119285,
+       "scope_total": 0.0509314525,
+       "truth_change_on_shared": -0.0253404891
+      },
+      "scope_share": 0.6677613213
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.015750907,
+      "precision_truth_pp": 0.0126243606,
+      "recall_new_all": 0.9926845091,
+      "recall_pp": {
+       "headline_change": -0.5931170882,
+       "new_scope_expansion": -0.5472352664,
+       "old_scope_restriction": 0.0380881202,
+       "scope_total": -0.5091471462,
+       "truth_change_on_shared": -0.083969942
+      },
+      "scope_share": 0.8584260281
+     },
+     "technology": "illumina"
+    },
+    "EIUT6": {
+     "indel": {
+      "minus_published_happy_pp": -0.0176461251,
+      "precision_truth_pp": 0.0357225359,
+      "recall_new_all": 0.9758795387,
+      "recall_pp": {
+       "headline_change": 0.5878458081,
+       "new_scope_expansion": -0.2257843637,
+       "old_scope_restriction": 0.8121580686,
+       "scope_total": 0.5863737049,
+       "truth_change_on_shared": 0.0014721032
+      },
+      "scope_share": 0.9974957664
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0020492214,
+      "precision_truth_pp": 0.098131995,
+      "recall_new_all": 0.9991474922,
+      "recall_pp": {
+       "headline_change": -0.0279318139,
+       "new_scope_expansion": -0.0692495974,
+       "old_scope_restriction": 0.0396049809,
+       "scope_total": -0.0296446166,
+       "truth_change_on_shared": 0.0017128027
+      },
+      "scope_share": 0.9453780727
+     },
+     "technology": "pacbio"
+    },
+    "JBBK0": {
+     "indel": {
+      "minus_published_happy_pp": -0.0132052026,
+      "precision_truth_pp": 0.0323507673,
+      "recall_new_all": 0.996361948,
+      "recall_pp": {
+       "headline_change": 0.1397443751,
+       "new_scope_expansion": -0.1235618441,
+       "old_scope_restriction": 0.2655830583,
+       "scope_total": 0.1420212142,
+       "truth_change_on_shared": -0.0022768391
+      },
+      "scope_share": 0.9842212766
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0033482205,
+      "precision_truth_pp": 0.0971506938,
+      "recall_new_all": 0.9990494822,
+      "recall_pp": {
+       "headline_change": -0.0450223291,
+       "new_scope_expansion": -0.075942201,
+       "old_scope_restriction": 0.0301940313,
+       "scope_total": -0.0457481698,
+       "truth_change_on_shared": 0.0007258406
+      },
+      "scope_share": 0.9843817947
+     },
+     "technology": "combined"
+    },
+    "KPXT2": {
+     "indel": {
+      "minus_published_happy_pp": -0.0038562799,
+      "precision_truth_pp": 0.0146257115,
+      "recall_new_all": 0.9944224372,
+      "recall_pp": {
+       "headline_change": 0.3360805892,
+       "new_scope_expansion": -0.1329644869,
+       "old_scope_restriction": 0.488963277,
+       "scope_total": 0.3559987901,
+       "truth_change_on_shared": -0.0199182009
+      },
+      "scope_share": 0.9470143638
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0053002603,
+      "precision_truth_pp": 0.0338181903,
+      "recall_new_all": 0.9976370026,
+      "recall_pp": {
+       "headline_change": -0.1585563808,
+       "new_scope_expansion": -0.1382086135,
+       "old_scope_restriction": 0.0422800339,
+       "scope_total": -0.0959285796,
+       "truth_change_on_shared": -0.0626278012
+      },
+      "scope_share": 0.6050124196
+     },
+     "technology": "pacbio"
+    },
+    "RU88N": {
+     "indel": {
+      "minus_published_happy_pp": -0.0820973693,
+      "precision_truth_pp": 0.0353209181,
+      "recall_new_all": 0.6233940263,
+      "recall_pp": {
+       "headline_change": 3.2270880068,
+       "new_scope_expansion": -0.3431103432,
+       "old_scope_restriction": 3.5647142885,
+       "scope_total": 3.2216039454,
+       "truth_change_on_shared": 0.0054840614
+      },
+      "scope_share": 0.9983006161
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0102455424,
+      "precision_truth_pp": 0.0972022099,
+      "recall_new_all": 0.9960404554,
+      "recall_pp": {
+       "headline_change": -0.0428256227,
+       "new_scope_expansion": -0.1411012075,
+       "old_scope_restriction": 0.0979555384,
+       "scope_total": -0.0431456691,
+       "truth_change_on_shared": 0.0003200464
+      },
+      "scope_share": 0.9926368079
+     },
+     "technology": "nanopore"
+    },
+    "S7K7S": {
+     "indel": {
+      "minus_published_happy_pp": 0.0026666541,
+      "precision_truth_pp": 0.0042504156,
+      "recall_new_all": 0.9947946665,
+      "recall_pp": {
+       "headline_change": -0.1709789135,
+       "new_scope_expansion": -0.3194652305,
+       "old_scope_restriction": 0.1788701134,
+       "scope_total": -0.1405951171,
+       "truth_change_on_shared": -0.0303837964
+      },
+      "scope_share": 0.822295067
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0111563475,
+      "precision_truth_pp": 0.0057984993,
+      "recall_new_all": 0.9935755635,
+      "recall_pp": {
+       "headline_change": -0.5785916324,
+       "new_scope_expansion": -0.510478061,
+       "old_scope_restriction": 0.0225193911,
+       "scope_total": -0.4879586699,
+       "truth_change_on_shared": -0.0906329624
+      },
+      "scope_share": 0.8433559053
+     },
+     "technology": "illumina"
+    },
+    "W607K": {
+     "indel": {
+      "minus_published_happy_pp": 0.0013563841,
+      "precision_truth_pp": 0.0240759099,
+      "recall_new_all": 0.9967635638,
+      "recall_pp": {
+       "headline_change": -0.0493202801,
+       "new_scope_expansion": -0.1681226205,
+       "old_scope_restriction": 0.1293715075,
+       "scope_total": -0.0387511131,
+       "truth_change_on_shared": -0.010569167
+      },
+      "scope_share": 0.7857034265
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0119531127,
+      "precision_truth_pp": 0.0673768976,
+      "recall_new_all": 0.9964235311,
+      "recall_pp": {
+       "headline_change": -0.2894624199,
+       "new_scope_expansion": -0.2877079496,
+       "old_scope_restriction": 0.0273114826,
+       "scope_total": -0.260396467,
+       "truth_change_on_shared": -0.0290659529
+      },
+      "scope_share": 0.899586437
+     },
+     "technology": "illumina"
+    },
+    "XV7ZN": {
+     "indel": {
+      "minus_published_happy_pp": -0.4363231378,
+      "precision_truth_pp": 0.0372480967,
+      "recall_new_all": 0.4567077686,
+      "recall_pp": {
+       "headline_change": 2.7223413365,
+       "new_scope_expansion": -0.352345971,
+       "old_scope_restriction": 3.0655072349,
+       "scope_total": 2.7131612638,
+       "truth_change_on_shared": 0.0091800727
+      },
+      "scope_share": 0.9966278759
+     },
+     "snp": {
+      "minus_published_happy_pp": 0.0132548543,
+      "precision_truth_pp": 0.0995377867,
+      "recall_new_all": 0.9915185485,
+      "recall_pp": {
+       "headline_change": 0.0789641802,
+       "new_scope_expansion": -0.0555391749,
+       "old_scope_restriction": 0.1318893436,
+       "scope_total": 0.0763501687,
+       "truth_change_on_shared": 0.0026140115
+      },
+      "scope_share": 0.9668962373
+     },
+     "technology": "nanopore"
+    }
+   },
+   "classes": {
+    "indel": {
+     "by_technology_median": {
+      "combined": {
+       "n": 1,
+       "precision_truth_pp": 0.0323507673,
+       "scope_share": 0.9842212766,
+       "truth_term_pp": -0.0022768391
+      },
+      "illumina": {
+       "n": 3,
+       "precision_truth_pp": 0.0085358018,
+       "scope_share": 0.7857034265,
+       "truth_term_pp": -0.0253404891
+      },
+      "nanopore": {
+       "n": 2,
+       "precision_truth_pp": 0.0362845074,
+       "scope_share": 0.997464246,
+       "truth_term_pp": 0.0073320671
+      },
+      "pacbio": {
+       "n": 2,
+       "precision_truth_pp": 0.0251741237,
+       "scope_share": 0.9722550651,
+       "truth_term_pp": -0.0092230488
+      }
+     },
+     "headline_negative": "2/8",
+     "max_abs_gap_to_published_happy_pp": 0.4363231378,
+     "median_abs_gap_to_published_happy_pp": 0.0113286742,
+     "scope_dominates": "8/8",
+     "scope_share_median_min_max": [
+      0.9656178202,
+      0.6677613213,
+      0.9983006161
+     ],
+     "truth_term_negative": "5/8"
+    },
+    "snp": {
+     "by_technology_median": {
+      "combined": {
+       "n": 1,
+       "precision_truth_pp": 0.0971506938,
+       "scope_share": 0.9843817947,
+       "truth_term_pp": 0.0007258406
+      },
+      "illumina": {
+       "n": 3,
+       "precision_truth_pp": 0.0126243606,
+       "scope_share": 0.8584260281,
+       "truth_term_pp": -0.083969942
+      },
+      "nanopore": {
+       "n": 2,
+       "precision_truth_pp": 0.0983699983,
+       "scope_share": 0.9797665226,
+       "truth_term_pp": 0.0014670289
+      },
+      "pacbio": {
+       "n": 2,
+       "precision_truth_pp": 0.0659750926,
+       "scope_share": 0.7751952462,
+       "truth_term_pp": -0.0304574993
+      }
+     },
+     "headline_negative": "7/8",
+     "max_abs_gap_to_published_happy_pp": 0.015750907,
+     "median_abs_gap_to_published_happy_pp": 0.010700945,
+     "scope_dominates": "8/8",
+     "scope_share_median_min_max": [
+      0.9224822549,
+      0.6050124196,
+      0.9926368079
+     ],
+     "truth_term_negative": "4/8"
+    }
+   },
+   "constant_qual": [],
+   "excluded": {},
+   "new": "4.2.1",
+   "old": "3.3.2",
+   "planned": 8,
+   "sample": "HG004",
+   "scored": 8
+  },
+  "C": {
+   "callsets": {
+    "4HL0B": {
+     "indel": {
+      "precision_truth_pp": 0.0134419338,
+      "recall_new_all": 0.9429441456,
+      "recall_pp": {
+       "headline_change": -4.9516750426,
+       "new_scope_expansion": -5.0412091466,
+       "old_scope_restriction": 0.0938903313,
+       "scope_total": -4.9473188153,
+       "truth_change_on_shared": -0.0043562273
+      },
+      "scope_share": 0.9991202518
+     },
+     "snp": {
+      "precision_truth_pp": 0.001583131,
+      "recall_new_all": 0.9872453004,
+      "recall_pp": {
+       "headline_change": -0.5795650607,
+       "new_scope_expansion": -0.7529239031,
+       "old_scope_restriction": 0.1987435618,
+       "scope_total": -0.5541803412,
+       "truth_change_on_shared": -0.0253847195
+      },
+      "scope_share": 0.9562003971
+     },
+     "technology": "illumina"
+    },
+    "EIUT6": {
+     "indel": {
+      "precision_truth_pp": -0.0083492227,
+      "recall_new_all": 0.9125094557,
+      "recall_pp": {
+       "headline_change": -7.4880959851,
+       "new_scope_expansion": -7.4745168095,
+       "old_scope_restriction": 0.0163160308,
+       "scope_total": -7.4582007787,
+       "truth_change_on_shared": -0.0298952064
+      },
+      "scope_share": 0.9960076358
+     },
+     "snp": {
+      "precision_truth_pp": -0.0015483359,
+      "recall_new_all": 0.995614489,
+      "recall_pp": {
+       "headline_change": -0.3903803833,
+       "new_scope_expansion": -0.3919591902,
+       "old_scope_restriction": 0.0312637707,
+       "scope_total": -0.3606954195,
+       "truth_change_on_shared": -0.0296849638
+      },
+      "scope_share": 0.9239588743
+     },
+     "technology": "pacbio"
+    },
+    "JBBK0": {
+     "indel": {
+      "precision_truth_pp": -0.0220499063,
+      "recall_new_all": 0.9465221606,
+      "recall_pp": {
+       "headline_change": -5.2194992654,
+       "new_scope_expansion": -5.2311926075,
+       "old_scope_restriction": 0.0229211931,
+       "scope_total": -5.2082714144,
+       "truth_change_on_shared": -0.011227851
+      },
+      "scope_share": 0.9978488643
+     },
+     "snp": {
+      "precision_truth_pp": -0.0019124963,
+      "recall_new_all": 0.9928963367,
+      "recall_pp": {
+       "headline_change": -0.6704568482,
+       "new_scope_expansion": -0.6601974242,
+       "old_scope_restriction": 0.0273734533,
+       "scope_total": -0.6328239709,
+       "truth_change_on_shared": -0.0376328773
+      },
+      "scope_share": 0.9438697995
+     },
+     "technology": "combined"
+    },
+    "KPXT2": {
+     "indel": {
+      "precision_truth_pp": -0.0059862895,
+      "recall_new_all": 0.9470238976,
+      "recall_pp": {
+       "headline_change": -4.9475872123,
+       "new_scope_expansion": -4.9647419792,
+       "old_scope_restriction": 0.0275527689,
+       "scope_total": -4.9371892102,
+       "truth_change_on_shared": -0.0103980021
+      },
+      "scope_share": 0.9978983691
+     },
+     "snp": {
+      "precision_truth_pp": -0.0005158538,
+      "recall_new_all": 0.9957465921,
+      "recall_pp": {
+       "headline_change": -0.3610042115,
+       "new_scope_expansion": -0.3713218386,
+       "old_scope_restriction": 0.0425427104,
+       "scope_total": -0.3287791282,
+       "truth_change_on_shared": -0.0322250833
+      },
+      "scope_share": 0.9107348827
+     },
+     "technology": "pacbio"
+    },
+    "RU88N": {
+     "indel": {
+      "precision_truth_pp": -0.1670174671,
+      "recall_new_all": 0.4359652119,
+      "recall_pp": {
+       "headline_change": -14.9542045541,
+       "new_scope_expansion": -14.9062906074,
+       "old_scope_restriction": -0.0504057841,
+       "scope_total": -14.9566963914,
+       "truth_change_on_shared": 0.0024918374
+      },
+      "scope_share": 0.9998334243
+     },
+     "snp": {
+      "precision_truth_pp": 0.0091539806,
+      "recall_new_all": 0.9827586207,
+      "recall_pp": {
+       "headline_change": -1.2441543346,
+       "new_scope_expansion": -1.2393941289,
+       "old_scope_restriction": 0.0874510634,
+       "scope_total": -1.1519430655,
+       "truth_change_on_shared": -0.0922112691
+      },
+      "scope_share": 0.9258843806
+     },
+     "technology": "nanopore"
+    },
+    "S7K7S": {
+     "indel": {
+      "precision_truth_pp": 0.0145308568,
+      "recall_new_all": 0.955748562,
+      "recall_pp": {
+       "headline_change": -3.9620627626,
+       "new_scope_expansion": -4.0572981386,
+       "old_scope_restriction": 0.0955654724,
+       "scope_total": -3.9617326661,
+       "truth_change_on_shared": -0.0003300965
+      },
+      "scope_share": 0.9999166857
+     },
+     "snp": {
+      "precision_truth_pp": 0.001948129,
+      "recall_new_all": 0.9886513458,
+      "recall_pp": {
+       "headline_change": -0.5919716444,
+       "new_scope_expansion": -0.7387567286,
+       "old_scope_restriction": 0.1725497153,
+       "scope_total": -0.5662070132,
+       "truth_change_on_shared": -0.0257646312
+      },
+      "scope_share": 0.9564765789
+     },
+     "technology": "illumina"
+    },
+    "W607K": {
+     "indel": {
+      "precision_truth_pp": 0.0135379236,
+      "recall_new_all": 0.9647018642,
+      "recall_pp": {
+       "headline_change": -3.2102438873,
+       "new_scope_expansion": -3.2713694542,
+       "old_scope_restriction": 0.0719171735,
+       "scope_total": -3.1994522807,
+       "truth_change_on_shared": -0.0107916066
+      },
+      "scope_share": 0.9966383842
+     },
+     "snp": {
+      "precision_truth_pp": 0.0013670548,
+      "recall_new_all": 0.99202451,
+      "recall_pp": {
+       "headline_change": -0.461869533,
+       "new_scope_expansion": -0.5960245899,
+       "old_scope_restriction": 0.1586573692,
+       "scope_total": -0.4373672207,
+       "truth_change_on_shared": -0.0245023123
+      },
+      "scope_share": 0.9469497109
+     },
+     "technology": "illumina"
+    },
+    "XV7ZN": {
+     "indel": {
+      "precision_truth_pp": -0.2422707197,
+      "recall_new_all": 0.2913272387,
+      "recall_pp": {
+       "headline_change": -11.93854836,
+       "new_scope_expansion": -11.8928523865,
+       "old_scope_restriction": -0.06496395,
+       "scope_total": -11.9578163365,
+       "truth_change_on_shared": 0.0192679765
+      },
+      "scope_share": 0.9983912632
+     },
+     "snp": {
+      "precision_truth_pp": 0.0252594579,
+      "recall_new_all": 0.9748762302,
+      "recall_pp": {
+       "headline_change": -1.3734263007,
+       "new_scope_expansion": -1.3070803515,
+       "old_scope_restriction": 0.0298914659,
+       "scope_total": -1.2771888856,
+       "truth_change_on_shared": -0.0962374151
+      },
+      "scope_share": 0.9299289557
+     },
+     "technology": "nanopore"
+    }
+   },
+   "classes": {
+    "indel": {
+     "by_technology_median": {
+      "combined": {
+       "n": 1,
+       "precision_truth_pp": -0.0220499063,
+       "scope_share": 0.9978488643,
+       "truth_term_pp": -0.011227851
+      },
+      "illumina": {
+       "n": 3,
+       "precision_truth_pp": 0.0135379236,
+       "scope_share": 0.9991202518,
+       "truth_term_pp": -0.0043562273
+      },
+      "nanopore": {
+       "n": 2,
+       "precision_truth_pp": -0.2046440934,
+       "scope_share": 0.9991123437,
+       "truth_term_pp": 0.0108799069
+      },
+      "pacbio": {
+       "n": 2,
+       "precision_truth_pp": -0.0071677561,
+       "scope_share": 0.9969530025,
+       "truth_term_pp": -0.0201466042
+      }
+     },
+     "headline_negative": "8/8",
+     "max_abs_gap_to_published_happy_pp": null,
+     "median_abs_gap_to_published_happy_pp": null,
+     "scope_dominates": "8/8",
+     "scope_share_median_min_max": [
+      0.9981448162,
+      0.9960076358,
+      0.9999166857
+     ],
+     "truth_term_negative": "6/8"
+    },
+    "snp": {
+     "by_technology_median": {
+      "combined": {
+       "n": 1,
+       "precision_truth_pp": -0.0019124963,
+       "scope_share": 0.9438697995,
+       "truth_term_pp": -0.0376328773
+      },
+      "illumina": {
+       "n": 3,
+       "precision_truth_pp": 0.001583131,
+       "scope_share": 0.9562003971,
+       "truth_term_pp": -0.0253847195
+      },
+      "nanopore": {
+       "n": 2,
+       "precision_truth_pp": 0.0172067192,
+       "scope_share": 0.9279066682,
+       "truth_term_pp": -0.0942243421
+      },
+      "pacbio": {
+       "n": 2,
+       "precision_truth_pp": -0.0010320948,
+       "scope_share": 0.9173468785,
+       "truth_term_pp": -0.0309550235
+      }
+     },
+     "headline_negative": "8/8",
+     "max_abs_gap_to_published_happy_pp": null,
+     "median_abs_gap_to_published_happy_pp": null,
+     "scope_dominates": "8/8",
+     "scope_share_median_min_max": [
+      0.9368993776,
+      0.9107348827,
+      0.9564765789
+     ],
+     "truth_term_negative": "8/8"
+    }
+   },
+   "constant_qual": [],
+   "excluded": {},
+   "new": "5.0q",
+   "old": "4.2.1",
+   "planned": 8,
+   "sample": "HG002",
+   "scored": 8
+  }
+ },
+ "technology_test_snv_truth_term": {
+  "illumina_n": 12,
+  "long_read_only_n": 9,
+  "one_sided_exact_rank_sum_p": 0.0006532168
+ },
+ "verdicts": {
+  "1_scope_dominates_round_a": true,
+  "2_technology": true,
+  "3_truth_negative_round_a": {
+   "indel": false,
+   "snp": false
+  },
+  "4_scope_dominates_round_b": true,
+  "5_scope_dominates_round_c": true
+ }
+}

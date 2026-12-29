@@ -121,8 +121,51 @@ def genotypes():
            f"{100 * low:.1f}–{pct(high)})")
 
 
+def many_callers():
+    data = aggregate("many_callers")
+    a, b, c = (data["rounds"][k] for k in "ABC")
+    p = data["technology_test_snv_truth_term"]["one_sided_exact_rank_sum_p"]
+    for text, block, key in (("| 1. Scope outweighs truth in ≥ 90% (HG003, 28 submissions) |", a, "scope_dominates"),
+                             ("| 3. Truth term negative in ≥ 90% (HG003, 28 submissions) |", a, "truth_term_negative"),
+                             ("| 4. Scope outweighs truth in ≥ 7 of 8 (HG004) |", b, "scope_dominates"),
+                             ("| 5. Scope outweighs truth in ≥ 7 of 8 (HG002, v4.2.1 → v5.0q) |", c, "scope_dominates")):
+        yield f"{text} {block['classes']['snp'][key]} | {block['classes']['indel'][key]} |"
+    yield f"| p = {p:.4f} |"
+    snv, indel = (a["classes"][v]["by_technology_median"] for v in ("snp", "indel"))
+    for key, name in (("illumina", "Illumina"), ("pacbio", "PacBio HiFi"), ("nanopore", "Nanopore"), ("combined", "Combined")):
+        yield (f"| {name} | {snv[key]['n']} | {signed(snv[key]['truth_term_pp'])} | {signed(snv[key]['precision_truth_pp'])} | "
+               f"{signed(indel[key]['truth_term_pp'])} | {pct(snv[key]['scope_share'])} |")
+    shares = [pct(a["classes"][v]["scope_share_median_min_max"][0]) for v in ("snp", "indel")]
+    yield f"the median scope share was {shares[0]} (SNV) and {shares[1]} (indel)"
+    odd = a["callsets"]["H9OJ3"]["snp"]["recall_pp"]
+    yield (f"two scope terms of {signed(odd['old_scope_restriction'])} and {signed(odd['new_scope_expansion'])} points almost cancel, "
+           f"leaving {signed(odd['scope_total'])} against a truth term of {signed(odd['truth_change_on_shared'])}")
+    for key in ("TG5TE", "KPXT2", "W607K"):
+        yield f"({signed(a['callsets'][key]['snp']['recall_pp']['truth_change_on_shared'])})"
+    if not all(e[v]["recall_pp"]["truth_change_on_shared"] < 0 for e in a["callsets"].values() if e["technology"] == "illumina"
+               for v in ("snp", "indel")):
+        raise SystemExit("not every Illumina submission has a negative truth term")
+    yield "All 12 Illumina submissions had a negative truth term for both classes"
+    falls = [sorted(-e[v]["recall_pp"]["headline_change"] for e in c["callsets"].values()) for v in ("snp", "indel")]
+    yield f"SNV recall fell by {falls[0][0]:.2f}–{falls[0][-1]:.2f} points and indel recall by {falls[1][0]:.1f}–{falls[1][-1]:.1f} points"
+    snv, indel = (a["classes"][v] for v in ("snp", "indel"))
+    yield (f"by a median of {snv['median_abs_gap_to_published_happy_pp']:.3f} (SNV) and "
+           f"{indel['median_abs_gap_to_published_happy_pp']:.3f} points (indel). The largest gaps are "
+           f"{snv['max_abs_gap_to_published_happy_pp']:.3f} and {indel['max_abs_gap_to_published_happy_pp']:.2f} points")
+    snv = b["classes"]["snp"]["by_technology_median"]
+    yield (f"{signed(snv['illumina']['truth_term_pp'])} for the 3 Illumina submissions and "
+           f"{signed(snv['nanopore']['truth_term_pp'])} for the 2 nanopore ones")
+    first = aggregate("reference_version_uncertainty")
+    rows = [first["hg002_v332_v421"], *(first["samples"][s] for s in ("HG003", "HG005", "HG007")), first["second_caller"]["HG003"]]
+    wins = [sum(abs(row["classes"][v]["recall_pp"]["old_scope_restriction"] + row["classes"][v]["recall_pp"]["new_scope_expansion"])
+                > abs(row["classes"][v]["recall_pp"]["truth_change_on_shared"]) for row in rows)
+            + sum(int(x["classes"][v]["scope_dominates"].split("/")[0]) for x in (a, b)) for v in ("snp", "indel")]
+    total = len(rows) + a["scored"] + b["scored"]
+    yield f"Scope outweighed truth in {wins[0]} of {total} callsets for SNVs and {wins[1]} of {total} for indels"
+
+
 def expected():
-    return [*decomposition(), *mechanism(), *support(), *genotypes()]
+    return [*decomposition(), *mechanism(), *support(), *genotypes(), *many_callers()]
 
 
 def main():

@@ -1,4 +1,4 @@
-# Most of the change in variant-calling recall between GIAB v3.3.2 and v4.2.1 is a change in what is scored: a scope–truth decomposition across four samples and two callers
+# Most of the change in variant-calling recall between GIAB v3.3.2 and v4.2.1 is a change in what is scored: a scope–truth decomposition of 41 callsets
 
 **Draft, not submitted.** Revised 29 December 2026.
 
@@ -10,11 +10,11 @@
 
 **Background.** Germline variant callers are scored against Genome in a Bottle (GIAB) benchmarks. A new benchmark release changes both the regions assessed (*scope*) and the variants asserted within them (*truth*), and reported accuracy changes mix the two.
 
-**Methods.** We held the callset, reference, comparator and scoring policy fixed and changed only the release, v3.3.2 to v4.2.1. The change in recall then splits exactly into scope terms and a truth term measured on the coordinates both releases assess. We applied this to DRAGEN callsets for HG002, HG003, HG005 and HG007, and to a DeepVariant callset for HG003. We checked the newly asserted SNVs against long reads, short reads and the complete HG002 assembly, under rules fixed before each result was seen.
+**Methods.** We held the callset, reference, comparator and scoring policy fixed and changed only the release, v3.3.2 to v4.2.1. The change in recall then splits exactly into scope terms and a truth term measured on the coordinates both releases assess. We applied this to five callsets from two caller families, and then, under rules committed beforehand, to 28 precisionFDA Truth Challenge V2 submissions for HG003 and 8 for HG004, covering short, long and combined reads. We checked the newly asserted SNVs in HG002 and HG003 against long and short reads, and those in HG002 against its complete assembly.
 
-**Results.** Scope accounted for 59–98% of the absolute movement in all eight DRAGEN cases, and for 84% (SNV) and 82% (indel) with DeepVariant. On shared coordinates the newer truth set lowered recall in every case, by 0.003–0.013 points for DRAGEN and by 0.088 (SNV) and 0.029 (indel) points for DeepVariant. For HG003, almost all of this truth term came from variants that v4.2.1 asserts where v3.3.2 asserted the reference genotype. Nanopore reads carried the asserted allele at 100% (HG002) and 99.6% (HG003) of these SNVs, and PacBio HiFi reads gave the asserted genotype at over 99.9%. Element short reads agreed at only about 6%. The complete HG002 assembly carried the asserted genotype at 2,486 of 2,487 usable sites. HiFi was an input to v4.2.1, and the assembly was built mainly from long reads, so these checks are not fully independent.
+**Results.** Scope outweighed truth in 40 of 41 callsets for SNVs and 40 of 41 for indels. The preregistered prediction that newer truth would lower recall in at least 90% of submissions **failed**: it did so in 17 of 28 for SNVs. The effect depended on the technology. The median SNV truth term was −0.092 points for Illumina submissions and +0.001 for PacBio and for nanopore submissions (short against long reads, one-sided exact rank-sum p = 0.0007). On HG003 the truth term came almost entirely from variants that v4.2.1 asserts where v3.3.2 asserted the reference genotype. Nanopore reads carried the asserted allele at over 99% of these SNVs, HiFi reads gave the asserted genotype at over 99.9%, and the HG002 assembly at 2,486 of 2,487 usable sites; Element short reads agreed at about 6%. HiFi was an input to v4.2.1 and the assembly was built mainly from long reads, so these checks are not fully independent.
 
-**Conclusion.** A recall change between these releases is mostly a statement about the benchmark. The remainder, where we examined it, is largely the older release's false reference calls in difficult regions. Cross-release comparisons should report the scope and truth terms separately.
+**Conclusion.** A recall change between these releases is mostly a statement about the benchmark. What remains is small, but it is not neutral: it lowers recall mainly for short-read callsets, because the older release asserted the reference genotype at sites that most short-read pipelines miss. Cross-release comparisons should report the scope and truth terms separately.
 
 ## 1. Introduction
 
@@ -22,7 +22,7 @@ GIAB benchmark sets are the reference standard for germline small-variant accura
 
 - **v3.3.2** (Zook et al. 2019) excluded most difficult regions.
 - **v4.2.1** (Wagner et al. 2022) used linked and long reads to add segmental duplications and other difficult regions.
-- **v5.0q** (Olson et al. 2026) is built from the complete HG002 assembly and exists for HG002 only. GIAB now lists v4.2.1 as deprecated for HG002 in its favour, although the README distributed with the files still calls them draft sets. v4.2.1 remains the current release for the other six GIAB samples. We study v3.3.2 → v4.2.1 because it is available for several samples; v5.0q appears only as a labelled aside in §3.1.
+- **v5.0q** (Olson et al. 2026) is built from the complete HG002 assembly and exists for HG002 only. GIAB now lists v4.2.1 as deprecated for HG002 in its favour, although the README distributed with the files still calls them draft sets. v4.2.1 remains the current release for the other six GIAB samples. We study v3.3.2 → v4.2.1 because it is available for several samples. v5.0q is examined separately, for HG002 only, in §3.1 and §3.10.
 
 **What is already reported.** That scores fall when a benchmark grows into harder regions is not new.
 
@@ -37,7 +37,7 @@ GIAB benchmark sets are the reference standard for germline small-variant accura
 
 In the sources we searched (28–29 December 2026) we did not find the complete three-term split, a paired record-level audit of the shared-coordinate truth term, or a check of the variants newly asserted within shared coordinates. We read the supplements of Wagner et al. and Olson et al. 2022, but not those of Krusche et al., Hansen et al. or Olson et al. 2026. A narrower search could still miss a closer precedent.
 
-Benchmarking practice is codified by the GA4GH Benchmarking Team (Krusche et al. 2019) and implemented in comparators such as RTG vcfeval (Cleary et al. 2015) and hap.py. Callers are routinely compared across releases, and precisionFDA Truth Challenge V2 results (Olson et al. 2022) are often quoted against a later release.
+Benchmarking practice is codified by the GA4GH Benchmarking Team (Krusche et al. 2019) and implemented in comparators such as RTG vcfeval (Cleary et al. 2015) and hap.py. Callers are routinely compared across releases, and precisionFDA Truth Challenge V2 results (Olson et al. 2022) were first scored against v4.2, a release that has since been revised.
 
 From a metrology view, a variant benchmark is a reference for a *nominal* property. The uncertainty of such a reference is the subject of IFCC–IUPAC terminology (Nordin et al. 2018) and of work on uncertainty for nominal properties (Mari et al. 2020; Dong and Zheng 2025).
 
@@ -55,9 +55,13 @@ All inputs are public and pinned by SHA-256 before scoring. Publisher MD5 checks
 | --- | --- | --- |
 | HG002, HG003, HG005, HG007 | DRAGEN 4.2.4, 35×, public deposit (Zenodo 8350256; Behera et al. 2024), hard-filtered | v3.3.2 → v4.2.1 |
 | HG003 | DeepVariant 1.10.0 WGS model, 35× NovaSeq PCR-free, Google case-study output (Poplin et al. 2018) | v3.3.2 → v4.2.1 |
+| HG003 | 28 precisionFDA Truth Challenge V2 submissions (Olson 2020): 12 Illumina, 7 PacBio HiFi, 2 nanopore, 7 combined | v3.3.2 → v4.2.1 |
+| HG004 | 8 of the same submissions | v3.3.2 → v4.2.1 |
+| HG002 | The same 8 submissions | v4.2.1 → v5.0q |
 
 - **Reference:** the GRCh38 no-alt analysis set.
 - **Difficult regions:** GIAB v3.6 stratifications (Dwarshuis et al. 2024).
+- **Selection of submissions:** the first listed submission of each team for each technology, fixed before scoring. The 8 for HG004 and HG002 were also fixed in advance.
 - **Integrity checks:**
   - sample labels against VCF headers;
   - autosomal contig lengths;
@@ -90,7 +94,9 @@ The second-caller analysis was preregistered and committed before scoring:
 - **Secondary:** the truth term is negative.
 - **Sanity check:** RTG recall against v4.2.1 is within 0.2 points of Google's published hap.py summary.
 
-A known confound was stated in advance. DeepVariant's models are trained against v4.2.1 truth on other samples, which may favour v4.2.1.
+The 28-callset extension (§3.10) was committed with five decision rules before any submission was scored, and with the instruction to narrow the title and claims if a rule failed.
+
+For the second caller, a known confound was stated in advance. DeepVariant's models are trained against v4.2.1 truth on other samples, which may favour v4.2.1.
 
 ### 2.5 Mechanism and intervals (HG003)
 
@@ -124,7 +130,7 @@ Recall change in percentage points, DRAGEN:
 
 The scope share is |scope| / (|scope| + |truth|), where scope = old-scope restriction + new-scope expansion, netted (signed sum) before the absolute value is taken.
 
-- **v5.0q, HG002 only (excluded from every range and count in this note).** Scored v4.2.1 → v5.0q, the HG002 indel recall change was −3.296 points, 99.6% of it scope (SNV −0.431, 94.2%). v5.0q has 58% more truth indels under our scoring (525,394 → 831,515), and recall in the added regions is about 91%. The benchmark files we scored are identical to those in the GIAB release directory on 29 December 2026.
+- **v5.0q, HG002 only (kept out of every v3.3.2 → v4.2.1 range and count).** Scored v4.2.1 → v5.0q, the HG002 indel recall change was −3.296 points, 99.6% of it scope (SNV −0.431, 94.2%). v5.0q has 58% more truth indels under our scoring (525,394 → 831,515), and recall in the added regions is about 91%. The benchmark files we scored are identical to those in the GIAB release directory on 29 December 2026.
 
 ### 3.2 Stable headlines can hide movement
 
@@ -140,6 +146,7 @@ A stable headline is not evidence that the benchmark change did not matter.
 - **DRAGEN.** On identical coordinates, the newer release lowered recall in 8 of 8 cases, by 0.003–0.013 points. False negatives on shared coordinates rose in all 8; for example, HG003 SNVs went from 417 to 735.
 - **Independence.** The cases share one release pair and one caller family, so they are not independent. We do not report a p-value as confirmatory.
 - **Precision.** The truth term for precision was small and positive throughout.
+- **Scope of this finding.** DRAGEN here uses short reads. §3.10 shows that the direction does not hold for long reads.
 
 ### 3.4 Second caller (DeepVariant, HG003)
 
@@ -269,14 +276,43 @@ No interval includes zero, and the two callers' SNV truth-term intervals do not 
 - **Agreement with Hansen et al. 2026.** They found 1,015 differences between this assembly and v4.2.1 within segmental duplications. That count covers all v4.2.1 regions, including those v3.3.2 did not assess. Ours covers only SNVs newly asserted on shared coordinates, so the two results do not conflict, and ours does not show that v4.2.1 is correct in segmental duplications generally.
 - **Independence.** The assembly does not depend on placing individual reads on GRCh38. It was built from HiFi and ultra-long nanopore reads, then corrected using HiFi, nanopore and short reads (including Element), partly with DeepVariant, DeepTrio and DeepPolisher (Hansen et al. 2026). DeepVariant models are trained on GIAB truth. We found no statement that v4.2.1 was used to correct the assembly; it was used for comparison. v5.0q is derived from the same assembly.
 
+### 3.10 Twenty-eight submissions, another person and v5.0q (preregistered)
+
+**Design.** §3.1–3.4 rest on two short-read caller families. We therefore repeated the split on precisionFDA Truth Challenge V2 submissions, unchanged as submitted. All planned submissions were scored and none was excluded. One without usable QUAL values was given a constant QUAL, which cannot change which calls match.
+
+| Rule, fixed in advance | SNV | Indel | Outcome |
+| --- | ---: | ---: | --- |
+| 1. Scope outweighs truth in ≥ 90% (HG003, 28 submissions) | 27/28 | 27/28 | Passed |
+| 2. SNV truth term lower for Illumina than for long reads (12 against 9) | p = 0.0007 | – | Passed |
+| 3. Truth term negative in ≥ 90% (HG003, 28 submissions) | 17/28 | 18/28 | **Failed** |
+| 4. Scope outweighs truth in ≥ 7 of 8 (HG004) | 8/8 | 8/8 | Passed |
+| 5. Scope outweighs truth in ≥ 7 of 8 (HG002, v4.2.1 → v5.0q) | 8/8 | 8/8 | Passed |
+
+Medians for HG003, v3.3.2 → v4.2.1, in points:
+
+| Reads | Submissions | SNV recall, truth term | SNV precision, truth term | Indel recall, truth term | SNV scope share |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Illumina | 12 | −0.092 | +0.008 | −0.029 | 85.8% |
+| PacBio HiFi | 7 | +0.001 | +0.101 | +0.001 | 96.1% |
+| Nanopore | 2 | +0.001 | +0.101 | +0.008 | 98.0% |
+| Combined | 7 | +0.001 | +0.101 | +0.001 | 96.1% |
+
+- **Scope.** Across all 28, the median scope share was 92.1% (SNV) and 94.8% (indel). The two exceptions are different submissions. For H9OJ3 SNVs, two scope terms of +1.575 and −1.620 points almost cancel, leaving −0.044 against a truth term of −0.093. For 4HL0B indels, all net effects are below 0.03 points.
+- **Direction.** Rule 3 failed, so the statement that newer truth lowers recall is limited to short-read callsets. All 12 Illumina submissions had a negative truth term for both classes.
+- **Why the two technologies differ.** This fits §3.5–3.8. The 2,850 newly asserted SNVs are about 0.10% of the shared SNV truth. A callset that misses them loses about that much recall under v4.2.1. A callset that finds them was charged false positives by v3.3.2, and gains about that much precision. Illumina submissions show the first pattern and most long-read submissions the second.
+- **Exceptions within a technology** (exploratory). The PacBio submission TG5TE behaves like short reads (−0.095); it was aligned with BWA. The PacBio submission KPXT2 (−0.064) is unexplained. The mildest Illumina value (−0.025) is DRAGEN's alt-aware mode for difficult regions.
+- **HG004.** The pattern repeats: the median SNV truth term was −0.084 for the 3 Illumina submissions and +0.001 for the 2 nanopore ones.
+- **v5.0q.** SNV recall fell by 0.36–1.37 points and indel recall by 3.2–15.0 points between v4.2.1 and v5.0q. Scope accounted for 91–96% (SNV) and at least 99.6% (indel).
+- **Check against NIST's published results.** For the same submissions scored with hap.py against v4.2, our recall against v4.2.1 differs by a median of 0.006 (SNV) and 0.004 points (indel). The largest gaps are 0.024 and 0.46 points, the latter for a nanopore indel callset.
+
 ## 4. Discussion
 
-**What this adds.** This adds a measurement, not a concept. The version-vector argument (Lin 2026) predicts that undeclared reference changes confound performance claims. Here the size of that confounding is measured for germline small variants: it is mostly scope. In two cases the headline rose slightly while recall on fixed coordinates fell.
+**What this adds.** This adds a measurement, not a concept. The version-vector argument (Lin 2026) predicts that undeclared reference changes confound performance claims. Here the size of that confounding is measured for germline small variants: it is mostly scope, in 40 of 41 callsets for each variant class. In some cases the headline rose while recall on fixed coordinates fell.
 
 **The truth term.**
 - It is small, but it is the part a "same regions" comparison does not remove.
 - It is the closest available estimate of the reference's own examination uncertainty between releases.
-- Its direction was the same for both callers, but its size was not: −0.088 against −0.011 points for HG003 SNVs, with intervals that do not overlap. So a cross-release comparison *between* callers is not neutral either: the revision penalised one caller more than the other on identical coordinates.
+- It is not neutral between callers. On HG003 SNVs it was −0.088 points for DeepVariant and −0.011 for DRAGEN, with intervals that do not overlap. Across 28 submissions its median was −0.092 for Illumina and close to zero for long reads. So the revision changes the measured gap between technologies on identical coordinates.
 - Its main cause, where we examined it, is newly asserted variants, almost all in difficult regions. Nanopore reads, HiFi reads and the complete HG002 assembly support them. Short reads do not, probably because they are placed at near-identical copies (§3.8). So the truth term mostly measures the **older release's false reference calls inside its confident regions**. This is strong evidence, not proof, because the supporting data share long-read platforms (§3.9).
 - These errors were not neutral between callers. Under v3.3.2 a caller lost nothing by missing these variants and was charged false positives for finding them. On HG003, DRAGEN finds 87% of the newly asserted SNVs and DeepVariant 12%, so the old benchmark hid a real difference between these two callsets in difficult regions. Why DRAGEN does better there was not tested.
 
@@ -286,8 +322,10 @@ No interval includes zero, and the two callers' SNV truth-term intervals do not 
 3. Do not interpret a headline change without the scope terms.
 
 **Limitations.**
-- **Callers.** Two caller families; one sample for the second caller. DeepVariant's training data is taken from its documentation, not verified.
-- **Release pairs.** One release pair (v3.3.2 → v4.2.1). For HG002, v4.2.1 has since been superseded by v5.0q, which appears only as a labelled aside in §3.1.
+- **Callers.** The 36 precisionFDA v3.3.2 → v4.2.1 callsets are not independent. Many use DeepVariant, they share the same reads, and 8 submissions appear for two samples. The pass counts therefore describe this set and are not a sample from all pipelines. The rank-sum p-value treats submissions as independent, so it is optimistic. All submissions date from 2020, HG002 was the challenge's open training sample, and many callers were trained on GIAB truth.
+- **Samples.** HG002, HG003 and HG004 are a family trio. HG005 and HG007 were scored with one caller only.
+- **Long reads.** Only two nanopore submissions, both from 2020 chemistry and software.
+- **Release pairs.** The mechanism was studied for v3.3.2 → v4.2.1 only. For v4.2.1 → v5.0q we report the split for one person, not its causes.
 - **Mechanism and intervals.** These are estimated for HG003 only. Blocks of 1 Mb are not fully independent. "Absent" uses a 10 bp start window, so a long upstream deletion spanning a site would be misclassified; this was not measured.
 - **Prior-art search.** Short, not systematic. Wagner et al. Table S8 already reports the first of the three terms for one callset per sample (§1). GIAB's internal analyses may already contain this split.
 - **Ground truth.** GIAB truth was taken as given except at the newly asserted variants of HG002 and HG003. The mechanism was not examined for HG005 or HG007.
@@ -298,7 +336,7 @@ No interval includes zero, and the two callers' SNV truth-term intervals do not 
 ## Data and code availability
 
 - **Repository:** https://github.com/rishab2114/Biomed, release [tag, to be added by the author at submission].
-- **Benchmarks, callsets, reference and stratifications:** every URL and SHA-256 is in `research/hg002_release_manifest.json`, `research/replication_manifest.json`, `research/replication_manifest_deepvariant.json` and `research/replication_manifest_hg002.json`. The DRAGEN callsets are at Zenodo (doi:10.5281/zenodo.8350256).
+- **Benchmarks, callsets, reference and stratifications:** every URL and SHA-256 is in `research/hg002_release_manifest.json`, `research/replication_manifest.json`, `research/replication_manifest_deepvariant.json` and `research/replication_manifest_hg002.json`. The DRAGEN callsets are at Zenodo (doi:10.5281/zenodo.8350256) and the precisionFDA submissions at NIST (doi:10.18434/mds2-2336).
 - **Reads:** URL, size and index SHA-256 for each file are in the receipts.
   - Nanopore: Oxford Nanopore open data, GIAB 2023.05 (`benchmarks/receipts/read_support_hg00{2,3}.json.gz`).
   - PacBio HiFi (Revio, 2023) and Element AVITI (2024): GIAB (`benchmarks/receipts/genotype_recount_*.json.gz`).
@@ -314,6 +352,7 @@ No interval includes zero, and the two callers' SNV truth-term intervals do not 
 | 3.7 | `research/run_read_support.py` | `research/PREREG_HG002_READ_SUPPORT.md` |
 | 3.8 | `research/run_genotype_recount.py` | `research/PREREG_GENOTYPE_RECOUNT.md` |
 | 3.9 | `research/run_assembly_check.py` | `research/PREREG_ASSEMBLY_CHECK.md` |
+| 3.10 | `research/run_many_callers.py` | `research/PREREG_MANY_CALLERS.md` |
 
 - **Results:** receipts and aggregates are committed in the repository.
 - **License:** code under Apache-2.0 (`LICENSE`); text and results under CC BY 4.0 (`LICENSE-docs.md`); third-party data keep their own terms (`NOTICE`).
@@ -328,19 +367,20 @@ Claude Code (Anthropic) was used, under the author's direction, to write and run
 
 ## References
 
-1. Behera S, et al. Comprehensive genome analysis and variant detection at scale using DRAGEN. *Nat Biotechnol* (2024). doi:10.1038/s41587-024-02382-1
+1. Behera S, et al. Comprehensive genome analysis and variant detection at scale using DRAGEN. *Nat Biotechnol* 43, 1177–1191 (2025; online 2024). doi:10.1038/s41587-024-02382-1
 2. Cleary JG, et al. Comparing variant call files for performance benchmarking of next-generation sequencing variant calling pipelines. *bioRxiv* (2015). doi:10.1101/023754
 3. Dong L, Zheng Y. Challenge and progress in biometrology to improve the reliability of multi-omics in life science. In: *150th anniversary of the Metre Convention — From Units to the Universe* (2025). doi:10.59161/nfzk1459
-4. Dwarshuis NJ, et al. The GIAB genomic stratifications resource for human reference genomes. *Nat Commun* (2024). doi:10.1038/s41467-024-53260-y
-5. Hansen NF, Dwarshuis N, Ji HJ, et al. A complete diploid human genome benchmark for personalized genomics. *Cell* 189, 4857–4875 (2026). doi:10.1016/j.cell.2026.06.016
+4. Dwarshuis NJ, et al. The GIAB genomic stratifications resource for human reference genomes. *Nat Commun* 15, 9029 (2024). doi:10.1038/s41467-024-53260-y
+5. Hansen NF, Dwarshuis N, Ji HJ, et al. A complete diploid human genome benchmark for personalized genomics. *Cell* 189(16), 4857–4875.e31 (2026). doi:10.1016/j.cell.2026.06.016
 6. Hasan MM. Prospectively frozen external benchmarking reveals benchmark-context dependence in somatic variant calling. *Research Square* preprint (2026). doi:10.21203/rs.3.rs-11210923/v1
-7. Krusche P, et al. Best practices for benchmarking germline small-variant calls in human genomes. *Nat Biotechnol* 37 (2019). doi:10.1038/s41587-019-0054-x
-8. Li H. Minimap2: pairwise alignment for nucleotide sequences. *Bioinformatics* (2018). doi:10.1093/bioinformatics/bty191
+7. Krusche P, et al. Best practices for benchmarking germline small-variant calls in human genomes. *Nat Biotechnol* 37, 555–560 (2019). doi:10.1038/s41587-019-0054-x
+8. Li H. Minimap2: pairwise alignment for nucleotide sequences. *Bioinformatics* 34(18), 3094–3100 (2018). doi:10.1093/bioinformatics/bty191
 9. Lin G. From reference materials to examination results: a specification-anchored framework for version-defined qualitative properties. *Research Square* preprint (2026). doi:10.21203/rs.3.rs-10833905/v1
 10. Mari L, Narduzzi C, Nordin G, Trapmann S. Foundations of uncertainty in evaluation of nominal properties. *Measurement* 152, 107397 (2020). doi:10.1016/j.measurement.2019.107397
-11. Nordin G, et al. Vocabulary on nominal property, examination, and related concepts for clinical laboratory sciences (IFCC-IUPAC Recommendations 2017). *Pure Appl Chem* (2018). doi:10.1515/pac-2011-0613
-12. Olson ND, et al. PrecisionFDA Truth Challenge V2: calling variants from short and long reads in difficult-to-map regions. *Cell Genomics* (2022). doi:10.1016/j.xgen.2022.100129
+11. Nordin G, et al. Vocabulary on nominal property, examination, and related concepts for clinical laboratory sciences (IFCC-IUPAC Recommendations 2017). *Pure Appl Chem* 90(5), 913–935 (2018). doi:10.1515/pac-2011-0613
+12. Olson ND, et al. PrecisionFDA Truth Challenge V2: calling variants from short and long reads in difficult-to-map regions. *Cell Genomics* 2, 100129 (2022). doi:10.1016/j.xgen.2022.100129
 13. Olson ND, Dwarshuis N, Hansen NF, et al. The Genome In A Bottle HG002 assembly-based variant benchmark set enables comprehensive benchmarking of small and structural variants. *bioRxiv* preprint (2026). doi:10.64898/2026.09.23.752440
-14. Poplin R, et al. A universal SNP and small-indel variant caller using deep neural networks. *Nat Biotechnol* (2018). doi:10.1038/nbt.4235
-15. Wagner J, et al. Benchmarking challenging small variants with linked and long reads. *Cell Genomics* (2022). doi:10.1016/j.xgen.2022.100128
-16. Zook JM, et al. An open resource for accurately benchmarking small variant and reference calls. *Nat Biotechnol* (2019). doi:10.1038/s41587-019-0074-6
+14. Olson ND. precisionFDA Truth Challenge V2: Calling variants from short- and long-reads in difficult-to-map regions. National Institute of Standards and Technology, dataset (2020). doi:10.18434/mds2-2336
+15. Poplin R, et al. A universal SNP and small-indel variant caller using deep neural networks. *Nat Biotechnol* 36, 983–987 (2018). doi:10.1038/nbt.4235
+16. Wagner J, et al. Benchmarking challenging small variants with linked and long reads. *Cell Genomics* 2, 100128 (2022). doi:10.1016/j.xgen.2022.100128
+17. Zook JM, et al. An open resource for accurately benchmarking small variant and reference calls. *Nat Biotechnol* 37, 561–566 (2019). doi:10.1038/s41587-019-0074-6

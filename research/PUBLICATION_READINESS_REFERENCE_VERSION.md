@@ -4,7 +4,7 @@
 
 ## Verdict
 
-**29 December, later: author items 1 and 2 are done.** The author confirmed the name (Mishra Rishab), independent status, no funding and no competing interests. The note now waits for the 28-callset extension ([plan](PREREG_MANY_CALLERS.md)).
+**29 December, later: author items 1 and 2 are done.** The author confirmed the name (Mishra Rishab), independent status, no funding and no competing interests. The 28-callset extension is finished ([report](BIOMED_MANY_CALLERS.md)) and is in the note. Remaining author steps: merge the pull request, tag a release and put the tag in the note, add the AI tool version (NTU policy asks for it), check bioRxiv's own rules, and post. Outside expert feedback first is strongly advised.
 
 **29 December update, final check before bioRxiv: the text is ready except for three author items.** (1) Full name and affiliation. (2) Funding and competing-interest confirmation. (3) Merge the pull request and tag a release, because the default branch does not yet hold the manuscript or its evidence. *Closed the same day:* Olson et al. 2026, the GIAB v5.0q preprint, was read in full (main text and methods, not the supplement). It contains no scope/truth split, so the main claim stands. Every main-table number was recomputed and matches.
 
