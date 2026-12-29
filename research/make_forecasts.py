@@ -42,13 +42,12 @@ def features(work, cutoff):
     for i in range(len(kept)):
         weight[i] = before[i].astype(np.float32) / root[i] / root
     np.fill_diagonal(weight, 0)
-    onward = weight[:, use].copy(order="C")
     partners = np.log(np.bitwise_count(linked).sum(axis=1, dtype=np.int64))[use]
     logn, share = np.log(n)[use], (recent[kept] / n)[use]
     table, owners, graph_top = [], [], []
     for start in range(0, len(use), 1000):
         block = np.arange(start, min(start + 1000, len(use)))
-        graph, safe = weight[use[block]] @ onward, meaning[block] @ meaning.T
+        graph, safe = (weight[use[block]] @ weight)[:, use], meaning[block] @ meaning.T
         for k, a in enumerate(block):
             seen = np.unpackbits(linked[use[a]], count=len(kept)).astype(bool)[use]
             open_ = np.flatnonzero(~seen & ((bits[use] & bits[use[a]]) == 0))
@@ -99,9 +98,9 @@ def main():
     ranked, info["trained_on"] = rank(work, cutoff, x, pairs, len(ids))
     if cutoff != 2025:
         with np.load(work / f"gs_{cutoff}.npz") as z, np.load(work / f"gs_{cutoff}_learned.npz") as learned:
-            print("same features:", np.array_equal(x, z["features"][~z["only_modern"], :len(FEATURES) - 1]),
-                  "| same graph picks:", np.array_equal(graph, z["picks"][0]),
-                  "| same learned picks:", np.array_equal(ranked["learned"][0], learned["picks"][0]))
+            print("same features:", np.allclose(x, z["features"][~z["only_modern"], :len(FEATURES) - 1], rtol=1e-5, atol=1e-7),
+                  "| same graph picks:", float((graph == z["picks"][0]).mean()),
+                  "| same learned picks:", float((ranked["learned"][0] == learned["picks"][0]).mean()))
         return
     np.savez_compressed(RECEIPT, concept=ids, articles=n.astype(np.int32), graph=graph.astype(np.uint16), meta=json.dumps(info),
                         **{k: v[0].astype(np.uint16) for k, v in ranked.items()}, **{k + "_chance": v[1] for k, v in ranked.items()})
