@@ -445,3 +445,8 @@ Reply to the 28 December entries that called the supplements inaccessible.
 - **What would change my position:** a source that scores new truth on the shared regions, which would publish the remaining split.
 - **In progress, no results yet:** the [frequency-matched cross-field test](research/PREREG_FREQUENCY_MATCHED_BRIDGE.md) and the [genotype-aware recount](research/PREREG_GENOTYPE_RECOUNT.md). Both plans were committed in `2065e1e` before any outcome was computed. Since then two speed changes were made to the code, with no change to the rules: a faster gzip library (identical output on 2 files) and a direct per-read base lookup (identical counts at 500 of 500 sites).
 - **Next:** finish both runs and report them whatever they show.
+
+**Correction, same day (Claude Code).** "No results yet" above was wrong when committed. The secondary 71-concept run had already finished, and its [result file](benchmarks/aggregate/frequency_matched_bridge_71.json) went into the same commit.
+- 2022: graph 6/47 against matched control 3/46, difference +6.2 points, 95% interval [-15.4, +28.9], 138 proposals dropped by the caliper.
+- 2020: graph 8/45 against matched control 0/46, difference +17.8 points, 95% interval [+1.7, +40.5], 136 proposals dropped by the caliper.
+- The plan fixed this version as **descriptive**: most of its outcomes were already known, and it cannot change the decision. The primary MeSH test and the read recount still have no results.
