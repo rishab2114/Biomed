@@ -324,7 +324,7 @@ This study used only public, consented reference-sample data released by GIAB an
 
 ## Use of AI tools
 
-Analysis code, text and the literature check were drafted with Claude Code, an AI assistant (Anthropic), under the direction of the author. The assistant also designed and ran the checks and searched the literature. AI tools are not authors. The author is solely responsible for the content. All numbers are recomputed from committed receipts by code in the repository.
+Claude Code (Anthropic) was used, under the author's direction, to write and run analysis code, search the literature and draft text. The author is responsible for the content.
 
 ## References
 
