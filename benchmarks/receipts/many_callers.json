@@ -1,0 +1,134 @@
+{
+ "plan": "research/PREREG_MANY_CALLERS.md",
+ "rounds": {
+  "A": {
+   "TZMTX": {
+    "constant_qual": false,
+    "records_assessed": 4405110,
+    "ref_mismatches_assessed": 0,
+    "scores": {
+     "3.3.2": {
+      "all": {
+       "metrics": {
+        "indel": {
+         "FN": 8349.0,
+         "FP": 3822.0,
+         "TPBaseline": 462907.0,
+         "TPCall": 463033.0,
+         "f1": 0.9870254071697427,
+         "precision": 0.9918133039166337,
+         "query_total": 466855.0,
+         "recall": 0.9822835146926512,
+         "truth_total": 471256.0
+        },
+        "snp": {
+         "FN": 4098.0,
+         "FP": 2729.0,
+         "TPBaseline": 2878579.0,
+         "TPCall": 2879149.0,
+         "f1": 0.9988156699981634,
+         "precision": 0.9990530480471415,
+         "query_total": 2881878.0,
+         "recall": 0.998578404725885,
+         "truth_total": 2882677.0
+        }
+       }
+      },
+      "shared": {
+       "metrics": {
+        "indel": {
+         "FN": 3910.0,
+         "FP": 1867.0,
+         "TPBaseline": 413415.0,
+         "TPCall": 413401.0,
+         "f1": 0.9930614770377312,
+         "precision": 0.9955041081903735,
+         "query_total": 415268.0,
+         "recall": 0.9906308033307374,
+         "truth_total": 417325.0
+        },
+        "snp": {
+         "FN": 3220.0,
+         "FP": 2290.0,
+         "TPBaseline": 2804340.0,
+         "TPCall": 2804679.0,
+         "f1": 0.9990186075853139,
+         "precision": 0.9991841733912986,
+         "query_total": 2806969.0,
+         "recall": 0.9988530966390745,
+         "truth_total": 2807560.0
+        }
+       }
+      }
+     },
+     "4.2.1": {
+      "all": {
+       "metrics": {
+        "indel": {
+         "FN": 6902.0,
+         "FP": 3012.0,
+         "TPBaseline": 497516.0,
+         "TPCall": 497467.0,
+         "f1": 0.9901345010059351,
+         "precision": 0.993981765468681,
+         "query_total": 500479.0,
+         "recall": 0.9863169038376902,
+         "truth_total": 504418.0
+        },
+        "snp": {
+         "FN": 26509.0,
+         "FP": 10064.0,
+         "TPBaseline": 3300971.0,
+         "TPCall": 3301534.0,
+         "f1": 0.9944910430611754,
+         "precision": 0.996960983790907,
+         "query_total": 3311598.0,
+         "recall": 0.9920333104932261,
+         "truth_total": 3327480.0
+        }
+       }
+      },
+      "shared": {
+       "metrics": {
+        "indel": {
+         "FN": 4041.0,
+         "FP": 1848.0,
+         "TPBaseline": 413441.0,
+         "TPCall": 413420.0,
+         "f1": 0.9929283161795781,
+         "precision": 0.9955498617760097,
+         "query_total": 415268.0,
+         "recall": 0.9903205407658294,
+         "truth_total": 417482.0
+        },
+        "snp": {
+         "FN": 5863.0,
+         "FP": 2124.0,
+         "TPBaseline": 2804529.0,
+         "TPCall": 2804845.0,
+         "f1": 0.9985781205160825,
+         "precision": 0.9992433119140254,
+         "query_total": 2806969.0,
+         "recall": 0.9979138141583096,
+         "truth_total": 2810392.0
+        }
+       }
+      }
+     }
+    },
+    "sha256": "7587d91c030e2dcc6e93b9258f804bfb10b49c21e9d6062bc9be133cf9f8d1cb"
+   }
+  }
+ },
+ "source": "https://doi.org/10.18434/mds2-2336",
+ "truth": {
+  "HG003 3.3.2": {
+   "confident.bed": "2a5bdac32280f86af00287876c59907ae5c17986119f3781e0d2f5baf923a84a",
+   "truth.vcf.gz": "e1d2d7d5f14ebf6be566d2c73da0e773d4b582a9042f39d5318fec2674e5f910"
+  },
+  "HG003 4.2.1": {
+   "confident.bed": "652afd3046705af3200f9c87c255fef11bb212dd76c75a19999c9b2df8a3180c",
+   "truth.vcf.gz": "a4f8fefa826f8d2c9457eacf6f4b2f6bfa29daef429d570ce04254c5e7b1121e"
+  }
+ }
+}
