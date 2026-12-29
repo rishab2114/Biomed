@@ -41,7 +41,7 @@ def decomposition():
     newest = data["samples"]["HG002"]["classes"]
     indel, snv = newest["indel"], newest["snp"]
     yield (f"HG002 indel recall change was {signed(indel['recall_pp']['headline_change'])} points, "
-           f"{pct(indel['recall_pp']['share_of_absolute_movement_from_scope'])} of it scope "
+           f"with a scope share of {pct(indel['recall_pp']['share_of_absolute_movement_from_scope'])} "
            f"(SNV {signed(snv['recall_pp']['headline_change'])}, "
            f"{pct(snv['recall_pp']['share_of_absolute_movement_from_scope'])})")
     counts = indel["truth_counts"]
@@ -72,13 +72,13 @@ def support():
     snv = aggregate("orthogonal_support")["classes"]["snp"]
     yield f"| Sites | {snv['sites']['newly_asserted']:,} | {snv['sites']['long_standing']:,} |"
     rate = snv["support_rate"]
-    for label, key, note in (("Supported by ONT (independent)", "ont", " (reweighted)"),
-                             ("Supported by HiFi (not independent)", "hifi", ""), ("Found by DRAGEN", "dragen", ""),
+    for label, key, note in (("ONT calls (model-dependent)", "ont", " (reweighted)"),
+                             ("HiFi calls (shared platform)", "hifi", ""), ("Found by DRAGEN", "dragen", ""),
                              ("Found by DeepVariant (short reads)", "deepvariant", "")):
         yield f"| {label} | {pct(rate[key]['newly_asserted'])} | {pct(rate[key]['long_standing_reweighted'])}{note} |"
     indel = aggregate("orthogonal_support")["classes"]["indel"]["support_rate"]
-    yield (f"ONT {pct(indel['ont']['newly_asserted'])} against {pct(indel['ont']['long_standing_reweighted'])} for the control; "
-           f"DRAGEN {pct(indel['dragen']['newly_asserted'])}; DeepVariant {pct(indel['deepvariant']['newly_asserted'])}")
+    yield (f"ONT {pct(indel['ont']['newly_asserted'])} against {pct(indel['ont']['long_standing_reweighted'])} for the control, "
+           f"DRAGEN {pct(indel['dragen']['newly_asserted'])} and DeepVariant {pct(indel['deepvariant']['newly_asserted'])}")
     a, b = (aggregate("read_support")["samples"][s] for s in ("HG002", "HG003"))
     yield f"| Newly asserted | {a['sites']['newly_asserted']:,} | {b['sites']['newly_asserted']:,} |"
     yield (f"| ALT read support, newly asserted | {pct(a['support_rate']['newly_asserted'])} | "
@@ -175,8 +175,37 @@ def hansen():
            f"{data['our_newly_asserted_snvs_in_giab_segdups']} of our {data['our_newly_asserted_snvs']:,} HG002 SNVs")
 
 
+def revision():
+    from statistics import median
+    from research.plot_scope_share import primary
+    a, b = primary().values()
+    both = sum(a[key] > .5 and b[key] > .5 for key in a)
+    yield f"{both} of {len(a)} for both classes together"
+    yield f"median scope shares were {pct(median(a.values()))} for SNVs and {pct(median(b.values()))} for indels"
+    results = aggregate("genotype_recount")["results"]
+    for tech, label, digits in [("hifi", "HiFi", 2), ("element", "Element", 1)]:
+        cells = []
+        for sample in ("HG002", "HG003"):
+            job = results[f"{sample}_{tech}"]
+            counts = job["counts"]["newly_asserted"]
+            missing = sum(s.get("no_call", 0) for s in counts.values())
+            total = missing + agreement(counts)[1]
+            if job["limited"] != (missing / total > .20):
+                raise ValueError("inconsistent missingness decision")
+            cells.append(f"{missing:,} / {total:,} ({pct(missing / total, digits)})")
+        yield f"| {label} no-calls | {cells[0]} | {cells[1]} |"
+    if results["HG002_element"]["limited"]:
+        yield "The HG002 Element result was limited"
+    classes = aggregate("orthogonal_support")["classes"]
+    def count(v, key):
+        rates = classes[v]["support_rate"]["ont"]["by_stratum"]
+        return sum(r["newly_asserted_counts"].get(key, 0) for r in rates.values())
+    yield (f"{count('snp', 'not_supported')} unmatched SNVs, {count('indel', 'not_supported')} unmatched indels "
+           f"and {count('indel', 'not_evaluated')} unevaluated indels")
+
+
 def expected():
-    return [*decomposition(), *mechanism(), *support(), *genotypes(), *many_callers(), *hansen()]
+    return [*decomposition(), *mechanism(), *support(), *genotypes(), *many_callers(), *hansen(), *revision()]
 
 
 def main():

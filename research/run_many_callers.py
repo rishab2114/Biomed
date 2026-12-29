@@ -8,18 +8,21 @@
 
 import argparse
 import csv
+import gzip
 import json
 import statistics
 import subprocess
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
-from itertools import combinations
+from itertools import combinations, islice
 from math import comb
 from pathlib import Path
 
 from biomed.benchmark import AUTOSOMES, digest, intersect, read_bed, read_roc
 from research.evaluate_reference_version_uncertainty import CLASSES, decompose, rounded
-from research.run_phase2 import JAR_PATH, JAR_SHA256, run_tool
+from research.check_many_caller_refs import check_query, reference, union_mask
+from research.resume import done_record, fingerprint, finished, reference_fingerprint
+from research.run_phase2 import JAR_PATH, JAR_SHA256, run_tool, validate_hashes
 
 ROOT = Path(__file__).resolve().parents[1]
 RECEIPT = ROOT / "benchmarks" / "receipts" / "many_callers.json"
@@ -50,45 +53,52 @@ def masks(data, sample, old, new):
     """{(release, scope): bed}. Shared is the intersection of both releases' autosomal regions."""
     folder = data / "masks" / f"{sample}_{old}_{new}"
     out = {(r, s): folder / (f"{r}.bed" if s == "all" else "shared.bed") for r in (old, new) for s in SCOPES}
-    if not all(p.exists() for p in out.values()):
-        folder.mkdir(parents=True, exist_ok=True)
-        beds = {r: read_bed(data / "truth" / sample / r / "confident.bed") for r in (old, new)}
-        for release in (old, new):
-            write_bed(beds[release], out[release, "all"])
-        write_bed({c: intersect(beds[old].get(c, []), beds[new].get(c, [])) for c in AUTOSOMES}, out[old, "shared"])
-    return out
+    folder.mkdir(parents=True, exist_ok=True)
+    beds = {r: read_bed(data / "truth" / sample / r / "confident.bed") for r in (old, new)}
+    for release in (old, new):
+        write_bed(beds[release], out[release, "all"])
+    shared = {c: intersect(beds[old].get(c, []), beds[new].get(c, [])) for c in AUTOSOMES}
+    if not any(shared.values()):
+        raise ValueError("empty shared BED")
+    write_bed(shared, out[old, "shared"])
+    return out, union_mask(beds[old], beds[new])
 
 
-def prepare_query(data, common, name, bed):
-    """Sort-check and index the callset; count REF mismatches in the assessed regions. Submitted calls are not changed."""
+def prepare_query(data, name, mask, ref):
     source, folder = data / "vcf" / f"{name}.vcf.gz", data / "ready"
     folder.mkdir(exist_ok=True)
-    ready, info = folder / f"{name}.vcf.gz", folder / f"{name}.json"
-    if info.exists():
-        return ready, json.loads(info.read_text())
-    # Autosomes in reference order; the constant QUAL is only used when the submission has none (see the plan).
-    probe = subprocess.run(["bash", "-c", f"zcat '{source}' 2>/dev/null | grep -v '^#' | head -200000 | awk '$6!=\".\"' | wc -l"],
-                           capture_output=True, text=True, check=True)
-    constant = int(probe.stdout) < 1000
-    edit = "BEGIN{FS=OFS=\"\\t\"} /^#/{print;next} " + ("{$6=\"1\"} " if constant else "") + "{print}"
-    subprocess.run(["bash", "-o", "pipefail", "-c",
-                    f"zcat '{source}' | awk '{edit}' | bcftools view -Ou --no-version - 2>/dev/null "
-                    f"| bcftools sort -m 1G -T '{folder}/{name}.tmp' -Oz -o '{ready}' - 2>/dev/null "
-                    f"&& bcftools index -f -t '{ready}'"], check=True)
-    check = subprocess.run(["bash", "-o", "pipefail", "-c",
-                            f"bcftools view -Ou -T '{bed}' '{ready}' 2>/dev/null "
-                            f"| bcftools norm -c w -f '{common}/grch38.fa' -Ou - 2>&1 >/dev/null | grep -c REF_MISMATCH || true"],
-                           capture_output=True, text=True, check=True)
-    total = subprocess.run(["bash", "-c", f"bcftools view -H -T '{bed}' '{ready}' 2>/dev/null | wc -l"],
-                           capture_output=True, text=True, check=True)
-    record = {"sha256": digest(source), "constant_qual": constant, "records_assessed": int(total.stdout),
-              "ref_mismatches_assessed": int(check.stdout)}
-    info.write_text(json.dumps(record))
+    ready = folder / f"{name}.vcf.gz"
+    record = check_query(source, mask, ref)
+    populated = 0
+    with gzip.open(source, "rb") as stream:
+        probe = (line for line in stream if not line.startswith(b"#"))
+        for line in islice(probe, 200000):
+            populated += line.split(b"\t", 6)[5] != b"."
+    constant = populated < 1000
+    record.update(constant_qual=constant, populated_qual_in_probe=populated)
+    # Rebuild from the checked source. A legacy ready/*.json cannot certify the union.
+    with tempfile.TemporaryDirectory(dir=folder) as temp:
+        src = source
+        if constant:
+            src = Path(temp) / "constant.vcf"
+            with gzip.open(source, "rb") as incoming, src.open("wb") as out:
+                for line in incoming:
+                    if not line.startswith(b"#"):
+                        fields = line.split(b"\t", 6)
+                        fields[5] = b"1"
+                        line = b"\t".join(fields)
+                    out.write(line)
+        subprocess.run(["bcftools", "sort", "-m", "1G", "-T", str(Path(temp) / "sort"),
+                        "-Oz", "-o", str(ready), str(src)], check=True)
+        subprocess.run(["bcftools", "index", "-f", "-t", str(ready)], check=True)
+    record["prepared_sha256"] = digest(ready)
     return ready, record
 
 
-def score_one(data, common, query, sample, release, scope, bed, output):
-    if not output.exists():
+def score_one(data, common, query, sample, release, scope, bed, output, config):
+    if output.exists() and not (output / "done.json").exists():
+        raise ValueError(f"legacy score without input hashes: {output}. Use a fresh score directory")
+    if not finished(output, bed, config):
         truth = data / "truth" / sample / release / "truth.vcf.gz"
         output.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(dir=output.parent) as temp:
@@ -98,6 +108,10 @@ def score_one(data, common, query, sample, release, scope, bed, output):
                       "--baseline", str(truth), "--calls", str(query), "--template", str(common / "reference.sdf"),
                       "--bed-regions", str(bed), "--evaluation-regions", str(bed), "--output", str(staged)],
                      output.parent / f"{scope}.log")
+            hashes = {p.name: digest(p) for p in staged.glob("*_roc.tsv.gz")}
+            if any(f"{v}_roc.tsv.gz" not in hashes for v in CLASSES):
+                raise ValueError("incomplete RTG results")
+            (staged / "done.json").write_text(done_record(bed, config, hashes))
             staged.rename(output)
     return {v: read_roc(output / f"{v}_roc.tsv.gz") for v in CLASSES}
 
@@ -105,28 +119,38 @@ def score_one(data, common, query, sample, release, scope, bed, output):
 def score(data, common, rounds):
     if digest(common / JAR_PATH) != JAR_SHA256:
         raise SystemExit("RTG JAR checksum mismatch")
+    sdf = reference_fingerprint(common)
+    if not sdf:
+        raise ValueError("missing reference hashes")
+    validate_hashes(common, sdf)
+    with reference(common) as ref:
+        score_rounds(data, common, rounds, ref, sdf)
+
+
+def score_rounds(data, common, rounds, ref, sdf):
     receipt = json.loads(RECEIPT.read_text()) if RECEIPT.exists() else {
         "plan": "research/PREREG_MANY_CALLERS.md", "source": "https://doi.org/10.18434/mds2-2336", "truth": {}, "rounds": {}}
     for key in rounds:
         sample, old, new, ids = ROUNDS[key]
-        beds = masks(data, sample, old, new)
+        beds, mask = masks(data, sample, old, new)
         for release in (old, new):
             folder = data / "truth" / sample / release
             receipt["truth"][f"{sample} {release}"] = {f: digest(folder / f) for f in ("truth.vcf.gz", "confident.bed")}
-        union = data / "masks" / f"{sample}_{old}_{new}" / f"{new}.bed"
+        truth = {r: receipt["truth"][f"{sample} {r}"] for r in (old, new)}
         block = receipt["rounds"].setdefault(key, {})
 
         def run(submission):
             try:
-                query, info = prepare_query(data, common, f"{submission}_{sample}", union)
+                query, info = prepare_query(data, f"{submission}_{sample}", mask, ref)
                 if info["ref_mismatches_assessed"] > MAX_REF_MISMATCH * info["records_assessed"]:
                     return submission, {**info, "excluded": "REF mismatches"}
+                config = fingerprint(query=info, truth=truth, jar=JAR_SHA256, sdf=sdf, runner=digest(Path(__file__)))
                 scores = {r: {s: {"metrics": score_one(data, common, query, sample, r, s, beds[r, s],
-                                                       data / "scores" / key / submission / r / s)}
+                                                       data / "scores" / key / submission / r / s, config)}
                               for s in SCOPES} for r in (old, new)}
                 return submission, {**info, "scores": scores}
             except (subprocess.CalledProcessError, ValueError) as error:
-                return submission, {"excluded": f"{type(error).__name__}: {str(error)[:300]}"}
+                raise RuntimeError(f"failed validation or scoring: {key}/{submission}") from error
 
         with ThreadPoolExecutor(2) as pool:
             for submission, row in pool.map(run, ids):

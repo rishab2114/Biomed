@@ -1,58 +1,50 @@
-# The GIAB paper in plain English, and what the audit found
+# Why a DNA analysis score can change when the software stays the same
 
-29 December 2026. For Mishra Rishab. This goes with the paper; it is not part of it.
+GIAB study · Plain-language summary · 29 December 2026
 
-## What the paper is about
+## What changed?
 
-Computer programs read DNA and list where a person differs from a standard reference. To test a program, scientists compare its list with an **answer key** made by a group called Genome in a Bottle (GIAB).
+Imagine marking the same exam twice. The second time, you drop some questions, add others and revise a few answers to questions you kept. A different mark could come from any of those changes.
 
-GIAB sometimes releases a new answer key. When it does, a program's score changes even if the program did not. The paper asks why.
+Genome in a Bottle (GIAB) provides a benchmark for software that finds differences between a person’s DNA and a reference sequence. We kept the software’s reported variants fixed and scored them against two releases, v3.3.2 and v4.2.1. We separated the effect of changing the regions scored from the effect of changing the answers in regions that stayed.
 
-There are two possible reasons:
+**In 40 of 41 comparisons for each type of DNA change, the regions scored made the bigger difference.** The exceptions were different. In 39 of 41 comparisons the result held for both types together.
 
-1. **The new key covers more of the DNA**, often harder parts. (The paper calls this *scope*.)
-2. **The answers themselves changed** in places both keys cover. (The paper calls this *truth*.)
+![Scope share by variant class](scope_share.svg)
 
-## What we found
+**How to read the figure.** Each dot represents one software result for one sample. Points to the right of 50% mean that changes in coverage mattered more. SNVs are single-letter changes. Indels are insertions or deletions.
 
-- **Mostly it is reason 1.** This was true in 40 of 41 sets of results, for each of the two kinds of DNA change we tested.
-- **It held for a new person** (8 of 8) and for GIAB's newest key (8 of 8).
-- **The changed answers do not treat all methods equally.** Methods using short DNA pieces lost about 0.09 points of recall (the share of real changes found). Methods using long pieces lost almost nothing, and gained about 0.10 points of precision (the share of reported changes that are right).
-- **Why:** the old key said "no change here" at about 2,850 places in one person where other evidence says there is one. Long pieces can usually see these places. Short pieces mostly cannot.
+## Why the distinction matters
 
-## What went wrong, and what we changed
+For one sample, HG005, the overall score for indels rose only 0.003 percentage points. Removing some regions improved recall by 0.152 points. Adding others lowered it by 0.144 points. Those changes almost cancelled. Recall is the fraction of benchmark variants the software finds.
 
-- **One of our five predictions failed.** We expected the changed answers to lower recall in at least 90% of results. It happened in 17 of 28 for one kind of DNA change and 18 of 28 for the other. The paper now says this openly, and the claim is limited to short-piece methods.
-- **The earlier version was too broad.** It used only two programs, both with short pieces, so it could not show this. Asking for more data was the right call.
+A fair comparison should identify the benchmark release and report what happened on the regions the two releases share.
 
-## What the audit checked
+<!-- page -->
 
-| Check | Result |
-|---|---|
-| Rebuild the paper's main tables and key sentences from the saved results | 58 of 58 match |
-| Recompute the project's saved results from the stored records | All 13 checks match |
-| Software tests | 123 pass |
-| Look up all 17 references | All exist, and the details match |
-| Retracted papers | None found. One (Krusche) has a publisher correction, now cited |
+## One prediction failed
 
-Two notes on references. The year of one (Mari) was wrong and is fixed. The permanent link for Olson 2026 does not open yet, although bioRxiv lists the paper under it, so a direct link was added.
+We expected the new answers to lower recall in at least 90% of 28 submissions for HG003. That happened in 17 for single-letter changes and 18 for insertions and deletions. All 12 Illumina submissions lost recall in both groups. The typical loss for single-letter changes was 0.092 percentage points. The median change for PacBio and nanopore submissions was close to zero.
 
-## What is still weak
+These submissions share data and software, and only two used nanopore alone. They describe this challenge in 2020. They cannot tell us which technology will perform best today.
 
-- **No outside expert has checked this.** The same project did the work and the audit.
-- **The 28 results are not fully separate.** Many use the same program and the same DNA data, and all are from 2020.
-- **Only two results use nanopore**, one of the two long-piece methods.
-- **Extra files of two cited papers were not read** (Krusche, Olson 2026), because the sites refused. The paper says so. The Hansen files opened on a second try. They support our result, and one table in them seems to have its labels swapped.
-- **A similar finding may exist that the search missed.** The closest earlier work (Wagner 2022) had already published one of the three parts for one result per person.
+## Were the new answers credible?
 
-## Is it important?
+The updated benchmark recorded 2,850 single-letter changes in HG003 at positions the old benchmark treated as unchanged. Long reads supported 2,839 of the 2,849 positions with enough data. Results from two short-read methods differed sharply. DRAGEN found 87.1% of the 2,850 changes and DeepVariant found 12.4%.
 
-It is a useful, careful measurement, not a big discovery. It helps people who compare DNA-reading programs avoid a wrong conclusion. It does not diagnose or treat anything.
+In another sample, HG002, a complete genome assembly agreed at 2,486 of 2,487 usable positions. Some long-read technologies contributed to both the benchmark and the supporting evidence. Agreement cannot rule out shared errors.
 
-## What only you can do
+The Element short-read check agreed at 114 of 1,999 positions with a call in HG002. It could not assign a genotype at 509 of 2,508 positions (20.3%). That crossed the study’s 20% threshold for a **limited result**.
 
-1. Ask one or two genomics researchers for comments before posting.
-2. Add the version of the AI tool to the last section..
-3. Check whether you need anyone's approval to post, and check bioRxiv's own rules.
-4. Merge the pull request on GitHub, make a release, and put its tag in the paper where it says "[tag, to be added …]".
-5. Read the whole paper yourself. As the only author, you need to be able to explain it.
+## What the revision checked
+
+| Check | Outcome |
+| --- | --- |
+| Results reconstructed from saved scores | 40/41 for each class and 39/41 for both |
+| Manuscript checks | Selected table rows and statements compared with stored results |
+| Bibliography | 17 records identified. Krusche’s notice is an Author Correction. |
+| Earlier research | The Hansen supplement was examined. The Krusche and Olson 2026 supplements remain unchecked. |
+
+**Open issue.** The original challenge check compared reference letters only in the newer regions. The corrected code checks both releases together. It has passed small test cases. The original 44 files still need that check. No scores were changed.
+
+The study remains a draft. An outside researcher should review the method and the author should verify the interpretation, affiliation and disclosures before submission.

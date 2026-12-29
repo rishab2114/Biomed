@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 282" font-family="sans-serif" font-size="14" fill="#183346">
+<title>Net scope shares in the 41 primary comparisons per variant class</title>
+<rect width="720" height="282" fill="#f1f6f6"/>
+<text x="104" y="21">Larger label effect</text><text x="692" y="21" text-anchor="end">Larger scope effect</text>
+<path d="M104.0 31V251" stroke="#cedcdd" stroke-dasharray="4 3"/>
+<text x="104.0" y="271" text-anchor="middle">0%</text>
+<path d="M251.0 31V251" stroke="#cedcdd" stroke-dasharray="4 3"/>
+<text x="251.0" y="271" text-anchor="middle">25%</text>
+<path d="M398.0 31V251" stroke="#456576" stroke-dasharray="4 3"/>
+<text x="398.0" y="271" text-anchor="middle">50%</text>
+<path d="M545.0 31V251" stroke="#cedcdd" stroke-dasharray="4 3"/>
+<text x="545.0" y="271" text-anchor="middle">75%</text>
+<path d="M692.0 31V251" stroke="#cedcdd" stroke-dasharray="4 3"/>
+<text x="692.0" y="271" text-anchor="middle">100%</text>
+<text x="14" y="82" font-weight="bold">SNVs</text>
+<text x="14" y="100">92.9% med.</text>
+<circle cx="293.686" cy="86" r="2.85" fill="#af481a"><title>HG003 H9OJ3 snp 32.26%</title></circle>
+<text x="285.69" y="91" text-anchor="end" fill="#af481a">H9OJ3</text>
+<circle cx="453.380" cy="86" r="2.85" fill="#006e69"><title>HG003 KPXT2 snp 59.42%</title></circle>
+<circle cx="459.747" cy="86" r="2.85" fill="#006e69"><title>HG004 KPXT2 snp 60.50%</title></circle>
+<circle cx="595.103" cy="86" r="2.85" fill="#006e69"><title>HG003 S7K7S snp 83.52%</title></circle>
+<circle cx="598.733" cy="92" r="2.85" fill="#006e69"><title>HG003 DeepVariant snp 84.14%</title></circle>
+<circle cx="599.893" cy="80" r="2.85" fill="#006e69"><title>HG004 S7K7S snp 84.34%</title></circle>
+<circle cx="599.977" cy="98" r="2.85" fill="#006e69"><title>HG003 KXBR8 snp 84.35%</title></circle>
+<circle cx="605.950" cy="86" r="2.85" fill="#006e69"><title>HG003 R9CXN snp 85.37%</title></circle>
+<circle cx="606.521" cy="92" r="2.85" fill="#006e69"><title>HG003 PGXA4 snp 85.46%</title></circle>
+<circle cx="607.377" cy="80" r="2.85" fill="#006e69"><title>HG003 TG5TE snp 85.61%</title></circle>
+<circle cx="607.616" cy="98" r="2.85" fill="#006e69"><title>HG003 TZMTX snp 85.65%</title></circle>
+<circle cx="608.755" cy="74" r="2.85" fill="#006e69"><title>HG004 4HL0B snp 85.84%</title></circle>
+<circle cx="609.127" cy="104" r="2.85" fill="#006e69"><title>HG003 4HL0B snp 85.91%</title></circle>
+<circle cx="614.294" cy="86" r="2.85" fill="#006e69"><title>HG003 60Z59 snp 86.78%</title></circle>
+<circle cx="615.466" cy="92" r="2.85" fill="#006e69"><title>HG003 13678 snp 86.98%</title></circle>
+<circle cx="626.915" cy="86" r="2.85" fill="#006e69"><title>HG003 ISKOS snp 88.93%</title></circle>
+<circle cx="631.795" cy="92" r="2.85" fill="#006e69"><title>HG003 YGOTK snp 89.76%</title></circle>
+<circle cx="632.957" cy="86" r="2.85" fill="#006e69"><title>HG004 W607K snp 89.96%</title></circle>
+<circle cx="638.416" cy="92" r="2.85" fill="#006e69"><title>HG003 W607K snp 90.89%</title></circle>
+<circle cx="645.005" cy="86" r="2.85" fill="#006e69"><title>HG002 DRAGEN snp 92.01%</title></circle>
+<circle cx="650.381" cy="92" r="2.85" fill="#006e69"><title>HG003 DRAGEN snp 92.92%</title></circle>
+<circle cx="652.627" cy="86" r="2.85" fill="#006e69"><title>HG003 KFA0T snp 93.30%</title></circle>
+<circle cx="655.124" cy="80" r="2.85" fill="#006e69"><title>HG003 K4GT3 snp 93.73%</title></circle>
+<circle cx="659.882" cy="86" r="2.85" fill="#006e69"><title>HG004 EIUT6 snp 94.54%</title></circle>
+<circle cx="663.497" cy="92" r="2.85" fill="#006e69"><title>HG003 YJN61 snp 95.15%</title></circle>
+<circle cx="664.494" cy="80" r="2.85" fill="#006e69"><title>HG003 SEX9X snp 95.32%</title></circle>
+<circle cx="669.246" cy="86" r="2.85" fill="#006e69"><title>HG003 23O09 snp 96.13%</title></circle>
+<circle cx="669.330" cy="98" r="2.85" fill="#006e69"><title>HG003 9DGOR snp 96.14%</title></circle>
+<circle cx="670.952" cy="92" r="2.85" fill="#006e69"><title>HG003 XV7ZN snp 96.42%</title></circle>
+<circle cx="672.286" cy="80" r="2.85" fill="#006e69"><title>HG007 DRAGEN snp 96.65%</title></circle>
+<circle cx="672.535" cy="74" r="2.85" fill="#006e69"><title>HG004 XV7ZN snp 96.69%</title></circle>
+<circle cx="673.830" cy="104" r="2.85" fill="#006e69"><title>HG003 EIUT6 snp 96.91%</title></circle>
+<circle cx="676.336" cy="86" r="2.85" fill="#006e69"><title>HG003 7NJ5C snp 97.34%</title></circle>
+<circle cx="678.647" cy="92" r="2.85" fill="#006e69"><title>HG003 W91C1 snp 97.73%</title></circle>
+<circle cx="679.199" cy="80" r="2.85" fill="#006e69"><title>HG003 JBBK0 snp 97.82%</title></circle>
+<circle cx="679.489" cy="98" r="2.85" fill="#006e69"><title>HG005 DRAGEN snp 97.87%</title></circle>
+<circle cx="679.809" cy="74" r="2.85" fill="#006e69"><title>HG003 CN36L snp 97.93%</title></circle>
+<circle cx="682.816" cy="86" r="2.85" fill="#006e69"><title>HG004 JBBK0 snp 98.44%</title></circle>
+<circle cx="687.670" cy="92" r="2.85" fill="#006e69"><title>HG004 RU88N snp 99.26%</title></circle>
+<circle cx="689.736" cy="86" r="2.85" fill="#006e69"><title>HG003 Y8QR8 snp 99.61%</title></circle>
+<circle cx="690.057" cy="80" r="2.85" fill="#006e69"><title>HG003 RU88N snp 99.67%</title></circle>
+<text x="14" y="192" font-weight="bold">Indels</text>
+<text x="14" y="210">94.4% med.</text>
+<circle cx="350.499" cy="196" r="2.85" fill="#af481a"><title>HG003 4HL0B indel 41.92%</title></circle>
+<text x="342.50" y="201" text-anchor="end" fill="#af481a">4HL0B</text>
+<circle cx="452.401" cy="196" r="2.85" fill="#006e69"><title>HG005 DRAGEN indel 59.25%</title></circle>
+<circle cx="496.644" cy="196" r="2.85" fill="#006e69"><title>HG004 4HL0B indel 66.78%</title></circle>
+<circle cx="521.848" cy="196" r="2.85" fill="#006e69"><title>HG003 W607K indel 71.06%</title></circle>
+<circle cx="565.994" cy="196" r="2.85" fill="#006e69"><title>HG004 W607K indel 78.57%</title></circle>
+<circle cx="575.628" cy="196" r="2.85" fill="#006e69"><title>HG003 DRAGEN indel 80.21%</title></circle>
+<circle cx="584.753" cy="196" r="2.85" fill="#006e69"><title>HG003 S7K7S indel 81.76%</title></circle>
+<circle cx="585.541" cy="202" r="2.85" fill="#006e69"><title>HG003 YGOTK indel 81.89%</title></circle>
+<circle cx="586.636" cy="190" r="2.85" fill="#006e69"><title>HG003 DeepVariant indel 82.08%</title></circle>
+<circle cx="587.509" cy="208" r="2.85" fill="#006e69"><title>HG004 S7K7S indel 82.23%</title></circle>
+<circle cx="593.185" cy="196" r="2.85" fill="#006e69"><title>HG003 KXBR8 indel 83.19%</title></circle>
+<circle cx="599.517" cy="196" r="2.85" fill="#006e69"><title>HG003 R9CXN indel 84.27%</title></circle>
+<circle cx="603.534" cy="202" r="2.85" fill="#006e69"><title>HG003 60Z59 indel 84.95%</title></circle>
+<circle cx="604.141" cy="190" r="2.85" fill="#006e69"><title>HG003 TG5TE indel 85.06%</title></circle>
+<circle cx="611.398" cy="196" r="2.85" fill="#006e69"><title>HG002 DRAGEN indel 86.29%</title></circle>
+<circle cx="613.891" cy="202" r="2.85" fill="#006e69"><title>HG007 DRAGEN indel 86.72%</title></circle>
+<circle cx="639.798" cy="196" r="2.85" fill="#006e69"><title>HG003 ISKOS indel 91.12%</title></circle>
+<circle cx="645.818" cy="196" r="2.85" fill="#006e69"><title>HG003 PGXA4 indel 92.15%</title></circle>
+<circle cx="651.533" cy="202" r="2.85" fill="#006e69"><title>HG003 KPXT2 indel 93.12%</title></circle>
+<circle cx="652.800" cy="196" r="2.85" fill="#006e69"><title>HG003 TZMTX indel 93.33%</title></circle>
+<circle cx="659.109" cy="196" r="2.85" fill="#006e69"><title>HG003 KFA0T indel 94.41%</title></circle>
+<circle cx="660.684" cy="202" r="2.85" fill="#006e69"><title>HG003 23O09 indel 94.67%</title></circle>
+<circle cx="660.844" cy="190" r="2.85" fill="#006e69"><title>HG004 KPXT2 indel 94.70%</title></circle>
+<circle cx="661.873" cy="208" r="2.85" fill="#006e69"><title>HG003 SEX9X indel 94.88%</title></circle>
+<circle cx="682.722" cy="196" r="2.85" fill="#006e69"><title>HG004 JBBK0 indel 98.42%</title></circle>
+<circle cx="684.357" cy="202" r="2.85" fill="#006e69"><title>HG003 13678 indel 98.70%</title></circle>
+<circle cx="685.934" cy="190" r="2.85" fill="#006e69"><title>HG003 H9OJ3 indel 98.97%</title></circle>
+<circle cx="686.227" cy="208" r="2.85" fill="#006e69"><title>HG003 W91C1 indel 99.02%</title></circle>
+<circle cx="687.716" cy="184" r="2.85" fill="#006e69"><title>HG003 K4GT3 indel 99.27%</title></circle>
+<circle cx="689.408" cy="196" r="2.85" fill="#006e69"><title>HG003 YJN61 indel 99.56%</title></circle>
+<circle cx="689.643" cy="214" r="2.85" fill="#006e69"><title>HG003 JBBK0 indel 99.60%</title></circle>
+<circle cx="689.665" cy="178" r="2.85" fill="#006e69"><title>HG003 XV7ZN indel 99.60%</title></circle>
+<circle cx="690.017" cy="220" r="2.85" fill="#006e69"><title>HG004 XV7ZN indel 99.66%</title></circle>
+<circle cx="690.262" cy="172" r="2.85" fill="#006e69"><title>HG003 EIUT6 indel 99.70%</title></circle>
+<circle cx="690.528" cy="202" r="2.85" fill="#006e69"><title>HG004 EIUT6 indel 99.75%</title></circle>
+<circle cx="690.820" cy="226" r="2.85" fill="#006e69"><title>HG003 RU88N indel 99.80%</title></circle>
+<circle cx="691.001" cy="166" r="2.85" fill="#006e69"><title>HG004 RU88N indel 99.83%</title></circle>
+<circle cx="691.151" cy="232" r="2.85" fill="#006e69"><title>HG003 9DGOR indel 99.86%</title></circle>
+<circle cx="691.195" cy="160" r="2.85" fill="#006e69"><title>HG003 7NJ5C indel 99.86%</title></circle>
+<circle cx="691.260" cy="238" r="2.85" fill="#006e69"><title>HG003 CN36L indel 99.87%</title></circle>
+<circle cx="691.621" cy="154" r="2.85" fill="#006e69"><title>HG003 Y8QR8 indel 99.94%</title></circle>
+</svg>
