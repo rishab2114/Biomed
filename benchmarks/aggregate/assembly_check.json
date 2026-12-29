@@ -1,0 +1,132 @@
+{
+ "HG002": {
+  "minimap2": {
+   "agreement_control_reweighted": 1.0,
+   "agreement_newly_asserted": 1.0,
+   "counts": {
+    "control": {
+     "difficult": {
+      "concordant": 2987,
+      "no_call": 13
+     },
+     "not_difficult": {
+      "concordant": 2996,
+      "no_call": 4
+     }
+    },
+    "newly_asserted": {
+     "difficult": {
+      "concordant": 2442,
+      "no_call": 61
+     },
+     "not_difficult": {
+      "concordant": 5
+     }
+    }
+   },
+   "decision": "confirmed",
+   "discordant": [],
+   "limited": false,
+   "no_call_fraction": 0.024322,
+   "wilson_95": [
+    0.998433,
+    1.0
+   ]
+  },
+  "published_chain": {
+   "agreement_control_reweighted": 0.998988,
+   "agreement_newly_asserted": 0.999598,
+   "counts": {
+    "control": {
+     "difficult": {
+      "concordant": 2955,
+      "discordant": 3,
+      "no_call": 42
+     },
+     "not_difficult": {
+      "concordant": 2948,
+      "no_call": 52
+     }
+    },
+    "newly_asserted": {
+     "difficult": {
+      "concordant": 2481,
+      "discordant": 1,
+      "no_call": 21
+     },
+     "not_difficult": {
+      "concordant": 5
+     }
+    }
+   },
+   "decision": "confirmed",
+   "discordant": [
+    {
+     "assembly": "CC",
+     "asserted": "CT",
+     "kind": "other",
+     "site": "chr1:143392719 T>C"
+    }
+   ],
+   "limited": false,
+   "no_call_fraction": 0.008373,
+   "wilson_95": [
+    0.997726,
+    0.999929
+   ]
+  }
+ },
+ "HG003_descriptive": {
+  "minimap2": {
+   "control": {
+    "block_bootstrap_95": [
+     0.480075,
+     0.516111
+    ],
+    "blocks_1mb": 1772,
+    "het_sites": 3686,
+    "neither_allele": 0,
+    "paternal_copy_has_alt": 1838,
+    "share": 0.498644
+   },
+   "newly_asserted": {
+    "block_bootstrap_95": [
+     0.426183,
+     0.586056
+    ],
+    "blocks_1mb": 405,
+    "het_sites": 2761,
+    "neither_allele": 0,
+    "paternal_copy_has_alt": 1398,
+    "share": 0.506338
+   }
+  },
+  "published_chain": {
+   "control": {
+    "block_bootstrap_95": [
+     0.481372,
+     0.515989
+    ],
+    "blocks_1mb": 1761,
+    "het_sites": 3652,
+    "neither_allele": 0,
+    "paternal_copy_has_alt": 1821,
+    "share": 0.498631
+   },
+   "newly_asserted": {
+    "block_bootstrap_95": [
+     0.434124,
+     0.596216
+    ],
+    "blocks_1mb": 405,
+    "het_sites": 2764,
+    "neither_allele": 0,
+    "paternal_copy_has_alt": 1427,
+    "share": 0.516281
+   }
+  }
+ },
+ "decision": "confirmed",
+ "description": "Newly asserted GIAB v4.2.1 SNVs against the complete T2T-HG002 v1.1 assembly.",
+ "plan": "research/PREREG_ASSEMBLY_CHECK.md"
+}

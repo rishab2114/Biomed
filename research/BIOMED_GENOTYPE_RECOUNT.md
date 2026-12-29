@@ -51,4 +51,6 @@ This explains the Element result as a limit of short reads. It also matches the 
 
 ## Next
 
+**Done 29 December 2026: the assembly agrees at 2,486 of 2,487 sites.** See the [assembly check](BIOMED_ASSEMBLY_CHECK.md). The plan below is kept as written.
+
 Check the newly asserted sites against the complete HG002 (T2T Q100) assembly, which avoids read mapping. That would test the shared weakness of every check so far.
