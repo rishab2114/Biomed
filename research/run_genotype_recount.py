@@ -4,6 +4,8 @@ Plan: research/PREREG_GENOTYPE_RECOUNT.md. Sites come from the committed nanopor
 needed. Reads are streamed by region from public BAMs; no variant-calling model is involved.
 
   python3 -m research.run_genotype_recount count --sample HG002 --tech hifi --work DIR
+  python3 -m research.run_genotype_recount explore --sample HG002 --work DIR   # post hoc: Element without MAPQ filter
+  python3 -m research.run_genotype_recount placement --work DIR --fasta GRCH38      # post hoc: where ALT reads fit
   python3 -m research.run_genotype_recount evaluate [--check]
 """
 
@@ -36,6 +38,8 @@ OUTPUT = ROOT / "benchmarks" / "aggregate" / "genotype_recount.json"
 BASES = "ACGT"
 GENOTYPES = ["".join(g) for g in combinations_with_replacement(BASES, 2)]
 MIN_MAPQ, MIN_BASEQ, MIN_DEPTH, MIN_PHRED, ERROR = 20, 10, 10, 20, 0.01
+FLANK = 75
+PLACEMENT = "benchmarks/receipts/genotype_recount_placement.json"
 STRATA = ("difficult", "not_difficult")
 
 
@@ -172,6 +176,153 @@ def count(sample, tech, work, workers):
     print(f"{sample} {tech}: wrote receipt, {len(zeros)} zero-depth sites rechecked", flush=True)
 
 
+def explore(sample, work, workers):
+    """Post hoc, not preregistered: Element counts at the newly asserted sites with every mapping quality kept."""
+    global MIN_MAPQ
+    MIN_MAPQ = 0  # inherited by the forked workers
+    new, _ = sites(sample)
+    index = work / f"{sample}.element.bai"
+    with Pool(workers, initializer=_open, initargs=(BAMS[sample, "element"], str(index))) as pool:
+        got = {(c, p): n for c, p, n in pool.imap_unordered(_count, sorted({s[:2] for s in new}), chunksize=4)}
+    receipt = {"status": "exploratory, added after the preregistered result was seen", "sample": sample,
+               "min_mapq": 0, "newly_asserted": [[*s, *got[s[:2]]] for s in new]}
+    with gzip.GzipFile(receipt_path(sample, "element_mapq0"), "wb", mtime=0) as stream:
+        stream.write((json.dumps(receipt, separators=(",", ":")) + "\n").encode())
+
+
+def _window(job):
+    """151 bases around the site from the first HiFi read that shows the wanted allele, or None."""
+    chrom, pos, allele = job
+    for read in _BAM["handle"].fetch(chrom, pos - 1, pos):
+        if read.is_unmapped or not _keep(read) or (base_at(read, pos - 1) or " ")[0] != allele:
+            continue
+        ref, query = read.reference_start, 0
+        for op, length in read.cigartuples:
+            if op in (0, 7, 8) and ref <= pos - 1 < ref + length:
+                i = query + pos - 1 - ref
+                if FLANK <= i < len(read.query_sequence) - FLANK:
+                    return read.query_sequence[i - FLANK:i + FLANK + 1]
+            ref += length if op in (0, 2, 3, 7, 8) else 0
+            query += length if op in (0, 1, 4, 7, 8) else 0
+    return None
+
+
+def _best_elsewhere(job):
+    """Fewest mismatches of each window at any other place on one chromosome (seeded by exact 32-mers)."""
+    import numpy as np
+    import pysam
+
+    fasta, chrom, windows = job
+    code = np.full(256, 255, np.uint8)
+    for i, b in enumerate(BASES):
+        code[ord(b)] = code[ord(b.lower())] = i
+    ref = code[np.frombuffer(pysam.FastaFile(fasta).fetch(chrom).encode(), np.uint8)]
+    seeds = {}
+    for w, (_, _, seq) in enumerate(windows):
+        if seq:
+            bases = code[np.frombuffer(seq.encode(), np.uint8)]
+            for query in (bases, 3 - bases[::-1]):
+                for offset in range(0, len(seq) - 31, 17):
+                    key = 0
+                    for b in query[offset:offset + 32]:
+                        key = key << 2 | int(b)
+                    seeds.setdefault(key, []).append((w, offset, query))
+    keys, best = np.array(sorted(seeds), np.uint64), [None] * len(windows)
+    for start in range(0, len(ref) - 32, 20_000_000):
+        part = ref[start:start + 20_000_031]
+        kmer = (part & 3).astype(np.uint64)
+        for step in (1, 2, 4, 8, 16):  # doubling: 2-, 4-, ... 32-mers
+            kmer = kmer[:-step] << np.uint64(2 * step) | kmer[step:]
+        slot = np.minimum(np.searchsorted(keys, kmer), len(keys) - 1)
+        for at in np.flatnonzero(keys[slot] == kmer):
+            for w, offset, query in seeds[int(kmer[at])]:
+                left = start + int(at) - offset
+                home, pos, _ = windows[w]
+                if left < 0 or left + len(query) > len(ref) or (home == chrom and abs(left + FLANK + 1 - pos) < 1000):
+                    continue
+                miss = int((ref[left:left + len(query)] != query).sum())
+                if best[w] is None or miss < best[w]:
+                    best[w] = miss
+    return best
+
+
+def placement(work, fasta, per_group, workers):
+    """Post hoc: does the ALT-carrying HiFi sequence fit another place in GRCh38 better than its own site?"""
+    import random
+
+    import pysam
+    reference, windows, groups = pysam.FastaFile(fasta), [], []
+    for sample in ("HG002", "HG003"):
+        element = load(receipt_path(sample, "element"))
+        absent = [r for r in element["newly_asserted"] if (c := call(r[6:]))
+                  and not set(c) & (set(asserted(*r[2:5])) - {r[2]})]
+        control = [r for r in element["long_standing_control"] if r[5] == "difficult"]
+        rng = random.Random(f"20261229:{sample}")
+        for group, rows in (("alt_absent_in_element", absent), ("control_difficult", control)):
+            rows = rng.sample(rows, per_group)
+            jobs = [(r[0], r[1], min(set(asserted(*r[2:5])) - {r[2]})) for r in rows]
+            with Pool(workers, initializer=_open,
+                      initargs=(BAMS[sample, "hifi"], str(work / f"{sample}.hifi.bai"))) as pool:
+                for (chrom, pos, _), seq in zip(jobs, pool.map(_window, jobs, chunksize=4)):
+                    windows.append((chrom, pos, seq))
+                    groups.append((sample, group))
+    chroms = [f"chr{c}" for c in (*range(1, 23), "X", "Y")]
+    with Pool(3) as pool:
+        by_chrom = pool.map(_best_elsewhere, [(fasta, c, windows) for c in chroms], chunksize=1)
+    rows = []
+    for w, (chrom, pos, seq) in enumerate(windows):
+        found = [b[w] for b in by_chrom if b[w] is not None]
+        own = seq and sum(a != b for a, b in zip(seq, reference.fetch(chrom, pos - 1 - FLANK, pos + FLANK).upper()))
+        rows.append([*groups[w], chrom, pos, own, min(found) if found else None])
+    receipt = {"status": "exploratory, added after the preregistered result was seen", "window": 2 * FLANK + 1,
+               "columns": ["sample", "group", "chrom", "pos", "mismatches_own_site", "fewest_mismatches_elsewhere"],
+               "rows": rows}
+    (ROOT / PLACEMENT).write_text(json.dumps(receipt, separators=(",", ":")) + "\n")
+
+
+def placement_summary():
+    out = {}
+    for sample, group, _, _, own, other in json.loads((ROOT / PLACEMENT).read_text())["rows"]:
+        c = out.setdefault(f"{sample}_{group}", Counter())
+        c["sites"] += 1
+        if own is None:
+            c["no_hifi_read"] += 1
+        else:
+            c["fits_elsewhere_better"] += other is not None and other < own
+            c["fits_elsewhere_equally"] += other is not None and other == own
+            c["exact_match_elsewhere"] += other == 0
+    return {k: dict(v) for k, v in out.items()}
+
+
+def median(values):
+    values = sorted(values)
+    return values[len(values) // 2]
+
+
+def alt_seen(row):
+    """At least 3 reads of an asserted ALT allele making up at least 20% (the nanopore check's support rule)."""
+    _, _, ref, alt, gt, _, *counts = row
+    n = sum(counts[BASES.index(b)] for b in set(asserted(ref, alt, gt)) - {ref})
+    return n >= 3 and n >= 0.2 * sum(counts)
+
+
+def exploratory(sample):
+    strict, loose = load(receipt_path(sample, "element")), load(receipt_path(sample, "element_mapq0"))
+    hifi, new = load(receipt_path(sample, "hifi")), strict["newly_asserted"]
+    absent = [i for i, r in enumerate(new) if (c := call(r[6:])) and not set(c) & (set(asserted(*r[2:5])) - {r[2]})]
+
+    def depth(rows):
+        return median([sum(r[6:]) for r in rows])
+    return {"status": loose["status"],
+            "median_depth_element_mapq20": {"newly_asserted": depth(new),
+                                            "control": depth(strict["long_standing_control"])},
+            "median_depth_element_mapq0": {"newly_asserted": depth(loose["newly_asserted"])},
+            "median_depth_hifi": {"newly_asserted": depth(hifi["newly_asserted"]),
+                                  "control": depth(hifi["long_standing_control"])},
+            "sites_with_alt_absent_at_mapq20": len(absent),
+            "of_those_alt_seen_without_mapq_filter": sum(alt_seen(loose["newly_asserted"][i]) for i in absent)}
+
+
 def decide(c_new, c_ctrl):
     if c_ctrl is None or c_ctrl < 0.95:
         return "invalid"
@@ -239,20 +390,29 @@ def build():
     primary = {results[f"{s}_hifi"]["decision"] for s in ("HG002", "HG003")}
     return {"description": __doc__.strip().splitlines()[0], "plan": "research/PREREG_GENOTYPE_RECOUNT.md",
             "overall_hifi": primary.pop() if len(primary) == 1 else "samples disagree",
-            "results": results, "cross_technology": cross}
+            "results": results, "cross_technology": cross,
+            "exploratory_element": {s: exploratory(s) for s in ("HG002", "HG003")},
+            "exploratory_placement": placement_summary()}
 
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    cli.add_argument("action", choices=("count", "evaluate"))
+    cli.add_argument("action", choices=("count", "explore", "placement", "evaluate"))
     cli.add_argument("--sample", choices=("HG002", "HG003"))
     cli.add_argument("--tech", choices=("hifi", "element"))
     cli.add_argument("--work", type=Path)
+    cli.add_argument("--fasta", type=Path, help="GRCh38, for `placement`")
     cli.add_argument("--workers", type=int, default=12)
     cli.add_argument("--check", action="store_true")
     args = cli.parse_args()
     if args.action == "count":
         count(args.sample, args.tech, args.work.resolve(), args.workers)
+        return
+    if args.action == "explore":
+        explore(args.sample, args.work.resolve(), args.workers)
+        return
+    if args.action == "placement":
+        placement(args.work.resolve(), str(args.fasta), 300, args.workers)
         return
     text = json.dumps(build(), indent=1, sort_keys=True) + "\n"
     if args.check:

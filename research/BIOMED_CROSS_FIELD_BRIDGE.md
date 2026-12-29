@@ -99,6 +99,8 @@ These were stated in advance in the plan:
 
 ## Next test
 
+**Done 29 December 2026: passed at both cutoffs.** See the [frequency-matched report](BIOMED_FREQUENCY_MATCHED_BRIDGE.md). The plan below is kept as written.
+
 The next test should be preregistered the same way:
 
 - **Design:** graph against a **frequency-matched** random arm. For each graph proposal, draw a random eligible candidate whose expected co-occurrence lies in the same decile. This separates "path structure" from "concept frequency".

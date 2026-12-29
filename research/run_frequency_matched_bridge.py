@@ -121,7 +121,7 @@ def cooccurrence(work, column, cutoff, through):
     from scipy.sparse import csr_matrix
 
     size = int(column.max()) + 1
-    before, after = np.zeros((size, size), np.float32), np.zeros((size, size), np.int32)
+    before, after = np.zeros((size, size), np.int32), np.zeros((size, size), np.int32)
     for years, lengths, ids in batches(work):
         cols = np.where(ids < len(column), column[np.minimum(ids, len(column) - 1)], -1)
         rows = np.repeat(np.arange(len(years)), lengths)
@@ -193,8 +193,10 @@ def propose(work, cutoff):
     column[kept] = np.arange(len(kept))
     before, after = cooccurrence(work, column, cutoff, WINDOWS[cutoff][1])
     n, recent = total[kept], recent_all[kept]
-    if not np.array_equal(np.diag(before).astype(np.int64), n):
-        raise RuntimeError("co-occurrence diagonal does not equal the article counts")
+    wrong = np.flatnonzero(np.diag(before) != n)
+    if len(wrong):
+        raise RuntimeError(f"{len(wrong)} descriptors: co-occurrence diagonal differs from the article count, e.g. "
+                           f"{[(vocab[kept[i]][0], int(before[i, i]), int(n[i])) for i in wrong[:5]]}")
     letters = [vocab[d][1] for d in kept]
     proposable = [i for i in range(len(kept)) if letters[i] and letters[i] <= CATEGORIES and n[i] <= MAX_ARTICLES]
     bits = np.array([sum(1 << (ord(x) - 65) for x in s) for s in letters])
@@ -202,9 +204,9 @@ def propose(work, cutoff):
     anchors = sorted(rng.sample(proposable, ANCHORS))
     root = np.sqrt(n.astype(np.float32))
     shared_zero = before[anchors] == 0
-    weight = before
-    weight /= root[:, None]
-    weight /= root[None, :]
+    weight = before.view(np.float32)  # reuse the memory; counts stay exact integers until here
+    for i in range(len(kept)):
+        weight[i] = before[i].astype(np.float32) / root[i] / root
     np.fill_diagonal(weight, 0)
     scores = weight[anchors] @ weight
     allowed = np.zeros(len(kept), bool)
@@ -342,6 +344,9 @@ def build():
             "window": WINDOWS[int(cutoff)], "anchors": len(rows), "articles_to_cutoff": part["articles_to_cutoff"],
             "descriptors_mapped": part["descriptors_mapped"], "proposable": part["proposable"],
             "graph_minus": {arm: compare(rows, arm, f"{SEED}:{cutoff}") for arm in (*MATCHED, *FREE)},
+            "descriptive_two_or_more_later_articles": {
+                arm: f"{sum(x[1] > 1 for r in rows for x in r[arm] if x)}/{sum(x is not None for r in rows for x in r[arm])}"
+                for arm in ("graph", *MATCHED, *FREE)},
             "balance_graph_then_control": {arm: balance(part, arm) for arm in (*MATCHED, *FREE)}}
 
     def passes(arm):

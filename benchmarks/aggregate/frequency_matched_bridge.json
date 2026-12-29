@@ -1,0 +1,226 @@
+{
+ "cutoffs": {
+  "2020": {
+   "anchors": 1000,
+   "articles_to_cutoff": 27953325,
+   "balance_graph_then_control": {
+    "frequency_matched": {
+     "median_articles": [
+      9578,
+      9584
+     ],
+     "median_articles_last_3y": [
+      732,
+      686
+     ]
+    },
+    "popularity": {
+     "median_articles": [
+      9579,
+      49869
+     ],
+     "median_articles_last_3y": [
+      732,
+      4068
+     ]
+    },
+    "trend_matched": {
+     "median_articles": [
+      8883,
+      8982
+     ],
+     "median_articles_last_3y": [
+      773,
+      774
+     ]
+    },
+    "uniform": {
+     "median_articles": [
+      9579,
+      1376
+     ],
+     "median_articles_last_3y": [
+      732,
+      119
+     ]
+    }
+   },
+   "descriptive_two_or_more_later_articles": {
+    "frequency_matched": "3/2994",
+    "graph": "44/3000",
+    "popularity": "5/3000",
+    "trend_matched": "1/2842",
+    "uniform": "0/3000"
+   },
+   "descriptors_mapped": 26028,
+   "graph_minus": {
+    "frequency_matched": {
+     "concept_cluster_bootstrap_95": [
+      0.038451,
+      0.07283
+     ],
+     "control": "27/2994",
+     "control_rate": 0.009018,
+     "difference": 0.05474,
+     "graph": "190/2980",
+     "graph_rate": 0.063758,
+     "proposals_dropped_by_caliper": 6
+    },
+    "popularity": {
+     "concept_cluster_bootstrap_95": [
+      0.029041,
+      0.065757
+     ],
+     "control": "47/3000",
+     "control_rate": 0.015667,
+     "difference": 0.047964,
+     "graph": "190/2986",
+     "graph_rate": 0.06363,
+     "proposals_dropped_by_caliper": 0
+    },
+    "trend_matched": {
+     "concept_cluster_bootstrap_95": [
+      0.037146,
+      0.071167
+     ],
+     "control": "31/2842",
+     "control_rate": 0.010908,
+     "difference": 0.053756,
+     "graph": "183/2830",
+     "graph_rate": 0.064664,
+     "proposals_dropped_by_caliper": 158
+    },
+    "uniform": {
+     "concept_cluster_bootstrap_95": [
+      0.046724,
+      0.078522
+     ],
+     "control": "5/3000",
+     "control_rate": 0.001667,
+     "difference": 0.061964,
+     "graph": "190/2986",
+     "graph_rate": 0.06363,
+     "proposals_dropped_by_caliper": 0
+    }
+   },
+   "proposable": 22931,
+   "window": [
+    2021,
+    2023
+   ]
+  },
+  "2022": {
+   "anchors": 1000,
+   "articles_to_cutoff": 30072138,
+   "balance_graph_then_control": {
+    "frequency_matched": {
+     "median_articles": [
+      9942,
+      9930
+     ],
+     "median_articles_last_3y": [
+      581,
+      557
+     ]
+    },
+    "popularity": {
+     "median_articles": [
+      9945,
+      49909
+     ],
+     "median_articles_last_3y": [
+      581,
+      2800
+     ]
+    },
+    "trend_matched": {
+     "median_articles": [
+      9332,
+      9212
+     ],
+     "median_articles_last_3y": [
+      604,
+      617
+     ]
+    },
+    "uniform": {
+     "median_articles": [
+      9945,
+      1411
+     ],
+     "median_articles_last_3y": [
+      581,
+      103
+     ]
+    }
+   },
+   "descriptive_two_or_more_later_articles": {
+    "frequency_matched": "0/2998",
+    "graph": "38/3000",
+    "popularity": "6/3000",
+    "trend_matched": "4/2843",
+    "uniform": "0/3000"
+   },
+   "descriptors_mapped": 26558,
+   "graph_minus": {
+    "frequency_matched": {
+     "concept_cluster_bootstrap_95": [
+      0.02983,
+      0.06161
+     ],
+     "control": "30/2998",
+     "control_rate": 0.010007,
+     "difference": 0.045196,
+     "graph": "165/2989",
+     "graph_rate": 0.055202,
+     "proposals_dropped_by_caliper": 2
+    },
+    "popularity": {
+     "concept_cluster_bootstrap_95": [
+      0.021521,
+      0.060263
+     ],
+     "control": "36/3000",
+     "control_rate": 0.012,
+     "difference": 0.043165,
+     "graph": "165/2991",
+     "graph_rate": 0.055165,
+     "proposals_dropped_by_caliper": 0
+    },
+    "trend_matched": {
+     "concept_cluster_bootstrap_95": [
+      0.036414,
+      0.066337
+     ],
+     "control": "17/2843",
+     "control_rate": 0.00598,
+     "difference": 0.051183,
+     "graph": "162/2834",
+     "graph_rate": 0.057163,
+     "proposals_dropped_by_caliper": 157
+    },
+    "uniform": {
+     "concept_cluster_bootstrap_95": [
+      0.03721,
+      0.067915
+     ],
+     "control": "10/3000",
+     "control_rate": 0.003333,
+     "difference": 0.051832,
+     "graph": "165/2991",
+     "graph_rate": 0.055165,
+     "proposals_dropped_by_caliper": 0
+    }
+   },
+   "proposable": 23329,
+   "window": [
+    2023,
+    2025
+   ]
+  }
+ },
+ "description": "Cross-field graph proposals against frequency-matched controls, on the full PubMed baseline and yearly MeSH.",
+ "plan": "research/PREREG_FREQUENCY_MATCHED_BRIDGE.md",
+ "primary_pass_frequency_matched": true,
+ "trend_matched_pass": true
+}

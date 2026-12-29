@@ -27,10 +27,11 @@ We applied this to public DRAGEN callsets for HG002, HG003, HG005 and HG007, all
   - The truth term was again negative, and larger: −0.088 and −0.029 points. Shared-coordinate SNV false negatives rose from 1,070 to 3,544.
 - **The truth term is newly asserted variants, not representation.** For HG003, under rules fixed in advance, 99–104% of the extra shared-coordinate misses are variants v4.2.1 asserts where v3.3.2 asserted the reference genotype.
   - 1 Mb block-bootstrap 95% intervals exclude zero for every term. The truth term was −0.088 [−0.104, −0.074] for DeepVariant SNVs and −0.011 [−0.015, −0.008] for DRAGEN SNVs.
-- **Independent long reads confirm the newly asserted variants.** In a preregistered check, nanopore (ONT R10.4) calls, which v4.2.1 did not use as a variant source, supported 98.2% of the 2,850 newly asserted HG003 SNVs. Long-standing SNVs had 99.9% support; the preregistered threshold was 90% of that.
+- **Nanopore long reads support the newly asserted variants.** In a preregistered check, nanopore (ONT R10.4) calls, which v4.2.1 did not use as a variant source, supported 98.2% of the 2,850 newly asserted HG003 SNVs. Long-standing SNVs had 99.9% support; the preregistered threshold was 90% of that.
   - 99.9% of these sites lie in low-mappability or segmental-duplication regions.
   - The short-read callers found 87.1% (DRAGEN) and 12.4% (DeepVariant) of them.
 - **A second preregistered check, with no calling model, replicated this on HG002.** Counting raw nanopore reads that carry the asserted ALT allele, 100% of the 2,508 SNVs that v4.2.1 newly asserts for HG002 were supported (control 99.97%). The same count on HG003 gave 99.6% (control 99.97%). Both are Reading A under a rule fixed in advance. The rule tests ALT presence, not the genotype; ALT fractions also fit the asserted genotype at 2,507 of 2,507 single-ALT HG002 sites and 2,837 of 2,849 HG003 sites (descriptive).
+- **A third preregistered check tested the genotype itself, and the two technologies disagreed.** PacBio HiFi gave the asserted genotype at 2,506 of 2,507 (HG002) and 2,835 of 2,837 (HG003) callable sites. Element short reads agreed at only 5.7% and 6.0%, showing the reference base instead. An exploratory analysis attributes this to short reads being placed at a near-identical copy. The newly asserted variants are therefore supported by long reads only, and HiFi was itself an input to v4.2.1.
 
 **Conclusion.** An accuracy change reported across benchmark releases is mostly a statement about the benchmark. The remainder, measured on identical coordinates, is largely the older release's false reference calls in difficult regions. Such errors can hide real differences between callers. Reports should state the full benchmark version (truth VCF, BED, comparator, reference, policy), and cross-release comparisons should report the scope and truth terms separately. This applies an existing version-vector framework (Lin 2026) to germline benchmarks; it does not propose a new one.
 
@@ -242,6 +243,22 @@ No interval includes zero, and the two callers' SNV truth-term intervals do not 
 - **HG002 decomposition (DRAGEN, v3.3.2 → v4.2.1).** Scope accounts for 92% (SNV) and 86% (indel) of the movement. The SNV truth term is −0.013 points, close to HG003's −0.011.
 - **Process faults, disclosed.** A network fault in a first HG003 run silently returned zero depth at 4,925 sites; that run was discarded. An independent audit then found that reopened handles could still drop one CRAM's reads (72 of 328 audited HG003 sites, all biased against support). Counts are now kept and verified per CRAM. The final receipts match a `samtools mpileup` recount exactly at all 639 audited sites, and 0.0% of control SNVs outside difficult regions are not evaluable.
 
+### 3.8 Genotype-aware recount with HiFi and short reads (preregistered)
+
+**Design.** Same sites as §3.7. The most likely of the 10 diploid genotypes was called from raw base counts (depth ≥ 10, lead ≥ 20 Phred) and compared with the asserted one. PacBio HiFi (Revio) was fixed in advance as primary and Element AVITI short reads as secondary.
+
+| Same genotype | HG002 | HG003 |
+| --- | ---: | ---: |
+| HiFi, newly asserted | 2,506 / 2,507 | 2,835 / 2,837 |
+| HiFi, control (reweighted) | 100.0% | 99.97% |
+| Element, newly asserted | 114 / 1,999 (5.7%) | 142 / 2,368 (6.0%) |
+| Element, control (reweighted) | 99.3% | 99.6% |
+
+- **Decision.** Confirmed with HiFi in both samples; not confirmed with Element in either.
+- **Independence.** HiFi was used to build v4.2.1, so this is new data from the same platform family, not independent confirmation.
+- **Why Element disagrees** (exploratory). Element depth at these sites is less than half that at control sites (29 against 78 for HG002), while HiFi depth is normal. The 151 bases around the variant, taken from a HiFi read, match another GRCh38 location better than their own at 289 and 296 of 300 sampled sites (difficult controls: 106 and 115 of 300). Short reads carrying the variant are therefore expected to be placed at the other copy.
+- **What this leaves open.** The same similarity means a mapping error shared by long reads cannot be excluded from read counts alone. A comparison with a complete assembly would test it.
+
 ## 4. Discussion
 
 **What this adds.** This adds a measurement, not a concept. The version-vector argument (Lin 2026) predicts that undeclared reference changes confound performance claims. Here the size of that confounding is measured for germline small variants: it is mostly scope. In two cases the headline rose slightly while recall on fixed coordinates fell.
@@ -249,7 +266,7 @@ No interval includes zero, and the two callers' SNV truth-term intervals do not 
 **The truth term.**
 - It is small, but it is the part a "same regions" comparison does not remove.
 - It is the closest available estimate of the reference's own examination uncertainty between releases.
-- Its direction was the same for both callers, but its size was not: −0.088 against −0.011 points for HG003 SNVs. So a cross-release comparison *between* callers is not neutral either: the revision penalised one caller more than the other on identical coordinates; the block-bootstrap intervals do not overlap. The mechanism is newly asserted variants. Independent nanopore evidence confirms them on two samples: 98–100% depending on sample and method, with no calling model in the HG002 check. Almost all lie in difficult regions. So the truth term mostly measures the **older release's reference calls inside its confident regions at sites where independent reads carry the ALT allele**: 2,839 of the 2,849 evaluable newly asserted HG003 SNVs and all 2,508 for HG002. This is strong evidence that those reference calls were wrong, not proof. The reads were aligned to the same reference, so a shared mapping artifact in segmental duplications cannot be fully excluded (§5).
+- Its direction was the same for both callers, but its size was not: −0.088 against −0.011 points for HG003 SNVs. So a cross-release comparison *between* callers is not neutral either: the revision penalised one caller more than the other on identical coordinates; the block-bootstrap intervals do not overlap. The mechanism is newly asserted variants. Nanopore long reads support them on two samples (short reads do not, §3.8): 98–100% depending on sample and method, with no calling model in the HG002 check. Almost all lie in difficult regions. So the truth term mostly measures the **older release's reference calls inside its confident regions at sites where independent reads carry the ALT allele**: 2,839 of the 2,849 evaluable newly asserted HG003 SNVs and all 2,508 for HG002. This is strong evidence that those reference calls were wrong, not proof. The reads were aligned to the same reference, so a shared mapping artifact in segmental duplications cannot be fully excluded (§5).
 - These errors were not neutral between callers. Under v3.3.2 a caller lost nothing by missing these variants and was charged false positives for finding them. DRAGEN finds 87% of them and DeepVariant 12%, so the old benchmark hid a real difference between the callers in difficult regions. Why DRAGEN does better there was not tested.
 
 **Recommendations**, an application of existing frameworks:
@@ -262,7 +279,7 @@ No interval includes zero, and the two callers' SNV truth-term intervals do not 
 - **Release pairs.** One release pair (v3.3.2 → v4.2.1). The headline cases use no draft; the HG002 v5.0q draft appears only as a labelled aside in §3.1.
 - **Mechanism and intervals.** These are estimated for HG003 only. Blocks of 1 Mb are not fully independent. "Absent" uses a 10 bp start window, so a long upstream deletion spanning a site would be misclassified; this was not measured.
 - **Prior-art search.** Short, not systematic. Wagner et al. Table S8 already reports the first of the three terms for one callset per sample (§1). GIAB's internal analyses may already contain this split.
-- **Ground truth.** Apart from the nanopore checks (§3.6, DeepVariant ONT calls on HG003; §3.7, raw read counts on HG002 and HG003, SNVs only, one ONT release), GIAB truth was taken as given. The unsupported sites (10 HG003 SNVs by read count) were not adjudicated. The read-count test has a ceiling: control support is about 99.9%, so it cannot resolve small differences. Because nearly all disputed sites are in segmental duplications, a mapping artifact shared by ONT alignments and v4.2.1's inputs cannot be fully excluded.
+- **Ground truth.** Apart from the nanopore checks (§3.6, DeepVariant ONT calls on HG003; §3.7, raw read counts on HG002 and HG003, SNVs only, one ONT release), GIAB truth was taken as given. The HiFi recount (§3.8) is not independent of v4.2.1, and short reads do not reproduce the newly asserted genotypes. The unsupported sites (10 HG003 SNVs by read count) were not adjudicated. The read-count test has a ceiling: control support is about 99.9%, so it cannot resolve small differences. Because nearly all disputed sites are in segmental duplications, a mapping artifact shared by ONT alignments and v4.2.1's inputs cannot be fully excluded.
 
 ## Data and code availability
 

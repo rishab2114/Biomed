@@ -11,6 +11,8 @@
 | Receipts: one row per site with depth, ALT reads, genotype, stratum and DRAGEN status, plus read provenance (ETag, size, `.crai` SHA-256) | [`read_support_hg002.json.gz`](../benchmarks/receipts/read_support_hg002.json.gz) · [`read_support_hg003.json.gz`](../benchmarks/receipts/read_support_hg003.json.gz) |
 | Analysis and decision | [`evaluate_read_support.py`](evaluate_read_support.py) → [`read_support.json`](../benchmarks/aggregate/read_support.json) |
 
+**Follow-up, 29 December 2026:** a [genotype-aware recount](BIOMED_GENOTYPE_RECOUNT.md) agrees with HiFi at 99.9% of these sites, but with Element short reads at only 6%.
+
 ## Why this check
 
 The [earlier HG003 check](BIOMED_ORTHOGONAL_SUPPORT.md) used DeepVariant ONT calls. DeepVariant's models are trained on GIAB truth, and on HG002 most ONT callers are trained against the v4.2.1 labels themselves. This check uses **no variant-calling model**. It counts nanopore reads that carry the asserted allele.
