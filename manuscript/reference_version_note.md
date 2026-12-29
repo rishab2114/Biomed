@@ -2,8 +2,8 @@
 
 **Draft, not submitted.** Revised 29 December 2026.
 
-**Author:** [Full name] (GitHub: rishab2114), sole author. Affiliation: [independent researcher, or affiliation].
-**Funding:** none declared. **Competing interests:** none declared. The author must confirm both statements before submission.
+**Author:** Mishra Rishab (family name Mishra; GitHub: rishab2114), sole author. Independent researcher.
+**Funding:** this work received no funding. **Competing interests:** the author declares none.
 **License:** this text is CC BY 4.0; the code is Apache-2.0.
 
 ## Abstract
