@@ -1,0 +1,2021 @@
+{
+ "describe": {
+  "2007": {
+   "combined": {
+    "distinct_concepts": 18387,
+    "median_articles_of_rarer_concept": 853.0
+   },
+   "combined_control": {
+    "distinct_concepts": 18387,
+    "median_articles_of_rarer_concept": 856.0
+   },
+   "graph": {
+    "distinct_concepts": 18387,
+    "median_articles_of_rarer_concept": 1090.0
+   },
+   "graph_control": {
+    "distinct_concepts": 18387,
+    "median_articles_of_rarer_concept": 1074.0
+   },
+   "modern": {
+    "distinct_concepts": 18387,
+    "median_articles_of_rarer_concept": 435.0
+   },
+   "modern_control": {
+    "distinct_concepts": 18387,
+    "median_articles_of_rarer_concept": 438.0
+   },
+   "pairs_proposed_by_graph_and_modern": 1551,
+   "timesafe": {
+    "distinct_concepts": 18387,
+    "median_articles_of_rarer_concept": 478.0
+   },
+   "uniform": {
+    "distinct_concepts": 18387,
+    "median_articles_of_rarer_concept": 548.0
+   }
+  },
+  "2010": {
+   "combined": {
+    "distinct_concepts": 19260,
+    "median_articles_of_rarer_concept": 878.0
+   },
+   "combined_control": {
+    "distinct_concepts": 19260,
+    "median_articles_of_rarer_concept": 879.0
+   },
+   "graph": {
+    "distinct_concepts": 19260,
+    "median_articles_of_rarer_concept": 1101.0
+   },
+   "graph_control": {
+    "distinct_concepts": 19260,
+    "median_articles_of_rarer_concept": 1093.0
+   },
+   "learned": {
+    "distinct_concepts": 19260,
+    "median_articles_of_rarer_concept": 1087.0
+   },
+   "learned_control": {
+    "distinct_concepts": 19260,
+    "median_articles_of_rarer_concept": 1091.5
+   },
+   "learned_plus": {
+    "distinct_concepts": 19260,
+    "median_articles_of_rarer_concept": 1021.0
+   },
+   "learned_plus_control": {
+    "distinct_concepts": 19260,
+    "median_articles_of_rarer_concept": 1023.0
+   },
+   "modern": {
+    "distinct_concepts": 19260,
+    "median_articles_of_rarer_concept": 419.0
+   },
+   "modern_control": {
+    "distinct_concepts": 19260,
+    "median_articles_of_rarer_concept": 421.0
+   },
+   "pairs_proposed_by_graph_and_modern": 1651,
+   "timesafe": {
+    "distinct_concepts": 19260,
+    "median_articles_of_rarer_concept": 468.0
+   },
+   "uniform": {
+    "distinct_concepts": 19260,
+    "median_articles_of_rarer_concept": 547.0
+   }
+  },
+  "2013": {
+   "combined": {
+    "distinct_concepts": 20531,
+    "median_articles_of_rarer_concept": 877.0
+   },
+   "combined_control": {
+    "distinct_concepts": 20531,
+    "median_articles_of_rarer_concept": 879.0
+   },
+   "graph": {
+    "distinct_concepts": 20531,
+    "median_articles_of_rarer_concept": 1118.0
+   },
+   "graph_control": {
+    "distinct_concepts": 20531,
+    "median_articles_of_rarer_concept": 1113.0
+   },
+   "learned": {
+    "distinct_concepts": 20531,
+    "median_articles_of_rarer_concept": 1035.0
+   },
+   "learned_control": {
+    "distinct_concepts": 20531,
+    "median_articles_of_rarer_concept": 1039.0
+   },
+   "learned_plus": {
+    "distinct_concepts": 20531,
+    "median_articles_of_rarer_concept": 948.0
+   },
+   "learned_plus_control": {
+    "distinct_concepts": 20531,
+    "median_articles_of_rarer_concept": 949.0
+   },
+   "modern": {
+    "distinct_concepts": 20531,
+    "median_articles_of_rarer_concept": 424.0
+   },
+   "modern_control": {
+    "distinct_concepts": 20531,
+    "median_articles_of_rarer_concept": 426.0
+   },
+   "pairs_proposed_by_graph_and_modern": 1696,
+   "timesafe": {
+    "distinct_concepts": 20531,
+    "median_articles_of_rarer_concept": 474.0
+   },
+   "uniform": {
+    "distinct_concepts": 20531,
+    "median_articles_of_rarer_concept": 537.0
+   }
+  },
+  "2016": {
+   "combined": {
+    "distinct_concepts": 21505,
+    "median_articles_of_rarer_concept": 902.0
+   },
+   "combined_control": {
+    "distinct_concepts": 21505,
+    "median_articles_of_rarer_concept": 908.0
+   },
+   "graph": {
+    "distinct_concepts": 21505,
+    "median_articles_of_rarer_concept": 1165.0
+   },
+   "graph_control": {
+    "distinct_concepts": 21505,
+    "median_articles_of_rarer_concept": 1158.0
+   },
+   "learned": {
+    "distinct_concepts": 21505,
+    "median_articles_of_rarer_concept": 1186.0
+   },
+   "learned_control": {
+    "distinct_concepts": 21505,
+    "median_articles_of_rarer_concept": 1190.0
+   },
+   "learned_plus": {
+    "distinct_concepts": 21505,
+    "median_articles_of_rarer_concept": 1095.0
+   },
+   "learned_plus_control": {
+    "distinct_concepts": 21505,
+    "median_articles_of_rarer_concept": 1101.0
+   },
+   "modern": {
+    "distinct_concepts": 21505,
+    "median_articles_of_rarer_concept": 444.0
+   },
+   "modern_control": {
+    "distinct_concepts": 21505,
+    "median_articles_of_rarer_concept": 446.0
+   },
+   "pairs_proposed_by_graph_and_modern": 1799,
+   "timesafe": {
+    "distinct_concepts": 21505,
+    "median_articles_of_rarer_concept": 509.0
+   },
+   "uniform": {
+    "distinct_concepts": 21505,
+    "median_articles_of_rarer_concept": 566.0
+   }
+  },
+  "2019": {
+   "combined": {
+    "distinct_concepts": 22688,
+    "median_articles_of_rarer_concept": 930.0
+   },
+   "combined_control": {
+    "distinct_concepts": 22688,
+    "median_articles_of_rarer_concept": 936.0
+   },
+   "graph": {
+    "distinct_concepts": 22688,
+    "median_articles_of_rarer_concept": 1175.0
+   },
+   "graph_control": {
+    "distinct_concepts": 22688,
+    "median_articles_of_rarer_concept": 1169.0
+   },
+   "learned": {
+    "distinct_concepts": 22688,
+    "median_articles_of_rarer_concept": 1208.0
+   },
+   "learned_control": {
+    "distinct_concepts": 22688,
+    "median_articles_of_rarer_concept": 1219.0
+   },
+   "learned_plus": {
+    "distinct_concepts": 22688,
+    "median_articles_of_rarer_concept": 1133.0
+   },
+   "learned_plus_control": {
+    "distinct_concepts": 22688,
+    "median_articles_of_rarer_concept": 1140.0
+   },
+   "modern": {
+    "distinct_concepts": 22688,
+    "median_articles_of_rarer_concept": 448.0
+   },
+   "modern_control": {
+    "distinct_concepts": 22688,
+    "median_articles_of_rarer_concept": 451.0
+   },
+   "pairs_proposed_by_graph_and_modern": 1899,
+   "timesafe": {
+    "distinct_concepts": 22688,
+    "median_articles_of_rarer_concept": 529.0
+   },
+   "uniform": {
+    "distinct_concepts": 22688,
+    "median_articles_of_rarer_concept": 586.0
+   }
+  },
+  "2022": {
+   "combined": {
+    "distinct_concepts": 23329,
+    "median_articles_of_rarer_concept": 964.0
+   },
+   "combined_control": {
+    "distinct_concepts": 23329,
+    "median_articles_of_rarer_concept": 972.0
+   },
+   "graph": {
+    "distinct_concepts": 23329,
+    "median_articles_of_rarer_concept": 1213.0
+   },
+   "graph_control": {
+    "distinct_concepts": 23329,
+    "median_articles_of_rarer_concept": 1207.0
+   },
+   "learned": {
+    "distinct_concepts": 23329,
+    "median_articles_of_rarer_concept": 1300.0
+   },
+   "learned_control": {
+    "distinct_concepts": 23329,
+    "median_articles_of_rarer_concept": 1312.0
+   },
+   "learned_plus": {
+    "distinct_concepts": 23329,
+    "median_articles_of_rarer_concept": 1234.0
+   },
+   "learned_plus_control": {
+    "distinct_concepts": 23329,
+    "median_articles_of_rarer_concept": 1241.0
+   },
+   "modern": {
+    "distinct_concepts": 23329,
+    "median_articles_of_rarer_concept": 465.0
+   },
+   "modern_control": {
+    "distinct_concepts": 23329,
+    "median_articles_of_rarer_concept": 467.0
+   },
+   "pairs_proposed_by_graph_and_modern": 1906,
+   "timesafe": {
+    "distinct_concepts": 23329,
+    "median_articles_of_rarer_concept": 550.0
+   },
+   "uniform": {
+    "distinct_concepts": 23329,
+    "median_articles_of_rarer_concept": 599.0
+   }
+  }
+ },
+ "description": "Cross-field graph proposals against meaning-based proposals: every eligible concept, six separate time windows.",
+ "hit_rate_of_most_confident": {
+  "2007": {
+   "combined": {
+    "100": 0.18,
+    "1000": 0.204
+   },
+   "graph": {
+    "100": 0.17,
+    "1000": 0.214
+   },
+   "modern": {
+    "100": 0.19,
+    "1000": 0.124
+   },
+   "timesafe": {
+    "100": 0.02,
+    "1000": 0.034
+   }
+  },
+  "2010": {
+   "combined": {
+    "100": 0.15,
+    "1000": 0.197
+   },
+   "graph": {
+    "100": 0.21,
+    "1000": 0.211
+   },
+   "learned": {
+    "100": 0.0,
+    "1000": 0.597
+   },
+   "learned_plus": {
+    "100": 0.0,
+    "1000": 0.645
+   },
+   "modern": {
+    "100": 0.15,
+    "1000": 0.113
+   },
+   "timesafe": {
+    "100": 0.05,
+    "1000": 0.05
+   }
+  },
+  "2013": {
+   "combined": {
+    "100": 0.15,
+    "1000": 0.168
+   },
+   "graph": {
+    "100": 0.14,
+    "1000": 0.139
+   },
+   "learned": {
+    "100": 0.18,
+    "1000": 0.696
+   },
+   "learned_plus": {
+    "100": 0.66,
+    "1000": 0.763
+   },
+   "modern": {
+    "100": 0.19,
+    "1000": 0.101
+   },
+   "timesafe": {
+    "100": 0.01,
+    "1000": 0.032
+   }
+  },
+  "2016": {
+   "combined": {
+    "100": 0.08,
+    "1000": 0.127
+   },
+   "graph": {
+    "100": 0.12,
+    "1000": 0.133
+   },
+   "learned": {
+    "100": 0.3,
+    "1000": 0.644
+   },
+   "learned_plus": {
+    "100": 0.0,
+    "1000": 0.587
+   },
+   "modern": {
+    "100": 0.09,
+    "1000": 0.073
+   },
+   "timesafe": {
+    "100": 0.05,
+    "1000": 0.031
+   }
+  },
+  "2019": {
+   "combined": {
+    "100": 0.09,
+    "1000": 0.091
+   },
+   "graph": {
+    "100": 0.05,
+    "1000": 0.065
+   },
+   "learned": {
+    "100": 0.0,
+    "1000": 0.47
+   },
+   "learned_plus": {
+    "100": 0.37,
+    "1000": 0.529
+   },
+   "modern": {
+    "100": 0.04,
+    "1000": 0.048
+   },
+   "timesafe": {
+    "100": 0.01,
+    "1000": 0.016
+   }
+  },
+  "2022": {
+   "combined": {
+    "100": 0.04,
+    "1000": 0.067
+   },
+   "graph": {
+    "100": 0.04,
+    "1000": 0.049
+   },
+   "learned": {
+    "100": 0.0,
+    "1000": 0.264
+   },
+   "learned_plus": {
+    "100": 0.01,
+    "1000": 0.266
+   },
+   "modern": {
+    "100": 0.05,
+    "1000": 0.025
+   },
+   "timesafe": {
+    "100": 0.0,
+    "1000": 0.006
+   }
+  }
+ },
+ "plan": "research/PREREG_GRAPH_VS_SIMILARITY.md",
+ "primary_at_least_one_article": {
+  "contrasts": {
+   "combined_minus_graph": {
+    "by_window": {
+     "2007": -0.054958,
+     "2010": -0.043825,
+     "2013": -0.036649,
+     "2016": -0.034276,
+     "2019": -0.019384,
+     "2022": -0.012003
+    },
+    "concept_bootstrap_95": [
+     -0.037272,
+     -0.029852
+    ],
+    "mean_difference": -0.033516,
+    "windows_positive": 0
+   },
+   "combined_minus_modern": {
+    "by_window": {
+     "2007": 0.093483,
+     "2010": 0.09035,
+     "2013": 0.079908,
+     "2016": 0.066203,
+     "2019": 0.04522,
+     "2022": 0.026489
+    },
+    "concept_bootstrap_95": [
+     0.063828,
+     0.070128
+    ],
+    "mean_difference": 0.066942,
+    "windows_positive": 6
+   },
+   "combined_minus_own_control": {
+    "by_window": {
+     "2007": 0.141559,
+     "2010": 0.138285,
+     "2013": 0.119713,
+     "2016": 0.096933,
+     "2019": 0.066749,
+     "2022": 0.038158
+    },
+    "concept_bootstrap_95": [
+     0.096905,
+     0.103539
+    ],
+    "mean_difference": 0.100233,
+    "windows_positive": 6
+   },
+   "graph_minus_modern": {
+    "by_window": {
+     "2007": 0.148441,
+     "2010": 0.134175,
+     "2013": 0.116557,
+     "2016": 0.100479,
+     "2019": 0.064604,
+     "2022": 0.038492
+    },
+    "concept_bootstrap_95": [
+     0.096186,
+     0.104748
+    ],
+    "mean_difference": 0.100458,
+    "windows_positive": 6
+   },
+   "graph_minus_modern_after_controls": {
+    "by_window": {
+     "2007": 0.128582,
+     "2010": 0.116625,
+     "2013": 0.101415,
+     "2016": 0.088237,
+     "2019": 0.055124,
+     "2022": 0.033126
+    },
+    "concept_bootstrap_95": [
+     0.08309,
+     0.091476
+    ],
+    "mean_difference": 0.087185,
+    "windows_positive": 6
+   },
+   "graph_minus_own_control": {
+    "by_window": {
+     "2007": 0.187837,
+     "2010": 0.173296,
+     "2013": 0.14975,
+     "2016": 0.125189,
+     "2019": 0.081327,
+     "2022": 0.047561
+    },
+    "concept_bootstrap_95": [
+     0.123519,
+     0.131604
+    ],
+    "mean_difference": 0.127493,
+    "windows_positive": 6
+   },
+   "graph_minus_timesafe": {
+    "by_window": {
+     "2007": 0.17642,
+     "2010": 0.159354,
+     "2013": 0.137817,
+     "2016": 0.117306,
+     "2019": 0.076065,
+     "2022": 0.045166
+    },
+    "concept_bootstrap_95": [
+     0.114401,
+     0.123078
+    ],
+    "mean_difference": 0.118688,
+    "windows_positive": 6
+   },
+   "learned_minus_combined": {
+    "by_window": {
+     "2010": 0.161288,
+     "2013": 0.159882,
+     "2016": 0.139377,
+     "2019": 0.110617,
+     "2022": 0.075241
+    },
+    "concept_bootstrap_95": [
+     0.122982,
+     0.136372
+    ],
+    "mean_difference": 0.129281,
+    "windows_positive": 5
+   },
+   "learned_minus_combined_after_controls": {
+    "by_window": {
+     "2010": 0.148539,
+     "2013": 0.152239,
+     "2016": 0.129905,
+     "2019": 0.105039,
+     "2022": 0.071313
+    },
+    "concept_bootstrap_95": [
+     0.114814,
+     0.128514
+    ],
+    "mean_difference": 0.121407,
+    "windows_positive": 5
+   },
+   "learned_minus_graph": {
+    "by_window": {
+     "2010": 0.117463,
+     "2013": 0.123233,
+     "2016": 0.105101,
+     "2019": 0.091232,
+     "2022": 0.063238
+    },
+    "concept_bootstrap_95": [
+     0.092664,
+     0.107954
+    ],
+    "mean_difference": 0.100053,
+    "windows_positive": 5
+   },
+   "learned_minus_own_control": {
+    "by_window": {
+     "2010": 0.286824,
+     "2013": 0.271952,
+     "2016": 0.226838,
+     "2019": 0.171787,
+     "2022": 0.10947
+    },
+    "concept_bootstrap_95": [
+     0.207002,
+     0.220668
+    ],
+    "mean_difference": 0.213374,
+    "windows_positive": 5
+   },
+   "learned_plus_minus_combined_after_controls": {
+    "by_window": {
+     "2010": 0.156776,
+     "2013": 0.159654,
+     "2016": 0.136557,
+     "2019": 0.105896,
+     "2022": 0.074076
+    },
+    "concept_bootstrap_95": [
+     0.119973,
+     0.133962
+    ],
+    "mean_difference": 0.126592,
+    "windows_positive": 5
+   },
+   "learned_plus_minus_learned": {
+    "by_window": {
+     "2010": 0.007853,
+     "2013": 0.007939,
+     "2016": 0.005056,
+     "2019": 0.001866,
+     "2022": 0.002675
+    },
+    "concept_bootstrap_95": [
+     0.003056,
+     0.006947
+    ],
+    "mean_difference": 0.005078,
+    "windows_positive": 5
+   },
+   "modern_minus_own_control": {
+    "by_window": {
+     "2007": 0.059255,
+     "2010": 0.056671,
+     "2013": 0.048335,
+     "2016": 0.036952,
+     "2019": 0.026203,
+     "2022": 0.014435
+    },
+    "concept_bootstrap_95": [
+     0.038228,
+     0.042366
+    ],
+    "mean_difference": 0.040309,
+    "windows_positive": 6
+   }
+  },
+  "rates": {
+   "2007": {
+    "combined": {
+     "hits": 7874,
+     "pairs": 48398,
+     "rate": 0.162693
+    },
+    "combined_control": {
+     "hits": 1156,
+     "pairs": 55111,
+     "rate": 0.020976
+    },
+    "combined_matched": {
+     "hits": 7860,
+     "pairs": 48359,
+     "rate": 0.162534
+    },
+    "graph": {
+     "hits": 10696,
+     "pairs": 49143,
+     "rate": 0.217651
+    },
+    "graph_control": {
+     "hits": 1601,
+     "pairs": 54889,
+     "rate": 0.029168
+    },
+    "graph_matched": {
+     "hits": 10612,
+     "pairs": 48902,
+     "rate": 0.217005
+    },
+    "modern": {
+     "hits": 3335,
+     "pairs": 48187,
+     "rate": 0.06921
+    },
+    "modern_control": {
+     "hits": 549,
+     "pairs": 55153,
+     "rate": 0.009954
+    },
+    "modern_matched": {
+     "hits": 3335,
+     "pairs": 48187,
+     "rate": 0.06921
+    },
+    "timesafe": {
+     "hits": 2028,
+     "pairs": 49187,
+     "rate": 0.04123
+    },
+    "uniform": {
+     "hits": 704,
+     "pairs": 55149,
+     "rate": 0.012765
+    }
+   },
+   "2010": {
+    "combined": {
+     "hits": 7990,
+     "pairs": 50666,
+     "rate": 0.157699
+    },
+    "combined_control": {
+     "hits": 1116,
+     "pairs": 57733,
+     "rate": 0.01933
+    },
+    "combined_matched": {
+     "hits": 7981,
+     "pairs": 50636,
+     "rate": 0.157615
+    },
+    "graph": {
+     "hits": 10390,
+     "pairs": 51557,
+     "rate": 0.201525
+    },
+    "graph_control": {
+     "hits": 1602,
+     "pairs": 57574,
+     "rate": 0.027825
+    },
+    "graph_matched": {
+     "hits": 10332,
+     "pairs": 51372,
+     "rate": 0.201121
+    },
+    "learned": {
+     "hits": 18240,
+     "pairs": 57181,
+     "rate": 0.318987
+    },
+    "learned_control": {
+     "hits": 1852,
+     "pairs": 57702,
+     "rate": 0.032096
+    },
+    "learned_matched": {
+     "hits": 18217,
+     "pairs": 57121,
+     "rate": 0.318919
+    },
+    "learned_plus": {
+     "hits": 18674,
+     "pairs": 57135,
+     "rate": 0.32684
+    },
+    "learned_plus_control": {
+     "hits": 1830,
+     "pairs": 57712,
+     "rate": 0.031709
+    },
+    "learned_plus_matched": {
+     "hits": 18653,
+     "pairs": 57083,
+     "rate": 0.32677
+    },
+    "modern": {
+     "hits": 3406,
+     "pairs": 50572,
+     "rate": 0.06735
+    },
+    "modern_control": {
+     "hits": 617,
+     "pairs": 57771,
+     "rate": 0.01068
+    },
+    "modern_matched": {
+     "hits": 3406,
+     "pairs": 50571,
+     "rate": 0.067351
+    },
+    "timesafe": {
+     "hits": 2174,
+     "pairs": 51552,
+     "rate": 0.042171
+    },
+    "uniform": {
+     "hits": 657,
+     "pairs": 57774,
+     "rate": 0.011372
+    }
+   },
+   "2013": {
+    "combined": {
+     "hits": 7353,
+     "pairs": 54039,
+     "rate": 0.136068
+    },
+    "combined_control": {
+     "hits": 1008,
+     "pairs": 61560,
+     "rate": 0.016374
+    },
+    "combined_matched": {
+     "hits": 7351,
+     "pairs": 54017,
+     "rate": 0.136087
+    },
+    "graph": {
+     "hits": 9501,
+     "pairs": 55009,
+     "rate": 0.172717
+    },
+    "graph_control": {
+     "hits": 1399,
+     "pairs": 61411,
+     "rate": 0.022781
+    },
+    "graph_matched": {
+     "hits": 9464,
+     "pairs": 54854,
+     "rate": 0.172531
+    },
+    "learned": {
+     "hits": 18008,
+     "pairs": 60848,
+     "rate": 0.295951
+    },
+    "learned_control": {
+     "hits": 1477,
+     "pairs": 61542,
+     "rate": 0.024
+    },
+    "learned_matched": {
+     "hits": 17998,
+     "pairs": 60814,
+     "rate": 0.295952
+    },
+    "learned_plus": {
+     "hits": 18516,
+     "pairs": 60930,
+     "rate": 0.30389
+    },
+    "learned_plus_control": {
+     "hits": 1509,
+     "pairs": 61553,
+     "rate": 0.024515
+    },
+    "learned_plus_matched": {
+     "hits": 18507,
+     "pairs": 60902,
+     "rate": 0.303882
+    },
+    "modern": {
+     "hits": 3027,
+     "pairs": 53899,
+     "rate": 0.056161
+    },
+    "modern_control": {
+     "hits": 482,
+     "pairs": 61585,
+     "rate": 0.007827
+    },
+    "modern_matched": {
+     "hits": 3027,
+     "pairs": 53898,
+     "rate": 0.056162
+    },
+    "timesafe": {
+     "hits": 1924,
+     "pairs": 55128,
+     "rate": 0.034901
+    },
+    "uniform": {
+     "hits": 592,
+     "pairs": 61586,
+     "rate": 0.009613
+    }
+   },
+   "2016": {
+    "combined": {
+     "hits": 6203,
+     "pairs": 56619,
+     "rate": 0.109557
+    },
+    "combined_control": {
+     "hits": 814,
+     "pairs": 64485,
+     "rate": 0.012623
+    },
+    "combined_matched": {
+     "hits": 6201,
+     "pairs": 56601,
+     "rate": 0.109556
+    },
+    "graph": {
+     "hits": 8298,
+     "pairs": 57692,
+     "rate": 0.143833
+    },
+    "graph_control": {
+     "hits": 1193,
+     "pairs": 64375,
+     "rate": 0.018532
+    },
+    "graph_matched": {
+     "hits": 8275,
+     "pairs": 57577,
+     "rate": 0.143721
+    },
+    "learned": {
+     "hits": 15877,
+     "pairs": 63780,
+     "rate": 0.248934
+    },
+    "learned_control": {
+     "hits": 1419,
+     "pairs": 64451,
+     "rate": 0.022017
+    },
+    "learned_matched": {
+     "hits": 15860,
+     "pairs": 63732,
+     "rate": 0.248855
+    },
+    "learned_plus": {
+     "hits": 16203,
+     "pairs": 63794,
+     "rate": 0.253989
+    },
+    "learned_plus_control": {
+     "hits": 1325,
+     "pairs": 64483,
+     "rate": 0.020548
+    },
+    "learned_plus_matched": {
+     "hits": 16199,
+     "pairs": 63766,
+     "rate": 0.254038
+    },
+    "modern": {
+     "hits": 2452,
+     "pairs": 56558,
+     "rate": 0.043354
+    },
+    "modern_control": {
+     "hits": 413,
+     "pairs": 64509,
+     "rate": 0.006402
+    },
+    "modern_matched": {
+     "hits": 2452,
+     "pairs": 56558,
+     "rate": 0.043354
+    },
+    "timesafe": {
+     "hits": 1533,
+     "pairs": 57791,
+     "rate": 0.026527
+    },
+    "uniform": {
+     "hits": 507,
+     "pairs": 64507,
+     "rate": 0.00786
+    }
+   },
+   "2019": {
+    "combined": {
+     "hits": 4530,
+     "pairs": 59831,
+     "rate": 0.075713
+    },
+    "combined_control": {
+     "hits": 610,
+     "pairs": 68048,
+     "rate": 0.008964
+    },
+    "combined_matched": {
+     "hits": 4529,
+     "pairs": 59818,
+     "rate": 0.075713
+    },
+    "graph": {
+     "hits": 5767,
+     "pairs": 60643,
+     "rate": 0.095098
+    },
+    "graph_control": {
+     "hits": 930,
+     "pairs": 67972,
+     "rate": 0.013682
+    },
+    "graph_matched": {
+     "hits": 5755,
+     "pairs": 60573,
+     "rate": 0.095009
+    },
+    "learned": {
+     "hits": 12529,
+     "pairs": 67241,
+     "rate": 0.18633
+    },
+    "learned_control": {
+     "hits": 986,
+     "pairs": 68030,
+     "rate": 0.014494
+    },
+    "learned_matched": {
+     "hits": 12522,
+     "pairs": 67221,
+     "rate": 0.186281
+    },
+    "learned_plus": {
+     "hits": 12662,
+     "pairs": 67281,
+     "rate": 0.188196
+    },
+    "learned_plus_control": {
+     "hits": 1056,
+     "pairs": 68033,
+     "rate": 0.015522
+    },
+    "learned_plus_matched": {
+     "hits": 12657,
+     "pairs": 67265,
+     "rate": 0.188166
+    },
+    "modern": {
+     "hits": 1822,
+     "pairs": 59750,
+     "rate": 0.030494
+    },
+    "modern_control": {
+     "hits": 292,
+     "pairs": 68057,
+     "rate": 0.004291
+    },
+    "modern_matched": {
+     "hits": 1822,
+     "pairs": 59750,
+     "rate": 0.030494
+    },
+    "timesafe": {
+     "hits": 1162,
+     "pairs": 61052,
+     "rate": 0.019033
+    },
+    "uniform": {
+     "hits": 357,
+     "pairs": 68060,
+     "rate": 0.005245
+    }
+   },
+   "2022": {
+    "combined": {
+     "hits": 2670,
+     "pairs": 61506,
+     "rate": 0.04341
+    },
+    "combined_control": {
+     "hits": 367,
+     "pairs": 69971,
+     "rate": 0.005245
+    },
+    "combined_matched": {
+     "hits": 2669,
+     "pairs": 61494,
+     "rate": 0.043403
+    },
+    "graph": {
+     "hits": 3445,
+     "pairs": 62169,
+     "rate": 0.055413
+    },
+    "graph_control": {
+     "hits": 550,
+     "pairs": 69920,
+     "rate": 0.007866
+    },
+    "graph_matched": {
+     "hits": 3443,
+     "pairs": 62118,
+     "rate": 0.055427
+    },
+    "learned": {
+     "hits": 8195,
+     "pairs": 69068,
+     "rate": 0.118651
+    },
+    "learned_control": {
+     "hits": 644,
+     "pairs": 69927,
+     "rate": 0.00921
+    },
+    "learned_matched": {
+     "hits": 8192,
+     "pairs": 69026,
+     "rate": 0.11868
+    },
+    "learned_plus": {
+     "hits": 8389,
+     "pairs": 69144,
+     "rate": 0.121327
+    },
+    "learned_plus_control": {
+     "hits": 636,
+     "pairs": 69934,
+     "rate": 0.009094
+    },
+    "learned_plus_matched": {
+     "hits": 8384,
+     "pairs": 69102,
+     "rate": 0.121328
+    },
+    "modern": {
+     "hits": 1039,
+     "pairs": 61401,
+     "rate": 0.016922
+    },
+    "modern_control": {
+     "hits": 174,
+     "pairs": 69980,
+     "rate": 0.002486
+    },
+    "modern_matched": {
+     "hits": 1039,
+     "pairs": 61401,
+     "rate": 0.016922
+    },
+    "timesafe": {
+     "hits": 643,
+     "pairs": 62749,
+     "rate": 0.010247
+    },
+    "uniform": {
+     "hits": 219,
+     "pairs": 69984,
+     "rate": 0.003129
+    }
+   }
+  }
+ },
+ "strict_at_least_three_articles": {
+  "contrasts": {
+   "combined_minus_graph": {
+    "by_window": {
+     "2007": -0.009548,
+     "2010": -0.007481,
+     "2013": -0.005957,
+     "2016": -0.003366,
+     "2019": -0.001903,
+     "2022": -0.001553
+    },
+    "concept_bootstrap_95": [
+     -0.005966,
+     -0.003935
+    ],
+    "mean_difference": -0.004968,
+    "windows_positive": 0
+   },
+   "combined_minus_modern": {
+    "by_window": {
+     "2007": 0.011478,
+     "2010": 0.012068,
+     "2013": 0.01024,
+     "2016": 0.005913,
+     "2019": 0.002354,
+     "2022": 0.001381
+    },
+    "concept_bootstrap_95": [
+     0.006526,
+     0.008009
+    ],
+    "mean_difference": 0.007239,
+    "windows_positive": 6
+   },
+   "combined_minus_own_control": {
+    "by_window": {
+     "2007": 0.017523,
+     "2010": 0.017508,
+     "2013": 0.014019,
+     "2016": 0.008689,
+     "2019": 0.004168,
+     "2022": 0.002018
+    },
+    "concept_bootstrap_95": [
+     0.009866,
+     0.011515
+    ],
+    "mean_difference": 0.010654,
+    "windows_positive": 6
+   },
+   "graph_minus_modern": {
+    "by_window": {
+     "2007": 0.021026,
+     "2010": 0.019549,
+     "2013": 0.016198,
+     "2016": 0.009279,
+     "2019": 0.004257,
+     "2022": 0.002934
+    },
+    "concept_bootstrap_95": [
+     0.011189,
+     0.01335
+    ],
+    "mean_difference": 0.012207,
+    "windows_positive": 6
+   },
+   "graph_minus_modern_after_controls": {
+    "by_window": {
+     "2007": 0.019999,
+     "2010": 0.018618,
+     "2013": 0.015435,
+     "2016": 0.008772,
+     "2019": 0.004012,
+     "2022": 0.002751
+    },
+    "concept_bootstrap_95": [
+     0.010555,
+     0.012744
+    ],
+    "mean_difference": 0.011598,
+    "windows_positive": 6
+   },
+   "graph_minus_own_control": {
+    "by_window": {
+     "2007": 0.026615,
+     "2010": 0.024379,
+     "2013": 0.019698,
+     "2016": 0.011885,
+     "2019": 0.005972,
+     "2022": 0.003504
+    },
+    "concept_bootstrap_95": [
+     0.014336,
+     0.016408
+    ],
+    "mean_difference": 0.015342,
+    "windows_positive": 6
+   },
+   "graph_minus_timesafe": {
+    "by_window": {
+     "2007": 0.025174,
+     "2010": 0.022092,
+     "2013": 0.018529,
+     "2016": 0.011061,
+     "2019": 0.005562,
+     "2022": 0.003381
+    },
+    "concept_bootstrap_95": [
+     0.013296,
+     0.015326
+    ],
+    "mean_difference": 0.0143,
+    "windows_positive": 6
+   },
+   "learned_minus_combined": {
+    "by_window": {
+     "2010": 0.037474,
+     "2013": 0.032502,
+     "2016": 0.021815,
+     "2019": 0.011988,
+     "2022": 0.008378
+    },
+    "concept_bootstrap_95": [
+     0.020469,
+     0.024678
+    ],
+    "mean_difference": 0.022431,
+    "windows_positive": 5
+   },
+   "learned_minus_combined_after_controls": {
+    "by_window": {
+     "2010": 0.036778,
+     "2013": 0.032248,
+     "2016": 0.021447,
+     "2019": 0.011889,
+     "2022": 0.008257
+    },
+    "concept_bootstrap_95": [
+     0.020154,
+     0.024333
+    ],
+    "mean_difference": 0.022124,
+    "windows_positive": 5
+   },
+   "learned_minus_graph": {
+    "by_window": {
+     "2010": 0.029993,
+     "2013": 0.026545,
+     "2016": 0.018449,
+     "2019": 0.010085,
+     "2022": 0.006825
+    },
+    "concept_bootstrap_95": [
+     0.016214,
+     0.020695
+    ],
+    "mean_difference": 0.018379,
+    "windows_positive": 5
+   },
+   "learned_minus_own_control": {
+    "by_window": {
+     "2010": 0.054286,
+     "2013": 0.046267,
+     "2016": 0.030136,
+     "2019": 0.016056,
+     "2022": 0.010275
+    },
+    "concept_bootstrap_95": [
+     0.029296,
+     0.033733
+    ],
+    "mean_difference": 0.031404,
+    "windows_positive": 5
+   },
+   "learned_plus_minus_combined_after_controls": {
+    "by_window": {
+     "2010": 0.04107,
+     "2013": 0.035761,
+     "2016": 0.023311,
+     "2019": 0.012773,
+     "2022": 0.009184
+    },
+    "concept_bootstrap_95": [
+     0.022474,
+     0.02664
+    ],
+    "mean_difference": 0.02442,
+    "windows_positive": 5
+   },
+   "learned_plus_minus_learned": {
+    "by_window": {
+     "2010": 0.004088,
+     "2013": 0.003629,
+     "2016": 0.00167,
+     "2019": 0.001179,
+     "2022": 0.000813
+    },
+    "concept_bootstrap_95": [
+     0.001513,
+     0.003035
+    ],
+    "mean_difference": 0.002276,
+    "windows_positive": 5
+   },
+   "modern_minus_own_control": {
+    "by_window": {
+     "2007": 0.006615,
+     "2010": 0.005762,
+     "2013": 0.004263,
+     "2016": 0.003114,
+     "2019": 0.00196,
+     "2022": 0.000753
+    },
+    "concept_bootstrap_95": [
+     0.003292,
+     0.00424
+    ],
+    "mean_difference": 0.003744,
+    "windows_positive": 6
+   }
+  },
+  "rates": {
+   "2007": {
+    "combined": {
+     "hits": 895,
+     "pairs": 48398,
+     "rate": 0.018492
+    },
+    "combined_control": {
+     "hits": 52,
+     "pairs": 55111,
+     "rate": 0.000944
+    },
+    "combined_matched": {
+     "hits": 893,
+     "pairs": 48359,
+     "rate": 0.018466
+    },
+    "graph": {
+     "hits": 1378,
+     "pairs": 49143,
+     "rate": 0.028041
+    },
+    "graph_control": {
+     "hits": 78,
+     "pairs": 54889,
+     "rate": 0.001421
+    },
+    "graph_matched": {
+     "hits": 1371,
+     "pairs": 48902,
+     "rate": 0.028036
+    },
+    "modern": {
+     "hits": 338,
+     "pairs": 48187,
+     "rate": 0.007014
+    },
+    "modern_control": {
+     "hits": 22,
+     "pairs": 55153,
+     "rate": 0.000399
+    },
+    "modern_matched": {
+     "hits": 338,
+     "pairs": 48187,
+     "rate": 0.007014
+    },
+    "timesafe": {
+     "hits": 141,
+     "pairs": 49187,
+     "rate": 0.002867
+    },
+    "uniform": {
+     "hits": 34,
+     "pairs": 55149,
+     "rate": 0.000617
+    }
+   },
+   "2010": {
+    "combined": {
+     "hits": 927,
+     "pairs": 50666,
+     "rate": 0.018296
+    },
+    "combined_control": {
+     "hits": 45,
+     "pairs": 57733,
+     "rate": 0.000779
+    },
+    "combined_matched": {
+     "hits": 926,
+     "pairs": 50636,
+     "rate": 0.018287
+    },
+    "graph": {
+     "hits": 1329,
+     "pairs": 51557,
+     "rate": 0.025777
+    },
+    "graph_control": {
+     "hits": 78,
+     "pairs": 57574,
+     "rate": 0.001355
+    },
+    "graph_matched": {
+     "hits": 1322,
+     "pairs": 51372,
+     "rate": 0.025734
+    },
+    "learned": {
+     "hits": 3189,
+     "pairs": 57181,
+     "rate": 0.05577
+    },
+    "learned_control": {
+     "hits": 84,
+     "pairs": 57702,
+     "rate": 0.001456
+    },
+    "learned_matched": {
+     "hits": 3184,
+     "pairs": 57121,
+     "rate": 0.055741
+    },
+    "learned_plus": {
+     "hits": 3420,
+     "pairs": 57135,
+     "rate": 0.059858
+    },
+    "learned_plus_control": {
+     "hits": 73,
+     "pairs": 57712,
+     "rate": 0.001265
+    },
+    "learned_plus_matched": {
+     "hits": 3416,
+     "pairs": 57083,
+     "rate": 0.059843
+    },
+    "modern": {
+     "hits": 315,
+     "pairs": 50572,
+     "rate": 0.006229
+    },
+    "modern_control": {
+     "hits": 27,
+     "pairs": 57771,
+     "rate": 0.000467
+    },
+    "modern_matched": {
+     "hits": 315,
+     "pairs": 50571,
+     "rate": 0.006229
+    },
+    "timesafe": {
+     "hits": 190,
+     "pairs": 51552,
+     "rate": 0.003686
+    },
+    "uniform": {
+     "hits": 26,
+     "pairs": 57774,
+     "rate": 0.00045
+    }
+   },
+   "2013": {
+    "combined": {
+     "hits": 796,
+     "pairs": 54039,
+     "rate": 0.01473
+    },
+    "combined_control": {
+     "hits": 43,
+     "pairs": 61560,
+     "rate": 0.000699
+    },
+    "combined_matched": {
+     "hits": 795,
+     "pairs": 54017,
+     "rate": 0.014718
+    },
+    "graph": {
+     "hits": 1138,
+     "pairs": 55009,
+     "rate": 0.020688
+    },
+    "graph_control": {
+     "hits": 61,
+     "pairs": 61411,
+     "rate": 0.000993
+    },
+    "graph_matched": {
+     "hits": 1135,
+     "pairs": 54854,
+     "rate": 0.020691
+    },
+    "learned": {
+     "hits": 2874,
+     "pairs": 60848,
+     "rate": 0.047232
+    },
+    "learned_control": {
+     "hits": 60,
+     "pairs": 61542,
+     "rate": 0.000975
+    },
+    "learned_matched": {
+     "hits": 2873,
+     "pairs": 60814,
+     "rate": 0.047242
+    },
+    "learned_plus": {
+     "hits": 3099,
+     "pairs": 60930,
+     "rate": 0.050862
+    },
+    "learned_plus_control": {
+     "hits": 65,
+     "pairs": 61553,
+     "rate": 0.001056
+    },
+    "learned_plus_matched": {
+     "hits": 3096,
+     "pairs": 60902,
+     "rate": 0.050836
+    },
+    "modern": {
+     "hits": 242,
+     "pairs": 53899,
+     "rate": 0.00449
+    },
+    "modern_control": {
+     "hits": 14,
+     "pairs": 61585,
+     "rate": 0.000227
+    },
+    "modern_matched": {
+     "hits": 242,
+     "pairs": 53898,
+     "rate": 0.00449
+    },
+    "timesafe": {
+     "hits": 119,
+     "pairs": 55128,
+     "rate": 0.002159
+    },
+    "uniform": {
+     "hits": 17,
+     "pairs": 61586,
+     "rate": 0.000276
+    }
+   },
+   "2016": {
+    "combined": {
+     "hits": 519,
+     "pairs": 56619,
+     "rate": 0.009167
+    },
+    "combined_control": {
+     "hits": 31,
+     "pairs": 64485,
+     "rate": 0.000481
+    },
+    "combined_matched": {
+     "hits": 519,
+     "pairs": 56601,
+     "rate": 0.009169
+    },
+    "graph": {
+     "hits": 723,
+     "pairs": 57692,
+     "rate": 0.012532
+    },
+    "graph_control": {
+     "hits": 41,
+     "pairs": 64375,
+     "rate": 0.000637
+    },
+    "graph_matched": {
+     "hits": 721,
+     "pairs": 57577,
+     "rate": 0.012522
+    },
+    "learned": {
+     "hits": 1976,
+     "pairs": 63780,
+     "rate": 0.030981
+    },
+    "learned_control": {
+     "hits": 54,
+     "pairs": 64451,
+     "rate": 0.000838
+    },
+    "learned_matched": {
+     "hits": 1974,
+     "pairs": 63732,
+     "rate": 0.030973
+    },
+    "learned_plus": {
+     "hits": 2083,
+     "pairs": 63794,
+     "rate": 0.032652
+    },
+    "learned_plus_control": {
+     "hits": 43,
+     "pairs": 64483,
+     "rate": 0.000667
+    },
+    "learned_plus_matched": {
+     "hits": 2083,
+     "pairs": 63766,
+     "rate": 0.032666
+    },
+    "modern": {
+     "hits": 184,
+     "pairs": 56558,
+     "rate": 0.003253
+    },
+    "modern_control": {
+     "hits": 9,
+     "pairs": 64509,
+     "rate": 0.00014
+    },
+    "modern_matched": {
+     "hits": 184,
+     "pairs": 56558,
+     "rate": 0.003253
+    },
+    "timesafe": {
+     "hits": 85,
+     "pairs": 57791,
+     "rate": 0.001471
+    },
+    "uniform": {
+     "hits": 20,
+     "pairs": 64507,
+     "rate": 0.00031
+    }
+   },
+   "2019": {
+    "combined": {
+     "hits": 266,
+     "pairs": 59831,
+     "rate": 0.004446
+    },
+    "combined_control": {
+     "hits": 19,
+     "pairs": 68048,
+     "rate": 0.000279
+    },
+    "combined_matched": {
+     "hits": 266,
+     "pairs": 59818,
+     "rate": 0.004447
+    },
+    "graph": {
+     "hits": 385,
+     "pairs": 60643,
+     "rate": 0.006349
+    },
+    "graph_control": {
+     "hits": 25,
+     "pairs": 67972,
+     "rate": 0.000368
+    },
+    "graph_matched": {
+     "hits": 384,
+     "pairs": 60573,
+     "rate": 0.006339
+    },
+    "learned": {
+     "hits": 1105,
+     "pairs": 67241,
+     "rate": 0.016433
+    },
+    "learned_control": {
+     "hits": 26,
+     "pairs": 68030,
+     "rate": 0.000382
+    },
+    "learned_matched": {
+     "hits": 1105,
+     "pairs": 67221,
+     "rate": 0.016438
+    },
+    "learned_plus": {
+     "hits": 1185,
+     "pairs": 67281,
+     "rate": 0.017613
+    },
+    "learned_plus_control": {
+     "hits": 45,
+     "pairs": 68033,
+     "rate": 0.000661
+    },
+    "learned_plus_matched": {
+     "hits": 1184,
+     "pairs": 67265,
+     "rate": 0.017602
+    },
+    "modern": {
+     "hits": 125,
+     "pairs": 59750,
+     "rate": 0.002092
+    },
+    "modern_control": {
+     "hits": 9,
+     "pairs": 68057,
+     "rate": 0.000132
+    },
+    "modern_matched": {
+     "hits": 125,
+     "pairs": 59750,
+     "rate": 0.002092
+    },
+    "timesafe": {
+     "hits": 48,
+     "pairs": 61052,
+     "rate": 0.000786
+    },
+    "uniform": {
+     "hits": 6,
+     "pairs": 68060,
+     "rate": 8.8e-05
+    }
+   },
+   "2022": {
+    "combined": {
+     "hits": 133,
+     "pairs": 61506,
+     "rate": 0.002162
+    },
+    "combined_control": {
+     "hits": 9,
+     "pairs": 69971,
+     "rate": 0.000129
+    },
+    "combined_matched": {
+     "hits": 132,
+     "pairs": 61494,
+     "rate": 0.002147
+    },
+    "graph": {
+     "hits": 231,
+     "pairs": 62169,
+     "rate": 0.003716
+    },
+    "graph_control": {
+     "hits": 15,
+     "pairs": 69920,
+     "rate": 0.000215
+    },
+    "graph_matched": {
+     "hits": 231,
+     "pairs": 62118,
+     "rate": 0.003719
+    },
+    "learned": {
+     "hits": 728,
+     "pairs": 69068,
+     "rate": 0.01054
+    },
+    "learned_control": {
+     "hits": 18,
+     "pairs": 69927,
+     "rate": 0.000257
+    },
+    "learned_matched": {
+     "hits": 727,
+     "pairs": 69026,
+     "rate": 0.010532
+    },
+    "learned_plus": {
+     "hits": 785,
+     "pairs": 69144,
+     "rate": 0.011353
+    },
+    "learned_plus_control": {
+     "hits": 9,
+     "pairs": 69934,
+     "rate": 0.000129
+    },
+    "learned_plus_matched": {
+     "hits": 783,
+     "pairs": 69102,
+     "rate": 0.011331
+    },
+    "modern": {
+     "hits": 48,
+     "pairs": 61401,
+     "rate": 0.000782
+    },
+    "modern_control": {
+     "hits": 2,
+     "pairs": 69980,
+     "rate": 2.9e-05
+    },
+    "modern_matched": {
+     "hits": 48,
+     "pairs": 61401,
+     "rate": 0.000782
+    },
+    "timesafe": {
+     "hits": 21,
+     "pairs": 62749,
+     "rate": 0.000335
+    },
+    "uniform": {
+     "hits": 7,
+     "pairs": 69984,
+     "rate": 0.0001
+    }
+   }
+  }
+ },
+ "verdict": {
+  "graph_adds_to_similarity": true,
+  "graph_vs_modern_similarity": "graph wins",
+  "learning": "learning helps"
+ },
+ "windows": {
+  "2007": {
+   "articles_to_cutoff": 17167649,
+   "descriptors_mapped": 20342,
+   "mesh_sha256": "2ba693d147557886a05f854194219ff81f5a38e5f3fde6921023fff18ad03f4a",
+   "proposable": 18387
+  },
+  "2010": {
+   "articles_to_cutoff": 19296266,
+   "descriptors_mapped": 21586,
+   "learned": {
+    "learned": {
+     "trained_on": [
+      2007
+     ],
+     "training_positive_rate": 0.106419,
+     "training_rows": 1388818
+    },
+    "learned_plus": {
+     "trained_on": [
+      2007
+     ],
+     "training_positive_rate": 0.090483,
+     "training_rows": 1500000
+    }
+   },
+   "mesh_sha256": "af4284ab661a999a01b3b5b064545ffaa3584d50baa5b33f597e14af1a2a118a",
+   "proposable": 19260
+  },
+  "2013": {
+   "articles_to_cutoff": 21730710,
+   "descriptors_mapped": 23076,
+   "learned": {
+    "learned": {
+     "trained_on": [
+      2007,
+      2010
+     ],
+     "training_positive_rate": 0.103317,
+     "training_rows": 1500000
+    },
+    "learned_plus": {
+     "trained_on": [
+      2007,
+      2010
+     ],
+     "training_positive_rate": 0.087705,
+     "training_rows": 1500000
+    }
+   },
+   "mesh_sha256": "c928973ae228ebd03ceeec8950b31f63a867fc9dc2699ae1578e506f25739740",
+   "proposable": 20531
+  },
+  "2016": {
+   "articles_to_cutoff": 24342668,
+   "descriptors_mapped": 24244,
+   "learned": {
+    "learned": {
+     "trained_on": [
+      2007,
+      2010,
+      2013
+     ],
+     "training_positive_rate": 0.097231,
+     "training_rows": 1500000
+    },
+    "learned_plus": {
+     "trained_on": [
+      2007,
+      2010,
+      2013
+     ],
+     "training_positive_rate": 0.082323,
+     "training_rows": 1500000
+    }
+   },
+   "mesh_sha256": "4cc998dc0bf9d96472f7587723f8c605512bd9d7d3103a38e691bd430f2a3d2f",
+   "proposable": 21505
+  },
+  "2019": {
+   "articles_to_cutoff": 26961065,
+   "descriptors_mapped": 25708,
+   "learned": {
+    "learned": {
+     "trained_on": [
+      2007,
+      2010,
+      2013,
+      2016
+     ],
+     "training_positive_rate": 0.089859,
+     "training_rows": 1500000
+    },
+    "learned_plus": {
+     "trained_on": [
+      2007,
+      2010,
+      2013,
+      2016
+     ],
+     "training_positive_rate": 0.075708,
+     "training_rows": 1500000
+    }
+   },
+   "mesh_sha256": "10b7eee659c345365e7c545ec17afae0ca64a787a482b5429cd30f8deadcfb5f",
+   "proposable": 22688
+  },
+  "2022": {
+   "articles_to_cutoff": 30072138,
+   "descriptors_mapped": 26558,
+   "learned": {
+    "learned": {
+     "trained_on": [
+      2007,
+      2010,
+      2013,
+      2016,
+      2019
+     ],
+     "training_positive_rate": 0.080413,
+     "training_rows": 1500000
+    },
+    "learned_plus": {
+     "trained_on": [
+      2007,
+      2010,
+      2013,
+      2016,
+      2019
+     ],
+     "training_positive_rate": 0.067849,
+     "training_rows": 1500000
+    }
+   },
+   "mesh_sha256": "0952bb7bb4cba2ccbe7cf3ddd7d3ce6bd88154f328e67f73cc090acebbbe3e62",
+   "proposable": 23329
+  }
+ }
+}

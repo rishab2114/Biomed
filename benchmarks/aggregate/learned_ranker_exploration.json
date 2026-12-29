@@ -1,0 +1,144 @@
+{
+ "settings": {
+  "l2_regularization": 1.0,
+  "min_samples_leaf": 200
+ },
+ "status": "exploratory, after results",
+ "windows": {
+  "2010": {
+   "all": {
+    "all": 0.321623,
+    "top_100": 0.9,
+    "top_1000": 0.818
+   },
+   "without_graph": {
+    "all": 0.299834,
+    "top_100": 0.91,
+    "top_1000": 0.753
+   },
+   "without_popularity": {
+    "all": 0.314451,
+    "top_100": 0.94,
+    "top_1000": 0.819
+   },
+   "without_recency": {
+    "all": 0.213248,
+    "top_100": 0.43,
+    "top_1000": 0.334
+   },
+   "without_similarity": {
+    "all": 0.322227,
+    "top_100": 0.9,
+    "top_1000": 0.808
+   }
+  },
+  "2013": {
+   "all": {
+    "all": 0.297065,
+    "top_100": 0.88,
+    "top_1000": 0.771
+   },
+   "without_graph": {
+    "all": 0.276423,
+    "top_100": 0.89,
+    "top_1000": 0.747
+   },
+   "without_popularity": {
+    "all": 0.291846,
+    "top_100": 0.93,
+    "top_1000": 0.773
+   },
+   "without_recency": {
+    "all": 0.183523,
+    "top_100": 0.5,
+    "top_1000": 0.375
+   },
+   "without_similarity": {
+    "all": 0.296858,
+    "top_100": 0.93,
+    "top_1000": 0.775
+   }
+  },
+  "2016": {
+   "all": {
+    "all": 0.249274,
+    "top_100": 0.87,
+    "top_1000": 0.685
+   },
+   "without_graph": {
+    "all": 0.232351,
+    "top_100": 0.85,
+    "top_1000": 0.663
+   },
+   "without_popularity": {
+    "all": 0.247012,
+    "top_100": 0.82,
+    "top_1000": 0.68
+   },
+   "without_recency": {
+    "all": 0.149987,
+    "top_100": 0.21,
+    "top_1000": 0.216
+   },
+   "without_similarity": {
+    "all": 0.250792,
+    "top_100": 0.86,
+    "top_1000": 0.709
+   }
+  },
+  "2019": {
+   "all": {
+    "all": 0.186045,
+    "top_100": 0.66,
+    "top_1000": 0.578
+   },
+   "without_graph": {
+    "all": 0.173138,
+    "top_100": 0.63,
+    "top_1000": 0.531
+   },
+   "without_popularity": {
+    "all": 0.181446,
+    "top_100": 0.62,
+    "top_1000": 0.586
+   },
+   "without_recency": {
+    "all": 0.098743,
+    "top_100": 0.13,
+    "top_1000": 0.122
+   },
+   "without_similarity": {
+    "all": 0.186331,
+    "top_100": 0.59,
+    "top_1000": 0.555
+   }
+  },
+  "2022": {
+   "all": {
+    "all": 0.119685,
+    "top_100": 0.27,
+    "top_1000": 0.298
+   },
+   "without_graph": {
+    "all": 0.111212,
+    "top_100": 0.26,
+    "top_1000": 0.209
+   },
+   "without_popularity": {
+    "all": 0.117453,
+    "top_100": 0.25,
+    "top_1000": 0.285
+   },
+   "without_recency": {
+    "all": 0.057007,
+    "top_100": 0.05,
+    "top_1000": 0.059
+   },
+   "without_similarity": {
+    "all": 0.119869,
+    "top_100": 0.25,
+    "top_1000": 0.303
+   }
+  }
+ }
+}

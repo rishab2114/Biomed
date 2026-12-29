@@ -352,7 +352,7 @@ CONTRASTS = {
 def analyse(data, thresholds, resamples=RESAMPLES):
     """Rates and contrasts for each threshold, from one shared bootstrap over concepts."""
     concepts = np.unique(np.concatenate([p.ravel() for w in data.values() for p, _ in w.values()]))
-    arms = {(c, a): (np.searchsorted(concepts, p), [later >= t for t in thresholds])
+    arms = {(c, a): (np.searchsorted(concepts, p), [(later >= t).astype(np.float64) for t in thresholds])
             for c, w in data.items() for a, (p, later) in w.items()}
     windows = {name: [c for c in data if all((c, arm) in arms for arm, _ in parts)] for name, parts in CONTRASTS.items()}
 
