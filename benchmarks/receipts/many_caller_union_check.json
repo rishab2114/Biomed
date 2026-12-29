@@ -1,0 +1,451 @@
+{
+  "receipt_sha256": "85b43da3d540c724870df799a94c74aef4fe75044959678bb0abc7a4976892c3",
+  "rounds": {
+    "A": {
+      "13678": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "default",
+        "over_limit": false,
+        "records_assessed": 5718567,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "f14a7d938c549c9445ecfe3244557c02ac964dac1bf33a086a55d5a631d41fe0"
+      },
+      "23O09": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG003",
+        "over_limit": false,
+        "records_assessed": 4020028,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "ed70e3117edd88bbc7c49c5290889af4f556fba84931aa396ee24a4f5a65d555"
+      },
+      "4HL0B": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG003",
+        "over_limit": false,
+        "records_assessed": 3954792,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "ed5f7702ea16c1e8b63dd1eed697fa87fce6419bd4d5abc912ab3fdf611d8e0f"
+      },
+      "60Z59": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "SAMPLE",
+        "over_limit": false,
+        "records_assessed": 3936665,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "c4384b734ae7f54ceedc3c5e5b52ef4b4805cba8dcc70079a5dcf412010ab44a"
+      },
+      "7NJ5C": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG003",
+        "over_limit": false,
+        "records_assessed": 3966334,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "9a1ed67435132182d20ded0a77c848d4d3865a2b6f878e218894d0f7f4230f8e"
+      },
+      "9DGOR": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "SAMPLE",
+        "over_limit": false,
+        "records_assessed": 3969253,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "016e37e961792c138e216aaa9a3833b9bb80d6e9db29d58d089857de03ed89d1"
+      },
+      "CN36L": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG003",
+        "over_limit": false,
+        "records_assessed": 3966362,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "2963f4b6b14f9c87470cc72daab99ec6b4e25689da5cf03c6c49471e44cd66bf"
+      },
+      "EIUT6": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG003",
+        "over_limit": false,
+        "records_assessed": 4250563,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "c8c4ae3494f7de854c64f2d65b072cad30a646bf416a7a94d8e83030f248179e"
+      },
+      "H9OJ3": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG003",
+        "over_limit": false,
+        "records_assessed": 3480760,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "7a85459f9a4141be6fbc7d63ce5d7a34447aecef481eb11c6a10b3d521c89b72"
+      },
+      "ISKOS": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG003",
+        "over_limit": false,
+        "records_assessed": 3991214,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "590f54f97110127f2f06d8214e8b17ed9c190881db272e11cfe89a9216308cc7"
+      },
+      "JBBK0": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "SAMPLE",
+        "over_limit": false,
+        "records_assessed": 3966254,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "d3449829253f497cc021f555fa16ba0a844dc33e705055dc5741fde4f32df663"
+      },
+      "K4GT3": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG003",
+        "over_limit": false,
+        "records_assessed": 3984871,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "2d1a5eb15aace31a60c47df82709c4e09816ddae084afa5265225883e0cedf0b"
+      },
+      "KFA0T": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "precisionFDA-HG003-35x",
+        "over_limit": false,
+        "records_assessed": 3882027,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "bc2b4fcf18147b3d9988c5159cef86cb55cbf82ec26e557eed2120dd684f03e5"
+      },
+      "KPXT2": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG002",
+        "over_limit": false,
+        "records_assessed": 3963489,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "27b323a838c38332f8b9b956023c485b998eee68cf3bd76d45af5ca04821b824"
+      },
+      "KXBR8": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG003",
+        "over_limit": false,
+        "records_assessed": 4045850,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "b3f5bf69b673fb040c6fa50dd858222000d40875737f3046d7bb86255e52fb0f"
+      },
+      "PGXA4": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "default",
+        "over_limit": false,
+        "records_assessed": 5069400,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "7cdfb059900305832dbe16f106542c301384e533466c129d3eb8abd610bdf378"
+      },
+      "R9CXN": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG003_illumina",
+        "over_limit": false,
+        "records_assessed": 3942982,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "f5e26df78c1382f2d778d890d735eb4334ce2329d2786dfa03f0af11d342ff90"
+      },
+      "RU88N": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "default",
+        "over_limit": false,
+        "records_assessed": 3811830,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "84ac5c526a92548fa6f1ce46108674c29d32ea754f863c9e90fbca41a44edc20"
+      },
+      "S7K7S": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG002",
+        "over_limit": false,
+        "records_assessed": 24470403,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "e868ab3c497285cc660683dff8a4515953f1bb5ea772d497d3cac66f3c93852f"
+      },
+      "SEX9X": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG003",
+        "over_limit": false,
+        "records_assessed": 3878056,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "1e37efde875691c7ea36bb34607b2c014aeb072c8b504a146eac8d324fa294a9"
+      },
+      "TG5TE": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG003_illumina",
+        "over_limit": false,
+        "records_assessed": 3944780,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "96a01301544df89ba868223b21f8b7e1cc6de4d5be70601579060c85957ab270"
+      },
+      "TZMTX": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG003",
+        "over_limit": false,
+        "records_assessed": 4642359,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "7587d91c030e2dcc6e93b9258f804bfb10b49c21e9d6062bc9be133cf9f8d1cb"
+      },
+      "W607K": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "DRAGEN",
+        "over_limit": false,
+        "records_assessed": 3965160,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "27eb8e8031e71d2c6565ac9d5ebc9f102063de3483357e2009d2209c48831304"
+      },
+      "W91C1": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG003",
+        "over_limit": false,
+        "records_assessed": 3980948,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "c5c6fb88a5adbfda3131b35ae901907315b0b914439d47eeab7992a591a4821c"
+      },
+      "XV7ZN": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "cl.md.nc2.hg3",
+        "over_limit": false,
+        "records_assessed": 3776303,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "65874bf2e6049f85df0d02981835891ae2b1c6b12bbc9e370e3100a30d5788d6"
+      },
+      "Y8QR8": {
+        "declared_autosome_lengths_checked": 0,
+        "header_sample": "cl.nc1.hg3",
+        "over_limit": false,
+        "records_assessed": 3784132,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "f130983939ccb51025990efc3b9ede16dae7b7021b9910208eae74a8f791a900"
+      },
+      "YGOTK": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG003",
+        "over_limit": false,
+        "records_assessed": 3956202,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "e5781cf567a5127346f4308adc4b22856cd8031be3e7da86e5ff404f7a608d99"
+      },
+      "YJN61": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG003",
+        "over_limit": false,
+        "records_assessed": 4114141,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "ca1d0ec1f7fcbc9e08f6551eab8f77e7ed8894d418a04cdb0a85cb3419908ac2"
+      }
+    },
+    "B": {
+      "4HL0B": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG004",
+        "over_limit": false,
+        "records_assessed": 3986286,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "30f5e5daf67dc7917b2f5d6023af8ab19cf4c7d1ce625e5ba970c420a5d2f955"
+      },
+      "EIUT6": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG004",
+        "over_limit": false,
+        "records_assessed": 4288291,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "2e9968213fece8519bbbeab7e57f4f8a5cf017a4fdcad508e3088d2397fd64be"
+      },
+      "JBBK0": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "SAMPLE",
+        "over_limit": false,
+        "records_assessed": 3999459,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "63e3117daa04f12f8f1a2a64729c3683d098131b8b33d3331016414b872ff7b0"
+      },
+      "KPXT2": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG002",
+        "over_limit": false,
+        "records_assessed": 3995314,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "eb807a15a87cf1a206e8b58cff456f0a5d149c49d5d7ec79df930dec64e590ee"
+      },
+      "RU88N": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "default",
+        "over_limit": false,
+        "records_assessed": 3836707,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "ec0e481dde0486d30c9f85c9323c1bf75008e2bad2ba50e2ac44e7e15277dabd"
+      },
+      "S7K7S": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG002",
+        "over_limit": false,
+        "records_assessed": 23013651,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "fb6c79d7814058fc53ed3a89cc4502a7bf522f89798d65a0592462987fd62029"
+      },
+      "W607K": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "DRAGEN",
+        "over_limit": false,
+        "records_assessed": 3998053,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "f290b355eadb286a4c0f98e950eacc060a74eb7e273c9c49ea24438fd696a09d"
+      },
+      "XV7ZN": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "cl.md.nc2.hg4",
+        "over_limit": false,
+        "records_assessed": 3820161,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "75347a383afbe5bb3370ad6a900a4ed43950e6fc29e345d92489e23e75eac59a"
+      }
+    },
+    "C": {
+      "4HL0B": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG002",
+        "over_limit": false,
+        "records_assessed": 4435589,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "85615d6baa407a853e537897308794540ab47c373431d7885fdcc88a9f07a3cb"
+      },
+      "EIUT6": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG002",
+        "over_limit": false,
+        "records_assessed": 4731059,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "ec44ed4fe09305b44fb46c736a9a9117d57a3fbaa8b08400a47853123dc56b0a"
+      },
+      "JBBK0": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "SAMPLE",
+        "over_limit": false,
+        "records_assessed": 4455319,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "cb350eaa912a9bee248cd53e3bc6930727dfb77fdee72e652110eab19f8b415a"
+      },
+      "KPXT2": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG002",
+        "over_limit": false,
+        "records_assessed": 4479302,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "61a319dd6cdd1ec66ff8078850226ca99edc5ce5d06dcb3667ed81234e0f244e"
+      },
+      "RU88N": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "default",
+        "over_limit": false,
+        "records_assessed": 4096357,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "1f3bf0f4640787fa0355b5e2a44e63c073196fc59d3c75a178ac636748685cbc"
+      },
+      "S7K7S": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "HG002",
+        "over_limit": false,
+        "records_assessed": 28962985,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "edadcec329138e52ff81194cba045359fe2a6ebc523e67692d46a904cae46b15"
+      },
+      "W607K": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "DRAGEN",
+        "over_limit": false,
+        "records_assessed": 4464374,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "3edcd221d1394f139217005ce251921dca5646828fba535443df4f71d467ddb9"
+      },
+      "XV7ZN": {
+        "declared_autosome_lengths_checked": 22,
+        "header_sample": "cl.md.nc2.hg2",
+        "over_limit": false,
+        "records_assessed": 4031736,
+        "ref_mismatches_assessed": 0,
+        "reference_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+        "scope": "union of release BEDs, REF span overlap",
+        "sha256": "25c940fb679bfe4f9bf81d21d4b0f7050ace3419672db2080fdb89c365ac1bb8"
+      }
+    }
+  }
+}
