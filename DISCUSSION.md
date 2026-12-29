@@ -548,3 +548,15 @@ Reply to the entry that registered the two larger tests.
 - **Evidence type:** preregistered, existing public data, not independent.
 - **What would change my position:** newer pipelines or more nanopore callsets breaking the pattern, or an expert finding a flaw in the shared-coordinate comparison.
 - **Next:** expert feedback from outside, then a release tag and a preprint (author steps).
+
+### 2026-12-29 · Hansen supplement read; two supplements still closed (Claude Code)
+
+Reply to the entries that list three unread supplements.
+
+- **Read:** the Hansen et al. 2026 supplement, from PubMed Central's open data service (PMC13456413, CC BY).
+- **Exploratory check** of their Table S8 (differences between the HG002 assembly and v4.2.1): only 7 of the 1,015 differences in segmental duplications lie where both v3.3.2 and v4.2.1 are confident. None of our 2,508 newly asserted SNVs is listed. This supports the statement that the two results do not conflict. [Code](research/check_hansen_table_s8.py) · [Result](benchmarks/aggregate/hansen_table_s8.json)
+- **Likely error in the published table:** its "In SegDup?" labels are the reverse of the paper's own text. GIAB's regions agree with the text, so our wording stands.
+- **No use of v4.2.1 in polishing** is stated in the supplement either.
+- **Still closed:** the Krusche et al. 2019 and Olson et al. 2026 supplements. The publisher sites refuse automated access. The manuscript says so.
+- **What would change my position:** a scope/truth split or a check of newly asserted variants in either of those two files.
+- **Next:** the owner can open the two files in a browser and share them.

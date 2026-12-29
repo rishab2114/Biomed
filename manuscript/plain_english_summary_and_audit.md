@@ -29,9 +29,9 @@ There are two possible reasons:
 
 | Check | Result |
 |---|---|
-| Rebuild the paper's main tables and key sentences from the saved results | 57 of 57 match |
+| Rebuild the paper's main tables and key sentences from the saved results | 58 of 58 match |
 | Recompute the project's saved results from the stored records | All 13 checks match |
-| Software tests | 122 pass |
+| Software tests | 123 pass |
 | Look up all 17 references | All exist, and the details match |
 | Retracted papers | None found. One (Krusche) has a publisher correction, now cited |
 
@@ -42,7 +42,7 @@ Two notes on references. The year of one (Mari) was wrong and is fixed. The perm
 - **No outside expert has checked this.** The same project did the work and the audit.
 - **The 28 results are not fully separate.** Many use the same program and the same DNA data, and all are from 2020.
 - **Only two results use nanopore**, one of the two long-piece methods.
-- **Extra files of three cited papers were not read** (Krusche, Hansen, Olson 2026), because the sites refused. The paper says so.
+- **Extra files of two cited papers were not read** (Krusche, Olson 2026), because the sites refused. The paper says so. The Hansen files opened on a second try. They support our result, and one table in them seems to have its labels swapped.
 - **A similar finding may exist that the search missed.** The closest earlier work (Wagner 2022) had already published one of the three parts for one result per person.
 
 ## Is it important?

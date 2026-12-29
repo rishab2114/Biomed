@@ -35,7 +35,7 @@ GIAB benchmark sets are the reference standard for germline small-variant accura
 - **Olson et al. 2026** present v5.0q. It adds 197 Mb of benchmark regions and 17.8% more small variants than v4.2.1 on GRCh38, and some regions of v4.2.1 are dropped. They validate it by curating discrepancies with five small-variant callsets. The main text compares the size and coverage of the two releases. It does not score one callset against both, separate changed truth from changed regions, or discuss v3.3.2.
 - **Krusche et al. 2019** (GA4GH best practices) predates v4.2 and does not compare releases.
 
-In the sources we searched (28–29 December 2026) we did not find the complete three-term split, a paired record-level audit of the shared-coordinate truth term, or a check of the variants newly asserted within shared coordinates. We read the supplements of Wagner et al. and Olson et al. 2022, but not those of Krusche et al., Hansen et al. or Olson et al. 2026. A narrower search could still miss a closer precedent.
+In the sources we searched (28–29 December 2026) we did not find the complete three-term split, a paired record-level audit of the shared-coordinate truth term, or a check of the variants newly asserted within shared coordinates. We read the supplements of Wagner et al., Olson et al. 2022 and Hansen et al., but could not obtain those of Krusche et al. or Olson et al. 2026. A narrower search could still miss a closer precedent.
 
 Benchmarking practice is codified by the GA4GH Benchmarking Team (Krusche et al. 2019) and implemented in comparators such as RTG vcfeval (Cleary et al. 2015) and hap.py. Callers are routinely compared across releases, and precisionFDA Truth Challenge V2 results (Olson et al. 2022) were first scored against v4.2, a release that has since been revised.
 
@@ -273,7 +273,7 @@ No interval includes zero, and the two callers' SNV truth-term intervals do not 
 
 - **Decision.** Confirmed with both alignments. No usable site shows the reference base on both copies.
 - **HG003** (descriptive). HG002's paternal copy carries the ALT allele at 1,427 of 2,764 (51.6%, 95% interval 43.4–59.6%) of the father's newly asserted heterozygous SNVs, against the 50% expected if they are real.
-- **Agreement with Hansen et al. 2026.** They found 1,015 differences between this assembly and v4.2.1 within segmental duplications. That count covers all v4.2.1 regions, including those v3.3.2 did not assess. Ours covers only SNVs newly asserted on shared coordinates, so the two results do not conflict, and ours does not show that v4.2.1 is correct in segmental duplications generally.
+- **Agreement with Hansen et al. 2026.** They found 1,015 differences between this assembly and v4.2.1 within segmental duplications. That count covers all v4.2.1 regions, including those v3.3.2 did not assess. Ours covers only SNVs newly asserted on shared coordinates, so the two results do not conflict, and ours does not show that v4.2.1 is correct in segmental duplications generally. Their Table S8 confirms this (exploratory): only 7 of the 1,015 lie on coordinates both releases assess, 31 of our 2,508 HG002 SNVs lie in segmental duplications, and none of the 2,508 is on their list. (The table's segmental-duplication column appears to be inverted: all 1,015 rows marked "NO" lie inside GIAB's segmental-duplication regions, and none of the 219 marked "YES" does. We follow their main text.)
 - **Independence.** The assembly does not depend on placing individual reads on GRCh38. It was built from HiFi and ultra-long nanopore reads, then corrected using HiFi, nanopore and short reads (including Element), partly with DeepVariant, DeepTrio and DeepPolisher (Hansen et al. 2026). DeepVariant models are trained on GIAB truth. We found no statement that v4.2.1 was used to correct the assembly; it was used for comparison. v5.0q is derived from the same assembly.
 
 ### 3.10 Twenty-eight submissions, another person and v5.0q (preregistered)
@@ -351,7 +351,7 @@ Medians for HG003, v3.3.2 → v4.2.1, in points:
 | 3.6 | `research/run_orthogonal_support.py` | `research/PREREG_ORTHOGONAL_SUPPORT.md` |
 | 3.7 | `research/run_read_support.py` | `research/PREREG_HG002_READ_SUPPORT.md` |
 | 3.8 | `research/run_genotype_recount.py` | `research/PREREG_GENOTYPE_RECOUNT.md` |
-| 3.9 | `research/run_assembly_check.py` | `research/PREREG_ASSEMBLY_CHECK.md` |
+| 3.9 | `research/run_assembly_check.py`, `research/check_hansen_table_s8.py` | `research/PREREG_ASSEMBLY_CHECK.md` |
 | 3.10 | `research/run_many_callers.py` | `research/PREREG_MANY_CALLERS.md` |
 
 - **Results:** receipts and aggregates are committed in the repository.

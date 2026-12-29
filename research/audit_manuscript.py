@@ -164,8 +164,19 @@ def many_callers():
     yield f"Scope outweighed truth in {wins[0]} of {total} callsets for SNVs and {wins[1]} of {total} for indels"
 
 
+def hansen():
+    data = aggregate("hansen_table_s8")
+    inside = data["by_in_segdup_label"]["NO"]
+    if inside["rows"] != inside["in_giab_segdups"] or data["by_in_segdup_label"]["YES"]["in_giab_segdups"]:
+        raise SystemExit("the Table S8 labels are not simply inverted")
+    if data["our_newly_asserted_snvs_listed_in_table_s8"]:
+        raise SystemExit("a newly asserted SNV is listed in Table S8")
+    yield (f"only {inside['in_both_v3.3.2_and_v4.2.1_beds']} of the {inside['rows']:,} lie on coordinates both releases assess, "
+           f"{data['our_newly_asserted_snvs_in_giab_segdups']} of our {data['our_newly_asserted_snvs']:,} HG002 SNVs")
+
+
 def expected():
-    return [*decomposition(), *mechanism(), *support(), *genotypes(), *many_callers()]
+    return [*decomposition(), *mechanism(), *support(), *genotypes(), *many_callers(), *hansen()]
 
 
 def main():

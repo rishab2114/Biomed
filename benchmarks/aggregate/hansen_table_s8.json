@@ -1,0 +1,26 @@
+{
+ "rows": 1234,
+ "by_in_segdup_label": {
+  "NO": {
+   "rows": 1015,
+   "in_giab_segdups": 1015,
+   "in_v4.2.1_bed": 1015,
+   "in_both_v3.3.2_and_v4.2.1_beds": 7
+  },
+  "YES": {
+   "rows": 219,
+   "in_giab_segdups": 0,
+   "in_v4.2.1_bed": 219,
+   "in_both_v3.3.2_and_v4.2.1_beds": 100
+  }
+ },
+ "our_newly_asserted_snvs": 2508,
+ "our_newly_asserted_snvs_in_giab_segdups": 31,
+ "our_newly_asserted_snvs_listed_in_table_s8": 0,
+ "sha256": {
+  "table_s8": "db6edb2a12c3bcc08d0c96862a528298781a36f334e8d9946f280c86888464b9",
+  "segdups": "09ac029a7d0d681a9f0ed6581a6bc10fc708a834bc3f91c46a9bef504f6055c5",
+  "v3.3.2_bed": "59471d300bb4a03e98e918598e07742b9bb7f4084d31986c99699a5f17a4df7f",
+  "v4.2.1_bed": "fba9a57c36ec88e5d14ea3e259c8866c7935f4998d3ec0fa2d6c3962da5b5575"
+ }
+}
