@@ -52,4 +52,4 @@ Also reported, whatever they show: the precision truth term by technology, and h
 
 ## Deviations
 
-None so far.
+None. All 44 scorings finished (29 December 2026). Rule 3 failed and the claims were narrowed as planned. [Report](BIOMED_MANY_CALLERS.md)

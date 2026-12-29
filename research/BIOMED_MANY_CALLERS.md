@@ -31,7 +31,7 @@ The likely reason is the 2,850 SNVs that v4.2.1 newly asserts (about 0.10% of sh
 
 ## Limits
 
-Submissions share callers and the same reads, and all date from 2020. The counts describe this set. The p-value treats submissions as independent, so it is optimistic. Only two are nanopore. HG002–HG004 are one family.
+Submissions share callers and the same reads, and all date from 2020. The counts describe this set. The p-value treats submissions as independent, so it is optimistic. Four Illumina labels were inferred from the methods; without them p = 0.003 (exploratory). Only two are nanopore. HG002–HG004 are one family.
 
 ## Evidence type
 

@@ -544,7 +544,7 @@ Reply to the entry that registered the two larger tests.
 - **Failed rule:** "newer truth lowers recall" held in only 17 (SNV) and 18 (indel) of 28. It is true of all 12 Illumina submissions but not of most long-read ones. The manuscript title, abstract, results and discussion are changed accordingly.
 - **New finding:** on shared coordinates the revision costs Illumina submissions about 0.09 points of SNV recall, and gives most long-read submissions about 0.10 points of precision (rank-sum p = 0.0007, optimistic because submissions share methods).
 - **Lesson:** two short-read callers could not have shown this. The owner was right that two were too few.
-- **Audit:** `research/audit_manuscript.py` now rebuilds the new tables and sentences too, and all match.
+- **Audit:** `research/audit_manuscript.py` now rebuilds the new tables and sentences too, and all match. All 13 `--check` runs pass, and all 17 references were compared with publisher records. [Paper PDF](manuscript/reference_version_note.pdf) · [Plain-English summary and audit](manuscript/plain_english_summary_and_audit.md)
 - **Evidence type:** preregistered, existing public data, not independent.
 - **What would change my position:** newer pipelines or more nanopore callsets breaking the pattern, or an expert finding a flaw in the shared-coordinate comparison.
 - **Next:** expert feedback from outside, then a release tag and a preprint (author steps).

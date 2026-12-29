@@ -61,7 +61,7 @@ All inputs are public and pinned by SHA-256 before scoring. Publisher MD5 checks
 
 - **Reference:** the GRCh38 no-alt analysis set.
 - **Difficult regions:** GIAB v3.6 stratifications (Dwarshuis et al. 2024).
-- **Selection of submissions:** the first listed submission of each team for each technology, fixed before scoring. The 8 for HG004 and HG002 were also fixed in advance.
+- **Selection of submissions:** the first listed submission of each team for each technology, fixed before scoring. Submissions without a methods entry were left out, and so was one whose read type is not stated. Four others (TZMTX, ISKOS, KFA0T, PGXA4) do not state it either; we classed them as Illumina from their aligner and caller. The 8 for HG004 and HG002 were also fixed in advance.
 - **Integrity checks:**
   - sample labels against VCF headers;
   - autosomal contig lengths;
@@ -298,7 +298,7 @@ Medians for HG003, v3.3.2 → v4.2.1, in points:
 | Combined | 7 | +0.001 | +0.101 | +0.001 | 96.1% |
 
 - **Scope.** Across all 28, the median scope share was 92.1% (SNV) and 94.8% (indel). The two exceptions are different submissions. For H9OJ3 SNVs, two scope terms of +1.575 and −1.620 points almost cancel, leaving −0.044 against a truth term of −0.093. For 4HL0B indels, all net effects are below 0.03 points.
-- **Direction.** Rule 3 failed, so the statement that newer truth lowers recall is limited to short-read callsets. All 12 Illumina submissions had a negative truth term for both classes.
+- **Direction.** Rule 3 failed, so the statement that newer truth lowers recall is limited to short-read callsets. All 12 Illumina submissions had a negative truth term for both classes. Leaving out the four whose read type we inferred gives p = 0.003 for rule 2 (exploratory).
 - **Why the two technologies differ.** This fits §3.5–3.8. The 2,850 newly asserted SNVs are about 0.10% of the shared SNV truth. A callset that misses them loses about that much recall under v4.2.1. A callset that finds them was charged false positives by v3.3.2, and gains about that much precision. Illumina submissions show the first pattern and most long-read submissions the second.
 - **Exceptions within a technology** (exploratory). The PacBio submission TG5TE behaves like short reads (−0.095); it was aligned with BWA. The PacBio submission KPXT2 (−0.064) is unexplained. The mildest Illumina value (−0.025) is DRAGEN's alt-aware mode for difficult regions.
 - **HG004.** The pattern repeats: the median SNV truth term was −0.084 for the 3 Illumina submissions and +0.001 for the 2 nanopore ones.
@@ -373,13 +373,13 @@ Claude Code (Anthropic) was used, under the author's direction, to write and run
 4. Dwarshuis NJ, et al. The GIAB genomic stratifications resource for human reference genomes. *Nat Commun* 15, 9029 (2024). doi:10.1038/s41467-024-53260-y
 5. Hansen NF, Dwarshuis N, Ji HJ, et al. A complete diploid human genome benchmark for personalized genomics. *Cell* 189(16), 4857–4875.e31 (2026). doi:10.1016/j.cell.2026.06.016
 6. Hasan MM. Prospectively frozen external benchmarking reveals benchmark-context dependence in somatic variant calling. *Research Square* preprint (2026). doi:10.21203/rs.3.rs-11210923/v1
-7. Krusche P, et al. Best practices for benchmarking germline small-variant calls in human genomes. *Nat Biotechnol* 37, 555–560 (2019). doi:10.1038/s41587-019-0054-x
+7. Krusche P, et al. Best practices for benchmarking germline small-variant calls in human genomes. *Nat Biotechnol* 37, 555–560 (2019). doi:10.1038/s41587-019-0054-x. Publisher correction: doi:10.1038/s41587-019-0108-0
 8. Li H. Minimap2: pairwise alignment for nucleotide sequences. *Bioinformatics* 34(18), 3094–3100 (2018). doi:10.1093/bioinformatics/bty191
 9. Lin G. From reference materials to examination results: a specification-anchored framework for version-defined qualitative properties. *Research Square* preprint (2026). doi:10.21203/rs.3.rs-10833905/v1
 10. Mari L, Narduzzi C, Nordin G, Trapmann S. Foundations of uncertainty in evaluation of nominal properties. *Measurement* 152, 107397 (2020). doi:10.1016/j.measurement.2019.107397
 11. Nordin G, et al. Vocabulary on nominal property, examination, and related concepts for clinical laboratory sciences (IFCC-IUPAC Recommendations 2017). *Pure Appl Chem* 90(5), 913–935 (2018). doi:10.1515/pac-2011-0613
 12. Olson ND, et al. PrecisionFDA Truth Challenge V2: calling variants from short and long reads in difficult-to-map regions. *Cell Genomics* 2, 100129 (2022). doi:10.1016/j.xgen.2022.100129
-13. Olson ND, Dwarshuis N, Hansen NF, et al. The Genome In A Bottle HG002 assembly-based variant benchmark set enables comprehensive benchmarking of small and structural variants. *bioRxiv* preprint (2026). doi:10.64898/2026.09.23.752440
+13. Olson ND, Dwarshuis N, Hansen NF, et al. The Genome In A Bottle HG002 assembly-based variant benchmark set enables comprehensive benchmarking of small and structural variants. *bioRxiv* preprint (2026). doi:10.64898/2026.09.23.752440. https://www.biorxiv.org/content/10.64898/2026.09.23.752440v1
 14. Olson ND. precisionFDA Truth Challenge V2: Calling variants from short- and long-reads in difficult-to-map regions. National Institute of Standards and Technology, dataset (2020). doi:10.18434/mds2-2336
 15. Poplin R, et al. A universal SNP and small-indel variant caller using deep neural networks. *Nat Biotechnol* 36, 983–987 (2018). doi:10.1038/nbt.4235
 16. Wagner J, et al. Benchmarking challenging small variants with linked and long reads. *Cell Genomics* 2, 100128 (2022). doi:10.1016/j.xgen.2022.100128
