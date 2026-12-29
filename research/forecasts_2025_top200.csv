@@ -1,0 +1,201 @@
+rank,concept_a,concept_b,model_probability,articles_a,articles_b
+1,"Electrochemical Techniques","Ferroptosis",0.715,29134,12809
+2,"Ferroptosis","Luminescent Measurements",0.711,12809,31776
+3,"Plant Oils","Ferroptosis",0.685,26886,12809
+4,"Adipose Tissue, White","Ferroptosis",0.684,5406,12809
+5,"Ferroptosis","Cross-Linking Reagents",0.684,12809,28284
+6,"Colorimetry","Ferroptosis",0.668,27493,12809
+7,"Ferroptosis","Allergens",0.665,12809,49862
+8,"Dasatinib","Ferroptosis",0.634,2917,12809
+9,"Receptors, CCR2","Ferroptosis",0.632,3056,12809
+10,"Amino Acid Transport System y+","Necroptosis",0.624,1574,2576
+11,"Minerals","Ferroptosis",0.624,29368,12809
+12,"Gliosis","Ferroptosis",0.603,5605,12809
+13,"Decitabine","Ferroptosis",0.600,4116,12809
+14,"Suppressor of Cytokine Signaling 3 Protein","Ferroptosis",0.600,2351,12809
+15,"Metabolome","RNA, Circular",0.596,20448,11205
+16,"DNA Repair Enzymes","Ferroptosis",0.595,6325,12809
+17,"Galectin 3","Ferroptosis",0.593,3899,12809
+18,"Deep Learning","TOR Serine-Threonine Kinases",0.591,35612,30870
+19,"DNA Modification Methylases","Ferroptosis",0.586,4010,12809
+20,"Reactive Nitrogen Species","Ferroptosis",0.582,3263,12809
+21,"Cold-Shock Response","Single-Cell Analysis",0.582,2167,22303
+22,"Deep Learning","Amputation, Surgical",0.580,35612,25828
+23,"Mendelian Randomization Analysis","ATP Binding Cassette Transporter, Subfamily B",0.569,12226,7073
+24,"Cholinesterase Inhibitors","Ferroptosis",0.567,24514,12809
+25,"Caspase 9","Ferroptosis",0.567,7262,12809
+26,"Deep Learning","Respiratory Insufficiency",0.566,35612,37464
+27,"Phospholipid Hydroperoxide Glutathione Peroxidase","Optical Imaging",0.566,2127,18717
+28,"Pyroptosis","Smad Proteins",0.564,6940,4837
+29,"Liraglutide","Mendelian Randomization Analysis",0.563,3105,12226
+30,"Mendelian Randomization Analysis","Glycine max",0.563,12226,27436
+31,"Cyclopentanes","Lipidomics",0.561,12076,3943
+32,"Single-Cell Analysis","Plant Breeding",0.560,22303,11551
+33,"Mendelian Randomization Analysis","Chemical and Drug Induced Liver Injury",0.559,12226,35258
+34,"Chemokine CXCL10","Pyroptosis",0.556,4423,6940
+35,"Single-Cell Analysis","Matrix Metalloproteinase 2",0.555,22303,17139
+36,"Pyroptosis","Caenorhabditis elegans",0.551,6940,30247
+37,"Cyclohexanones","Ferroptosis",0.551,3072,12809
+38,"Recombinases","Single-Cell Analysis",0.545,2401,22303
+39,"Olea","Microplastics",0.543,4512,12880
+40,"beta-Thalassemia","Ferroptosis",0.543,10768,12809
+41,"Botrytis","Salt Stress",0.541,3052,3098
+42,"Oligonucleotides, Antisense","Ferroptosis",0.541,14770,12809
+43,"Interleukin-23","Pyroptosis",0.540,3439,6940
+44,"Toll-Like Receptor 7","Pyroptosis",0.540,2963,6940
+45,"Acclimatization","Microplastics",0.538,20726,12880
+46,"Necroptosis","Forkhead Transcription Factors",0.538,2576,22361
+47,"Activating Transcription Factor 6","Pyroptosis",0.538,1144,6940
+48,"Drug Repositioning","RNA, Circular",0.537,6520,11205
+49,"Toll-Like Receptors","Ferroptosis",0.536,14188,12809
+50,"Circulating MicroRNA","Ferroptosis",0.534,1981,12809
+51,"Hydrogels","Ubiquitination",0.529,40356,19385
+52,"CRISPR-Cas Systems","Interleukin-17",0.528,24790,16659
+53,"Carrageenan","Pyroptosis",0.527,9378,6940
+54,"NLR Family, Pyrin Domain-Containing 3 Protein","Spheroids, Cellular",0.522,15044,8247
+55,"GTPase-Activating Proteins","Pyroptosis",0.521,7163,6940
+56,"Tensile Strength","Microplastics",0.521,29022,12880
+57,"Exosomes","Flavanones",0.519,19607,7090
+58,"Flavanones","Single-Cell Analysis",0.519,7090,22303
+59,"Phospholipid Hydroperoxide Glutathione Peroxidase","Unfolded Protein Response",0.518,2127,6254
+60,"Ebolavirus","Mpox, Monkeypox",0.518,4360,3754
+61,"Necroptosis","Toll-Like Receptor 2",0.518,2576,9022
+62,"Quercetin","CRISPR-Cas Systems",0.515,14348,24790
+63,"Pyroptosis","Serine Endopeptidases",0.513,6940,27949
+64,"Circulating MicroRNA","Single-Cell Analysis",0.512,1981,22303
+65,"Trichomes","Salt Stress",0.512,966,3098
+66,"Liquid Phase Microextraction","Microplastics",0.511,2619,12880
+67,"Vascular Endothelial Growth Factor Receptor-2","Pyroptosis",0.511,8202,6940
+68,"Immunogenic Cell Death","NF-E2-Related Factor 2",0.510,1003,21915
+69,"Tylenchoidea","Salt Stress",0.509,2226,3098
+70,"Dengue Virus","Mpox, Monkeypox",0.509,12143,3754
+71,"Extinction, Biological","Microplastics",0.507,4792,12880
+72,"Animal Distribution","Microplastics",0.506,18066,12880
+73,"Interleukin-15","Pyroptosis",0.506,4046,6940
+74,"Quercus","Microplastics",0.505,4102,12880
+75,"Chlorogenic Acid","Pomegranate",0.504,3535,1032
+76,"Biological Control Agents","Salt Stress",0.503,2905,3098
+77,"Citrobacter rodentium","Pyroptosis",0.500,773,6940
+78,"Transcription Factor AP-1","Ferroptosis",0.499,10159,12809
+79,"Metal-Organic Frameworks","Acetylation",0.499,10001,26429
+80,"Autophagy-Related Protein 5","Extracellular Vesicles",0.497,1713,17433
+81,"Cyclooxygenase 2 Inhibitors","Ferroptosis",0.496,10061,12809
+82,"Isoflavones","Extracellular Vesicles",0.496,11879,17433
+83,"Peptides, Cyclic","Ferroptosis",0.494,21201,12809
+84,"Interleukin-12","Ferroptosis",0.493,14554,12809
+85,"Lasers","Ferroptosis",0.490,42646,12809
+86,"Food Handling","Salt Stress",0.490,30902,3098
+87,"Metal-Organic Frameworks","Quantitative Structure-Activity Relationship",0.487,10001,14276
+88,"Microplastics","Animal Nutritional Physiological Phenomena",0.487,12880,25277
+89,"Cardiotoxicity","Microglia",0.486,6112,32834
+90,"Protease Inhibitors","Ferroptosis",0.485,26026,12809
+91,"Phosphatidylinositol 3-Kinase","Cancer-Associated Fibroblasts",0.484,3656,3443
+92,"Surface-Active Agents","Ferroptosis",0.484,34863,12809
+93,"Hydrogels","Flexural Strength",0.483,40356,900
+94,"Metal-Organic Frameworks","Epithelial-Mesenchymal Transition",0.483,10001,29020
+95,"Extracellular Vesicles","Epitopes, T-Lymphocyte",0.482,17433,10725
+96,"Phospholipid Hydroperoxide Glutathione Peroxidase","Adipogenesis",0.482,2127,10246
+97,"Triple Negative Breast Neoplasms","Keratinocytes",0.479,14428,31657
+98,"Regulated Cell Death","NLR Family, Pyrin Domain-Containing 3 Protein",0.479,247,15044
+99,"Isoxazoles","Ferroptosis",0.476,9237,12809
+100,"Cricetulus","Ferroptosis",0.476,32168,12809
+101,"beta Carotene","Ferroptosis",0.476,8833,12809
+102,"Pseudomonas syringae","Salt Stress",0.475,3267,3098
+103,"Hydrogels","Alternative Splicing",0.474,40356,26921
+104,"Receptor for Advanced Glycation End Products","Necroptosis",0.474,4943,2576
+105,"Microplastics","Animal Structures",0.473,12880,11251
+106,"NLR Family, Pyrin Domain-Containing 3 Protein","RNA Splicing",0.473,15044,20058
+107,"Leucine","Ferroptosis",0.473,29639,12809
+108,"Receptors, Interleukin-8B","Pyroptosis",0.473,1891,6940
+109,"Extracellular Vesicles","Cadmium",0.472,17433,43499
+110,"Xanthine Oxidase","Ferroptosis",0.471,8311,12809
+111,"HLA-DQ beta-Chains","Mendelian Randomization Analysis",0.471,3089,12226
+112,"Micelles","Single-Cell Analysis",0.468,23378,22303
+113,"Fibroblast Growth Factor 2","Ferroptosis",0.468,16212,12809
+114,"Mpox, Monkeypox","Vaccines, Inactivated",0.467,3754,7429
+115,"Vitis","Single-Cell Analysis",0.467,12439,22303
+116,"Emulsions","Density Functional Theory",0.466,25457,4535
+117,"Regeneration","Cancer-Associated Fibroblasts",0.465,43098,3443
+118,"Serine-Arginine Splicing Factors","Single-Cell Analysis",0.464,1973,22303
+119,"Printing, Three-Dimensional","Interleukin-1beta",0.464,18017,31165
+120,"Oligonucleotides, Antisense","Pyroptosis",0.464,14770,6940
+121,"Tadalafil","Ferroptosis",0.464,1867,12809
+122,"Domestication","Salt Stress",0.463,1806,3098
+123,"Endophytes","Dysbiosis",0.462,4748,11579
+124,"Mitophagy","Cadherins",0.462,6134,26162
+125,"Microarray Analysis","Ferroptosis",0.461,13026,12809
+126,"Protein Phosphatase 2","Pyroptosis",0.460,4963,6940
+127,"Glycerol","Ferroptosis",0.460,28061,12809
+128,"Triple Negative Breast Neoplasms","Amyloid beta-Peptides",0.459,14428,46828
+129,"Excitatory Amino Acid Transporter 2","Ferroptosis",0.459,1604,12809
+130,"CX3C Chemokine Receptor 1","Pyroptosis",0.459,1649,6940
+131,"Comet Assay","Ferroptosis",0.459,8159,12809
+132,"Dacarbazine","Ferroptosis",0.458,7769,12809
+133,"Topoisomerase II Inhibitors","Ferroptosis",0.458,4206,12809
+134,"Triple Negative Breast Neoplasms","Embryonic Development",0.458,14428,28267
+135,"Cyclohexylamines","Pyroptosis",0.457,1658,6940
+136,"Crops, Agricultural","Single-Cell Analysis",0.457,22050,22303
+137,"Taxoids","Ferroptosis",0.457,14314,12809
+138,"Flavonols","Pomegranate",0.456,4090,1032
+139,"STAT Transcription Factors","Mitophagy",0.456,3541,6134
+140,"Biological Control Agents","Plant Breeding",0.455,2905,11551
+141,"Phagosomes","Ferroptosis",0.455,5139,12809
+142,"Cyclin-Dependent Kinase 4","Mitophagy",0.455,4781,6134
+143,"Oxidants","Pyroptosis",0.454,15094,6940
+144,"Caspase 1","Metabolomics",0.453,6257,34979
+145,"Chikungunya virus","Mpox, Monkeypox",0.453,3910,3754
+146,"Domestication","Mendelian Randomization Analysis",0.452,1806,12226
+147,"Quercus","Salt Stress",0.452,4102,3098
+148,"Adiponectin","Single-Cell Analysis",0.452,15089,22303
+149,"Matrix Metalloproteinases","Pyroptosis",0.451,11308,6940
+150,"Phytophthora","Salt Stress",0.451,2700,3098
+151,"Plant Immunity","NLR Family, Pyrin Domain-Containing 3 Protein",0.449,4425,15044
+152,"Granulocyte-Macrophage Colony-Stimulating Factor","Ferroptosis",0.448,16472,12809
+153,"Chenopodiaceae","Microplastics",0.448,1160,12880
+154,"Diet, High-Fat","Spheroids, Cellular",0.447,28981,8247
+155,"Dual-Specificity Phosphatases","Single-Cell Analysis",0.447,1232,22303
+156,"Lipocalins","Ferroptosis",0.447,3672,12809
+157,"Cryoelectron Microscopy","Microglia",0.446,14802,32834
+158,"B-Lymphocyte Subsets","Receptors, Chimeric Antigen",0.445,4973,8055
+159,"Receptors, Chimeric Antigen","Photochemotherapy",0.444,8055,30793
+160,"Serine","Pyroptosis",0.444,24806,6940
+161,"Glycosides","Pomegranate",0.444,22642,1032
+162,"MAP Kinase Kinase 1","Ferroptosis",0.443,3407,12809
+163,"Janus Kinase Inhibitors","Prostatic Neoplasms, Castration-Resistant",0.443,2713,8112
+164,"NF-E2-Related Factor 2","Beverages",0.442,21915,18160
+165,"Ceramics","Metal-Organic Frameworks",0.442,17484,10001
+166,"Terpenes","Pomegranate",0.442,19786,1032
+167,"F-Box Proteins","Single-Cell Analysis",0.442,3025,22303
+168,"Exosomes","Receptors, Glucocorticoid",0.441,19607,14837
+169,"Platelet Endothelial Cell Adhesion Molecule-1","Ferroptosis",0.441,5891,12809
+170,"CHO Cells","Ferroptosis",0.441,42305,12809
+171,"Cyclooxygenase 1","Ferroptosis",0.440,5484,12809
+172,"Immunogenic Cell Death","Human Umbilical Vein Endothelial Cells",0.440,1003,20784
+173,"Drosophila","NLR Family, Pyrin Domain-Containing 3 Protein",0.440,44701,15044
+174,"Sildenafil Citrate","Ferroptosis",0.440,6133,12809
+175,"Receptors, Chimeric Antigen","Keratinocytes",0.440,8055,31657
+176,"Whole Genome Sequencing","Acetamides",0.439,14645,12041
+177,"Nitric Oxide Synthase Type III","Single-Cell Analysis",0.439,15648,22303
+178,"Receptors, Calcitriol","Single-Cell Analysis",0.439,9299,22303
+179,"Microglia","Carcinoma, Pancreatic Ductal",0.438,32834,15829
+180,"Pulmonary Arterial Hypertension","Diet, High-Fat",0.438,3323,28981
+181,"NF-E2-Related Factor 2","Allosteric Regulation",0.438,21915,13794
+182,"Immunogenic Cell Death","Microglia",0.438,1003,32834
+183,"Chromones","Extracellular Vesicles",0.438,8603,17433
+184,"Toll-Like Receptor 8","Pyroptosis",0.437,1075,6940
+185,"Coumaric Acids","Pomegranate",0.437,6294,1032
+186,"Calcineurin","Ferroptosis",0.437,5311,12809
+187,"Nanopore Sequencing","Protein Interaction Maps",0.437,1364,15449
+188,"E1A-Associated p300 Protein","Single-Cell Analysis",0.436,1600,22303
+189,"Heterocyclic Compounds","Ferroptosis",0.435,13155,12809
+190,"Non-alcoholic Fatty Liver Disease","Chondrocytes",0.435,30113,23025
+191,"Endothelin-1","Ferroptosis",0.435,13149,12809
+192,"NF-E2-Related Factor 2","Electroporation",0.435,21915,9364
+193,"Histone Deacetylases","Cancer-Associated Fibroblasts",0.434,12684,3443
+194,"Hordeum","Single-Cell Analysis",0.434,11978,22303
+195,"Interleukin-18","Metabolomics",0.434,7680,34979
+196,"Advanced Oxidation Protein Products","Ferroptosis",0.433,487,12809
+197,"Alpha-Ketoglutarate-Dependent Dioxygenase FTO","Exome Sequencing",0.432,2160,11355
+198,"Glycosides","Single-Cell Analysis",0.432,22642,22303
+199,"RNA, Small Nucleolar","Single-Cell Analysis",0.432,1456,22303
+200,"Deubiquitinating Enzymes","Exosomes",0.431,1123,19607

@@ -59,6 +59,28 @@ Also exploratory. Leaving out one group of features, the 2022 hit rate changed f
 
 So most of the gain comes from knowing which topics are **growing**. The learner largely predicts where attention is moving.
 
+## Are the hits only new labels for old topics?
+
+Partly, but that does not explain the result. MeSH adds headings over time, and old articles can keep the old one ("Angiogenesis" dates from 2024). A new heading looks unlinked to almost everything at first. Counting only proposals in which both headings were at least five years old ([exploratory](../benchmarks/aggregate/new_label_check.json)), the hit rates (%) are:
+
+| Cutoff | Learned | Graph | Similarity (modern) | Random |
+|---|---|---|---|---|
+| 2010 | 28.2 | 18.3 | 5.0 | 1.0 |
+| 2013 | 24.9 | 15.1 | 4.0 | 0.8 |
+| 2016 | 22.2 | 13.0 | 3.2 | 0.7 |
+| 2019 | 17.0 | 8.6 | 2.3 | 0.5 |
+| 2022 | 11.0 | 5.0 | 1.3 | 0.3 |
+
+Every method loses some hits and the order does not change. The headline rates above are somewhat inflated for all methods.
+
+## Dated forecasts, made 29 December 2026
+
+From data up to the end of 2025, trained on all six windows: three proposals per concept from the preregistered learner, from the regularized learner, and from the graph ([receipt](../benchmarks/receipts/forecasts_2025.npz), [code](make_forecasts.py)). The same code reproduces the 2022 picks exactly.
+
+- **How to check them:** once 2026–2028 is indexed, compute the hit rates exactly as above. The claim that learning helps is confirmed if either learner beats the graph with the 95% interval excluding zero, and it fails otherwise. Report the result for established headings as well.
+- **Readable list:** the [200 most confident pairs](forecasts_2025_top200.csv) from the regularized learner, with new headings left out. They cluster on fashionable topics: ferroptosis is in 57 of 200. The probabilities were too high for the last two windows, so read them as a ranking.
+- **These are not recommended experiments.** They are predictions of what will be published together.
+
 ## What this does not show
 
 - **Not that the proposals are good experiments.** Being indexed together is not a tested or useful link. In the earlier review, 0 of 12 sampled graph proposals had direct source support. Many hits are generic, such as a disease paired with a fashionable method.
@@ -72,4 +94,4 @@ A preregistered comparison on existing public data, run and checked by the same 
 
 ## Next
 
-Dated forecasts from data up to 2025, then a blinded expert review of a random sample of learned, graph and random proposals. Expert judgement of usefulness is the missing evidence.
+A blinded expert review of a random sample of learned, graph and random proposals. Expert judgement of usefulness is the missing evidence.

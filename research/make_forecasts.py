@@ -15,6 +15,7 @@ import numpy as np
 
 from research import run_frequency_matched_bridge as base
 from research.explore_learned_ranker import SETTINGS
+from research.explore_new_labels import AGE, established
 from research.run_graph_vs_similarity import CUTOFFS, FEATURES, SEED, SHORT, TOP, TRAIN_ROWS, WINDOW, descriptors, timesafe_vectors, top
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -92,7 +93,10 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     cli.add_argument("--work", type=Path, required=True)
     cli.add_argument("--cutoff", type=int, choices=(2022, 2025), default=2025)
+    cli.add_argument("--list-only", action="store_true", help="rebuild the readable list from the committed receipt")
     args = cli.parse_args()
+    if args.list_only:
+        return listing(args.work.resolve())
     work, cutoff = args.work.resolve(), args.cutoff
     x, pairs, graph, ids, n, names, info = features(work, cutoff)
     ranked, info["trained_on"] = rank(work, cutoff, x, pairs, len(ids))
@@ -104,15 +108,24 @@ def main():
         return
     np.savez_compressed(RECEIPT, concept=ids, articles=n.astype(np.int32), graph=graph.astype(np.uint16), meta=json.dumps(info),
                         **{k: v[0].astype(np.uint16) for k, v in ranked.items()}, **{k + "_chance": v[1] for k, v in ranked.items()})
-    partner, chance = ranked["learned_regularized"]
+    listing(work)
+
+
+def listing(work):
+    """The 200 most confident pairs whose headings are both at least five years old. A new heading for an old topic looks
+    unlinked only because old articles carry the old heading (explore_new_labels.py)."""
+    born, vocab = established(work, (*CUTOFFS, 2025)), descriptors(work, 2025)[0]
+    with np.load(RECEIPT) as z:
+        ids, n, partner, chance = z["concept"].tolist(), z["articles"], z["learned_regularized"].ravel(), z["learned_regularized_chance"].ravel()
     rows, seen = ["rank,concept_a,concept_b,model_probability,articles_a,articles_b"], set()
-    for position in np.argsort(-chance.ravel(), kind="stable"):
-        a, b = position // TOP, partner.ravel()[position]
-        if frozenset((a, b)) not in seen and len(rows) <= 200:
+    for position in np.argsort(-chance, kind="stable"):
+        a, b = int(position) // TOP, int(partner[position])
+        new = any(born.get(ids[i], 0) > 2025 - AGE for i in (a, b))
+        if not new and frozenset((a, b)) not in seen and len(rows) <= 200:
             seen.add(frozenset((a, b)))
-            rows.append(f'{len(rows)},"{names[a]}","{names[b]}",{chance.ravel()[position]:.3f},{n[a]},{n[b]}')
+            rows.append(f'{len(rows)},"{vocab[ids[a]][0]}","{vocab[ids[b]][0]}",{chance[position]:.3f},{n[a]},{n[b]}')
     LISTING.write_text("\n".join(rows) + "\n", encoding="utf-8")
-    print(f"Wrote {RECEIPT.relative_to(ROOT)} and {LISTING.relative_to(ROOT)}")
+    print(f"Wrote {LISTING.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
