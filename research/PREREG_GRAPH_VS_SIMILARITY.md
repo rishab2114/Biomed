@@ -21,7 +21,7 @@ Concept rules are unchanged: 100–50,000 articles up to the cutoff, bridges wit
 2. **Meaning (modern):** cosine similarity of `bge-small-en-v1.5` embeddings of the concept name and its scope note from that year's MeSH. The model was trained on later text, so it may know later links. That bias **favours similarity**.
 3. **Meaning (time-safe):** TF-IDF and a 200-dimension SVD on the same text, fitted on that year's MeSH only.
 4. **Combined:** reciprocal-rank fusion (k = 60) of arms 1 and 2.
-5. **Controls:** for arms 1 and 2, an equally common candidate drawn from the 20 nearest by article count (25% caliper). Also uniform random.
+5. **Controls:** for arms 1, 2 and 4, an equally common candidate drawn from the 20 nearest by article count (25% caliper). Also uniform random.
 
 ## Outcomes
 
@@ -44,6 +44,21 @@ Pairs count once per arm and window. The estimate is the mean of the six window 
 - The graph and the outcome are both co-indexing, which may favour the graph. Similarity uses only text.
 - Co-indexing is not proof that a link was tested or useful. MeSH terms on old articles were re-mapped, and NLM automated much of its indexing in 2022.
 - A small general embedding model is used. A larger or biomedical one could do better.
+
+## Amendment 1 (29 December 2026): does learning help?
+
+The owner asked whether a system that learns would recommend better. Added **before any score or pair count from this test was computed**.
+
+- **Training is only on the past.** To propose at cutoff T, the model learns from the earlier cutoffs whose outcome windows ended by T. 2007 is training only, so there are **five test windows** (2010–2022).
+- **Shortlist per anchor:** the union of the top 30 by graph score, by time-safe similarity, by modern similarity (second model only), and by graph score times the square root of the candidate's article count.
+- **Model:** scikit-learn `HistGradientBoostingClassifier`, default settings, fixed seed, at most 1,500,000 training rows. No tuning. It predicts "at least one shared article in the window".
+- **Features:** graph score, number of shared bridges, time-safe similarity, article counts, share of articles from the last 3 years, and number of partners, for both concepts.
+- **Two versions:** *learned* uses only time-safe inputs (this is the one that decides). *Learned plus* adds modern similarity, which may leak later knowledge.
+- **Equally-common control** for the learned picks, as for the other arms.
+- **Learning helps** if learned − combined is above zero over the five windows, with the interval excluding zero, it is positive in at least 4 of 5, **and** the same holds after subtracting each arm's own equally-common control. If only the first part holds, the model mostly learned to pick common concepts, and it is reported that way.
+- **Also reported:** the hit rate among the 100 and 1,000 most confident proposals per window, for each ranking.
+
+If learning helps, the same model trained on all six windows will make proposals from data up to 2025, and they will be committed as **dated forecasts** to be checked later. Predicting which concepts get indexed together is not the same as recommending a *good* experiment. That needs expert judgement.
 
 ## Deviations
 
