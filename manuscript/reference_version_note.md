@@ -63,7 +63,7 @@ From the NIST challenge archive (Olson 2020), we selected the first listed submi
 
 We used RTG Tools 3.12.1 vcfeval (Cleary et al. 2015) with genotype matching, `--ref-overlap`, QUAL ordering and the final ROC row for each variant class. Both record selection and scoring used either the release’s own interval file (BED) or the intersection of the two BEDs. We retained passing or unfiltered calls. YGOTK received constant QUAL because fewer than 1,000 of the first 200,000 records had populated quality scores.
 
-**Validation limitation.** The initial replication checked sample labels, contig lengths and reference alleles. The challenge extension checked query reference alleles only in the newer BED. All 44 recorded checks report zero mismatches, with exclusion planned above 0.01%. Old-only regions were omitted from this check. The corrected union check has been tested on fixtures and remains pending on the original variant call files (VCFs). The reported scores use the original records.
+**Reference-allele check.** The initial replication checked sample labels, contig lengths and reference alleles. The challenge extension first checked query reference alleles only in the newer BED, omitting old-only regions. We then repeated the check on the union of both BEDs for all 44 original variant call files (VCFs). [It found zero mismatches](https://github.com/rishab2114/Biomed/blob/e7ae83462cddf9e77b2892b0c4b0d649a588b0fc/benchmarks/receipts/many_caller_union_check.json) among 245,028,368 assessed records. The planned limit was 0.01%, so no callset was excluded and no score changed.
 
 <!-- page -->
 
@@ -273,7 +273,9 @@ We compared both parental copies of T2T-HG002 v1.1 using the published alignment
 
 The primary alignment left 21 no-calls, the second 61. No usable newly asserted site showed the reference base on both copies. HG002’s paternal copy carried the ALT at 1,427 of 2,764 (51.6%, 95% interval 43.4–59.6%) newly asserted heterozygous sites in HG003, the father. This descriptive transmission check is consistent with 50%.
 
-Hansen et al. (2026) reported 219 differences in reliably comparable regions and 1,015 within segmental duplications. Our exploratory comparison with their [Table S8](https://github.com/rishab2114/Biomed/blob/407e327bf1d48ae6ad838093661ea287bf6784d2/benchmarks/aggregate/hansen_table_s8.json) found that only 7 of the 1,015 lie on coordinates both releases assess, 31 of our 2,508 HG002 SNVs are within duplications and none of the 2,508 positions appears in that table. The spreadsheet’s duplication labels appear reversed relative to the GIAB v3.6 mask. All 1,015 rows marked NO intersected the mask and none of the 219 marked YES did. We used coordinates for this exploratory comparison.
+Hansen et al. (2026) reported 219 differences in reliably comparable regions and 1,015 within segmental duplications. They attributed nearly all of the 219 to v4.2.1 errors. For the 1,015, their inspection of 20 randomly selected variants suggested that v4.2.1 should have excluded these regions. The newer benchmark therefore contains known errors.
+
+Our exploratory comparison with their [Table S8](https://github.com/rishab2114/Biomed/blob/407e327bf1d48ae6ad838093661ea287bf6784d2/benchmarks/aggregate/hansen_table_s8.json) found that only 7 of the 1,015 lie on coordinates both releases assess, 31 of our 2,508 HG002 SNVs are within duplications and none of the 2,508 positions appears in that table. The spreadsheet’s duplication labels appear reversed relative to the GIAB v3.6 mask. All 1,015 rows marked NO intersected the mask and none of the 219 marked YES did. We used coordinates for this exploratory comparison.
 
 The assembly incorporates HiFi and nanopore reads, with additional polishing using short reads, including Element. These platforms overlap with the supporting evidence. This comparison does not establish general accuracy in duplicated regions.
 
@@ -301,7 +303,7 @@ Short-read performance varied substantially. DRAGEN recovered 87.1% of these SNV
 
 The challenge submissions date from 2020 and share reads, callers and aligners. Eight IDs recur across samples. Only two nanopore submissions were available. HG002 was a training sample in the challenge and forms a family trio with HG003 and HG004. Only DRAGEN was evaluated on HG005 and HG007. No population-wide inference follows from these pass counts.
 
-We examined the record-level mechanism in two HG003 callsets. Our read checks covered HG002 and HG003 SNVs, and assembly evidence concerned HG002. Neither resolves the mechanism for v5.0q, the 10 unsupported HG003 SNVs or the accuracy of every indel. The reference-allele check on old-only regions remains open for the challenge extension (§2.2).
+We examined the record-level mechanism in two HG003 callsets. Our read checks covered HG002 and HG003 SNVs, and assembly evidence concerned HG002. Neither resolves the mechanism for v5.0q, the 10 unsupported HG003 SNVs or the accuracy of every indel.
 
 **Read-access failures.** We discarded an HG003 run that returned zero depth at 4,925 sites after a network failure. A second audit found missing reads from one file at 72 of 328 checked sites. Recounts tracked each file separately. The corrected records agreed with a samtools mpileup recount at all 639 audited sites. This check concerns the audited subset.
 

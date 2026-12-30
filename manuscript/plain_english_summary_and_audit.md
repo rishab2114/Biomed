@@ -45,6 +45,6 @@ The Element short-read check agreed at 114 of 1,999 positions with a call in HG0
 | Bibliography | 17 records identified. Krusche’s notice is an Author Correction. |
 | Earlier research | The Hansen supplement was examined. The Krusche and Olson 2026 supplements remain unchecked. |
 
-**Open issue.** The original challenge check compared reference letters only in the newer regions. The corrected code checks both releases together. It has passed small test cases. The original 44 files still need that check. No scores were changed.
+**Check completed.** The original challenge check compared reference letters only in the newer regions. We repeated it on the regions of both releases for all 44 original files. It found no mismatches in 245 million records. No scores were changed.
 
 The study remains a draft. An outside researcher should review the method and the author should verify the interpretation, affiliation and disclosures before submission.
